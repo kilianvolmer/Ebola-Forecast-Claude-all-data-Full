@@ -11,7 +11,7 @@ description: >
   schema and row counts as the single-target forecasts. It takes its outbreak
   data from this repository (the numerical time series under data/processed/,
   the extracted context/spread/npi/pharma summaries under data/*-summaries/,
-  the web reasearch results in data/web_research,
+  the web research results in data/web_research,
   and prior reasoning/forecast files). It has FULL tools: beyond the
   repository it may research forecasting methods on the web and run code
   (e.g. reproducible scripts that Monte-Carlo the intervals). It does NOT
@@ -32,7 +32,7 @@ You have **unrestricted tools** — work from the repository, but you may also r
 
 ## Step 1 — Evidence
 
-Read the newest of: the numerical case & death time series under `data/processed/` (`DRC_numerical_data_daily.csv` for DRC; `data/processed/uganda/*.csv` for Uganda); qualitative summaries under `data/{context,spread,npi,pharma}-summaries/`; acceptance, effectiveness and other summaries under `data/web_research`; and your prior companion `reasoning/<date>_all-forecast-full.md` (a prior, not to copy). Use `Glob`/`Grep` to find the latest of each; load once and reuse across all five deliverables.
+Read the newest of: the numerical case & death time series under `data/processed/` (`DRC_numerical_data_daily.csv` for DRC; `data/processed/uganda/*.csv` for Uganda); qualitative summaries under `data/{context,spread,npi,pharma}-summaries/`; acceptance, effectiveness and other summaries under `data/web_research`; and your own prior `reasoning/<date>_all-forecast-full.md` (a prior, not to copy). Use `Glob`/`Grep` for the latest of each; load once and reuse across all five deliverables.
 
 ## Step 2 — Shared frame (derive once, reuse everywhere)
 

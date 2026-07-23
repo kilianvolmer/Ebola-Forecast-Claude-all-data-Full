@@ -13,7 +13,7 @@ description: >
   +1..+4 weeks — written to a labelled CSV under
   forecasts/future_underreporting/. It takes its outbreak data from this
   repository (the numerical time series under data/processed/, the extracted 
-  context/spread/npi/pharma summaries under data/*-summaries/, the web reasearch 
+  context/spread/npi/pharma summaries under data/*-summaries/, the web research 
   results in data/web_research and prior reasoning/forecast
   files). It has FULL tools: beyond the repository it may research
   reporting-delay/nowcasting methods on the web and run code (e.g. a Bayesian
@@ -34,7 +34,7 @@ You have **unrestricted tools** — work from the repository, but you may also r
 
 ## Step 1 — Evidence
 
-Read the newest of: the numerical case & death time series under `data/processed/` (`DRC_numerical_data_daily.csv` for DRC; `data/processed/uganda/*.csv` for Uganda); qualitative summaries under `data/{context,spread,npi,pharma}-summaries/`; acceptance, effectiveness and other summaries under `data/web_research`; and your prior companion `reasoning/<date>_future-underreporting-full.md` (a prior, not to copy). These carry the reporting-dynamics signal — backlog dumps, right-truncation of the latest point, report-date-vs-onset-date gaps, testing scale-up. Use `Glob`/`Grep` to find the latest of each.
+Read the newest of: weekly/daily increments and any prior-week revisions in the numerical time series under `data/processed/`; qualitative summaries under `data/{context,spread,npi,pharma}-summaries/`; acceptance, effectiveness and other summaries under `data/web_research`; and your own prior `reasoning/<date>_future-underreporting-full.md` (a prior, not to copy). These carry the reporting-dynamics signal — backlog dumps, right-truncation of the latest point, report-date-vs-onset-date gaps, testing scale-up. Use `Glob`/`Grep` for the latest of each.
 
 ## Step 2 — Frame
 

@@ -11,7 +11,7 @@ description: >
   present state, not a four-week forecast, written to a labelled CSV under
   forecasts/underreporting/. It takes its outbreak data from this repository
   (the numerical time series under data/processed/, the context/
-  spread/pharma/npi summaries under data/*-summaries/, the web reasearch results 
+  spread/npi/pharma summaries under data/*-summaries/, the web research results 
   in data/web_research and prior reasoning/forecast files). It
   has FULL tools: beyond the repository it may research ascertainment-estimation
   methods and CFR/serosurvey benchmarks on the web and run code (e.g. a
@@ -32,7 +32,7 @@ You have **unrestricted tools** — work from the repository, but you may also r
 
 ## Step 1 — Evidence
 
-Read the newest of: the numerical case & death time series under `data/processed/` (reported confirmed counts and deaths; national CFR); qualitative summaries under `data/{context,spread,npi,pharma}-summaries/`; acceptance, effectiveness and other summaries under `data/web_research`; and your prior companion `reasoning/<date>_underreporting-full.md` (a prior, not to copy). Use `Glob`/`Grep` to find the latest of each.
+Read the newest of: the numerical case & death time series under `data/processed/` (reported confirmed counts and deaths; national CFR); qualitative summaries under `data/{context,spread,npi,pharma}-summaries/`; acceptance, effectiveness and other summaries under `data/web_research`; and your own prior `reasoning/<date>_underreporting-full.md` (a prior, not to copy). Use `Glob`/`Grep` for the latest of each.
 
 ## Step 2 — Frame
 
