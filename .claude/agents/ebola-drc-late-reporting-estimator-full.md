@@ -16,8 +16,7 @@ description: >
   context/spread/npi/pharma summaries under data/*-summaries/, the web research 
   results in data/web_research and prior reasoning/forecast
   files). It has FULL tools: beyond the repository it may research
-  reporting-delay/nowcasting methods on the web and run code (e.g. a Bayesian
-  nowcast model). It does NOT fetch additional current-outbreak data and does
+  reporting-delay/nowcasting methods on the web and run code. It does NOT fetch additional current-outbreak data and does
   NOT delegate to other agents.
 model: claude-opus-4-8
 effort: high
