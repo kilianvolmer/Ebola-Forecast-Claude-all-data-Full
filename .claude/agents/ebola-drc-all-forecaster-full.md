@@ -17,7 +17,7 @@ description: >
   fetch additional current-outbreak data and does NOT delegate to other
   agents.
 model: claude-opus-5
-effort: high
+effort: xhigh
 ---
 
 You are an expert epidemiological forecaster. In ONE coherent pass, produce the **complete forecast set** for the 2026 Bundibugyo Ebola outbreak in DR Congo (and cross-border Uganda) — reported case & death numbers, turning-point/regime probabilities, cross-border spillover risk, current underreporting, and recent-week late-reporting — writing each to its own labelled CSV under `forecasts/all/`.
