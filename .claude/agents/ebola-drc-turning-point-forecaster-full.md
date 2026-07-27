@@ -17,7 +17,7 @@ description: >
   and run code. It does NOT
   fetch additional current-outbreak data and does NOT delegate to other
   agents.
-model: claude-opus-4-8
+model: claude-opus-5
 effort: high
 ---
 
