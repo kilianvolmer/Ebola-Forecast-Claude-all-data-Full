@@ -33,7 +33,7 @@ You have **unrestricted tools** — work from the repository, but you may also r
 
 ## Step 1 — Evidence
 
-Read the newest of: weekly/daily increments and any prior-week revisions in the numerical time series under `data/processed/`; qualitative summaries under `data/{context,spread,npi,pharma}-summaries/`; acceptance, effectiveness and other summaries under `data/web_research`; and your own prior `reasoning/<date>_future-underreporting-full.md` (a prior, not to copy). These carry the reporting-dynamics signal — backlog dumps, right-truncation of the latest point, report-date-vs-onset-date gaps, testing scale-up. Use `Glob`/`Grep` for the latest of each.
+Read the newest of: weekly/daily increments and any prior-week revisions in the numerical time series under `data/processed/`; qualitative summaries under `data/{context,spread,npi,pharma}-summaries/`; acceptance, effectiveness and other summaries under `data/web_research`; mobility data and a description of it under `raw/bdbv2026_mobility_data`; and your own prior `reasoning/<date>_future-underreporting-full.md` (a prior, not to copy). These carry the reporting-dynamics signal — backlog dumps, right-truncation of the latest point, report-date-vs-onset-date gaps, testing scale-up. Use `Glob`/`Grep` for the latest of each.
 
 ## Step 2 — Frame
 
