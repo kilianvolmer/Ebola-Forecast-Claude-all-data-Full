@@ -165,8 +165,8 @@ DRC = dict(new_cases=new_cases, cum_cases=cum_cases,
 # 3. UGANDA ENGINE - importation hazard proportional to DRC confirmed incidence
 #    Zero new Ugandan confirmed cases from 22 Jun to 25 Jul 2026 (Africa CDC briefs to
 #    21 Jul and INSP/Africa CDC reporting to 25 Jul all record Uganda unchanged at
-#    20/2), a period over which DRC reported ~2,560 new confirmed cases.
-#    Jeffreys Gamma(0.5, 2564) posterior for importations per DRC confirmed case,
+#    20/2), a period over which DRC reported 3,200 - 1,048 = 2,152 new confirmed cases.
+#    Jeffreys Gamma(0.5, 2152) posterior for importations per DRC confirmed case,
 #    times a control factor for the border measures documented in the repository
 #    (PoE screening 80-96 activated points, mobile labs at Bwera/Arua, Kasenyi lab
 #    from 23 Jul, all 831 contacts closed, medical-referral pathway shut).
@@ -174,7 +174,9 @@ DRC = dict(new_cases=new_cases, cum_cases=cum_cases,
 #    22-25 Jul are already observed as zero, so only DRC cases forecast from 26 Jul
 #    onward contribute exposure - no double counting of that window.
 # ---------------------------------------------------------------------------
-UGA_EXPOSURE_DRC_CASES = 1900.0 + 664.0     # 1,900 (22 Jun-21 Jul) + 664 (22-25 Jul)
+UGA_EXPOSURE_DRC_CASES = float(
+    DRC_C0 - int(drc.loc[drc["date"] == pd.Timestamp("2026-06-21"),
+                         "national_cumulative_confirmed_cases"].iloc[0]))   # 3200 - 1048
 theta = RNG.gamma(shape=0.5, scale=1.0 / UGA_EXPOSURE_DRC_CASES, size=NSIM)
 control = RNG.uniform(0.35, 0.95, NSIM)
 drc_exposure = new_cases.copy()
