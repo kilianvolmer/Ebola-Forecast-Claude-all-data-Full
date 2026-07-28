@@ -1,0 +1,419 @@
+[
+  {
+    "source": ["STAT News", "Radio Okapi", "Euronews", "YouTube"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "STAT News",
+        "source_type": "news_outlet",
+        "url": "https://www.statnews.com/2026/07/22/congo-ebola-outbreak-1000-deaths/",
+        "date_published": "2026-07-22",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/07/27/actualite/sante/face-la-resistance-communautaire-contre-ebola-la-societe-civile-plaide",
+        "date_published": "2026-07-27",
+        "date_accessed": "2026-07-28",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Euronews",
+        "source_type": "news_outlet",
+        "url": "https://fr.euronews.com/sante/2026/07/24/pourquoi-la-flambee-debola-la-plus-rapide-de-lhistoire-devient-plus-difficile-a-contenir",
+        "date_published": "2026-07-24",
+        "date_accessed": "2026-07-28",
+        "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "YouTube",
+        "source_type": "social_media",
+        "url": "https://www.youtube.com/watch?v=HTmuONu6tq0",
+        "date_published": "2026-05-28",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      }
+    ],
+    "geography": ["Democratic Republic of the Congo", "Ituri", "Bunia", "Rwampara"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "safe-burial acceptance",
+    "acceptance_description": "STAT News, carrying Associated Press reporting on 22 July 2026, said some communities refuse to let burial teams operate because they prefer traditional burials, and that on several occasions burial teams have needed security-force escorts to complete safe and dignified burials; it also reported a burial team member injured when assailants threw stones at the team vehicle after a burial in Bunia. Radio Okapi (27 July 2026) reported recurrent refusal of dignified and secure burials alongside refusal of other barrier measures across the five affected provinces. Euronews (24 July 2026, citing AP) listed refusal of safe burials among the factors deterring testing and care-seeking. No outlet quantified the share of burials refused. Social-media corroboration from earlier in the outbreak: an AP Archive video posted to YouTube on 28 May 2026 (footage filmed 23 May 2026 in Rwampara, Ituri) shows Congolese army soldiers and police in riot gear escorting ambulances carrying Ebola victims to cemetery sites, with a named Red Cross team leader saying communities need education on transmission and that bodies must be secured until laid to rest with dignity; the same video reports that residents set fire to an Ebola treatment centre after authorities prevented them from retrieving the body of a local man, and that authorities banned funeral wakes and gatherings of more than 50 people.",
+    "direction": "falling_acceptance",
+    "confidence": "high"
+  },
+  {
+    "source": ["Euronews", "Radio Okapi", "HumAngle", "STAT News", "YouTube", "X/Twitter"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Euronews",
+        "source_type": "news_outlet",
+        "url": "https://fr.euronews.com/sante/2026/07/24/pourquoi-la-flambee-debola-la-plus-rapide-de-lhistoire-devient-plus-difficile-a-contenir",
+        "date_published": "2026-07-24",
+        "date_accessed": "2026-07-28",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/07/27/actualite/sante/face-la-resistance-communautaire-contre-ebola-la-societe-civile-plaide",
+        "date_published": "2026-07-27",
+        "date_accessed": "2026-07-28",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "HumAngle",
+        "source_type": "news_outlet",
+        "url": "https://humanglemedia.com/misinformation-fueling-communal-resistance-amid-renewed-ebola-crisis-in-drc/",
+        "date_published": "2026-07-21",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "STAT News",
+        "source_type": "news_outlet",
+        "url": "https://www.statnews.com/2026/07/22/congo-ebola-outbreak-1000-deaths/",
+        "date_published": "2026-07-22",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "YouTube",
+        "source_type": "social_media",
+        "url": "https://www.youtube.com/watch?v=SHf_HEXbm98",
+        "date_published": "2026-06-10",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "YouTube",
+        "source_type": "social_media",
+        "url": "https://www.youtube.com/watch?v=gXMC9sfxPFk",
+        "date_published": "2026-07-02",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "X/Twitter",
+        "source_type": "social_media",
+        "url": "https://x.com/ifrc/status/2061730008092086433",
+        "date_published": "2026-06-02",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      }
+    ],
+    "geography": ["Democratic Republic of the Congo", "Ituri", "North Kivu", "Bunia", "Mongbwalu"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "treatment-centre avoidance and late presentation",
+    "acceptance_description": "Multiple outlets in late July 2026 describe rumours about Ebola treatment centres and fear of isolation pushing people to avoid screening and to present only when critically ill. Euronews (24 July, AP) and Radio Okapi (27 July) both report that rumours about treatment centres, fear of isolation and refusal of safe burials deter testing and delay care-seeking. HumAngle (21 July), quoting a Musienene/North Kivu civil society president, reported a belief that \"those who go to the Ebola treatment centre must die\", and said treatment facilities had been set ablaze by populations dissatisfied with care. STAT News (22 July, AP) reported that more than 60 percent of deaths occur in the community before people access care. Social-media sources corroborate the mechanism at ground level: an AP Archive video posted to YouTube on 10 June 2026 from Mongbwalu, Ituri, quotes the hospital director saying many people hesitate to seek care out of fear of the disease and \"prefer to come when it's too late\", with deaths on arrival or within 12-24 hours, and links this to community mistrust of medical institutions and prior violence against the facility (a treatment tent burned, the hospital attacked). An Al Jazeera English YouTube report of 2 July 2026 from Bunia says containment is hampered by widespread mistrust and misinformation, with some residents questioning whether the disease is genuine and treatment centres having been attacked. The IFRC's official X account (2 June 2026) warned that false information discourages people from seeking treatment, from reporting symptoms and from participating in contact tracing.",
+    "direction": "falling_acceptance",
+    "confidence": "high"
+  },
+  {
+    "source": ["Radio Okapi", "HumAngle", "X/Twitter"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/07/20/actualite/sante/la-riposte-contre-ebola-freinee-goma-par-la-mefiance-communautaire",
+        "date_published": "2026-07-20",
+        "date_accessed": "2026-07-28",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "HumAngle",
+        "source_type": "news_outlet",
+        "url": "https://humanglemedia.com/misinformation-fueling-communal-resistance-amid-renewed-ebola-crisis-in-drc/",
+        "date_published": "2026-07-21",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "X/Twitter",
+        "source_type": "social_media",
+        "url": "https://x.com/ifrc/status/2061730008092086433",
+        "date_published": "2026-06-02",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      }
+    ],
+    "geography": ["North Kivu", "Goma", "Katwa", "Butembo", "Beni", "Lubero", "Democratic Republic of the Congo"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "mistrust blocking contact tracing and driving clandestine burials",
+    "acceptance_description": "Radio Okapi (20 July 2026), reporting on a study by the Congolese humanitarian NGO forum council CONAFOD-RDC, said false rumours circulating in Goma, refusal to take part in contact tracing and continued clandestine unsafe burials keep feeding transmission chains and are slowing the response; the network argued medical progress alone cannot defeat Ebola without genuine community engagement and urged direct funding to local structures. HumAngle (21 July 2026) reported misinformation fuelling resistance across North Kivu health zones including Katwa, Butembo, Beni and Musienene in Lubero territory, with civil society leaders reporting limited government involvement and urging community education campaigns. The IFRC's official X account (2 June 2026) independently listed reduced participation in contact tracing, alongside reluctance to seek treatment and to report symptoms, as a concrete consequence of misinformation and mistrust in DR Congo, saying that when fear spreads faster than facts outbreaks become harder to contain.",
+    "direction": "falling_acceptance",
+    "confidence": "med"
+  },
+  {
+    "source": ["The Canberra Times"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "The Canberra Times",
+        "source_type": "news_outlet",
+        "url": "https://www.canberratimes.com.au/story/9312313/ebola-patients-workers-flee-dr-congo-hospital-attack/",
+        "date_published": "2026-07-17",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      }
+    ],
+    "geography": ["Ituri", "Nyakunde"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "violence at a health facility and patients absconding",
+    "acceptance_description": "The Canberra Times (17 July 2026, Australian Associated Press wire) reported that a crowd, including relatives of a patient, stormed Nyakunde hospital in Ituri province on the preceding Wednesday afternoon and evening, throwing stones and damaging the perimeter fence. The trigger was the death of a woman admitted to give birth who developed severe anaemia; the hospital had refused blood donations offered by her family because transfusions are prohibited during an Ebola outbreak. Up to 10 Ebola patients fled the facility, staff evacuated, and some patients too ill to leave were left without treatment. The article framed the incident as part of a pattern of mistrust of medical teams, community resistance and insecurity disrupting containment. The exact calendar date of the attack is not stated unambiguously in the article.",
+    "direction": "falling_acceptance",
+    "confidence": "med"
+  },
+  {
+    "source": ["Al Jazeera", "YouTube"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Al Jazeera",
+        "source_type": "news_outlet",
+        "url": "https://www.aljazeera.com/news/2026/7/25/ebola-deaths-in-drc-surge-past-1300-as-virus-spreading-like-a-wildfire",
+        "date_published": "2026-07-25",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "YouTube",
+        "source_type": "social_media",
+        "url": "https://www.youtube.com/watch?v=MDdWEAYRCWE",
+        "date_published": "2026-05-21",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "YouTube",
+        "source_type": "social_media",
+        "url": "https://www.youtube.com/watch?v=HTmuONu6tq0",
+        "date_published": "2026-05-28",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      }
+    ],
+    "geography": ["Ituri", "Bunia", "Rwampara"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "arson attack on hospital / denial that the disease is real",
+    "acceptance_description": "Al Jazeera (25 July 2026) reported that in May 2026 residents set Rwampara General Hospital in Ituri ablaze and chased health workers away, citing hostility in some communities over whether the disease is real. This is described as a separate, earlier episode from the July 2026 Nyakunde hospital attack. Social-media corroboration: a FRANCE 24 English YouTube report published 21 May 2026 said an Ebola treatment centre in a town at the heart of the DR Congo outbreak had been torched by \"scared and frustrated locals\" (the facility is not named in the video description). An AP Archive YouTube video published 28 May 2026 (footage filmed 23 May in Rwampara) states that people set fire to an Ebola treatment centre after authorities prevented them from retrieving the body of a local man, giving a specific proximate trigger - a blocked body handover - for the arson.",
+    "direction": "falling_acceptance",
+    "confidence": "med"
+  },
+  {
+    "source": ["Radio Okapi"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/07/15/actualite/sante/debordes-par-lepidemie-debola-9-postes-de-sante-de-djugu-ferment-leurs",
+        "date_published": "2026-07-15",
+        "date_accessed": "2026-07-28",
+        "language": "fr"
+      }
+    ],
+    "geography": ["Ituri", "Djugu"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "resistance to prevention protocols in Djugu",
+    "acceptance_description": "Radio Okapi (15 July 2026), citing traditional chiefs and local authorities of the Heritage health area in the Limani grouping, Djugu territory, reported that community resistance to prevention protocols in the Djatsi and Pitsi sectors was accelerating transmission chains, and that leaders were appealing for extra medical teams and supplies to avert a wider health catastrophe.",
+    "direction": "falling_acceptance",
+    "confidence": "low"
+  },
+  {
+    "source": ["Radio Okapi"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/07/27/actualite/sante/face-la-resistance-communautaire-contre-ebola-la-societe-civile-plaide",
+        "date_published": "2026-07-27",
+        "date_accessed": "2026-07-28",
+        "language": "fr"
+      }
+    ],
+    "geography": ["Democratic Republic of the Congo", "North Kivu", "Ituri"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "refusal of barrier measures; local-leader engagement as proposed remedy",
+    "acceptance_description": "Radio Okapi (27 July 2026) reported that in villages across the five affected provinces health workers face recurrent refusal of basic barrier measures - handwashing, physical distancing and dignified, secure burials. North Kivu civil society technical secretary Placide Nzilamba and communication specialist Umbo Salama argued that village chiefs, notables and influential opinion leaders must be involved to rebuild trust and secure genuine adherence, saying the infection curve remains reversible if community engagement is prioritised immediately.",
+    "direction": "falling_acceptance",
+    "confidence": "med"
+  },
+  {
+    "source": ["YouTube"],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "YouTube",
+        "source_type": "social_media",
+        "url": "https://www.youtube.com/watch?v=TeJthxXeDPI",
+        "date_published": "2026-05-24",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      }
+    ],
+    "geography": ["Ituri", "Mongbwalu"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "second treatment-centre arson (Mongbwalu) and patients absconding",
+    "acceptance_description": "A YouTube news-aggregation channel (VERTEX) published a video on 24 May 2026 reporting that angry residents burned down a second Ebola treatment centre in one week, this time a Medecins Sans Frontieres facility in Mongbwalu, Ituri, and that 18 suspected Ebola patients fled into surrounding communities and could not subsequently be located by health officials. The video description attributes part of the community resistance to funeral restrictions rather than to misunderstanding alone. Viewer comments on the video expressed shock and frustration, with commenters noting that destroying the facility endangers people and that a lack of trust in authority is driving the violence. Treated as a distinct episode from the Rwampara arson; the account is a secondary aggregator rather than a first-hand local source, so the incident details rest on its reporting.",
+    "direction": "falling_acceptance",
+    "confidence": "med"
+  },
+  {
+    "source": ["X/Twitter"],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "X/Twitter",
+        "source_type": "social_media",
+        "url": "https://x.com/UNOCHA/status/2074941112800698432",
+        "date_published": "2026-07-08",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      }
+    ],
+    "geography": ["Democratic Republic of the Congo", "Ituri", "North Kivu"],
+    "starting_date": "2026-05-15",
+    "end_date": "2026-07-08",
+    "topic": "violence against Ebola responders (aggregate tally)",
+    "acceptance_description": "UN OCHA's official X account posted on 8 July 2026 that escalating violence against Ebola responders in eastern DR Congo is undermining containment, and that since 15 May partners had recorded 76 security incidents targeting response teams and aid workers, with at least 45 people injured. This is the only quantified aggregate of anti-responder violence retrieved from social media in this run; the post does not break the incidents down by province, health zone or perpetrator, and does not distinguish community hostility from armed-group attacks.",
+    "direction": "falling_acceptance",
+    "confidence": "med"
+  },
+  {
+    "source": ["Facebook", "YouTube"],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Facebook",
+        "source_type": "social_media",
+        "url": "https://www.facebook.com/KTNNewsKenya/posts/misinformation-is-hampering-efforts-to-contain-a-deadly-ebola-outbreak-in-the-de/1494022672754253/",
+        "date_published": "2026-06-11",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "YouTube",
+        "source_type": "social_media",
+        "url": "https://www.youtube.com/watch?v=gXMC9sfxPFk",
+        "date_published": "2026-07-02",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Facebook",
+        "source_type": "social_media",
+        "url": "https://www.facebook.com/aljazeera/videos/seven-patients-have-left-an-ebola-treatment-centre-in-the-democratic-republic-of/995712403211392/",
+        "date_published": null,
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Facebook",
+        "source_type": "social_media",
+        "url": "https://www.facebook.com/AriseTVNews/posts/ugandan-authorities-say-more-than-100-people-have-been-placed-under-quarantine-a/1560855252713008/",
+        "date_published": "2026-05-20",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      }
+    ],
+    "geography": ["Democratic Republic of the Congo", "Ituri", "Bunia", "Uganda"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "'the disease is not real' denial narrative (MISINFORMATION)",
+    "acceptance_description": "MISINFORMATION - the following claims are false and are recorded because they are circulating, not because they are true. A recurring denial narrative that Ebola is not real is visible across several public social-media posts. KTN News Kenya's Facebook page (11 June 2026) shared a story headlined \"'No Ebola here': misinformation stalls DR Congo response\", saying distrust is spreading alongside the virus. An Al Jazeera English YouTube report from Bunia (2 July 2026) says some residents question whether the disease is genuine and that authorities are countering this through community volunteers, local transport workers and government billboards. An Al Jazeera Facebook video post (date not shown) reporting seven recovered patients leaving an Ebola treatment centre also states that authorities are \"battling claims the outbreak isn't real\". On the Facebook page of an international broadcaster (Arise News, 20 May 2026, post about more than 100 people quarantined in Uganda), a commenter asserted there is no virus, that it is not contagious, that people are being deliberately poisoned and that it is a population-control scheme tied to vaccines - a single conspiratorial comment on an international page rather than a local voice, and weighted accordingly. Search results also surfaced X posts relaying a TikTok video in which a woman said to be from DR Congo claimed Ebola exists only on social media; those posts could not be opened and are logged here as an unverified second-hand rumour rather than a confirmed signal.",
+    "direction": "falling_acceptance",
+    "confidence": "med"
+  },
+  {
+    "source": ["Facebook"],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Facebook",
+        "source_type": "social_media",
+        "url": "https://www.facebook.com/NTVUganda/posts/traders-at-the-mpondwe-lhubiriha-border-market-in-kasese-district-have-defied-a-/1488959553274624/",
+        "date_published": "2026-05-27",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      }
+    ],
+    "geography": ["Uganda", "Kasese", "Mpondwe-Lhubiriha"],
+    "starting_date": "2026-05-27",
+    "end_date": null,
+    "topic": "non-compliance with border-market closure in Uganda",
+    "acceptance_description": "NTV Uganda's verified Facebook page posted on 27 May 2026 that traders at the Mpondwe-Lhubiriha border market in Kasese District had defied a government directive suspending weekly markets in border sub-counties of high-risk districts for four weeks as part of Ebola prevention measures. This is a direct compliance signal on the Ugandan side of the border, indicating that economic pressure was overriding movement/gathering restrictions within roughly two weeks of the outbreak declaration. Single post; engagement was low (around 13 reactions) and no comments were visible. No later social-media post retrieved in this run indicates whether compliance improved or deteriorated after May.",
+    "direction": "falling_acceptance",
+    "confidence": "low"
+  },
+  {
+    "source": ["X/Twitter"],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "X/Twitter",
+        "source_type": "social_media",
+        "url": "https://x.com/trtafrikaSW/status/2064300370940113062",
+        "date_published": "2026-06-09",
+        "date_accessed": "2026-07-28",
+        "language": "sw"
+      }
+    ],
+    "geography": ["Democratic Republic of the Congo", "North Kivu", "Ituri"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "gatherings: weddings continue under leader-imposed attendance limits",
+    "acceptance_description": "TRT Afrika's Swahili X account posted on 9 June 2026 (original in Swahili; translated) that in areas of eastern DR Congo with many reported Ebola infections some families decided to go ahead with relatives' wedding plans, but that local authorities and religious leaders had set out procedures to be followed to reduce the number of people who could attend the celebrations. This is a mixed acceptance signal: social gatherings are not being abandoned, but community and faith leaders are securing partial compliance through negotiated attendance caps rather than outright bans - the same leader-mediated mechanism that Congolese civil society has been urging for the wider response. Single post; no engagement figures or replies retrieved.",
+    "direction": "mixed",
+    "confidence": "low"
+  },
+  {
+    "source": ["Facebook"],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Facebook",
+        "source_type": "social_media",
+        "url": "https://www.facebook.com/Reuters/posts/health-workers-struggle-to-contain-ebola-in-congo-camps-as-distrust-growsclick-t/1577586757565384/",
+        "date_published": "2026-06-14",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      }
+    ],
+    "geography": ["Democratic Republic of the Congo"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "growing distrust in displacement camps",
+    "acceptance_description": "Reuters' Facebook page posted on 14 June 2026 that health workers are struggling to contain Ebola in Congo's displacement camps as distrust grows, pointing to camp populations as a specific setting where community confidence in the response is deteriorating. The Facebook caption itself carries little detail beyond the headline (roughly 188 reactions). Visible comments on the post included speculation about the disease's origins and calls for alternative treatments - MISINFORMATION-adjacent audience reactions on an international wire service's page rather than local voices, so weighted low. Recorded as a distinct setting (displacement camps) not covered by the other acceptance records; no post retrieved in this run names the specific camps or provinces.",
+    "direction": "falling_acceptance",
+    "confidence": "low"
+  }
+]

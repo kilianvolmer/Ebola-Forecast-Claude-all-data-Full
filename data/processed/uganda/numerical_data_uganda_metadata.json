@@ -1,0 +1,15 @@
+{
+  "dashboard_as_of_date": "2026-07-21",
+  "dashboard_as_of_text": "Tuesday, 21 July 2026",
+  "dashboard_updated_relative": "Updated 7 days ago",
+  "raw_dir": "data/raw/numerical_data_uganda",
+  "renderable_homepage": "data/raw/numerical_data_uganda/homepage_renderable.html",
+  "api_stats_cache": "data/raw/numerical_data_uganda/api_stats.json",
+  "snapshot_csv": "data/processed/uganda/numerical_data_uganda_numerical_values.csv",
+  "cases_csv": "data/processed/uganda/numerical_data_uganda_cases.csv",
+  "case_series_start": "2026-05-15",
+  "case_series_end": "2026-07-21",
+  "case_series_rows": 59,
+  "latest_cumulative_confirmed_cases": "20",
+  "latest_total_persons_tested": "2482"
+}

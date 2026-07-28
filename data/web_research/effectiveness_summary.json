@@ -1,0 +1,425 @@
+[
+  {
+    "source": ["STAT News", "Xinhua", "Euronews", "Al Jazeera", "HumAngle", "X/Twitter"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "STAT News",
+        "source_type": "news_outlet",
+        "url": "https://www.statnews.com/2026/07/22/congo-ebola-outbreak-1000-deaths/",
+        "date_published": "2026-07-22",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Xinhua",
+        "source_type": "news_outlet",
+        "url": "https://english.news.cn/africa/20260722/1e1c7cc985844e3a90afd90dca1eaa7a/c.html",
+        "date_published": "2026-07-22",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Euronews",
+        "source_type": "news_outlet",
+        "url": "https://fr.euronews.com/sante/2026/07/24/pourquoi-la-flambee-debola-la-plus-rapide-de-lhistoire-devient-plus-difficile-a-contenir",
+        "date_published": "2026-07-24",
+        "date_accessed": "2026-07-28",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Al Jazeera",
+        "source_type": "news_outlet",
+        "url": "https://www.aljazeera.com/news/2026/7/25/ebola-deaths-in-drc-surge-past-1300-as-virus-spreading-like-a-wildfire",
+        "date_published": "2026-07-25",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "HumAngle",
+        "source_type": "news_outlet",
+        "url": "https://humanglemedia.com/misinformation-fueling-communal-resistance-amid-renewed-ebola-crisis-in-drc/",
+        "date_published": "2026-07-21",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "X/Twitter",
+        "source_type": "social_media",
+        "url": "https://x.com/DrTedros/status/2070603917956722689",
+        "date_published": "2026-06-26",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      }
+    ],
+    "geography": ["Democratic Republic of the Congo", "Ituri", "North Kivu", "Tshopo"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "contact tracing coverage",
+    "effectiveness_description": "Late-July 2026 reporting says contact tracing is falling well short of requirements, but outlets use different denominators. STAT News (22 July, AP) reported less than 9 percent of expected contacts being monitored, and that around 80 percent of new cases came from unknown transmission chains. Xinhua (22 July), citing Africa CDC Director-General Jean Kaseya, reported that of roughly 97,000 contacts that should have been traced only about 10,000 were identified and 8,500 were under active follow-up, with more than 70 percent of new cases and 60 percent of new deaths arising in communities. Euronews (24 July, AP) reported 77 percent of already-identified contacts being followed nationally against a 95 percent requirement, and Al Jazeera (25 July) put follow-up of known contacts at roughly 80 percent, with gaps persisting in insecure areas. HumAngle (21 July) reported 3,009 active contacts monitored in North Kivu at an 87 percent follow-up rate. The high and low percentages appear to measure different things (follow-up of listed contacts versus share of expected contacts ever identified); no outlet reconciles them. For an earlier point in time and in the opposite direction, the WHO Director-General's official X account posted on 26 June 2026 that contact tracing in DR Congo \"is reaching more people\" and that more patients were recovering and going home, while stressing that war and insecurity still slow the response and that \"mistrust is the real battleground\". The late-June optimism and the late-July shortfall figures are not necessarily contradictory (absolute reach can grow while coverage of expected contacts falls as cases surge), but no source reconciles them.",
+    "direction": "not_working",
+    "confidence": "high"
+  },
+  {
+    "source": ["STAT News"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "STAT News",
+        "source_type": "news_outlet",
+        "url": "https://www.statnews.com/2026/07/22/congo-ebola-outbreak-1000-deaths/",
+        "date_published": "2026-07-22",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      }
+    ],
+    "geography": ["Democratic Republic of the Congo", "Ituri"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "testing turnaround and patient transfer delays",
+    "effectiveness_description": "STAT News (22 July 2026, Associated Press) reported a humanitarian worker describing poor coordination between response agencies, delays in transferring patients to treatment centres, and waits of more than four days for some Ebola test results, with patients leaving facilities before being diagnosed. Single-outlet finding.",
+    "direction": "not_working",
+    "confidence": "low"
+  },
+  {
+    "source": ["STAT News", "Radio Okapi"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "STAT News",
+        "source_type": "news_outlet",
+        "url": "https://www.statnews.com/2026/07/22/congo-ebola-outbreak-1000-deaths/",
+        "date_published": "2026-07-22",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/07/24/actualite/sante/le-gouvernement-veut-renforcer-la-riposte-contre-lepidemie-debola-en",
+        "date_published": "2026-07-24",
+        "date_accessed": "2026-07-28",
+        "language": "fr"
+      }
+    ],
+    "geography": ["Democratic Republic of the Congo", "Ituri", "Djugu"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "safe and dignified burial capacity",
+    "effectiveness_description": "STAT News (22 July 2026, AP) reported shortages of burial supplies delaying responses to reported deaths, and said some affected health zones still lack operational burial teams. Radio Okapi (24 July 2026) reported Prime Minister Judith Suminwa Tuluka saying, during her Ituri visit, that equipment must be reinforced and safe and dignified burial arrangements consolidated - an implicit acknowledgement that current burial capacity is inadequate. Capacity shortfalls are distinct from, and compound, community refusal of safe burials.",
+    "direction": "not_working",
+    "confidence": "med"
+  },
+  {
+    "source": ["MediaCongo", "Al Jazeera", "Euronews", "Facebook", "X/Twitter"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "MediaCongo",
+        "source_type": "news_outlet",
+        "url": "https://www.mediacongo.net/article-actualite-165930_ituri_reprise_de_la_greve_des_agents_de_la_riposte_au_lendemain_du_sejour_de_judith_suminwa_a_bunia.html",
+        "date_published": "2026-07-25",
+        "date_accessed": "2026-07-28",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Al Jazeera",
+        "source_type": "news_outlet",
+        "url": "https://www.aljazeera.com/news/2026/7/25/ebola-deaths-in-drc-surge-past-1300-as-virus-spreading-like-a-wildfire",
+        "date_published": "2026-07-25",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Euronews",
+        "source_type": "news_outlet",
+        "url": "https://fr.euronews.com/sante/2026/07/24/pourquoi-la-flambee-debola-la-plus-rapide-de-lhistoire-devient-plus-difficile-a-contenir",
+        "date_published": "2026-07-24",
+        "date_accessed": "2026-07-28",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Al Jazeera",
+        "source_type": "news_outlet",
+        "url": "https://www.aljazeera.com/news/2026/7/27/ebola-infections-in-dr-congo-surge-to-3200-with-1405-deaths",
+        "date_published": "2026-07-27",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Facebook",
+        "source_type": "social_media",
+        "url": "https://www.facebook.com/RadioOmegafmOfficiel/posts/rdc-des-soignants-debola-menacent-de-faire-gr%C3%A8ve-pour-salaires-impay%C3%A9s-en-premi%C3%A8r/1436334491852440/",
+        "date_published": "2026-07-15",
+        "date_accessed": "2026-07-28",
+        "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "X/Twitter",
+        "source_type": "social_media",
+        "url": "https://x.com/kabumba_justin/status/2080907007972802870",
+        "date_published": "2026-07-25",
+        "date_accessed": "2026-07-28",
+        "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "Facebook",
+        "source_type": "social_media",
+        "url": "https://www.facebook.com/dw.africa/videos/health-workers-at-the-elikya-ebola-treatment-centre-in-bunia-have-staged-a-prote/2530490294081712/",
+        "date_published": null,
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      }
+    ],
+    "geography": ["Ituri", "Bunia"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "treatment-centre service disruption from response-worker strikes",
+    "effectiveness_description": "Strikes over unpaid wages are repeatedly interrupting Ebola treatment-centre operations in Bunia. MediaCongo (25 July 2026) reported response workers at the Elikya Ebola treatment centre resumed strike action less than 24 hours after Prime Minister Suminwa's visit, demanding several months of salary arrears after ministerial promises of payment via a new bank-card system did not materialise; the strike paralysed part of patient care and left multiple patients unattended. Al Jazeera (25 July) reported about 100 workers striking at Elikya that Saturday, and said more than 100 health workers had been infected since the 15 May declaration with roughly 35 deaths. Euronews (24 July, AP) reported strikes by epidemiologists, investigators, drivers and gravediggers blocking access to treatment centres, and exhausted local teams working for weeks with little or no government pay. Al Jazeera (27 July) again cited health-worker strikes over unpaid wages as disrupting the response in some hospitals. Independent social-media corroboration and additional timeline detail: the Facebook page of Radio Omega (15 July 2026, French, roughly 271 reactions) reported that Ebola caregivers owed several weeks of salaries and bonuses had demonstrated on the Monday in Ituri, temporarily blocking access to a treatment facility, and were threatening a general strike, and cited at least 112 health workers infected with 35 deaths; DW Africa's Facebook page posted video of health workers staging a protest at the Elikya Ebola Treatment Centre in Bunia over more than two months of unpaid salaries, warning the response could be at risk without greater government support (post date not shown); and a France 24 journalist based in Goma posted on X on 25 July 2026 (French) that caregivers in Bunia had launched a fresh strike that Saturday, abandoning their posts and leaving many patients without care over several months of salary arrears, with replies questioning whether any payment had been made. The sequence indicates at least three separate escalations - mid-July demonstration and access blockage, a Bunia General Hospital strike reported from 15 July, and the 25 July Elikya walkout - rather than one continuous action.",
+    "direction": "not_working",
+    "confidence": "high"
+  },
+  {
+    "source": ["Radio Okapi"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/07/15/actualite/sante/debordes-par-lepidemie-debola-9-postes-de-sante-de-djugu-ferment-leurs",
+        "date_published": "2026-07-15",
+        "date_accessed": "2026-07-28",
+        "language": "fr"
+      }
+    ],
+    "geography": ["Ituri", "Djugu"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "primary health facility closures reducing detection and care",
+    "effectiveness_description": "Radio Okapi (15 July 2026) reported that nine of twelve health posts in the Heritage health area (Limani grouping, Djugu territory, Ituri) closed after being overwhelmed by the daily influx of patients amid rapid Ebola transmission, leaving thousands of families without access to basic health services. Traditional chiefs and local authorities appealed for additional medical teams and supplies. Single-outlet finding.",
+    "direction": "not_working",
+    "confidence": "low"
+  },
+  {
+    "source": ["Euronews", "Al Jazeera"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Euronews",
+        "source_type": "news_outlet",
+        "url": "https://fr.euronews.com/sante/2026/07/24/pourquoi-la-flambee-debola-la-plus-rapide-de-lhistoire-devient-plus-difficile-a-contenir",
+        "date_published": "2026-07-24",
+        "date_accessed": "2026-07-28",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Al Jazeera",
+        "source_type": "news_outlet",
+        "url": "https://www.aljazeera.com/news/2026/7/25/ebola-deaths-in-drc-surge-past-1300-as-virus-spreading-like-a-wildfire",
+        "date_published": "2026-07-25",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      }
+    ],
+    "geography": ["Ituri", "North Kivu", "Goma"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "insecurity limiting reach of surveillance and response",
+    "effectiveness_description": "Euronews (24 July 2026, AP) reported that active conflict involving Rwanda-backed M23 rebels and ISIS-affiliated forces is complicating surveillance, tracking of population movements and community access, with roughly 90 percent of cases in remote Ituri and rebel control of Goma since a year earlier further obstructing the response; it also noted the outbreak started from an already high case count because it was identified late. Al Jazeera (25 July 2026) reported restricted access due to ongoing hostilities and said the WHO Director-General had called for a ceasefire, while describing the government response as criticised for being uncoordinated and lacking urgency.",
+    "direction": "not_working",
+    "confidence": "med"
+  },
+  {
+    "source": ["Al Jazeera"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Al Jazeera",
+        "source_type": "news_outlet",
+        "url": "https://www.aljazeera.com/news/2026/7/27/ebola-infections-in-dr-congo-surge-to-3200-with-1405-deaths",
+        "date_published": "2026-07-27",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      }
+    ],
+    "geography": ["Democratic Republic of the Congo", "Ituri"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "sample transport and laboratory access",
+    "effectiveness_description": "Al Jazeera (27 July 2026) reported the UN Humanitarian Air Service flying patient samples for laboratory testing, with a UNHAS representative saying the main obstacle is physically reaching affected areas. The report said improved detection and testing had identified additional cases, implying part of the recent rise reflects better ascertainment rather than transmission alone. Single-outlet finding.",
+    "direction": "partially_working",
+    "confidence": "low"
+  },
+  {
+    "source": ["The Standard"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "The Standard",
+        "source_type": "news_outlet",
+        "url": "https://www.standardmedia.co.ke/health/amp/health-science/article/2001551922/clinical-trial-begins-in-drc-to-find-first-effective-bundibugyo-ebola-therapy",
+        "date_published": "2026-07-03",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      }
+    ],
+    "geography": ["Democratic Republic of the Congo"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "therapeutic trial for Bundibugyo virus disease",
+    "effectiveness_description": "The Standard (Kenya, 3 July 2026) reported that the PARTNERS platform trial has begun enrolling patients of all ages with laboratory-confirmed Bundibugyo virus disease in DR Congo, testing the monoclonal antibody MBP134, the antiviral remdesivir, and their combination against optimised standard of care. It is sponsored by WHO and run with DRC's Institut National de Recherche Biomedicale, the Institute of Tropical Medicine in Antwerp and the University of Oxford, with Africa CDC support. No efficacy results were reported and the article gave no information on patient consent, enrolment rates or community acceptance of the trial.",
+    "direction": "too_early",
+    "confidence": "low"
+  },
+  {
+    "source": ["KFGO", "Al Jazeera"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "KFGO",
+        "source_type": "news_outlet",
+        "url": "https://kfgo.com/2026/07/13/oxford-begins-first-human-trial-of-bundibugyo-ebola-vaccine/",
+        "date_published": "2026-07-13",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Al Jazeera",
+        "source_type": "news_outlet",
+        "url": "https://www.aljazeera.com/news/2026/7/27/ebola-infections-in-dr-congo-surge-to-3200-with-1405-deaths",
+        "date_published": "2026-07-27",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      }
+    ],
+    "geography": ["United Kingdom", "Uganda", "Democratic Republic of the Congo"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "Bundibugyo vaccine Phase I trial",
+    "effectiveness_description": "KFGO, carrying Reuters copy dated 13 July 2026, reported the Oxford Vaccine Group launching the first Phase I trial (BD-Ebov) of the ChAdOx1 BDBV vaccine in 50 healthy adults aged 18-55 in Oxford, with vaccinations expected to begin within weeks subject to regulatory approval; Serum Institute of India had manufactured and stockpiled about 620,000 doses in two weeks and supplied 4,000 investigational doses. Further studies in Uganda were being prepared with MRC/UVRI and the LSHTM Uganda Research Unit, subject to regulatory approval. Al Jazeera (27 July 2026) reported that Oxford said the first volunteer group had received the experimental vaccine, and that multiple candidate vaccines and two potential treatments were in fast-tracked trials. No efficacy data exist yet and no deployment in DRC or Uganda is reported. Note a timing inconsistency across reporting on when the first dose was actually administered.",
+    "direction": "too_early",
+    "confidence": "med"
+  },
+  {
+    "source": ["Matooke Republic"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Matooke Republic",
+        "source_type": "news_outlet",
+        "url": "https://www.matookerepublic.com/news/20260716/uganda-discharges-last-ebola-patient/",
+        "date_published": "2026-07-16",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      }
+    ],
+    "geography": ["Uganda", "Kampala"],
+    "starting_date": "2026-07-16",
+    "end_date": "2026-08-27",
+    "topic": "containment of the Ugandan transmission chain",
+    "effectiveness_description": "Matooke Republic (16 July 2026) reported Uganda discharged its last Ebola patient - a Congolese national treated at the Mulago National Referral Hospital isolation centre - with Health Minister Chris Baryomunsi presiding, starting the 42-day countdown. The article said Uganda would be declared Ebola-free around 27 August 2026 if no new confirmed cases emerge during the window. The article did not discuss border screening, cross-border surveillance or the risk of re-importation from DR Congo, and only one outlet was processed for this milestone in this run.",
+    "direction": "working",
+    "confidence": "low"
+  },
+  {
+    "source": ["Radio Okapi", "X/Twitter", "YouTube"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/07/27/actualite/sante/face-la-resistance-communautaire-contre-ebola-la-societe-civile-plaide",
+        "date_published": "2026-07-27",
+        "date_accessed": "2026-07-28",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/07/20/actualite/sante/la-riposte-contre-ebola-freinee-goma-par-la-mefiance-communautaire",
+        "date_published": "2026-07-20",
+        "date_accessed": "2026-07-28",
+        "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "X/Twitter",
+        "source_type": "social_media",
+        "url": "https://x.com/Insprdc/status/2070243676643606694",
+        "date_published": "2026-06-25",
+        "date_accessed": "2026-07-28",
+        "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "YouTube",
+        "source_type": "social_media",
+        "url": "https://www.youtube.com/watch?v=LCSO7mDwmfM",
+        "date_published": "2026-05-26",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "YouTube",
+        "source_type": "social_media",
+        "url": "https://www.youtube.com/watch?v=gXMC9sfxPFk",
+        "date_published": "2026-07-02",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      }
+    ],
+    "geography": ["Democratic Republic of the Congo", "North Kivu", "Ituri", "Goma", "Bunia"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "risk communication and community engagement (RCCE)",
+    "effectiveness_description": "Radio Okapi (27 July 2026) reported North Kivu civil society criticising humanitarian interventions as short-term and fragmented, lacking a sustainable strategy and structural strengthening of local health systems, and calling for village chiefs, notables and opinion leaders to be brought into the response to rebuild trust; they argued the infection curve is still reversible with an immediate refocus on community engagement and basic health infrastructure. Radio Okapi (20 July 2026) reported CONAFOD-RDC arguing that medical progress will not be enough without genuine community engagement, and urging direct funding to local structures as the only actors able to build lasting trust with populations. Both pieces present current RCCE as insufficient rather than absent. Social-media sources document the specific RCCE activities under way and their limits: DRC's Institut National de Sante Publique posted on X (25 June 2026, French) that its public health emergency operations centre was running a 24-29 June workshop, with US government support via IMA, to update the picture-box communication tools used by community actors, explicitly to improve community adherence. An Al Jazeera English YouTube report of 26 May 2026 said health workers were trying to reduce deep public mistrust by involving families in safe burials, while noting unsafe funerals, misinformation and attacks on treatment centres continued to hamper the response; the report gives no outcome data on whether family involvement improved burial acceptance. A further Al Jazeera English YouTube report from Bunia (2 July 2026) describes counter-misinformation work through community volunteers, local transport workers relaying public-health messages and government billboards urging early treatment-seeking, but frames mistrust and misinformation as still widespread at that date.",
+    "direction": "not_working",
+    "confidence": "med"
+  },
+  {
+    "source": ["Facebook"],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Facebook",
+        "source_type": "social_media",
+        "url": "https://www.facebook.com/VoiceOfCongo/posts/%C3%A0-bunia-dans-la-province-de-lituri-l%C3%A9pid%C3%A9mie-debola-d%C3%A9clar%C3%A9e-le-15-mai-2026-boul/1484977540335983/",
+        "date_published": null,
+        "date_accessed": "2026-07-28",
+        "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "Facebook",
+        "source_type": "social_media",
+        "url": "https://www.facebook.com/CGTNFrancais/videos/%C3%A9pid%C3%A9mie-debola-en-rdc-les-habitants-de-bunia-sinqui%C3%A8tent-de-labsence-de-mesures/1684154602657009/",
+        "date_published": null,
+        "date_accessed": "2026-07-28",
+        "language": "fr"
+      }
+    ],
+    "geography": ["Ituri", "Bunia"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "perceived inadequacy of prevention measures and PPE/consumable shortages in Bunia",
+    "effectiveness_description": "Two French-language Facebook posts describe Bunia residents' own assessment that prevention measures are inadequately resourced. A Congolese diaspora/news page (Voice of Congo) posted that the epidemic declared on 15 May 2026 has upended daily life in Bunia, that masks, handwashing and temperature checks have become routine, that residents and health workers are asking for more support, and that there is an acute shortage of face masks and disinfectants. A CGTN Francais video post reported that Bunia residents are dissatisfied with how the epidemic is being managed locally and are concerned about the implementation of preventive measures on the ground, even as the government says it has intensified its emergency response. Neither post carried a visible publication date, neither quotes named residents, and no comments were retrievable, so this is a weak signal on the gap between declared and delivered prevention capacity rather than a measured one.",
+    "direction": "partially_working",
+    "confidence": "low"
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "source": ["STAT News", "Xinhua", "Euronews", "Al Jazeera", "HumAngle"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "STAT News",
+        "source_type": "news_outlet",
+        "url": "https://www.statnews.com/2026/07/22/congo-ebola-outbreak-1000-deaths/",
+        "date_published": "2026-07-22",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Xinhua",
+        "source_type": "news_outlet",
+        "url": "https://english.news.cn/africa/20260722/1e1c7cc985844e3a90afd90dca1eaa7a/c.html",
+        "date_published": "2026-07-22",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Euronews",
+        "source_type": "news_outlet",
+        "url": "https://fr.euronews.com/sante/2026/07/24/pourquoi-la-flambee-debola-la-plus-rapide-de-lhistoire-devient-plus-difficile-a-contenir",
+        "date_published": "2026-07-24",
+        "date_accessed": "2026-07-28",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Al Jazeera",
+        "source_type": "news_outlet",
+        "url": "https://www.aljazeera.com/news/2026/7/25/ebola-deaths-in-drc-surge-past-1300-as-virus-spreading-like-a-wildfire",
+        "date_published": "2026-07-25",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "HumAngle",
+        "source_type": "news_outlet",
+        "url": "https://humanglemedia.com/misinformation-fueling-communal-resistance-amid-renewed-ebola-crisis-in-drc/",
+        "date_published": "2026-07-21",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      }
+    ],
+    "geography": ["Democratic Republic of the Congo", "Ituri", "North Kivu", "Tshopo"],
+    "starting_date": "2026-07-21",
+    "end_date": "2026-07-25",
+    "topic": "reporting discrepancy: contact-tracing coverage",
+    "finding_description": "Outlets published sharply divergent contact-tracing coverage figures for essentially the same period. STAT News (22 July 2026, AP) said less than 9 percent of expected contacts were being monitored; Euronews (24 July, AP) reported 77 percent of identified contacts followed against a 95 percent requirement; Al Jazeera (25 July) reported roughly 80 percent of known contacts reached; HumAngle (21 July) reported an 87 percent follow-up rate over 3,009 active contacts in North Kivu. Xinhua (22 July), citing Africa CDC, partially explains the gap: about 97,000 contacts should have been traced but only ~10,000 were identified and 8,500 actively followed. The low and high figures therefore appear to use different denominators (expected contacts versus already-listed contacts), but no outlet states this explicitly. Flagged as unresolved rather than reconciled.",
+    "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": ["Al Jazeera", "STAT News"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Al Jazeera",
+        "source_type": "news_outlet",
+        "url": "https://www.aljazeera.com/news/2026/7/25/ebola-deaths-in-drc-surge-past-1300-as-virus-spreading-like-a-wildfire",
+        "date_published": "2026-07-25",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "STAT News",
+        "source_type": "news_outlet",
+        "url": "https://www.statnews.com/2026/07/22/congo-ebola-outbreak-1000-deaths/",
+        "date_published": "2026-07-22",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      }
+    ],
+    "geography": ["Democratic Republic of the Congo"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "gap between reported and estimated true burden",
+    "finding_description": "Two outlets report that officially confirmed figures substantially understate the outbreak, but give different multipliers. Al Jazeera (25 July 2026) reported the WHO Director-General warning that actual cases could be more than double the government figures. STAT News (22 July 2026, AP) reported WHO estimating the true scale at two to four times official figures. Recorded as a stated reported-versus-true-burden gap; the specific multiplier is not resolved here.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": ["Xinhua", "Al Jazeera", "Radio Okapi"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Xinhua",
+        "source_type": "news_outlet",
+        "url": "https://english.news.cn/africa/20260722/1e1c7cc985844e3a90afd90dca1eaa7a/c.html",
+        "date_published": "2026-07-22",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Al Jazeera",
+        "source_type": "news_outlet",
+        "url": "https://www.aljazeera.com/news/2026/7/22/nearly-1000-people-have-died-from-ebola-in-dr-congo",
+        "date_published": "2026-07-22",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/07/24/actualite/sante/le-gouvernement-veut-renforcer-la-riposte-contre-lepidemie-debola-en",
+        "date_published": "2026-07-24",
+        "date_accessed": "2026-07-28",
+        "language": "fr"
+      }
+    ],
+    "geography": ["Democratic Republic of the Congo", "Ituri"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "response funding pledges and appeals as reported",
+    "finding_description": "Xinhua (22 July 2026) reported Africa CDC Director-General Jean Kaseya renewing an appeal for at least US$1.4 billion to contain the outbreak, up sharply from an initial US$518 million estimate presented the previous month, and citing more than 1.15 million internally displaced people in DR Congo as part of the operating context. Al Jazeera (22 July 2026, citing AP and Reuters) reported Kaseya attributing deaths to the absence of vaccines, medicines and funding. Radio Okapi (24 July 2026) reported Prime Minister Judith Suminwa Tuluka stating during her Ituri visit that the DRC government had already released US$50 million for the Ebola response. The reported appeal and the reported national allocation are of very different magnitudes; no outlet reported how much of either had actually been disbursed.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": ["Business Times Uganda"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Business Times Uganda",
+        "source_type": "news_outlet",
+        "url": "https://businesstimesug.com/uganda-closes-drc-border-ebola-outbreak/",
+        "date_published": "2026-05-27",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      }
+    ],
+    "geography": ["Uganda", "Democratic Republic of the Congo", "Mpondwe", "Bunagana", "Goli", "Arua"],
+    "starting_date": "2026-05-27",
+    "end_date": null,
+    "topic": "cross-border trade and livelihood impact of border closure",
+    "finding_description": "Business Times Uganda (27 May 2026) reported Uganda announcing closure of its border with DR Congo for an initial four-week period, suspending public transport and non-essential movement and requiring 21-day self-isolation for people returning from DRC, while cargo trucks, fuel, food supplies and humanitarian operations were permitted under strict health screening. Crossings named were Mpondwe, Bunagana, Goli and Arua. The outlet cited 2024/25 bilateral trade of more than US$1 billion, with Ugandan exports to DRC of about US$964.5 million against imports of roughly US$42.7 million, and said informal traders, many of them women, bear the heaviest burden. This item predates the current reporting window; more recent reporting on whether the closure was extended, eased or lifted could not be retrieved in this run.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": ["Radio Okapi", "MediaCongo"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/07/24/actualite/sante/le-gouvernement-veut-renforcer-la-riposte-contre-lepidemie-debola-en",
+        "date_published": "2026-07-24",
+        "date_accessed": "2026-07-28",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "MediaCongo",
+        "source_type": "news_outlet",
+        "url": "https://www.mediacongo.net/article-actualite-165930_ituri_reprise_de_la_greve_des_agents_de_la_riposte_au_lendemain_du_sejour_de_judith_suminwa_a_bunia.html",
+        "date_published": "2026-07-25",
+        "date_accessed": "2026-07-28",
+        "language": "fr"
+      }
+    ],
+    "geography": ["Ituri", "Bunia", "Mongbwalu"],
+    "starting_date": "2026-07-23",
+    "end_date": null,
+    "topic": "political and governance developments around the response",
+    "finding_description": "Radio Okapi (24 July 2026) reported Prime Minister Judith Suminwa Tuluka travelling to Ituri on 23 July to reaffirm the government's commitment to accelerating the Ebola response, with planned visits to Mongbwalu and to treatment centres in Bunia and Rwampara. Ituri civil society representatives used the visit to press three demands: an end to massacres of civilians by ADF rebels and other armed groups, a revitalised response to counter misinformation, and effective disarmament of active armed groups. MediaCongo (25 July 2026) reported that response workers resumed strike action less than 24 hours after the prime minister left Bunia, saying ministerial payment commitments had not been honoured - an immediate political setback to the visit.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": ["The Canberra Times"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "The Canberra Times",
+        "source_type": "news_outlet",
+        "url": "https://www.canberratimes.com.au/story/9312313/ebola-patients-workers-flee-dr-congo-hospital-attack/",
+        "date_published": "2026-07-17",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      }
+    ],
+    "geography": ["Ituri", "Nyakunde"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "discrete violent incident disrupting Ebola care",
+    "finding_description": "The Canberra Times (17 July 2026, Australian Associated Press) reported a crowd storming Nyakunde hospital in Ituri, throwing stones and damaging the perimeter fence, after a woman admitted to give birth died of severe anaemia and the hospital declined blood donated by her family because transfusions are prohibited during an Ebola outbreak. The aid group Samaritan's Purse evacuated staff from the Ebola treatment centre adjacent to the hospital; the facility's generator then stopped working. The article noted that more than 25 health workers were killed during the 2018-2020 Ebola outbreak in the same region. Recorded here as a discrete incident; the community-acceptance angle is recorded separately.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": ["Radio Okapi"],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/07/15/actualite/sante/debordes-par-lepidemie-debola-9-postes-de-sante-de-djugu-ferment-leurs",
+        "date_published": "2026-07-15",
+        "date_accessed": "2026-07-28",
+        "language": "fr"
+      }
+    ],
+    "geography": ["Ituri", "Djugu"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "local mortality claims not confirmed by authorities",
+    "finding_description": "Radio Okapi (15 July 2026) reported a sector chief in the Heritage health area of Djugu territory saying more than one hundred deaths had already been recorded locally, while noting this was a provisional figure that authorities had not yet confirmed. Recorded as an unresolved gap between local community reporting and confirmed official reporting, not as a validated count.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": ["YouTube"],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "YouTube",
+        "source_type": "social_media",
+        "url": "https://www.youtube.com/watch?v=TeJthxXeDPI",
+        "date_published": "2026-05-24",
+        "date_accessed": "2026-07-28",
+        "language": "en"
+      }
+    ],
+    "geography": ["Ituri", "Mongbwalu"],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "discrete arson incident at an MSF treatment centre with patients absconding",
+    "finding_description": "A YouTube news-aggregation channel (VERTEX) published a video on 24 May 2026 reporting that a Medecins Sans Frontieres Ebola treatment centre in Mongbwalu, Ituri, was burned down by angry residents - described as the second treatment centre destroyed in one week - and that 18 suspected Ebola patients fled the facility into surrounding communities and could not subsequently be traced by health officials; doctors also fled. The video (roughly 18,700 views at the time of access) attributes some of the tension to funeral restrictions. Recorded here as a discrete incident with an untraced-patient consequence; the community-acceptance angle is recorded separately. The source is a secondary aggregator rather than a first-hand or local outlet, and the specific figure of 18 absconding patients was not corroborated by any other source processed in this run.",
+    "direction": null,
+    "confidence": "low"
+  }
+]

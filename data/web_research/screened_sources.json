@@ -1,0 +1,314 @@
+[
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/7/27/ebola-infections-in-dr-congo-surge-to-3200-with-1405-deaths",
+    "date_published": "2026-07-27",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/7/25/ebola-deaths-in-drc-surge-past-1300-as-virus-spreading-like-a-wildfire",
+    "date_published": "2026-07-25",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/7/22/nearly-1000-people-have-died-from-ebola-in-dr-congo",
+    "date_published": "2026-07-22",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "STAT News",
+    "url": "https://www.statnews.com/2026/07/22/congo-ebola-outbreak-1000-deaths/",
+    "date_published": "2026-07-22",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Xinhua",
+    "url": "https://english.news.cn/africa/20260722/1e1c7cc985844e3a90afd90dca1eaa7a/c.html",
+    "date_published": "2026-07-22",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Euronews",
+    "url": "https://fr.euronews.com/sante/2026/07/24/pourquoi-la-flambee-debola-la-plus-rapide-de-lhistoire-devient-plus-difficile-a-contenir",
+    "date_published": "2026-07-24",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/07/27/actualite/sante/face-la-resistance-communautaire-contre-ebola-la-societe-civile-plaide",
+    "date_published": "2026-07-27",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/07/24/actualite/sante/le-gouvernement-veut-renforcer-la-riposte-contre-lepidemie-debola-en",
+    "date_published": "2026-07-24",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/07/20/actualite/sante/la-riposte-contre-ebola-freinee-goma-par-la-mefiance-communautaire",
+    "date_published": "2026-07-20",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/07/15/actualite/sante/debordes-par-lepidemie-debola-9-postes-de-sante-de-djugu-ferment-leurs",
+    "date_published": "2026-07-15",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "MediaCongo",
+    "url": "https://www.mediacongo.net/article-actualite-165930_ituri_reprise_de_la_greve_des_agents_de_la_riposte_au_lendemain_du_sejour_de_judith_suminwa_a_bunia.html",
+    "date_published": "2026-07-25",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "HumAngle",
+    "url": "https://humanglemedia.com/misinformation-fueling-communal-resistance-amid-renewed-ebola-crisis-in-drc/",
+    "date_published": "2026-07-21",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "The Canberra Times",
+    "url": "https://www.canberratimes.com.au/story/9312313/ebola-patients-workers-flee-dr-congo-hospital-attack/",
+    "date_published": "2026-07-17",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Matooke Republic",
+    "url": "https://www.matookerepublic.com/news/20260716/uganda-discharges-last-ebola-patient/",
+    "date_published": "2026-07-16",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "KFGO",
+    "url": "https://kfgo.com/2026/07/13/oxford-begins-first-human-trial-of-bundibugyo-ebola-vaccine/",
+    "date_published": "2026-07-13",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "The Standard",
+    "url": "https://www.standardmedia.co.ke/health/amp/health-science/article/2001551922/clinical-trial-begins-in-drc-to-find-first-effective-bundibugyo-ebola-therapy",
+    "date_published": "2026-07-03",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Business Times Uganda",
+    "url": "https://businesstimesug.com/uganda-closes-drc-border-ebola-outbreak/",
+    "date_published": "2026-05-27",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/kabumba_justin/status/2080907007972802870",
+    "date_published": "2026-07-25",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Facebook",
+    "url": "https://www.facebook.com/RadioOmegafmOfficiel/posts/rdc-des-soignants-debola-menacent-de-faire-gr%C3%A8ve-pour-salaires-impay%C3%A9s-en-premi%C3%A8r/1436334491852440/",
+    "date_published": "2026-07-15",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/UNOCHA/status/2074941112800698432",
+    "date_published": "2026-07-08",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "YouTube",
+    "url": "https://www.youtube.com/watch?v=gXMC9sfxPFk",
+    "date_published": "2026-07-02",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/DrTedros/status/2070603917956722689",
+    "date_published": "2026-06-26",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/Insprdc/status/2070243676643606694",
+    "date_published": "2026-06-25",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Facebook",
+    "url": "https://www.facebook.com/Reuters/posts/health-workers-struggle-to-contain-ebola-in-congo-camps-as-distrust-growsclick-t/1577586757565384/",
+    "date_published": "2026-06-14",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Facebook",
+    "url": "https://www.facebook.com/KTNNewsKenya/posts/misinformation-is-hampering-efforts-to-contain-a-deadly-ebola-outbreak-in-the-de/1494022672754253/",
+    "date_published": "2026-06-11",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "YouTube",
+    "url": "https://www.youtube.com/watch?v=SHf_HEXbm98",
+    "date_published": "2026-06-10",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/trtafrikaSW/status/2064300370940113062",
+    "date_published": "2026-06-09",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/ifrc/status/2061730008092086433",
+    "date_published": "2026-06-02",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "YouTube",
+    "url": "https://www.youtube.com/watch?v=HTmuONu6tq0",
+    "date_published": "2026-05-28",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Facebook",
+    "url": "https://www.facebook.com/NTVUganda/posts/traders-at-the-mpondwe-lhubiriha-border-market-in-kasese-district-have-defied-a-/1488959553274624/",
+    "date_published": "2026-05-27",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "YouTube",
+    "url": "https://www.youtube.com/watch?v=LCSO7mDwmfM",
+    "date_published": "2026-05-26",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "YouTube",
+    "url": "https://www.youtube.com/watch?v=TeJthxXeDPI",
+    "date_published": "2026-05-24",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "YouTube",
+    "url": "https://www.youtube.com/watch?v=MDdWEAYRCWE",
+    "date_published": "2026-05-21",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Facebook",
+    "url": "https://www.facebook.com/AriseTVNews/posts/ugandan-authorities-say-more-than-100-people-have-been-placed-under-quarantine-a/1560855252713008/",
+    "date_published": "2026-05-20",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Facebook",
+    "url": "https://www.facebook.com/KribiosUniversal1/posts/ebola-en-rdc-l%C3%A9pid%C3%A9mie-en-ituri-est-d%C3%A9sormais-une-urgence-dans-la-r%C3%A9gion-des-gra/1574809684652619/",
+    "date_published": "2026-05-16",
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Facebook",
+    "url": "https://www.facebook.com/VoiceOfCongo/posts/%C3%A0-bunia-dans-la-province-de-lituri-l%C3%A9pid%C3%A9mie-debola-d%C3%A9clar%C3%A9e-le-15-mai-2026-boul/1484977540335983/",
+    "date_published": null,
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Facebook",
+    "url": "https://www.facebook.com/dw.africa/videos/health-workers-at-the-elikya-ebola-treatment-centre-in-bunia-have-staged-a-prote/2530490294081712/",
+    "date_published": null,
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Facebook",
+    "url": "https://www.facebook.com/CGTNFrancais/videos/%C3%A9pid%C3%A9mie-debola-en-rdc-les-habitants-de-bunia-sinqui%C3%A8tent-de-labsence-de-mesures/1684154602657009/",
+    "date_published": null,
+    "date_accessed": "2026-07-28"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Facebook",
+    "url": "https://www.facebook.com/aljazeera/videos/seven-patients-have-left-an-ebola-treatment-centre-in-the-democratic-republic-of/995712403211392/",
+    "date_published": null,
+    "date_accessed": "2026-07-28"
+  }
+]

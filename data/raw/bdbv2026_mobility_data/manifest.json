@@ -1,0 +1,565 @@
+{
+  "repo": "INRB-UMIE/BDBV2026-Data",
+  "ref": "main",
+  "source_url": "https://github.com/INRB-UMIE/BDBV2026-Data/tree/main",
+  "folders": [
+    "data/osrm",
+    "data/cross-border-movements",
+    "data/IDP",
+    "data/flowminder",
+    "data/flowminder_short_trips"
+  ],
+  "checked_at": "2026-07-27T00:18:32.987112+00:00",
+  "out_dir": "data/raw/bdbv2026_mobility_data",
+  "snapshot": {
+    "hash": "62c051187b7f51f291aa821ace9cc9a5ed87759094294f28b5bb44d9443c9e84",
+    "file_count": 68,
+    "total_size": 80910064
+  },
+  "files": {
+    "data/IDP/README.md": {
+      "sha": "89d748109de994d9af2d1b67de111f7e8adacb9a",
+      "size": 6491,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/IDP/README.md",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/IDP/README.md",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/IDP/metadata.yaml": {
+      "sha": "8b79dd9001d6e448940ca9d01ec2ec3915719d39",
+      "size": 943,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/IDP/metadata.yaml",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/IDP/metadata.yaml",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/IDP/process.py": {
+      "sha": "61d29d882963e8b1961b53f42cd52f9c1c726d76",
+      "size": 6931,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/IDP/process.py",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/IDP/process.py",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/IDP/processed/idp__individuals__monthly.matrix.csv": {
+      "sha": "e36a86d21ab584cefd47d433a1e61530f7e7a8f2",
+      "size": 430473,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/IDP/processed/idp__individuals__monthly.matrix.csv",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/IDP/processed/idp__individuals__monthly.matrix.csv",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/IDP/processed/idp__individuals__static.matrix.csv": {
+      "sha": "6036df413fe01651e0a273b0d6faa06b69f3577a",
+      "size": 5051,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/IDP/processed/idp__individuals__static.matrix.csv",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/IDP/processed/idp__individuals__static.matrix.csv",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/IDP/processed/idp__individuals__weekly.matrix.csv": {
+      "sha": "e52d6119fd837b67b09517f522855bb616a5df2a",
+      "size": 1348229,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/IDP/processed/idp__individuals__weekly.matrix.csv",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/IDP/processed/idp__individuals__weekly.matrix.csv",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/IDP/raw/IOM_DRC_MT_BLA_Ituri_R14_Jan2026_vPub3.xlsx.zip": {
+      "sha": "7d074c0a2d3c3ddaa2ca95f2cd5a8d928ebac84f",
+      "size": 132,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/IDP/raw/IOM_DRC_MT_BLA_Ituri_R14_Jan2026_vPub3.xlsx.zip",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/IDP/raw/IOM_DRC_MT_BLA_Ituri_R14_Jan2026_vPub3.xlsx.zip",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/IDP/raw/matrix_individuals_all_time.csv": {
+      "sha": "fba5564cb333341ed6daa0b19f92e3d7f11ec5cf",
+      "size": 6432,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/IDP/raw/matrix_individuals_all_time.csv",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/IDP/raw/matrix_individuals_all_time.csv",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/IDP/raw/matrix_individuals_by_month.csv": {
+      "sha": "039fb88c71053c6e0f93791409b88ccb1ac496fd",
+      "size": 490501,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/IDP/raw/matrix_individuals_by_month.csv",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/IDP/raw/matrix_individuals_by_month.csv",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/IDP/raw/matrix_individuals_by_week.csv": {
+      "sha": "2ba280a0d40932f795d63ad8082beba5e58e30fd",
+      "size": 1574207,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/IDP/raw/matrix_individuals_by_week.csv",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/IDP/raw/matrix_individuals_by_week.csv",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/cross-border-movements/README.md": {
+      "sha": "5502a28f6fda3ce75fd83e8b6dcc8a03fd4b3636",
+      "size": 6539,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/cross-border-movements/README.md",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/cross-border-movements/README.md",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/cross-border-movements/metadata.yaml": {
+      "sha": "4fadc8c53a20e86fd8ba012ffb1b13b9e9cda960",
+      "size": 1302,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/cross-border-movements/metadata.yaml",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/cross-border-movements/metadata.yaml",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/cross-border-movements/poe_coordinates.csv": {
+      "sha": "ebc02f0faff108f024abc135a1bfb427be7b9ee6",
+      "size": 1472,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/cross-border-movements/poe_coordinates.csv",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/cross-border-movements/poe_coordinates.csv",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/cross-border-movements/process.py": {
+      "sha": "49708da8da55488a368c48404af3f9a473165f61",
+      "size": 5798,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/cross-border-movements/process.py",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/cross-border-movements/process.py",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/cross-border-movements/processed/cross_border__poe_passengers__static.csv": {
+      "sha": "e8875552ee33ff046b9e0291fb1f87f54fce539b",
+      "size": 258,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/cross-border-movements/processed/cross_border__poe_passengers__static.csv",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/cross-border-movements/processed/cross_border__poe_passengers__static.csv",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/cross-border-movements/raw/cross-border.csv": {
+      "sha": "51d5ab285da47cc6da38bf20aba5e88f0945412f",
+      "size": 355,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/cross-border-movements/raw/cross-border.csv",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/cross-border-movements/raw/cross-border.csv",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/flowminder/README.md": {
+      "sha": "1bdef6a8605a06d67d6bcb4a3bcc51aa44a26282",
+      "size": 9443,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/flowminder/README.md",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/flowminder/README.md",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/flowminder/metadata.yaml": {
+      "sha": "0fe6f232ede3149abf7724d6bad6480fa42b8f6d",
+      "size": 1572,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/flowminder/metadata.yaml",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/flowminder/metadata.yaml",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/flowminder/mobilite_flow_map_outflow_mar2026_zoom.png": {
+      "sha": "a7cf12c10f6b1468aa57694686f4e0e957a875a3",
+      "size": 797204,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/flowminder/mobilite_flow_map_outflow_mar2026_zoom.png",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/flowminder/mobilite_flow_map_outflow_mar2026_zoom.png",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/flowminder/mobilite_flow_map_outflow_zoom_flowminder.png": {
+      "sha": "56e79aabac63da1b96953a16dbcc2036c1f9b765",
+      "size": 615412,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/flowminder/mobilite_flow_map_outflow_zoom_flowminder.png",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/flowminder/mobilite_flow_map_outflow_zoom_flowminder.png",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/flowminder/process.py": {
+      "sha": "87032c1742256f6f962cb2bb3132d628d11e3eb2",
+      "size": 13061,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/flowminder/process.py",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/flowminder/process.py",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/flowminder/processed/flowminder__inflow_202604__static.matrix.csv": {
+      "sha": "173211e45213e6ce5c2e7e53e146bc345c1c4317",
+      "size": 703514,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/flowminder/processed/flowminder__inflow_202604__static.matrix.csv",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/flowminder/processed/flowminder__inflow_202604__static.matrix.csv",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/flowminder/processed/flowminder__inflow__static.matrix.csv": {
+      "sha": "78d33784d2272746b81a6df63ed6c55e55182fff",
+      "size": 780812,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/flowminder/processed/flowminder__inflow__static.matrix.csv",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/flowminder/processed/flowminder__inflow__static.matrix.csv",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/flowminder/processed/flowminder__outflow_202604__static.matrix.csv": {
+      "sha": "b1b7d69fa20744ab9b88cd47f122befa61bfda34",
+      "size": 703514,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/flowminder/processed/flowminder__outflow_202604__static.matrix.csv",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/flowminder/processed/flowminder__outflow_202604__static.matrix.csv",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/flowminder/processed/flowminder__outflow__static.matrix.csv": {
+      "sha": "78d33784d2272746b81a6df63ed6c55e55182fff",
+      "size": 780812,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/flowminder/processed/flowminder__outflow__static.matrix.csv",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/flowminder/processed/flowminder__outflow__static.matrix.csv",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/flowminder/raw/drc-estimated-relocations-2020_03-2026_04-v2.0-external.csv": {
+      "sha": "76fe25c9fca3c4693e6b1566ec9f9589a87d100a",
+      "size": 66877341,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/flowminder/raw/drc-estimated-relocations-2020_03-2026_04-v2.0-external.csv",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/flowminder/raw/drc-estimated-relocations-2020_03-2026_04-v2.0-external.csv",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/flowminder/raw/drc-estimated-relocations-2020_03-2026_04-v2.0-variable-list.csv": {
+      "sha": "1d9cf2fde8a58ed0e366bd5a4fbcad81eec368e7",
+      "size": 22557,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/flowminder/raw/drc-estimated-relocations-2020_03-2026_04-v2.0-variable-list.csv",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/flowminder/raw/drc-estimated-relocations-2020_03-2026_04-v2.0-variable-list.csv",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/flowminder/raw/mobilite_od_matrix_inflow_mar2026.csv": {
+      "sha": "46322629dfa8c736ed1bf877c861fce17c6aab0f",
+      "size": 23358,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/flowminder/raw/mobilite_od_matrix_inflow_mar2026.csv",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/flowminder/raw/mobilite_od_matrix_inflow_mar2026.csv",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/flowminder/raw/mobilite_od_matrix_inflow_mar2026_flowminder.csv": {
+      "sha": "7a8c0b7c28e8a9f179d17bd2ed36896a440f41a5",
+      "size": 401945,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/flowminder/raw/mobilite_od_matrix_inflow_mar2026_flowminder.csv",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/flowminder/raw/mobilite_od_matrix_inflow_mar2026_flowminder.csv",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/flowminder/raw/mobilite_od_matrix_outflow_mar2026.csv": {
+      "sha": "425693be9ccbf325090cacf4e5d45cbd4e5c9c4c",
+      "size": 23380,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/flowminder/raw/mobilite_od_matrix_outflow_mar2026.csv",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/flowminder/raw/mobilite_od_matrix_outflow_mar2026.csv",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/flowminder/raw/mobilite_od_matrix_outflow_mar2026_flowminder.csv": {
+      "sha": "7a8c0b7c28e8a9f179d17bd2ed36896a440f41a5",
+      "size": 401945,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/flowminder/raw/mobilite_od_matrix_outflow_mar2026_flowminder.csv",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/flowminder/raw/mobilite_od_matrix_outflow_mar2026_flowminder.csv",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/flowminder_short_trips/README.md": {
+      "sha": "fc98515586d924a4062a0e552cdc9bd1136d8d39",
+      "size": 4367,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/flowminder_short_trips/README.md",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/README.md",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/flowminder_short_trips/extract_pdf_annex.py": {
+      "sha": "2d46eba8332bc7d11b39359f21942117ddf7dfab",
+      "size": 4576,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/flowminder_short_trips/extract_pdf_annex.py",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/extract_pdf_annex.py",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/flowminder_short_trips/metadata.yaml": {
+      "sha": "6aa148507078160336ca356d472432f04e71d5f5",
+      "size": 1728,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/flowminder_short_trips/metadata.yaml",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/metadata.yaml",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/flowminder_short_trips/plot_short_trips_maps.py": {
+      "sha": "2d6147ed81b15567a4aaaa58474881ecb20b58ea",
+      "size": 7180,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/flowminder_short_trips/plot_short_trips_maps.py",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/plot_short_trips_maps.py",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/flowminder_short_trips/process.py": {
+      "sha": "60190e6e932a2ac6d9733a7afe30213e3633837e",
+      "size": 15720,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/flowminder_short_trips/process.py",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/process.py",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/flowminder_short_trips/processed/flowminder_short_trips__ituri_subscriber_days_followup_20260608__static.csv": {
+      "sha": "1d5088d2fec73de89bf30622573ce2e6c9132488",
+      "size": 7233,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/flowminder_short_trips/processed/flowminder_short_trips__ituri_subscriber_days_followup_20260608__static.csv",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/processed/flowminder_short_trips__ituri_subscriber_days_followup_20260608__static.csv",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/flowminder_short_trips/processed/flowminder_short_trips__ituri_subscriber_days_followup_20260608__static.matrix.csv": {
+      "sha": "a3dbf37e07cfc733f533bc0cf5ce276f647cec34",
+      "size": 16683,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/flowminder_short_trips/processed/flowminder_short_trips__ituri_subscriber_days_followup_20260608__static.matrix.csv",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/processed/flowminder_short_trips__ituri_subscriber_days_followup_20260608__static.matrix.csv",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/flowminder_short_trips/processed/flowminder_short_trips__ituri_subscriber_days_prior_20260503__static.csv": {
+      "sha": "2769ea526e9f47ebde2ce23efd3b74fa506c786b",
+      "size": 7202,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/flowminder_short_trips/processed/flowminder_short_trips__ituri_subscriber_days_prior_20260503__static.csv",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/processed/flowminder_short_trips__ituri_subscriber_days_prior_20260503__static.csv",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/flowminder_short_trips/processed/flowminder_short_trips__ituri_subscriber_days_prior_20260503__static.matrix.csv": {
+      "sha": "3a05df1e664b06bc4c249695050b214b06be2aa0",
+      "size": 16571,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/flowminder_short_trips/processed/flowminder_short_trips__ituri_subscriber_days_prior_20260503__static.matrix.csv",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/processed/flowminder_short_trips__ituri_subscriber_days_prior_20260503__static.matrix.csv",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/flowminder_short_trips/processed/flowminder_short_trips__nk_subscriber_days_followup_20260608__static.csv": {
+      "sha": "13919fb66a9e208db011b326ca6ad3ce8d3d3d19",
+      "size": 7275,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/flowminder_short_trips/processed/flowminder_short_trips__nk_subscriber_days_followup_20260608__static.csv",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/processed/flowminder_short_trips__nk_subscriber_days_followup_20260608__static.csv",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/flowminder_short_trips/processed/flowminder_short_trips__nk_subscriber_days_followup_20260608__static.matrix.csv": {
+      "sha": "8cab8d546ad6366799f4cc468256aadffc1fb6d9",
+      "size": 13473,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/flowminder_short_trips/processed/flowminder_short_trips__nk_subscriber_days_followup_20260608__static.matrix.csv",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/processed/flowminder_short_trips__nk_subscriber_days_followup_20260608__static.matrix.csv",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/flowminder_short_trips/processed/flowminder_short_trips__nk_subscriber_days_prior_20260503__static.csv": {
+      "sha": "d644925efc7abd0d90d96b9b12fa5a5f40861782",
+      "size": 7290,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/flowminder_short_trips/processed/flowminder_short_trips__nk_subscriber_days_prior_20260503__static.csv",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/processed/flowminder_short_trips__nk_subscriber_days_prior_20260503__static.csv",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/flowminder_short_trips/processed/flowminder_short_trips__nk_subscriber_days_prior_20260503__static.matrix.csv": {
+      "sha": "ba7c345c496f538bc7ef52a9e45bf444341801b4",
+      "size": 13527,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/flowminder_short_trips/processed/flowminder_short_trips__nk_subscriber_days_prior_20260503__static.matrix.csv",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/processed/flowminder_short_trips__nk_subscriber_days_prior_20260503__static.matrix.csv",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/flowminder_short_trips/processed/flowminder_short_trips__outflow_20260430__static.csv": {
+      "sha": "afa2c3035aed8961ed001301bbd26bc74848ebce",
+      "size": 1806,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/flowminder_short_trips/processed/flowminder_short_trips__outflow_20260430__static.csv",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/processed/flowminder_short_trips__outflow_20260430__static.csv",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/flowminder_short_trips/processed/flowminder_short_trips__outflow_20260430__static.matrix.csv": {
+      "sha": "df6788418e6d4392eca1278d6fdf02c7d6d270f1",
+      "size": 2925,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/flowminder_short_trips/processed/flowminder_short_trips__outflow_20260430__static.matrix.csv",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/processed/flowminder_short_trips__outflow_20260430__static.matrix.csv",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/flowminder_short_trips/processed/flowminder_short_trips__outflow_20260507__static.csv": {
+      "sha": "c41d68299ec6a81aed46ca8ca3a2651d6fcfc977",
+      "size": 1815,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/flowminder_short_trips/processed/flowminder_short_trips__outflow_20260507__static.csv",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/processed/flowminder_short_trips__outflow_20260507__static.csv",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/flowminder_short_trips/processed/flowminder_short_trips__outflow_20260507__static.matrix.csv": {
+      "sha": "03a977ef9783aad27c0981700c1d76d9a230e34b",
+      "size": 2952,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/flowminder_short_trips/processed/flowminder_short_trips__outflow_20260507__static.matrix.csv",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/processed/flowminder_short_trips__outflow_20260507__static.matrix.csv",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/flowminder_short_trips/processed/flowminder_short_trips__outflow_20260514__static.csv": {
+      "sha": "f728bb39617b097e3d46618eeaf7a376d8688da8",
+      "size": 1822,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/flowminder_short_trips/processed/flowminder_short_trips__outflow_20260514__static.csv",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/processed/flowminder_short_trips__outflow_20260514__static.csv",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/flowminder_short_trips/processed/flowminder_short_trips__outflow_20260514__static.matrix.csv": {
+      "sha": "b2c15948aa400bd025c0c1f0f02a2e32ebc58a93",
+      "size": 2973,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/flowminder_short_trips/processed/flowminder_short_trips__outflow_20260514__static.matrix.csv",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/processed/flowminder_short_trips__outflow_20260514__static.matrix.csv",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/flowminder_short_trips/processed/flowminder_short_trips__outflow_20260521__static.csv": {
+      "sha": "eee993df05777c0ece8e23f5a3f990c4fbb72d8d",
+      "size": 1833,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/flowminder_short_trips/processed/flowminder_short_trips__outflow_20260521__static.csv",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/processed/flowminder_short_trips__outflow_20260521__static.csv",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/flowminder_short_trips/processed/flowminder_short_trips__outflow_20260521__static.matrix.csv": {
+      "sha": "fbd7c0d309108ae978c12d6d3119891c8859f5df",
+      "size": 3006,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/flowminder_short_trips/processed/flowminder_short_trips__outflow_20260521__static.matrix.csv",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/processed/flowminder_short_trips__outflow_20260521__static.matrix.csv",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/flowminder_short_trips/processed/flowminder_short_trips__outflow_20260524__static.csv": {
+      "sha": "c432f576dd4be909f42ddd6184ffff238bb88806",
+      "size": 1832,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/flowminder_short_trips/processed/flowminder_short_trips__outflow_20260524__static.csv",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/processed/flowminder_short_trips__outflow_20260524__static.csv",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/flowminder_short_trips/processed/flowminder_short_trips__outflow_20260524__static.matrix.csv": {
+      "sha": "6f528ca81b728f61ca3cb9c00a6c6108e92f82bc",
+      "size": 3003,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/flowminder_short_trips/processed/flowminder_short_trips__outflow_20260524__static.matrix.csv",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/processed/flowminder_short_trips__outflow_20260524__static.matrix.csv",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/flowminder_short_trips/raw/Population_movements_Ebola_28_May_2026_Flowminder_Final.pdf": {
+      "sha": "e242208e0723aebb240f6c4d9941e582d2b85c2f",
+      "size": 131,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/flowminder_short_trips/raw/Population_movements_Ebola_28_May_2026_Flowminder_Final.pdf",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/raw/Population_movements_Ebola_28_May_2026_Flowminder_Final.pdf",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/flowminder_short_trips/raw/drc-bvd_ituri-cohort_subscriber-days-2026_06_08-v1.0-external.csv": {
+      "sha": "91953377c271ce9fbb539c28ad042e1f3d3131c1",
+      "size": 23104,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/flowminder_short_trips/raw/drc-bvd_ituri-cohort_subscriber-days-2026_06_08-v1.0-external.csv",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/raw/drc-bvd_ituri-cohort_subscriber-days-2026_06_08-v1.0-external.csv",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/flowminder_short_trips/raw/drc-bvd_nk-cohort_subscriber-days-2026_06_08-v1.0-external.csv": {
+      "sha": "f581f4b0d4441c08ca079e8a2cb45468e6717d8c",
+      "size": 23225,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/flowminder_short_trips/raw/drc-bvd_nk-cohort_subscriber-days-2026_06_08-v1.0-external.csv",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/raw/drc-bvd_nk-cohort_subscriber-days-2026_06_08-v1.0-external.csv",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/flowminder_short_trips/raw/metadata-drc-bvd_ituri-cohort_subscriber-days-2026_06_08-v1-0-external-csv.csv": {
+      "sha": "aa2e41de7f4d2aadca92f15930e5b7533d5f1e52",
+      "size": 1532,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/flowminder_short_trips/raw/metadata-drc-bvd_ituri-cohort_subscriber-days-2026_06_08-v1-0-external-csv.csv",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/raw/metadata-drc-bvd_ituri-cohort_subscriber-days-2026_06_08-v1-0-external-csv.csv",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/flowminder_short_trips/raw/metadata-drc-bvd_nk-cohort_subscriber-days-2026_06_08-v1-0-external-csv.csv": {
+      "sha": "f749aca4541d7fb9726d6a7cce6607579dfb366f",
+      "size": 1497,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/flowminder_short_trips/raw/metadata-drc-bvd_nk-cohort_subscriber-days-2026_06_08-v1-0-external-csv.csv",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/raw/metadata-drc-bvd_nk-cohort_subscriber-days-2026_06_08-v1-0-external-csv.csv",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/flowminder_short_trips/raw/short_trips_destination_rankings.csv": {
+      "sha": "9dce5aad474bfcb231617d78cfceea70df021bd0",
+      "size": 14295,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/flowminder_short_trips/raw/short_trips_destination_rankings.csv",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/raw/short_trips_destination_rankings.csv",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/flowminder_short_trips/short_trips_outflow_maps.png": {
+      "sha": "5c6bd4536741920a676700bbc9448dde72783908",
+      "size": 561638,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/flowminder_short_trips/short_trips_outflow_maps.png",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/short_trips_outflow_maps.png",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/flowminder_short_trips/zone_resolution_log.csv": {
+      "sha": "24ac38875a555728a2546d6f98be7d84a369fe42",
+      "size": 12547,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/flowminder_short_trips/zone_resolution_log.csv",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/flowminder_short_trips/zone_resolution_log.csv",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/osrm/LICENSE": {
+      "sha": "779b5db50b57238cb9f67d55c0252560d053036b",
+      "size": 1297,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/osrm/LICENSE",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/osrm/LICENSE",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/osrm/README.md": {
+      "sha": "acb14092b4ca2746d46a09580deb74a741c62cf0",
+      "size": 6492,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/osrm/README.md",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/osrm/README.md",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/osrm/metadata.yaml": {
+      "sha": "5136199979fc83a0a68c727ce4b4605dbe3c766f",
+      "size": 1153,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/osrm/metadata.yaml",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/osrm/metadata.yaml",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/osrm/process.R": {
+      "sha": "948127fb07214c323a9a8745f71f2e19c686557b",
+      "size": 5113,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/osrm/process.R",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/osrm/process.R",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/osrm/processed/osrm__road_distance__static.matrix.csv": {
+      "sha": "fa0255121cfcc803e49a0d32b6ceff0eeb56f981",
+      "size": 2306042,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/osrm/processed/osrm__road_distance__static.matrix.csv",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/osrm/processed/osrm__road_distance__static.matrix.csv",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    },
+    "data/osrm/processed/osrm__travel_time__static.matrix.csv": {
+      "sha": "adaefb4430363b75c5410aa2e95b4cc27494bc59",
+      "size": 1764222,
+      "raw_url": "https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/osrm/processed/osrm__travel_time__static.matrix.csv",
+      "local_path": "data/raw/bdbv2026_mobility_data/data/osrm/processed/osrm__travel_time__static.matrix.csv",
+      "downloaded_at": "2026-07-27T00:18:32.987112+00:00",
+      "downloaded_this_run": true
+    }
+  }
+}
