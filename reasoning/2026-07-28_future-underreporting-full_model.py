@@ -248,6 +248,11 @@ def main():
                      np.median(p["_alpha"]), np.median(p["_q"]), np.median(p["_m"]),
                      med_still[0], med_still[4]))
 
+    # keep every reported fraction strictly inside (0,1)
+    for r in rows:
+        for c in ("median", "lo50", "hi50", "lo90", "hi90"):
+            r[c] = round(min(max(r[c], 0.005), 0.995), 3)
+
     # rounding can break coherence at the 3rd dp -> repair on the rounded values
     out = []
     for country in ("DRC", "Uganda"):
