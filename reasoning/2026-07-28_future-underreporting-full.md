@@ -401,11 +401,15 @@ noted in §6; the fractions in the CSV, not these counts, are the deliverable.
    *and* surface older backlog. Ituri positivity of 51.3% on 25 July argues the surge is
    outrunning testing, which raises the permanent residual; UNHAS sample flights and the new
    Kasenyi/Logo labs argue the opposite. Not resolvable from the repo.
-5. **Ultimate ascertainment is an external input.** `alpha_inf` rests on WHO's 2–4× statement as
-   relayed by two news outlets (STAT/AP, Al Jazeera) — medium confidence in the repo's own
-   grading, and a *cumulative* figure applied here to a single recent week. If current-week
+5. **Ultimate ascertainment is an imported input.** `alpha_inf` is taken from the separately
+   estimated permanent undercount (`forecasts/underreporting/2026-07-28_full.csv`), which in turn
+   rests substantially on WHO's 2–4× statement as relayed by two news outlets (STAT/AP,
+   Al Jazeera) — medium confidence in the repo's own grading, and a *cumulative* figure applied
+   here to a single recent week. The `+4` residual therefore inherits that estimate's uncertainty
+   and is **not** independent evidence about permanent under-ascertainment. If current-week
    ascertainment is better than the outbreak average (labs 1 → 16), the +4 residual is overstated
-   and the recoverable share understated.
+   and the recoverable share understated. Only the `late_report_fraction` rows and the shape of
+   the delay PMF are this model's own contribution.
 6. **Deaths are the softer metric.** Death attribution requires post-mortem swabbing that failed
    entirely on several days of week 30, and the outbreak-average CFR is itself moving with
    harmonisation (Bunia 33.5% → 25.1%, Rwampara 32.2% → 48.0% in one day). Negative revisions
@@ -425,9 +429,21 @@ noted in §6; the fractions in the CSV, not these counts, are the deliverable.
 
 `unreported_this_week` = recoverable backfill + permanent miss, both expressed against the same
 TRUE cohort. Only the `late_report_fraction` rows are **recoverable** delay:
-DRC 0.301 (cases) / 0.370 (deaths), Uganda 0.741 / 0.746. The `still_unreported_fraction` at
-**+4** — DRC 0.648 (cases) and 0.588 (deaths), Uganda 0.216 and 0.228 — is the residual expected
-to remain missing once backfill has run out, and is the intended hand-off point to the separately
-estimated permanent undercount. It should not be read as a second, independent estimate of
-permanent under-ascertainment; it is this model's implied bridge value, anchored on WHO's stated
-2–4× true-to-official multiplier and therefore consistent with it by construction.
+DRC 0.298 (cases) / 0.463 (deaths), Uganda 0.713 / 0.802.
+
+The `still_unreported_fraction` at **+4** is the residual expected to remain missing once backfill
+has run out. It exceeds the separately estimated permanent undercount by exactly the
+not-yet-arrived >4-week tail of the delay PMF:
+
+| country / metric | still_unreported at +4 (this file) | permanent undercount (`forecasts/underreporting/2026-07-28_full.csv`) | difference = >4-week tail |
+|---|---|---|---|
+| DRC cases | 0.651 | 0.618 | 0.033 |
+| DRC deaths | 0.484 | 0.406 | 0.078 |
+| Uganda cases | 0.245 | 0.225 | 0.020 |
+| Uganda deaths | 0.169 | 0.114 | 0.055 |
+
+This is the intended hand-off, not a second independent estimate: the permanent undercount is an
+*input* to `alpha_inf` here (§4), so the two are consistent by construction and the difference is
+purely the slow tail of harmonisation and retrospective death attribution that will still be in
+flight at 2026-08-23. Deaths show the larger gap because retrospective attribution of community
+deaths runs longer than laboratory confirmation of living cases.

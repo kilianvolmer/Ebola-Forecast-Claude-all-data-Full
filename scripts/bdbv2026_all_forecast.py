@@ -63,8 +63,8 @@ def gam_mix(mean,cv):
 #   WHO log-linear to 12 Jul: +2.3%/d (95% CI 2.0-2.5) -> weekly 1.173
 LAM0_MED, LAM0_LSD = 97.0, 0.10
 R0_MEAN,  R0_SD    = 0.0255, 0.0170     # daily log growth now
-RINF_MEAN,RINF_SD  = 0.0050, 0.0200     # asymptotic daily log growth (control bites)
-TAU_MED,  TAU_LSD  = 28.0, 0.45         # days over which r bends from r0 to r_inf
+RINF_MEAN,RINF_SD  = 0.0020, 0.0300     # asymptotic daily log growth (control bites)
+TAU_MED,  TAU_LSD  = 28.0, 0.55         # days over which r bends from r0 to r_inf
 RHO_MED,  RHO_LSD  = 0.580, 0.110       # weekly deaths / lag-smoothed cases
 RHO_DRIFT          = -0.020             # per week (living-case ascertainment improving)
 P_BACKLOG          = 0.28
@@ -135,8 +135,10 @@ for _ in range(NDRAW):
         D["nc"][k].append(rc[k]); D["nd"][k].append(rd[k])
         D["cc"][k].append(cc);    D["cd"][k].append(dd); D["cfr"][k].append(dd/cc)
         wk = 7.0/8.0 if k==0 else 1.0
-        D["gc"][k].append(uc[k]*wk/max(bc,1e-9))     # NET level ratio vs the 7 d to anchor
-        D["gd"][k].append(ud[k]*wk/max(bd,1e-9))
+        # NET change at the end of +k vs now, expressed as the geometric-mean
+        # weekly factor so one threshold set is comparable across horizons.
+        D["gc"][k].append((uc[k]*wk/max(bc,1e-9))**(1.0/(k+1)))
+        D["gd"][k].append((ud[k]*wk/max(bd,1e-9))**(1.0/(k+1)))
     wc,wd=sim_uganda()
     cc=ANCHOR[("Uganda","cases")]; dd=ANCHOR[("Uganda","deaths")]
     for k in range(4):
@@ -180,12 +182,12 @@ for country,keys in (("DRC",("nc","nd","cc","cd")),("Uganda",("unc","und","ucc",
 # ====================================================== 3.2  TURNING POINTS rows
 # Net level ratio of the UNDERLYING (backlog-stripped) weekly notification series
 # at the end of +k against the 7 days to the anchor.  Endpoint, not the extreme.
-TH_DECL, TH_PLAT, TH_REACC = 0.90, 1.10, 1.35
+TH_DECL, TH_PLAT, TH_REACC = 0.95, 1.10, 1.32
 def regimes(gs,k):
-    n=len(gs); hi=TH_REACC**(k+1)
+    n=len(gs)
     pk=sum(1 for g in gs if g<TH_DECL)/n
     pl=sum(1 for g in gs if TH_DECL<=g<TH_PLAT)/n
-    ra=sum(1 for g in gs if g>hi)/n
+    ra=sum(1 for g in gs if g>TH_REACC)/n
     ct=1.0-pk-pl-ra
     return dict(peak_decline=pk,plateau=pl,continued_trend=ct,reacceleration=ra)
 
@@ -199,7 +201,14 @@ ZERO=dict(peak_decline=0.0,plateau=0.0,continued_trend=1.0,reacceleration=0.0)
 drc_death_reg=[]
 for k in range(4):
     prev = ZERO if k==0 else drc_case_reg[k-1]
-    drc_death_reg.append({e:0.60*prev[e]+0.40*drc_case_reg[k][e] for e in ZERO})
+    bl={e:0.60*prev[e]+0.40*drc_case_reg[k][e] for e in ZERO}
+    any_c = 1.0-drc_case_reg[k]["continued_trend"]
+    any_b = 1.0-bl["continued_trend"]
+    cap   = 0.90*any_c                       # deaths always strictly below cases
+    if any_b > cap and any_b > 0:
+        sc = cap/any_b
+        bl = {e:(bl[e]*sc if e!="continued_trend" else 1.0-cap) for e in ZERO}
+    drc_death_reg.append(bl)
 
 # Uganda: the current regime is an interrupted chain (0 new confirmed cases for
 # 4.9 weeks, all contacts released, day-42 falls after +4).
