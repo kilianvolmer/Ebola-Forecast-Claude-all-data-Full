@@ -183,7 +183,12 @@ drc_exposure = new_cases.copy()
 
 uga_new_cases = np.zeros((NSIM, 4), dtype=np.int64)
 uga_new_deaths = np.zeros((NSIM, 4), dtype=np.int64)
-P_DEATH_A, P_DEATH_B = 2.0, 8.0                      # Beta(2,8): mean 0.20; obs 2/20 = 0.10
+# CFR for a fresh importation. Uganda's realised confirmed CFR is 2/20 = 10% (WHO's
+# all-case 3/21 = 14.3%), but those cases were caught inside a Kampala hospital and
+# contact-tracing net; a re-importation now would come from an Ituri epicentre running
+# a 43.9% confirmed CFR with >60% of deaths in the community. Beta(2.2, 5.5): mean
+# 0.286, 90% range ~0.06-0.58, i.e. between Uganda's realised value and DRC's.
+P_DEATH_A, P_DEATH_B = 2.2, 5.5
 pdeath = RNG.beta(P_DEATH_A, P_DEATH_B, NSIM)
 for b in range(4):
     mu = theta * control * drc_exposure[:, b]

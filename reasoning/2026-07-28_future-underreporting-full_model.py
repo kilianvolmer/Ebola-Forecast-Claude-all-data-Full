@@ -147,9 +147,12 @@ def qtl(x):
 CONFIGS = {
     ("DRC", "cases"): dict(
         alpha_kind="multiplier",
-        # WHO: true scale 2-4x official (STAT/AP 2026-07-22); WHO DG "more than
-        # double" (Al Jazeera 2026-07-25) -> data/web_research/other_findings_summary.json
-        mult_median=2.6, mult_logsd=0.32, mult_lo=1.35, mult_hi=6.0,
+        # ultimate ascertainment = the separately-estimated PERMANENT undercount,
+        # forecasts/underreporting/2026-07-28_full.csv (same anchor 2026-07-25):
+        # DRC cases underreporting_factor 2.62 (90% 1.97-3.53), consistent with
+        # WHO's stated 2-4x true-to-official (STAT/AP 2026-07-22) and the WHO DG's
+        # "more than double" (Al Jazeera 2026-07-25)
+        mult_median=2.62, mult_logsd=0.19, mult_lo=1.50, mult_hi=5.0,
         # 22 Jul 2026 INSP harmonisation dump: +369 cases on a 5-week
         # consolidated base of 1728+369=2097 -> q ~ 0.176 (0.16-0.21 for 4-6wk)
         q_mean=0.18, q_conc=40,
@@ -164,7 +167,8 @@ CONFIGS = {
     ),
     ("DRC", "deaths"): dict(
         alpha_kind="multiplier",
-        mult_median=2.10, mult_logsd=0.28, mult_lo=1.15, mult_hi=4.5,
+        # DRC deaths underreporting_factor 1.68 (90% 1.39-2.15), same source
+        mult_median=1.68, mult_logsd=0.14, mult_lo=1.10, mult_hi=3.2,
         # 22 Jul dump: +236 deaths on 841+236=1077 (5-week base) -> 0.219
         q_mean=0.22, q_conc=40,
         # INSP footnote (from 25 May): deaths among confirmed cases under-counted
@@ -177,7 +181,8 @@ CONFIGS = {
     ),
     ("Uganda", "cases"): dict(
         alpha_kind="beta",
-        alpha_mean=0.80, alpha_conc=11,
+        # Uganda cases reporting_rate 0.775 (90% 0.566-0.896), same source file
+        alpha_mean=0.775, alpha_conc=16,
         q_mean=0.10, q_conc=40,
         # truck-driver case: onset 15 Jun, isolated 20 Jun, confirmed 21 Jun
         # (6 d); <24 h lab turnaround at Bwera/Arua mobile labs
@@ -191,7 +196,8 @@ CONFIGS = {
     ),
     ("Uganda", "deaths"): dict(
         alpha_kind="beta",
-        alpha_mean=0.82, alpha_conc=11,
+        # Uganda deaths reporting_rate 0.886 (90% 0.753-0.954), same source file
+        alpha_mean=0.886, alpha_conc=26,
         q_mean=0.12, q_conc=40,
         m_median=8.0, m_logsd=0.38, m_lo=3.0, m_hi=20.0,
         s_lo=0.60, s_hi=1.15,
