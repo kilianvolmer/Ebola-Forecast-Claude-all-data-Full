@@ -171,6 +171,7 @@ for country,keys in (("DRC",("nc","nd","cc","cd")),("Uganda",("unc","und","ucc",
         for o,a in ((cum_c[k],ANCHOR[(country,"cases")]),(cum_d[k],ANCHOR[(country,"deaths")])):
             for kk in o:
                 if o[kk]<a: o[kk]=a
+            if o["hi90"]<=a: o["hi90"]=a+1     # never a degenerate upper bound
     summary[country]=dict(new_c=new_c,new_d=new_d,cum_c=cum_c,cum_d=cum_d)
     for metric,typ,arr in (("cases","new",new_c),("cases","cumulative",cum_c),
                            ("deaths","new",new_d),("deaths","cumulative",cum_d)):
@@ -298,19 +299,26 @@ for nb in NEIGHBOURS+["ANY_NEIGHBOUR"]:
 #  Uganda      : 2,482 tested for 20 confirmed (0.8% positivity), all 831/836
 #                contacts completed follow-up.  Confirmed vs total incl. probable:
 #                cases 20/21 = 0.952, deaths 2/3 = 0.667 -> a data-anchored gap.
-RR = {  # (median, log-sd) of a lognormal on reporting_rate, truncated to (0,1]
- ("DRC","cases"):   (0.400,0.395),
- ("DRC","deaths"):  (0.500,0.340),
- ("Uganda","cases"):(0.870,0.135),
- ("Uganda","deaths"):(0.780,0.215),
+# logit-normal on reporting_rate: logit(rr) = logit(median) - s*z, z = latent
+# "reporting is worse than assumed" driver.  A logit link keeps every quantile
+# strictly inside (0,1) - reporting_rate never touches 1.0 - and lets the
+# intervals stay wide.
+RR = {  # (median reporting_rate, logit-scale SD)
+ ("DRC","cases"):    (0.400,0.60),
+ ("DRC","deaths"):   (0.550,0.55),
+ ("Uganda","cases"): (0.870,0.62),
+ ("Uganda","deaths"):(0.780,0.70),
 }
+def logit(x):    return math.log(x/(1-x))
+def invlogit(x): return 1.0/(1.0+math.exp(-x))
+def rr_at(med,s,z):  return invlogit(logit(med) - s*z)
 ZQ={"lo90":-1.6449,"lo50":-0.6745,"median":0.0,"hi50":0.6745,"hi90":1.6449}
 under=[]
 UNDER_RATE={}
 for country in COUNTRIES:
     for metric in ("cases","deaths"):
         med,lsd=RR[(country,metric)]
-        rr={k: min(med*math.exp(lsd*z),0.995) for k,z in ZQ.items()}
+        rr={k: rr_at(med,lsd,-z) for k,z in ZQ.items()}   # higher quantile = better reporting
         ur={"median":1-rr["median"],"lo50":1-rr["hi50"],"hi50":1-rr["lo50"],
             "lo90":1-rr["hi90"],"hi90":1-rr["lo90"]}
         uf={"median":1/rr["median"],"lo50":1/rr["hi50"],"hi50":1/rr["lo50"],
@@ -335,8 +343,16 @@ for country in COUNTRIES:
 #  - INSP's standing caveat that recent figures reflect notification delays and
 #    progressive data consolidation; Haut-Uele database still under harmonisation
 #  - >4-day waits for some Ebola test results (STAT/AP 22 Jul)
-BT={("DRC","cases"):(0.110,0.45),("DRC","deaths"):(0.100,0.45),
-    ("Uganda","cases"):(0.060,0.40),("Uganda","deaths"):(0.060,0.40)}
+# b = share of the cohort week's EVENTUAL reported total still to be added, so that
+#   unreported_this_week = U_perm + (1-U_perm)*b  (bounded, and monotone in z when
+#   the lognormal SD on b exceeds s_u*(1-reporting_rate), which holds for all four).
+#   DRC cases  b=0.275 : ~13-14% is the 7th cohort day (2026-07-26, absent from the
+#     series, which ends 2026-07-25) + ~13% delayed confirmation / DHIS2 consolidation
+#   DRC deaths b=0.182 : the 20-25 Jul block already absorbed the 174 harmonised
+#     deaths, so proportionally less remains; missing day ~10% + swab/lab lag ~8%
+#   Uganda     b=0.069 / 0.077 : missing day plus a short two-mobile-lab turnaround
+BT={("DRC","cases"):(0.275,0.60),("DRC","deaths"):(0.182,0.55),
+    ("Uganda","cases"):(0.069,0.50),("Uganda","deaths"):(0.077,0.50)}
 SHARES={("DRC","cases"):(0.50,0.20,0.11,0.09),("DRC","deaths"):(0.46,0.21,0.12,0.11),
         ("Uganda","cases"):(0.55,0.22,0.11,0.07),("Uganda","deaths"):(0.50,0.22,0.13,0.08)}
 late=[]
@@ -348,9 +364,11 @@ for country in COUNTRIES:
         s=SHARES[(country,metric)]
         rows={}
         for qk,z in ZQ.items():
-            U=1-min(medU*math.exp(lsdU*(-z)),0.995)      # -z: worse reporting = higher z here
-            B=medB*math.exp(lsdB*z)
-            unrep=min(U+B,0.995)
+            # z is the shared "reporting is worse" driver: U_perm is exactly 3.4's
+            # underreporting_rate at the same quantile, B is the recoverable backfill.
+            U=1.0-rr_at(medU,lsdU,z)
+            B=(1.0-U)*medB*math.exp(lsdB*z)          # recoverable backfill share of TRUE
+            unrep=U+B
             lr=[s[i]*B for i in range(4)]
             still=[U+B*(1-sum(s[:i+1])) for i in range(4)]
             rows[qk]=(unrep,lr,still)
