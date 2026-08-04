@@ -304,9 +304,23 @@ NEIGHBOURS = ["Uganda", "South Sudan", "Rwanda", "Burundi",
               "Central African Republic", "Republic of the Congo",
               "Tanzania", "Zambia", "Angola", "Kenya"]
 
-# Lancet Infect Dis (25 Jun 2026) 12-week importation probabilities, for cross-check
+# Lancet Infect Dis (25 Jun 2026) 12-week importation probabilities, converted to a
+# constant weekly hazard -ln(1-p)/12 and BLENDED with the model hazard in log space.
+# W_MODEL is the weight on this script's hazard.
+#   Uganda 0.80 : Uganda's own realised record (0 importations in the 6 weeks to the
+#                 anchor) is direct evidence and is this model's calibration target;
+#                 the Lancet value implies P(0 events in 6 wk) = 0.24, so it is
+#                 discounted but not ignored.
+#   South Sudan / Rwanda / Burundi 0.50 : neither has a realised importation, so the
+#                 two estimates are independent and equally weighted.  This is what
+#                 reconciles the model (which over-weights the Goma-Gisenyi crossing
+#                 because the OSRM car profile under-states travel time on the
+#                 conflict-affected Butembo-Beni-Goma road) with WHO's own corridor
+#                 assessment, which names only Uganda and South Sudan as cross-border
+#                 destinations (WHO weekly external situation report 11, 26 Jul 2026).
 LANCET_P12 = {"Uganda": 0.942, "South Sudan": 0.693, "Rwanda": 0.086,
               "Burundi": 0.020}
+W_MODEL = {"Uganda": 0.80, "South Sudan": 0.50, "Rwanda": 0.50, "Burundi": 0.50}
 
 
 # ----------------------------------------------------------------------------
@@ -397,27 +411,36 @@ def build(tau=TAU, phi=PHI, verbose=True):
         lam[j] = kappa * ALPHA[j] * ((1.0 - phi) * L_anc[j] / L_ref
                                      + phi * scale * HUB[j] / HUB["Uganda"])
 
+    # ---- reconcile with the published Lancet Infect Dis hazards (log-space) ----
+    blended = dict(lam)
+    for j, p in LANCET_P12.items():
+        h_lan = -math.log(1.0 - p) / 12.0
+        w = W_MODEL[j]
+        blended[j] = math.exp(w * math.log(lam[j]) + (1.0 - w) * math.log(h_lan))
+
     if verbose:
         print("tau=%.0f min  phi=%.2f  kappa=%.6g" % (tau, phi, kappa))
         print("21-day national confirmed incidence: calibration window-avg=%.0f  "
               "anchor(2 Aug)=%.0f  ratio=%.2f" % (A21_CAL, tot_anc, scale))
         print()
-        print("%-26s %11s %11s %9s %9s %9s" %
-              ("neighbour", "L(cal)", "L(anchor)", "L/L_UGAcal", "lam/wk", "P4"))
+        print("%-26s %10s %10s %8s %8s %8s %8s %8s" %
+              ("neighbour", "L(cal)", "L(anch)", "L/Lugac", "h_mod",
+               "h_lancet", "h_final", "P4"))
         for j in NEIGHBOURS:
-            p4 = 1.0 - (1.0 - lam[j]) ** 4
-            print("%-26s %11.4g %11.4g %9.4f %9.4f %9.3f"
-                  % (j, L_cal[j], L_anc[j], L_anc[j] / L_ref, lam[j], p4))
+            hl = ("%8.4f" % (-math.log(1 - LANCET_P12[j]) / 12.0)
+                  if j in LANCET_P12 else "%8s" % "-")
+            print("%-26s %10.4g %10.4g %8.4f %8.4f %s %8.4f %8.4f"
+                  % (j, L_cal[j], L_anc[j], L_anc[j] / L_ref, lam[j], hl,
+                     blended[j], 1 - (1 - blended[j]) ** 4))
         print()
-        print("cross-check vs Lancet Infect Dis 25 Jun 2026 (12-week P -> weekly h):")
-        for j, p in LANCET_P12.items():
+        print("Lancet 12-week P -> 4-week equivalent, vs published forecast:")
+        for j, p in sorted(LANCET_P12.items()):
             h = -math.log(1 - p) / 12.0
-            print("   %-14s lancet h=%.4f/wk (P4=%.3f)  model h=%.4f/wk (P4=%.3f)"
-                  "  ratio=%.2f"
-                  % (j, h, 1 - (1 - h) ** 4, lam[j], 1 - (1 - lam[j]) ** 4,
-                     lam[j] / h))
+            print("   %-14s lancet P4=%.3f   model P4=%.3f   published P4=%.3f"
+                  % (j, 1 - (1 - h) ** 4, 1 - (1 - lam[j]) ** 4,
+                     1 - (1 - blended[j]) ** 4))
         print()
-    return lam
+    return blended
 
 
 def curves(h, q):
@@ -445,8 +468,40 @@ def enforce(seq, cap=None, floor=0.01, ceil=0.99):
     return out
 
 
+def diagnostics(tau=TAU):
+    """Top contributing (active zone -> border gateway) pairs per neighbour, and
+    the road travel time from the nearest ACTIVE zone to the nearest gateway."""
+    M = load_osrm()
+    D = gate_catchments(M, tau)
+    print("\n=== land-channel drivers: top (zone -> gateway) contributions ===")
+    print("%-26s %-34s %7s" % ("neighbour", "top pairs (zone->gate, share)",
+                               "T_min"))
+    for j in NEIGHBOURS:
+        if not GATES[j]:
+            print("%-26s %-34s %7s" % (j, "no land border (via Uganda transit)", "-"))
+            continue
+        contrib = []
+        for z, a in A_ANCHOR.items():
+            if a <= 0 or z not in M:
+                continue
+            for g, s in GATES[j].items():
+                t = M[z].get(g)
+                if t is None:
+                    continue
+                contrib.append((a * s * math.exp(-t / tau) / D[g], z, g, t))
+        tot = sum(c[0] for c in contrib)
+        contrib.sort(reverse=True)
+        tmin = min(c[3] for c in contrib)
+        top = "; ".join("%s->%s %.0f%%" % (z, g, 100 * v / tot)
+                        for v, z, g, t in contrib[:3])
+        print("%-26s %-34s %7.0f" % (j, top, tmin))
+        print("%-26s   (nearest active zone to a gateway: %.0f min road time)"
+              % ("", tmin))
+
+
 def main():
     lam = build()
+    diagnostics()
 
     raw = {"imported_case": {}, "local_transmission": {}}
     pub = {"imported_case": {}, "local_transmission": {}}
