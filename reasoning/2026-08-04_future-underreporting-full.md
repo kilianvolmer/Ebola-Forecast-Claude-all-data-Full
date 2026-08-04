@@ -571,18 +571,18 @@ clipped to [0.005, 0.995].
 
 | country / metric | α (ever reported) | lag 0 | +1 | +2 | +3 | +4 | >+4 |
 |---|---|---|---|---|---|---|---|
-| DRC cases | 0.382 | 0.123 | 0.358 | 0.208 | 0.123 | 0.081 | 0.107 |
-| DRC deaths | 0.595 | 0.255 | 0.305 | 0.146 | 0.101 | 0.072 | 0.120 |
-| Uganda cases | 0.788 | 0.068 | 0.639 | 0.174 | 0.062 | 0.027 | 0.029 |
-| Uganda deaths | 0.897 | 0.049 | 0.567 | 0.204 | 0.084 | 0.041 | 0.055 |
+| DRC cases | 0.434 | 0.122 | 0.357 | 0.208 | 0.123 | 0.082 | 0.108 |
+| DRC deaths | 0.621 | 0.254 | 0.305 | 0.146 | 0.101 | 0.073 | 0.121 |
+| Uganda cases | 0.845 | 0.067 | 0.636 | 0.175 | 0.064 | 0.028 | 0.030 |
+| Uganda deaths | 0.637 | 0.048 | 0.562 | 0.206 | 0.087 | 0.042 | 0.055 |
 
 Read as: of every 100 DRC cases from this cohort that will **ever** be reported,
 ~12 were in the week-31 SitReps, ~36 arrive in week +1, ~21 in +2, ~12 in +3, ~8 in
 +4 and ~11 only later. The **deaths PMF is now much more front-loaded at lag 0**
-(~26 per 100 rather than ~9 in the previous run) because of the explicit fast
+(~25 per 100 rather than ~9 in the previous run) because of the explicit fast
 treatment-centre channel, but it also carries the **longer far tail** (~12 per 100
 arriving after +4 against ~11 for cases, and a much flatter +1→+4 profile).
-Uganda's is the most front-loaded overall: ~57–64 of every 100 arrive in week +1.
+Uganda's is the most front-loaded overall: ~56–64 of every 100 arrive in week +1.
 
 ---
 
@@ -590,47 +590,61 @@ Uganda's is the most front-loaded overall: ~57–64 of every 100 arrive in week 
 
 | country | metric | unreported_this_week (90%) | late +1 | +2 | +3 | +4 | Σ late | still unreported +4 (90%) |
 |---|---|---|---|---|---|---|---|---|
-| DRC | cases | **0.953** (0.909–0.979) | 0.137 | 0.079 | 0.047 | 0.031 | 0.294 | **0.659** (0.485–0.775) |
-| DRC | deaths | **0.849** (0.757–0.910) | 0.182 | 0.087 | 0.060 | 0.043 | 0.372 | **0.477** (0.267–0.628) |
-| Uganda | cases | **0.946** (0.765–0.995) | 0.503 | 0.137 | 0.049 | 0.022 | 0.711 | **0.235** (0.095–0.441) |
-| Uganda | deaths | **0.956** (0.793–0.995) | 0.509 | 0.183 | 0.075 | 0.037 | 0.804 | **0.152** (0.061–0.293) |
+| DRC | cases | **0.947** (0.905–0.976) | 0.155 | 0.090 | 0.054 | 0.035 | 0.334 | **0.613** (0.492–0.725) |
+| DRC | deaths | **0.842** (0.770–0.899) | 0.189 | 0.091 | 0.063 | 0.045 | 0.388 | **0.454** (0.352–0.558) |
+| Uganda | cases | **0.943** (0.749–0.995) | 0.537 | 0.148 | 0.054 | 0.024 | 0.763 | **0.180** (0.053–0.408) |
+| Uganda | deaths | **0.970** (0.851–0.995) | 0.358 | 0.131 | 0.055 | 0.027 | 0.571 | **0.398** (0.233–0.582) |
 
-Recoverable backfill within four weeks (Σ late): DRC cases **0.294**, DRC deaths
-**0.372**, Uganda cases **0.711**, Uganda deaths **0.804**. Half-completion of the
+Recoverable backfill within four weeks (Σ late): DRC cases **0.334**, DRC deaths
+**0.388**, Uganda cases **0.763**, Uganda deaths **0.571**. Half-completion of the
 recoverable backfill is reached in week **+1** for every series. DRC deaths carry
-the longest absolute tail (0.043 still arriving in +4, against 0.031 for cases).
+the longest absolute tail (0.045 still arriving in +4, against 0.035 for cases), and
+DRC cases the largest residual (0.613 still missing at +4 against 0.454 for deaths):
+the two headline numbers are close for opposite reasons — in DRC roughly
+**two-thirds of the case gap and just over half of the death gap is never recovered**,
+whereas for a hypothetical Ugandan case **four-fifths of the gap is recovered within
+one to two weeks**.
 
-**Change from the 2026-07-28 run, and why.** DRC cases barely moved
-(0.949 → 0.953 unreported; Σ late 0.298 → 0.294; still_+4 0.651 → 0.659): a longer
-routine delay (median 6.5 → 9.0 d, from the Chowell-family onset→report anchors) is
-almost exactly offset by one extra in-week reporting day (cut₀ 5 → 6) and by more
-harmonisation mass falling inside +2…+4. **DRC deaths moved a lot**
-(0.947 → 0.849 unreported; Σ late 0.463 → 0.372; still_+4 0.484 → 0.477). Almost all
-of that is a **model correction, not new transmission signal**: the previous run
-used a single lognormal (median 8.5 d) for deaths and thereby understated the share
-of confirmed deaths that are deaths of already-confirmed patients inside treatment
-centres, reported within a day. North Kivu's 2 August breakdown (5 of 14 deaths in
-treatment/transit centres, 9 among newly confirmed cases) and WHO's 37.2%
-treatment-centre share for week 30 now let that channel be modelled explicitly. The
-residual at +4 is nearly unchanged, so the revision moves mass from
-"recoverable later" to "already captured", not from "missing" to "captured".
+**Change from the 2026-07-28 run, and why.** Three things moved, in decreasing order
+of size.
+1. **DRC deaths** fell from 0.947 to **0.842** unreported (Σ late 0.463 → 0.388;
+   still_+4 0.484 → 0.454). Almost all of that is a **model correction, not new
+   transmission signal**: the previous run used a single lognormal (median 8.5 d) for
+   deaths and thereby understated the share of confirmed deaths that are deaths of
+   *already-confirmed* patients inside treatment centres, reported within a day.
+   North Kivu's 2 August breakdown (5 of 14 deaths in treatment/transit centres,
+   9 among newly confirmed cases) and WHO's 37.2% treatment-centre share for week 30
+   now let that fast channel be modelled explicitly. The residual at +4 barely moved,
+   so the revision shifts mass from "recoverable later" to "already captured", not
+   from "missing" to "captured".
+2. **DRC cases** barely moved on the headline (0.949 → **0.947**) but the split
+   changed (Σ late 0.298 → 0.334; still_+4 0.651 → 0.613): a longer routine delay
+   (median 6.5 → 9.0 d, from the Chowell-family onset→report anchors) is offset by
+   one extra in-week reporting day (cut₀ 5 → 6), while more harmonisation mass now
+   falls inside +2…+4 and the imported permanent ascertainment improved
+   (0.382 → 0.434) — so more of the same gap is now judged recoverable.
+3. **Uganda deaths** rose from 0.956 to **0.970** unreported with Σ late falling
+   0.804 → 0.571 and still_+4 rising 0.169 → 0.398. This is entirely inherited from
+   the same-day permanent-undercount import, which revised Uganda's death reporting
+   rate down from 0.886 to 0.637; the delay *shape* is unchanged. It is flagged
+   rather than smoothed, because `alpha` is an input here, not an estimate.
 
 ### 5.1 Implied late counts (illustrative context only — not a count forecast)
 
 Under a steady-state convolution with weekly growth ×1.095 and the PMF of §4.1
-(computed in `..._check.py`), the week-31 cohort supplies ~14.7% of the cases and
-~29.8% of the deaths reported during week 31. Applying that to the **540 cases and
+(computed in `..._check.py`), the week-31 cohort supplies ~14.6% of the cases and
+~29.7% of the deaths reported during week 31. Applying that to the **540 cases and
 270 deaths** reported in week 31:
 
 - **DRC cases:** ~**79** of week 31's 540 confirmations belong to the week-31
-  occurrence cohort ⇒ implied true week-31 cohort ~**1,690**; a further ~**500**
+  occurrence cohort ⇒ implied true week-31 cohort ~**1,485**; a further ~**495**
   week-31 cases should surface as late reports over +1…+4 (~**6.3 late reports per
-  on-time one**), with ~**1,110** still missing at +4.
-- **DRC deaths:** ~**81** of week 31's 270 belong to the cohort ⇒ implied true
-  cohort ~**535**; a further ~**200** should surface over +1…+4 (~**2.5 late per
-  on-time**), with ~**255** still missing at +4.
-- Implied **true** week-31 CFR = 535/1,690 = **0.32**, against a reported 270/540 =
-  0.50 — exactly the reported ratio divided by α_deaths/α_cases = 0.595/0.382 = 1.56,
+  on-time one**), with ~**910** still missing at +4.
+- **DRC deaths:** ~**80** of week 31's 270 belong to the cohort ⇒ implied true
+  cohort ~**510**; a further ~**197** should surface over +1…+4 (~**2.5 late per
+  on-time**), with ~**230** still missing at +4.
+- Implied **true** week-31 CFR = 510/1,485 = **0.34**, against a reported 270/540 =
+  0.50 — exactly the reported ratio divided by α_deaths/α_cases = 0.621/0.434 = 1.43,
   an internal consistency check rather than an independent CFR estimate.
 - **Uganda:** the week-31 true cohort is **0** (outbreak declared over 2026-07-28),
   so the implied late count is **0**; the fractions describe what would happen
@@ -674,14 +688,19 @@ problem in §6; the **fractions in the CSV, not these counts, are the deliverabl
    older backlog. The apparent week-31 flattening (540 vs 839) is largely the absence
    of a dump rather than a fall in transmission — INSP still reads the curve as
    "sustained transmission over weeks 26 to 31". Not resolvable from the repo.
-6. **Ultimate ascertainment is an imported input, and it is 6–8 days stale.**
-   `alpha` comes from `forecasts/underreporting/2026-07-28_full.csv` (anchors
-   2026-07-25 / 2026-07-21), which rests substantially on WHO's 2–4× statement as
-   relayed by two news outlets — a *cumulative* figure applied here to a single recent
-   week. It was widened by 1.12 but its median was **not** shifted, because
-   re-estimating the permanent undercount is not this note's job. If current-week
-   ascertainment is better than the outbreak average (labs 1 → 19; positivity halved),
-   the +4 residual is **overstated** and the recoverable share understated. Only the
+6. **Ultimate ascertainment is an imported input, and it dominates the +4 row.**
+   `alpha` comes from the same-day `forecasts/underreporting/2026-08-04_full.csv`
+   (anchors matching exactly), which rests substantially on WHO's 2–4× statement as
+   relayed by two news outlets — a *cumulative* figure applied here to a single
+   recent week. Its concentration was widened by 1.06 but its **median was not
+   shifted**, because re-estimating the permanent undercount is not this note's job.
+   The sensitivity is large and visible: that file's revision of DRC case
+   ascertainment from 0.382 to 0.434 alone moved this note's `still_unreported_+4`
+   for cases from 0.659 to 0.613, and its revision of Uganda death reporting from
+   0.886 to 0.637 moved Uganda's death residual from 0.169 to 0.398, without any
+   change to the delay shape. If current-week ascertainment is better than the
+   outbreak average (labs 1 → 19; Ituri positivity halved), the +4 residual is
+   **overstated** and the recoverable share understated. Only the
    `late_report_fraction` rows and the shape of the delay PMF are this model's own
    contribution.
 7. **Deaths are the softer metric, and negative revisions happen.** Death
@@ -718,22 +737,22 @@ problem in §6; the **fractions in the CSV, not these counts, are the deliverabl
 
 `unreported_this_week` = recoverable backfill + permanent miss, both expressed
 against the same TRUE cohort. Only the `late_report_fraction` rows are
-**recoverable** delay: DRC 0.294 (cases) / 0.372 (deaths), Uganda 0.711 / 0.804.
+**recoverable** delay: DRC 0.334 (cases) / 0.388 (deaths), Uganda 0.763 / 0.571.
 
 The `still_unreported_fraction` at **+4** is the residual expected to remain missing
 once backfill has run out. It exceeds the separately estimated permanent undercount
 by exactly the not-yet-arrived >4-week tail of the delay PMF:
 
-| country / metric | still_unreported at +4 (this file) | permanent undercount (`forecasts/underreporting/2026-07-28_full.csv`) | difference = >4-week tail |
+| country / metric | still_unreported at +4 (this file) | permanent undercount `underreporting_rate` (`forecasts/underreporting/2026-08-04_full.csv`) | difference = >4-week tail |
 |---|---|---|---|
-| DRC cases | 0.659 | 0.618 | 0.041 |
-| DRC deaths | 0.477 | 0.406 | 0.071 |
-| Uganda cases | 0.235 | 0.225 | 0.010 |
-| Uganda deaths | 0.152 | 0.114 | 0.038 |
+| DRC cases | 0.613 | 0.566 | 0.047 |
+| DRC deaths | 0.454 | 0.379 | 0.075 |
+| Uganda cases | 0.180 | 0.155 | 0.025 |
+| Uganda deaths | 0.398 | 0.363 | 0.035 |
 
 This is the intended hand-off, not a second independent estimate: the permanent
 undercount is an **input** to `alpha` here (§4), so the two are consistent by
 construction and the difference is purely the slow tail of harmonisation and
-retrospective death attribution that will still be in flight at 2026-08-30. Deaths
-show the larger gap because retrospective attribution of community deaths runs
-longer than laboratory confirmation of living cases.
+retrospective death attribution that will still be in flight at 2026-08-30. DRC
+deaths show the larger gap of the two DRC metrics because retrospective attribution
+of community deaths runs longer than laboratory confirmation of living cases.

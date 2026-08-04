@@ -42,7 +42,7 @@ For horizon k with cut-off cut_k days after Monday 2026-07-27
 
 alpha  : fraction of true occurrences EVER reported - imported from the
          separately estimated permanent undercount
-         (forecasts/underreporting/2026-07-28_full.csv) so that the +4 residual
+         (forecasts/underreporting/2026-08-04_full.csv) so that the +4 residual
          is a genuine bridge and not a second independent claim.
 q      : share of ever-reported occurrences that arrive ONLY through database
          harmonisation / batch reporting (calibrated on WHO's week-30

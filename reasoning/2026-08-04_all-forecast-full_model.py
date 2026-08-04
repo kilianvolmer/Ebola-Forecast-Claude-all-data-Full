@@ -326,11 +326,19 @@ def main():
                                 ("Uganda", uga["new_c"], uga["new_d"])):
         for metric, arr in (("cases", newc), ("deaths", newd)):
             cum = ANCHOR[country][metric] + np.cumsum(arr, axis=1)
+            new_med = []
             for k in range(4):
-                emit(country, metric, "new", k, q(arr[:, k]))
+                vals = asc(q(arr[:, k]))
+                new_med.append(int(round(vals[2])))
+                emit(country, metric, "new", k, vals)
+            # cumulative median is exactly anchor + running sum of the weekly-new
+            # medians; the interval bounds stay the simulated cumulative quantiles
+            run = ANCHOR[country][metric]
             for k in range(4):
-                emit(country, metric, "cumulative", k,
-                     np.maximum(q(cum[:, k]), ANCHOR[country][metric]))
+                run += new_med[k]
+                vals = asc(np.maximum(q(cum[:, k]), ANCHOR[country][metric]))
+                vals[2] = min(max(run, vals[1]), vals[3])
+                emit(country, metric, "cumulative", k, vals)
     # Uganda: keep a non-degenerate upper tail rather than a hard zero
     for r_ in rows:
         if r_[3] == "Uganda" and r_[5] == "new" and r_[12] == 0:
@@ -430,6 +438,31 @@ def main():
             grp[big][8] = f"{vals[big]:.2f}"
         grp["any_substantial_change"][8] = (
             f"{vals['plateau'] + vals['peak_decline'] + vals['reacceleration']:.2f}")
+
+    # after 2dp rounding, re-impose "death regime change <= case regime change"
+    for country in ("DRC", "Uganda"):
+        for k in range(4):
+            hz = f"+{k+1}"
+            gc, gd = by[(country, "cases", hz)], by[(country, "deaths", hz)]
+            anyc = float(gc["any_substantial_change"][8])
+            anyd = float(gd["any_substantial_change"][8])
+            if anyd > anyc:
+                # move the excess from the largest non-continued regime to continued_trend
+                excess = round(anyd - anyc, 2)
+                order_ = sorted(("plateau", "peak_decline", "reacceleration"),
+                                key=lambda e: -float(gd[e][8]))
+                for e in order_:
+                    v = float(gd[e][8])
+                    take = min(excess, round(v - FLOOR, 2))
+                    if take > 0:
+                        gd[e][8] = f"{v - take:.2f}"
+                        excess = round(excess - take, 2)
+                    if excess <= 0:
+                        break
+                newany = sum(float(gd[e][8]) for e in
+                             ("plateau", "peak_decline", "reacceleration"))
+                gd["any_substantial_change"][8] = f"{newany:.2f}"
+                gd["continued_trend"][8] = f"{1 - newany:.2f}"
     w(os.path.join(OUT, "turning_points", f"{STAMP}_full.csv"), hdr2, rows2)
 
     # -------------------------- 3.3 spillover ------------------------------
