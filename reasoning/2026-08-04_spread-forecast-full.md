@@ -308,8 +308,8 @@ Forms; the joint DRC–Uganda 90-day cross-border plan with a cross-border ETC a
 laboratory at **Aru/Kasenyi**; and post-declaration enhanced surveillance is fresh (7 days old at
 `forecast_date`). WHO nonetheless notes "possible informal cross-border movement **linked to the
 border closures**", and FEWS NET records that the closure pushed trade informal in West Nile —
-so the closure displaces rather than eliminates the flow. Net: 0.38 at +4, below the Lancet's
-0.66 four-week equivalent and well above what the six-week zero alone would imply (0.28).
+so the closure displaces rather than eliminates the flow. Net: 0.38 at +4 — between the mobility model
+calibrated on the six-week zero (0.33) and the Lancet's 0.66 four-week equivalent.
 
 **South Sudan — 0.03 / 0.07 / 0.10 / 0.13; local 0.01 / 0.01 / 0.02 / 0.03.**
 The clear second. *Up:* the only country besides Uganda that WHO names as "at high risk of

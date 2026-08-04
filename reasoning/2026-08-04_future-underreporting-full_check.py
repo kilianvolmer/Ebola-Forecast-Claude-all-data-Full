@@ -137,12 +137,12 @@ def implied(name, cond_pmf, tail, unrep, sum_late, still4, reported):
     return true_cohort
 
 
-tc = implied("DRC cases", [0.123, 0.358, 0.208, 0.123, 0.081], 0.107,
-             0.953, 0.294, 0.659, WK31_CASES)
-td = implied("DRC deaths", [0.255, 0.305, 0.146, 0.101, 0.072], 0.120,
-             0.849, 0.372, 0.477, WK31_DEATHS)
+tc = implied("DRC cases", [0.122, 0.357, 0.208, 0.123, 0.082], 0.108,
+             0.947, 0.334, 0.613, WK31_CASES)
+td = implied("DRC deaths", [0.254, 0.305, 0.146, 0.101, 0.073], 0.121,
+             0.842, 0.388, 0.454, WK31_DEATHS)
 print(f"\nimplied TRUE week-31 CFR {td/tc:.3f} vs reported "
       f"{WK31_DEATHS/WK31_CASES:.3f} (ratio alpha_deaths/alpha_cases "
-      f"= 0.595/0.382 = {0.595/0.382:.2f})")
+      f"= 0.621/0.434 = {0.621/0.434:.2f})")
 print("Uganda: week-31 true cohort is 0 (outbreak declared over 2026-07-28), "
       "so implied late counts are 0; the fractions are conditional.")

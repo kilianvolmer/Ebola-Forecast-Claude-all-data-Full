@@ -66,6 +66,7 @@ import os
 from datetime import date, timedelta
 
 import numpy as np
+from scipy.stats import beta as betadist
 from scipy.stats import norm
 
 SEED = 20260804
@@ -120,14 +121,24 @@ def dirichlet_shares(mean_shares, conc, size):
     return rng.dirichlet(alpha, size=size)
 
 
-def beta_from_quantiles(mean, q05, q95, size, widen=1.0, clip=(0.0, 1.0)):
+def beta_from_quantiles(median, q05, q95, size, widen=1.0, clip=(0.0, 1.0)):
     """
-    Beta draws with the given mean whose 5%/95% points reproduce q05/q95: the
-    concentration is solved for numerically, then divided by `widen` (>1 widens).
+    Beta draws whose MEDIAN is `median` and whose 5%/95% points reproduce
+    q05/q95. The concentration is solved from the target sd (then divided by
+    `widen`, >1 widening the spread) and the Beta mean is then solved so that
+    the distribution's median lands on the imported median - a Beta is skewed,
+    so mean != median and the imported figure is a median.
     """
     target_sd = (q95 - q05) / (2.0 * 1.6448536269514722)
-    conc = mean * (1.0 - mean) / target_sd ** 2 - 1.0
-    conc = max(conc, 2.0) / widen
+    conc = max(median * (1.0 - median) / target_sd ** 2 - 1.0, 2.0) / widen
+    lo, hi = 1e-3, 1.0 - 1e-3
+    for _ in range(60):                       # bisect on the Beta mean
+        mid = 0.5 * (lo + hi)
+        if betadist.ppf(0.5, mid * conc, (1.0 - mid) * conc) < median:
+            lo = mid
+        else:
+            hi = mid
+    mean = 0.5 * (lo + hi)
     return np.clip(rng.beta(mean * conc, (1.0 - mean) * conc, size=size),
                    clip[0], clip[1])
 

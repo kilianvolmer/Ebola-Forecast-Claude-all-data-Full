@@ -160,14 +160,19 @@ def simulate_drc():
     obs_c = nb(mu, NB_SIZE_C).astype(float)
     obs_d = nb(lam, NB_SIZE_D).astype(float)
 
-    def batch(shape_med, routine_lo, routine_hi):
+    # Retrospective-reconciliation ("batch") inflow. Calibration: over the four
+    # weeks to the anchor, documented batch additions were 272 + ~12 = 284 of
+    # 2 178 reported cases (13%), but that average is dominated by the single
+    # 2026-07-22 harmonisation, so the model uses a routine few-per-cent inflow
+    # every week plus an occasional lump (P=0.12/wk), mean total ~10%.
+    def batch(lump_med, routine_lo, routine_hi, p_lump=0.12):
         b = RNG.uniform(routine_lo, routine_hi, (N, 4))
-        lump = RNG.random((N, 4)) < 0.25
-        b += lump * np.exp(RNG.normal(math.log(shape_med), 0.55, (N, 4)))
+        lump = RNG.random((N, 4)) < p_lump
+        b += lump * np.exp(RNG.normal(math.log(lump_med), 0.55, (N, 4)))
         return b
 
-    rep_c = obs_c + np.round(mu * batch(0.32, 0.015, 0.055))
-    rep_d = obs_d + np.round(lam * batch(0.34, 0.020, 0.070))
+    rep_c = obs_c + np.round(mu * batch(0.30, 0.025, 0.075))
+    rep_d = obs_d + np.round(lam * batch(0.32, 0.030, 0.090))
 
     return dict(mu=mu, lam=lam, lam0=lam0, rep_c=rep_c, rep_d=rep_d, cfr=cfr, r=r)
 

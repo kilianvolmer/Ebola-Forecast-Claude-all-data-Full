@@ -36,7 +36,8 @@ estimated permanent under-ascertainment (§7), not a restatement of it.
 | `data/processed/uganda/numerical_data_uganda_cases.csv` | Uganda daily new/cumulative confirmed cases, 2026-05-15 → **2026-07-28** (66 rows); **0 new confirmed cases every day from 2026-06-22 to 2026-07-28**; cumulative 20 | 2026-07-28 |
 | `data/processed/uganda/numerical_data_uganda_numerical_values.csv` + `..._metadata.json` | Uganda dashboard snapshot: 20 cumulative confirmed, 2 deaths, 18 recoveries, **0 contacts under follow-up**, 831 contacts listed / 821 completed 21-day follow-up, 2,482 persons tested, 604 alerts / 594 verified, 15 imported / 5 local. Metadata `dashboard_as_of_date: 2026-07-28`, `dashboard_updated_relative: "Updated 7 days ago"` — i.e. the dashboard content itself is frozen | 2026-07-28 |
 | `data/processed/outdated_INSP_reports.csv` | Log of superseded INSP SitRep PDFs (direct evidence that published reports are revised and replaced) | 2026-08-04 |
-| `forecasts/underreporting/2026-07-28_full.csv` | **Imported** permanent-undercount estimate used for `alpha` (§4): DRC cases reporting_rate 0.382 (90% 0.283–0.508), DRC deaths 0.594 (0.465–0.717), Uganda cases 0.775 (0.566–0.896), Uganda deaths 0.886 (0.753–0.954) | anchors 2026-07-25 / 2026-07-21 |
+| `forecasts/underreporting/2026-08-04_full.csv` | **Imported** permanent-undercount estimate used for `alpha` (§4) — the **same-day** estimate, whose anchors match this run's exactly: DRC cases reporting_rate **0.434** (90% 0.325–0.569; factor 2.30), DRC deaths **0.621** (0.515–0.723; factor 1.61), Uganda cases **0.845** (0.599–0.938; factor 1.18), Uganda deaths **0.637** (0.434–0.780; factor 1.57) | anchors 2026-08-02 / 2026-07-28 |
+| `forecasts/underreporting/2026-07-28_full.csv` | Previous week's permanent-undercount estimate, used only for the week-over-week comparison in §5 (DRC cases 0.382, DRC deaths 0.594, Uganda cases 0.775, Uganda deaths 0.886) | anchors 2026-07-25 / 2026-07-21 |
 
 ### 1.2 In-repo qualitative summaries (reporting-dynamics signal)
 
@@ -460,19 +461,26 @@ still_unreported_+k     = 1 - p_k
 - **`alpha`** — fraction of true occurrences **ever** captured. This is the
   *permanent* ascertainment level and is deliberately **imported from the
   separately-estimated permanent undercount** so that the `+4` residual is a genuine
-  bridge rather than a second, independent claim:
-  `forecasts/underreporting/2026-07-28_full.csv` gives DRC cases reporting_rate
-  **0.382** (90% 0.283–0.508; factor 2.62), DRC deaths **0.594** (0.465–0.717;
-  factor 1.68), Uganda cases **0.775** (0.566–0.896), Uganda deaths **0.886**
-  (0.753–0.954). Implemented as lognormals (DRC) and Betas (Uganda) matched to those
-  quantiles and **widened by a factor 1.12** because that file's anchors
-  (2026-07-25 / 2026-07-21) are 6–8 days older than this run's. Drawn medians
-  α = 0.382 / 0.595 / 0.788 / 0.897. The DRC case value sits inside WHO's
-  independently stated **2–4×** true-to-official multiplier (STAT/AP 22 July;
+  bridge rather than a second, independent claim.
+  `forecasts/underreporting/2026-08-04_full.csv` — the **same-day** estimate, whose
+  anchors (DRC 2026-08-02, Uganda 2026-07-28) **match this run's exactly**, so no
+  staleness adjustment is needed — gives DRC cases reporting_rate **0.434**
+  (90% 0.325–0.569; factor 2.30), DRC deaths **0.621** (0.515–0.723; factor 1.61),
+  Uganda cases **0.845** (0.599–0.938; factor 1.18), Uganda deaths **0.637**
+  (0.434–0.780; factor 1.57). Implemented as Beta draws whose **median** and 5%/95%
+  points reproduce those quantiles (the Beta mean is solved for numerically, since a
+  Beta is skewed and the imported figure is a median), with the concentration divided
+  by **1.06** as a small allowance for the fact that the imported figure is a
+  *cumulative-outbreak* ascertainment applied here to a single recent week's cohort.
+  Drawn medians α = **0.434 / 0.621 / 0.845 / 0.637**. The DRC case value sits inside
+  WHO's independently stated **2–4×** true-to-official multiplier (STAT/AP 22 July;
   DG's "more than double", Al Jazeera 25 July), so the external anchor and the
-  in-repo estimate agree. Deaths are better ascertained than cases (community-death
-  alert stream, safe-burial swabbing, reported CFR already 44.9% = 1,707/3,802),
-  consistent with Atkins et al.'s finding that case and death completeness differ.
+  in-repo estimate agree. DRC deaths are better ascertained than DRC cases
+  (community-death alert stream, safe-burial swabbing, reported CFR already
+  44.9% = 1,707/3,802), consistent with Atkins et al.'s finding that case and death
+  completeness differ — and note that the same-day estimate reverses that ordering
+  for **Uganda** (deaths 0.637 below cases 0.845), which is exactly the
+  setting-dependent direction Atkins et al. document; it is imported as given.
 
 - **`q`** — share of ever-reported occurrences that arrive **only** via database
   harmonisation / batch reporting. Now calibrated on **two authoritative
