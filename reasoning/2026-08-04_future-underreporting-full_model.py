@@ -120,6 +120,18 @@ def dirichlet_shares(mean_shares, conc, size):
     return rng.dirichlet(alpha, size=size)
 
 
+def beta_from_quantiles(mean, q05, q95, size, widen=1.0, clip=(0.0, 1.0)):
+    """
+    Beta draws with the given mean whose 5%/95% points reproduce q05/q95: the
+    concentration is solved for numerically, then divided by `widen` (>1 widens).
+    """
+    target_sd = (q95 - q05) / (2.0 * 1.6448536269514722)
+    conc = mean * (1.0 - mean) / target_sd ** 2 - 1.0
+    conc = max(conc, 2.0) / widen
+    return np.clip(rng.beta(mean * conc, (1.0 - mean) * conc, size=size),
+                   clip[0], clip[1])
+
+
 # ----------------------------------------------------------------------------
 # occurrence-day weights over Mon 2026-07-27 .. Sun 2026-08-02
 # ----------------------------------------------------------------------------
@@ -139,33 +151,37 @@ def day_weights(r):
 # per-country / per-metric parameter blocks
 # ----------------------------------------------------------------------------
 # alpha (ultimate ascertainment) is imported from the separately estimated
-# permanent undercount, forecasts/underreporting/2026-07-28_full.csv:
-#   DRC    cases  reporting_rate 0.382 (90% 0.283-0.508)  [factor 2.62]
-#   DRC    deaths reporting_rate 0.594 (90% 0.465-0.717)  [factor 1.68]
-#   Uganda cases  reporting_rate 0.775 (90% 0.566-0.896)
-#   Uganda deaths reporting_rate 0.886 (90% 0.753-0.954)
-# The 90% ranges are widened by WIDEN because that file's anchors (2026-07-25 /
-# 2026-07-21) are 6-8 days older than this run's anchors.
-WIDEN = 1.12
+# permanent undercount, forecasts/underreporting/2026-08-04_full.csv - the
+# SAME-DAY estimate, whose anchors (DRC 2026-08-02, Uganda 2026-07-28) match this
+# run's exactly, so no staleness adjustment is needed:
+#   DRC    cases  reporting_rate 0.434 (90% 0.325-0.569)  [factor 2.30]
+#   DRC    deaths reporting_rate 0.621 (90% 0.515-0.723)  [factor 1.61]
+#   Uganda cases  reporting_rate 0.845 (90% 0.599-0.938)  [factor 1.18]
+#   Uganda deaths reporting_rate 0.637 (90% 0.434-0.780)  [factor 1.57]
+# WIDEN is a small allowance for the fact that the imported figure is a
+# CUMULATIVE-outbreak ascertainment applied here to a single recent week's
+# cohort, whose ascertainment could differ in either direction.
+WIDEN = 1.06
 
 
 def alpha_drc_cases():
-    a = lognormal_from_quantiles(0.382, 0.283 / WIDEN, min(0.508 * WIDEN, 0.90),
-                                 N, clip=(0.12, 0.90))
-    return a
+    return beta_from_quantiles(0.434, 0.325, 0.569, N, widen=WIDEN,
+                               clip=(0.12, 0.92))
 
 
 def alpha_drc_deaths():
-    return lognormal_from_quantiles(0.594, 0.465 / WIDEN, min(0.717 * WIDEN, 0.95),
-                                    N, clip=(0.25, 0.95))
+    return beta_from_quantiles(0.621, 0.515, 0.723, N, widen=WIDEN,
+                               clip=(0.25, 0.96))
 
 
 def alpha_uga_cases():
-    return np.clip(beta_from_mean_conc(0.775, 16.0 / WIDEN, N), 0.20, 0.97)
+    return beta_from_quantiles(0.845, 0.599, 0.938, N, widen=WIDEN,
+                               clip=(0.25, 0.98))
 
 
 def alpha_uga_deaths():
-    return np.clip(beta_from_mean_conc(0.886, 26.0 / WIDEN, N), 0.30, 0.985)
+    return beta_from_quantiles(0.637, 0.434, 0.780, N, widen=WIDEN,
+                               clip=(0.20, 0.96))
 
 
 def routine_cdf_single(cut, wts, med, sig):
