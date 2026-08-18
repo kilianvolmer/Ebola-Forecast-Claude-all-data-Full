@@ -12,7 +12,10 @@
       "Mongabay",
       "ABC News (AP)",
       "Health Policy Watch",
-      "PBS News (AP)"
+      "PBS News (AP)",
+      "Radio Okapi",
+      "Outlook India",
+      "The Irish Times"
     ],
     "source_history": [
       {
@@ -194,18 +197,55 @@
         "date_published": "2026-08-10",
         "date_accessed": "2026-08-11",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/08/11/actualite/sante/ebola-en-rdc-loms-appelle-accelerer-la-riposte-tandis-que-lespoir-dun",
+        "date_published": "2026-08-11",
+        "date_accessed": "2026-08-18",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Outlook India",
+        "source_type": "news_outlet",
+        "url": "https://www.outlookindia.com/international/ebola-outbreak-in-congo-update-4449-cases-2061-deaths",
+        "date_published": "2026-08-14",
+        "date_accessed": "2026-08-18",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "ABC News (AP)",
+        "source_type": "news_outlet",
+        "url": "https://abcnews.com/International/wireStory/exhausted-health-workers-congo-struggle-ebola-outpaces-contact-135666691",
+        "date_published": "2026-08-15",
+        "date_accessed": "2026-08-18",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "The Irish Times",
+        "source_type": "news_outlet",
+        "url": "https://www.irishtimes.com/world/africa/2026/08/02/we-will-all-die-from-ebola-here-virus-stalks-crowded-camps-in-congo/",
+        "date_published": "2026-08-04",
+        "date_accessed": "2026-08-18",
+        "language": "en"
       }
     ],
     "geography": [
       "Democratic Republic of the Congo",
       "Ituri",
       "North Kivu",
-      "Tshopo"
+      "Tshopo",
+      "Haut-Uele"
     ],
     "starting_date": null,
-    "end_date": "2026-08-10",
+    "end_date": "2026-08-15",
     "topic": "contact tracing coverage",
-    "effectiveness_description": "Late-July 2026 reporting says contact tracing is falling well short of requirements, but outlets use different denominators. STAT News (22 July, AP) reported less than 9 percent of expected contacts being monitored, and that around 80 percent of new cases came from unknown transmission chains. Xinhua (22 July), citing Africa CDC Director-General Jean Kaseya, reported that of roughly 97,000 contacts that should have been traced only about 10,000 were identified and 8,500 were under active follow-up, with more than 70 percent of new cases and 60 percent of new deaths arising in communities. Euronews (24 July, AP) reported 77 percent of already-identified contacts being followed nationally against a 95 percent requirement, and Al Jazeera (25 July) put follow-up of known contacts at roughly 80 percent, with gaps persisting in insecure areas. HumAngle (21 July) reported 3,009 active contacts monitored in North Kivu at an 87 percent follow-up rate. The high and low percentages appear to measure different things (follow-up of listed contacts versus share of expected contacts ever identified); no outlet reconciles them. For an earlier point in time and in the opposite direction, the WHO Director-General's official X account posted on 26 June 2026 that contact tracing in DR Congo \"is reaching more people\" and that more patients were recovering and going home, while stressing that war and insecurity still slow the response and that \"mistrust is the real battleground\". The late-June optimism and the late-July shortfall figures are not necessarily contradictory (absolute reach can grow while coverage of expected contacts falls as cases surge), but no source reconciles them. Later reporting adds a trend and repeats the split denominators. The World Socialist Web Site (3 August 2026) reports that as of 28 July only 78.3 percent of identified contacts were under follow-up, down from 82 percent in mid-July, while also citing an Africa CDC estimate that fewer than 9 percent of the contacts that should be monitored are actually being traced. Africanews (25 July 2026) put follow-up of identified contacts at roughly 80 percent. The direction of the follow-up rate is therefore reported as declining through late July, but the gap between the follow-up-of-listed-contacts measure and the share-of-expected-contacts measure remains unreconciled across outlets. Primary-source social-media confirmation of the late-July follow-up figure: the DRC Ministry of Communication and Media's official X account posted on 30 July 2026 (French) a situation point as at 28 July 2026 giving 3,442 confirmed cases, 797 patients in isolation or hospitalisation, 615 recovered, 1,521 deaths, a case-fatality rate of 44.2 percent and a contact-tracing follow-up rate of 78.3 percent, with the epidemic covering 49 health zones across Haut-Uele, Ituri, North Kivu, South Kivu and Tshopo including one newly added zone in Tshopo. The 78.3 percent figure matches the number later carried by secondary reporting, so the declining follow-up rate is now confirmed from the government's own channel; it remains the follow-up-of-listed-contacts measure and does not address the share of expected contacts ever identified. Post text taken from search-result extracts because X returned HTTP 402 to direct fetching. Update from official social-media situation points retrieved on 11 August 2026 (all from the DRC Ministry of Communication and Media's X account unless stated, French): contact follow-up was 81.3% at 28 June 2026, 78.6% at 9 July 2026 and 77.7% at 5 August 2026; a Congolese press-review account on X gave 78.2% at 26 July 2026 citing Africa CDC/ECDC. Coverage has therefore drifted down by roughly 3-4 percentage points over five weeks and remains well below the 95% operational target, while the denominator of contacts to be traced has grown with the caseload. The 5 August post also reports 1,158 alerts investigated in 24 hours and the epidemic reaching 53 health zones in five provinces, with Gombari (Haut-Uele) and Bafwasende (Tshopo) newly affected, indicating that surveillance activity is rising while the share of contacts actually followed is not. These are self-reported official figures published on social media, not independently verified. Early-August 2026 reporting keeps contact tracing in the not-working category and introduces a second unreconciled split. On the share of new cases arising outside monitored contacts, Associated Press copy carried by ABC News (5 August), Al Jazeera (6 August), Euronews (5 August, French) and PBS News (10 August) all report 60 to 70 percent, attributed to Africa CDC Director-General Jean Kaseya and described as mostly arising in remote localities where rebel conflict and mining-related movement limit access; Mongabay (3 August) instead cites WHO for 80 percent of new cases being detected outside known contact lists. On coverage of listed contacts, Al Jazeera (4 August) reports more than 17,000 contacts being monitored with about 80 percent followed up each day, while Al Jazeera (6 August) reports at least 75 percent of exposed contacts being traced. Health Policy Watch (7 August) adds a quality rather than coverage measure, reporting Kaseya saying DR Congo lists on average about 10 contacts per patient against more than 40 per patient in Uganda, and quoting him saying contact lists do not mean anything because they are not accurate. No outlet reconciles the 60-70 percent and 80 percent figures.",
+    "effectiveness_description": "Late-July 2026 reporting says contact tracing is falling well short of requirements, but outlets use different denominators. STAT News (22 July, AP) reported less than 9 percent of expected contacts being monitored, and that around 80 percent of new cases came from unknown transmission chains. Xinhua (22 July), citing Africa CDC Director-General Jean Kaseya, reported that of roughly 97,000 contacts that should have been traced only about 10,000 were identified and 8,500 were under active follow-up, with more than 70 percent of new cases and 60 percent of new deaths arising in communities. Euronews (24 July, AP) reported 77 percent of already-identified contacts being followed nationally against a 95 percent requirement, and Al Jazeera (25 July) put follow-up of known contacts at roughly 80 percent, with gaps persisting in insecure areas. HumAngle (21 July) reported 3,009 active contacts monitored in North Kivu at an 87 percent follow-up rate. The high and low percentages appear to measure different things (follow-up of listed contacts versus share of expected contacts ever identified); no outlet reconciles them. For an earlier point in time and in the opposite direction, the WHO Director-General's official X account posted on 26 June 2026 that contact tracing in DR Congo \"is reaching more people\" and that more patients were recovering and going home, while stressing that war and insecurity still slow the response and that \"mistrust is the real battleground\". The late-June optimism and the late-July shortfall figures are not necessarily contradictory (absolute reach can grow while coverage of expected contacts falls as cases surge), but no source reconciles them. Later reporting adds a trend and repeats the split denominators. The World Socialist Web Site (3 August 2026) reports that as of 28 July only 78.3 percent of identified contacts were under follow-up, down from 82 percent in mid-July, while also citing an Africa CDC estimate that fewer than 9 percent of the contacts that should be monitored are actually being traced. Africanews (25 July 2026) put follow-up of identified contacts at roughly 80 percent. The direction of the follow-up rate is therefore reported as declining through late July, but the gap between the follow-up-of-listed-contacts measure and the share-of-expected-contacts measure remains unreconciled across outlets. Primary-source social-media confirmation of the late-July follow-up figure: the DRC Ministry of Communication and Media's official X account posted on 30 July 2026 (French) a situation point as at 28 July 2026 giving 3,442 confirmed cases, 797 patients in isolation or hospitalisation, 615 recovered, 1,521 deaths, a case-fatality rate of 44.2 percent and a contact-tracing follow-up rate of 78.3 percent, with the epidemic covering 49 health zones across Haut-Uele, Ituri, North Kivu, South Kivu and Tshopo including one newly added zone in Tshopo. The 78.3 percent figure matches the number later carried by secondary reporting, so the declining follow-up rate is now confirmed from the government's own channel; it remains the follow-up-of-listed-contacts measure and does not address the share of expected contacts ever identified. Post text taken from search-result extracts because X returned HTTP 402 to direct fetching. Update from official social-media situation points retrieved on 11 August 2026 (all from the DRC Ministry of Communication and Media's X account unless stated, French): contact follow-up was 81.3% at 28 June 2026, 78.6% at 9 July 2026 and 77.7% at 5 August 2026; a Congolese press-review account on X gave 78.2% at 26 July 2026 citing Africa CDC/ECDC. Coverage has therefore drifted down by roughly 3-4 percentage points over five weeks and remains well below the 95% operational target, while the denominator of contacts to be traced has grown with the caseload. The 5 August post also reports 1,158 alerts investigated in 24 hours and the epidemic reaching 53 health zones in five provinces, with Gombari (Haut-Uele) and Bafwasende (Tshopo) newly affected, indicating that surveillance activity is rising while the share of contacts actually followed is not. These are self-reported official figures published on social media, not independently verified. Early-August 2026 reporting keeps contact tracing in the not-working category and introduces a second unreconciled split. On the share of new cases arising outside monitored contacts, Associated Press copy carried by ABC News (5 August), Al Jazeera (6 August), Euronews (5 August, French) and PBS News (10 August) all report 60 to 70 percent, attributed to Africa CDC Director-General Jean Kaseya and described as mostly arising in remote localities where rebel conflict and mining-related movement limit access; Mongabay (3 August) instead cites WHO for 80 percent of new cases being detected outside known contact lists. On coverage of listed contacts, Al Jazeera (4 August) reports more than 17,000 contacts being monitored with about 80 percent followed up each day, while Al Jazeera (6 August) reports at least 75 percent of exposed contacts being traced. Health Policy Watch (7 August) adds a quality rather than coverage measure, reporting Kaseya saying DR Congo lists on average about 10 contacts per patient against more than 40 per patient in Uganda, and quoting him saying contact lists do not mean anything because they are not accurate. No outlet reconciles the 60-70 percent and 80 percent figures. Mid-August reporting keeps the two measures diverging. Radio Okapi (11 August 2026, French) reports 84.6 percent of contacts under monitoring on data to 8 August. Outlook India (14 August 2026) reports national contact tracing above 85 percent but with wide regional gaps, naming Haut-Uele at only 58 percent, and quotes a WHO warning that transmission is occurring faster than case detection and isolation while tracing capacity is increasingly strained. Against those coverage figures, Associated Press copy carried by ABC News (15 August 2026) reports that 60 to 70 percent of new cases arise in people who were not being monitored as contacts, so infections are found only once patients are already symptomatic and have had opportunities to expose others, and the Irish Times (4 August 2026) puts the share detected outside known contact networks at over 80 percent. High coverage of listed contacts alongside low detection through those lists remains unreconciled by any outlet.",
     "direction": "not_working",
     "confidence": "high"
   },
@@ -426,7 +466,9 @@
       "Euronews",
       "Al Jazeera",
       "X/Twitter",
-      "PBS News (AP)"
+      "PBS News (AP)",
+      "ABC News (AP)",
+      "Business AM"
     ],
     "source_history": [
       {
@@ -482,6 +524,24 @@
         "date_published": "2026-08-10",
         "date_accessed": "2026-08-11",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "ABC News (AP)",
+        "source_type": "news_outlet",
+        "url": "https://abcnews.com/International/wireStory/exhausted-health-workers-congo-struggle-ebola-outpaces-contact-135666691",
+        "date_published": "2026-08-15",
+        "date_accessed": "2026-08-18",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Business AM",
+        "source_type": "news_outlet",
+        "url": "https://fr.businessam.be/lepidemie-debola-au-congo-pourrait-couter-1-milliard-de-dollars-a-leconomie-previennent-les-nations-unies",
+        "date_published": "2026-07-02",
+        "date_accessed": "2026-08-18",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -490,9 +550,9 @@
       "Goma"
     ],
     "starting_date": null,
-    "end_date": "2026-08-10",
+    "end_date": "2026-08-15",
     "topic": "insecurity limiting reach of surveillance and response",
-    "effectiveness_description": "Euronews (24 July 2026, AP) reported that active conflict involving Rwanda-backed M23 rebels and ISIS-affiliated forces is complicating surveillance, tracking of population movements and community access, with roughly 90 percent of cases in remote Ituri and rebel control of Goma since a year earlier further obstructing the response; it also noted the outbreak started from an already high case count because it was identified late. Al Jazeera (25 July 2026) reported restricted access due to ongoing hostilities and said the WHO Director-General had called for a ceasefire, while describing the government response as criticised for being uncoordinated and lacking urgency. WHO's global X account posted on 1 August 2026 (reporting data as at 30 July 2026) that the Bundibugyo outbreak in DR Congo is intensifying with sustained transmission, rising cases and deaths and expanding geographic spread, that it is now the largest Ebola outbreak ever reported in the country, that the week to 30 July was the highest weekly total so far with 567 cases and 296 deaths, and that insecurity, population displacement and cross-border movement continue to hamper response efforts and increase the risk of further spread. WHO added that a substantial scale-up across all response activities is needed to get ahead of the outbreak. This is the most recent official social post found restating insecurity as a live constraint on reach rather than a resolved one. Post text taken from search-result extracts because X returned HTTP 402 to direct fetching. Further reporting. Associated Press copy carried by PBS News (18 July 2026) reports that health and aid workers were leaving remote communities for the relative safety of Bunia, that several humanitarian partners were temporarily relocating staff, and that treatment and care were temporarily halted at the Nyakunde centre after it was attacked - a direct contraction of response reach rather than only a slowing of it. Al Jazeera (6 August 2026) reports that the 60-70 percent of new cases arising outside traced contacts come mostly from remote localities where rebel conflict and mining-related population movement limit access, and Al Jazeera (10 August 2026) lists rebel-group threats, limited access and surveillance constraints in Ituri, protective equipment shortages and displaced populations without clean water among the live constraints.",
+    "effectiveness_description": "Euronews (24 July 2026, AP) reported that active conflict involving Rwanda-backed M23 rebels and ISIS-affiliated forces is complicating surveillance, tracking of population movements and community access, with roughly 90 percent of cases in remote Ituri and rebel control of Goma since a year earlier further obstructing the response; it also noted the outbreak started from an already high case count because it was identified late. Al Jazeera (25 July 2026) reported restricted access due to ongoing hostilities and said the WHO Director-General had called for a ceasefire, while describing the government response as criticised for being uncoordinated and lacking urgency. WHO's global X account posted on 1 August 2026 (reporting data as at 30 July 2026) that the Bundibugyo outbreak in DR Congo is intensifying with sustained transmission, rising cases and deaths and expanding geographic spread, that it is now the largest Ebola outbreak ever reported in the country, that the week to 30 July was the highest weekly total so far with 567 cases and 296 deaths, and that insecurity, population displacement and cross-border movement continue to hamper response efforts and increase the risk of further spread. WHO added that a substantial scale-up across all response activities is needed to get ahead of the outbreak. This is the most recent official social post found restating insecurity as a live constraint on reach rather than a resolved one. Post text taken from search-result extracts because X returned HTTP 402 to direct fetching. Further reporting. Associated Press copy carried by PBS News (18 July 2026) reports that health and aid workers were leaving remote communities for the relative safety of Bunia, that several humanitarian partners were temporarily relocating staff, and that treatment and care were temporarily halted at the Nyakunde centre after it was attacked - a direct contraction of response reach rather than only a slowing of it. Al Jazeera (6 August 2026) reports that the 60-70 percent of new cases arising outside traced contacts come mostly from remote localities where rebel conflict and mining-related population movement limit access, and Al Jazeera (10 August 2026) lists rebel-group threats, limited access and surveillance constraints in Ituri, protective equipment shortages and displaced populations without clean water among the live constraints. Further reporting to mid-August. Associated Press copy carried by ABC News (15 August 2026) reports that rebel and militia groups restrict the areas in which response teams can operate safely and that poor roads limit access to remote communities. Business AM (2 July 2026, French), reporting a UN Development Programme assessment, describes the operating environment as containing more than 260 armed groups and about 6 million displaced people, with violence against medical staff, sabotage of security checkpoints and patients escaping isolation among the obstacles listed.",
     "direction": "not_working",
     "confidence": "med"
   },
@@ -705,7 +765,9 @@
     "source": [
       "Radio Okapi",
       "X/Twitter",
-      "YouTube"
+      "YouTube",
+      "Facebook",
+      "U-Report (UNICEF poll)"
     ],
     "source_history": [
       {
@@ -797,6 +859,42 @@
         "date_published": "2026-06-05",
         "date_accessed": "2026-08-11",
         "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "X/Twitter",
+        "source_type": "social_media",
+        "url": "https://x.com/Com_mediasRDC/status/2085261266021478891",
+        "date_published": "2026-08-04",
+        "date_accessed": "2026-08-18",
+        "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "Facebook",
+        "source_type": "social_media",
+        "url": "https://www.facebook.com/UNICEFRDC/posts/afin-de-mieux-diffuser-linformation-sur-ebola-et-de-recueillir-les-t%C3%A9moignages-d/1427955539379071/",
+        "date_published": "2026-06-15",
+        "date_accessed": "2026-08-18",
+        "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "U-Report (UNICEF poll)",
+        "source_type": "social_media",
+        "url": "https://www.medangel.org/young-community-volunteers-ebola/",
+        "date_published": "2026-07-27",
+        "date_accessed": "2026-08-18",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "X/Twitter",
+        "source_type": "social_media",
+        "url": "https://x.com/TazamaFact/status/2059237853725401579",
+        "date_published": null,
+        "date_accessed": "2026-08-18",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -809,14 +907,15 @@
     "starting_date": null,
     "end_date": null,
     "topic": "risk communication and community engagement (RCCE)",
-    "effectiveness_description": "Radio Okapi (27 July 2026) reported North Kivu civil society criticising humanitarian interventions as short-term and fragmented, lacking a sustainable strategy and structural strengthening of local health systems, and calling for village chiefs, notables and opinion leaders to be brought into the response to rebuild trust; they argued the infection curve is still reversible with an immediate refocus on community engagement and basic health infrastructure. Radio Okapi (20 July 2026) reported CONAFOD-RDC arguing that medical progress will not be enough without genuine community engagement, and urging direct funding to local structures as the only actors able to build lasting trust with populations. Both pieces present current RCCE as insufficient rather than absent. Social-media sources document the specific RCCE activities under way and their limits: DRC's Institut National de Sante Publique posted on X (25 June 2026, French) that its public health emergency operations centre was running a 24-29 June workshop, with US government support via IMA, to update the picture-box communication tools used by community actors, explicitly to improve community adherence. An Al Jazeera English YouTube report of 26 May 2026 said health workers were trying to reduce deep public mistrust by involving families in safe burials, while noting unsafe funerals, misinformation and attacks on treatment centres continued to hamper the response; the report gives no outcome data on whether family involvement improved burial acceptance. A further Al Jazeera English YouTube report from Bunia (2 July 2026) describes counter-misinformation work through community volunteers, local transport workers relaying public-health messages and government billboards urging early treatment-seeking, but frames mistrust and misinformation as still widespread at that date. Two further social posts document high-level RCCE effort and its framing. The WHO Director-General's X account published an open letter on 28 May 2026 addressed to the people of DR Congo and especially of Ituri, opening with greetings in Swahili and Lingala and stating explicitly that he was writing not as an official but as a person - a deliberate trust-building register aimed at affected communities rather than at institutions. Vox Africa's X account reported on 2 June 2026 (French) that during his visit to Bunia the WHO Director-General called for reinforced mobilisation of communities to slow the spread. Both show senior-level RCCE investment in Ituri in late May and early June; neither reports any measured change in community behaviour as a result, so they document input rather than effect. Post text taken from search-result extracts because X returned HTTP 402 to direct fetching. Additional institutional social-media signal on the RCCE approach retrieved on 11 August 2026. The DRC Ministry of Communication and Media's X account used its 28 June 2026 situation point (French) to carry explicit anti-rumour messaging - urging people to rely exclusively on information issued by the health authorities, stating that \"rumours put lives in danger\", advising immediate consultation at a health centre on sudden fever, intense fatigue, vomiting, diarrhoea or unexplained bleeding, and promoting the free 151 hotline; the same wording recurs in later situation points. The WHO Regional Director for Africa (19 June 2026) set out the intended channel mix as traditional, faith, women's and youth leaders plus local NGOs, and the WHO Director-General posted on 5 June 2026 (English) that the keys to ending the outbreak were government leadership, community ownership, one budget/one plan/one report partnership, and building trust in affected communities. These posts document intent and message content, not reach or behaviour change; none reports audience, recall or any measured shift, and they sit alongside the facility attacks recorded in the acceptance file over the same period.",
+    "effectiveness_description": "Radio Okapi (27 July 2026) reported North Kivu civil society criticising humanitarian interventions as short-term and fragmented, lacking a sustainable strategy and structural strengthening of local health systems, and calling for village chiefs, notables and opinion leaders to be brought into the response to rebuild trust; they argued the infection curve is still reversible with an immediate refocus on community engagement and basic health infrastructure. Radio Okapi (20 July 2026) reported CONAFOD-RDC arguing that medical progress will not be enough without genuine community engagement, and urging direct funding to local structures as the only actors able to build lasting trust with populations. Both pieces present current RCCE as insufficient rather than absent. Social-media sources document the specific RCCE activities under way and their limits: DRC's Institut National de Sante Publique posted on X (25 June 2026, French) that its public health emergency operations centre was running a 24-29 June workshop, with US government support via IMA, to update the picture-box communication tools used by community actors, explicitly to improve community adherence. An Al Jazeera English YouTube report of 26 May 2026 said health workers were trying to reduce deep public mistrust by involving families in safe burials, while noting unsafe funerals, misinformation and attacks on treatment centres continued to hamper the response; the report gives no outcome data on whether family involvement improved burial acceptance. A further Al Jazeera English YouTube report from Bunia (2 July 2026) describes counter-misinformation work through community volunteers, local transport workers relaying public-health messages and government billboards urging early treatment-seeking, but frames mistrust and misinformation as still widespread at that date. Two further social posts document high-level RCCE effort and its framing. The WHO Director-General's X account published an open letter on 28 May 2026 addressed to the people of DR Congo and especially of Ituri, opening with greetings in Swahili and Lingala and stating explicitly that he was writing not as an official but as a person - a deliberate trust-building register aimed at affected communities rather than at institutions. Vox Africa's X account reported on 2 June 2026 (French) that during his visit to Bunia the WHO Director-General called for reinforced mobilisation of communities to slow the spread. Both show senior-level RCCE investment in Ituri in late May and early June; neither reports any measured change in community behaviour as a result, so they document input rather than effect. Post text taken from search-result extracts because X returned HTTP 402 to direct fetching. Additional institutional social-media signal on the RCCE approach retrieved on 11 August 2026. The DRC Ministry of Communication and Media's X account used its 28 June 2026 situation point (French) to carry explicit anti-rumour messaging - urging people to rely exclusively on information issued by the health authorities, stating that \"rumours put lives in danger\", advising immediate consultation at a health centre on sudden fever, intense fatigue, vomiting, diarrhoea or unexplained bleeding, and promoting the free 151 hotline; the same wording recurs in later situation points. The WHO Regional Director for Africa (19 June 2026) set out the intended channel mix as traditional, faith, women's and youth leaders plus local NGOs, and the WHO Director-General posted on 5 June 2026 (English) that the keys to ending the outbreak were government leadership, community ownership, one budget/one plan/one report partnership, and building trust in affected communities. These posts document intent and message content, not reach or behaviour change; none reports audience, recall or any measured shift, and they sit alongside the facility attacks recorded in the acceptance file over the same period. Additional RCCE coverage and one output measure, from social sources retrieved on 18 August 2026. The DRC Ministry of Communication and Media's X situation point of 4 August 2026 (French) states that risk-communication and community-engagement activities were continuing, with more than 12,000 people sensitised, 36 community radios mobilised, 16 rumours clarified and 96.6 percent of travellers checked at entry and control points; the post attaches no period to the sensitisation figure, so it cannot be read as either a cumulative total or a daily rate. UNICEF's DR Congo Facebook page posted on 15 June 2026 (French) that it was supporting the health ministry by training community relays who work door to door, both to spread information about Ebola and to collect community testimonies, and that 160,000 households had been reached across three provinces at that date (about 212 reactions, 9 comments, 8 shares); one commenter argued that U-Report members are overwhelmingly young and educated and asked for their risk-communication capacity to be built up. A Gavi VaccinesWork account of the same programme (republished 27 July 2026) puts the deployment at more than 1,600 community health workers across three eastern provinces reaching more than 160,000 households, and reports the only output measure found for this work: in Ituri, volunteers deployed across all 36 health zones contributed to more than 650 suspected cases being reported from within communities. That links RCCE activity to case detection, not to reduced transmission. A Congolese fact-checking account also circulated explainer material on X aimed at understanding the epidemic, untangling rumours and setting out the real precautions (the retrieved view did not establish the post date), indicating that local fact-checking outlets are active alongside the official response. Text of the X items is taken from search-result extracts because x.com returned HTTP 402 to direct fetching.",
     "direction": "not_working",
     "confidence": "med"
   },
   {
     "source": [
       "Facebook",
-      "TikTok"
+      "TikTok",
+      "ABC News (AP)"
     ],
     "source_history": [
       {
@@ -845,18 +944,28 @@
         "date_published": null,
         "date_accessed": "2026-08-04",
         "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "ABC News (AP)",
+        "source_type": "news_outlet",
+        "url": "https://abcnews.com/International/wireStory/exhausted-health-workers-congo-struggle-ebola-outpaces-contact-135666691",
+        "date_published": "2026-08-15",
+        "date_accessed": "2026-08-18",
+        "language": "en"
       }
     ],
     "geography": [
       "Ituri",
-      "Bunia"
+      "Bunia",
+      "Democratic Republic of the Congo"
     ],
     "starting_date": null,
-    "end_date": null,
+    "end_date": "2026-08-15",
     "topic": "perceived inadequacy of prevention measures and PPE/consumable shortages in Bunia",
-    "effectiveness_description": "Two French-language Facebook posts describe Bunia residents' own assessment that prevention measures are inadequately resourced. A Congolese diaspora/news page (Voice of Congo) posted that the epidemic declared on 15 May 2026 has upended daily life in Bunia, that masks, handwashing and temperature checks have become routine, that residents and health workers are asking for more support, and that there is an acute shortage of face masks and disinfectants. A CGTN Francais video post reported that Bunia residents are dissatisfied with how the epidemic is being managed locally and are concerned about the implementation of preventive measures on the ground, even as the government says it has intensified its emergency response. Neither post carried a visible publication date, neither quotes named residents, and no comments were retrievable, so this is a weak signal on the gap between declared and delivered prevention capacity rather than a measured one. The same broadcaster's report also circulates on TikTok (DW Afrique account, date not shown, French): the caption states that in Bunia the epidemic declared on 15 May 2026 has upended daily life, that masks, handwashing and temperature checks have become indispensable, and that faced with a shortage of face masks and disinfectants residents and health professionals are calling for more support. This is the same underlying content as the Facebook post already recorded here rather than an independent observation, but it shows the supply-shortage message reaching a second, younger-skewing platform in French. Comment counts and comment text were not retrievable.",
+    "effectiveness_description": "Two French-language Facebook posts describe Bunia residents' own assessment that prevention measures are inadequately resourced. A Congolese diaspora/news page (Voice of Congo) posted that the epidemic declared on 15 May 2026 has upended daily life in Bunia, that masks, handwashing and temperature checks have become routine, that residents and health workers are asking for more support, and that there is an acute shortage of face masks and disinfectants. A CGTN Francais video post reported that Bunia residents are dissatisfied with how the epidemic is being managed locally and are concerned about the implementation of preventive measures on the ground, even as the government says it has intensified its emergency response. Neither post carried a visible publication date, neither quotes named residents, and no comments were retrievable, so this is a weak signal on the gap between declared and delivered prevention capacity rather than a measured one. The same broadcaster's report also circulates on TikTok (DW Afrique account, date not shown, French): the caption states that in Bunia the epidemic declared on 15 May 2026 has upended daily life, that masks, handwashing and temperature checks have become indispensable, and that faced with a shortage of face masks and disinfectants residents and health professionals are calling for more support. This is the same underlying content as the Facebook post already recorded here rather than an independent observation, but it shows the supply-shortage message reaching a second, younger-skewing platform in French. Comment counts and comment text were not retrievable. Wire corroboration from responders rather than residents: Associated Press copy carried by ABC News (15 August 2026) reports that health workers in the response lack basic protective equipment and that some buy supplies with their own money. That moves the shortage from perceived to first-hand reported, though still without any measure of the size of the shortfall or of how many facilities are affected.",
     "direction": "partially_working",
-    "confidence": "low"
+    "confidence": "med"
   },
   {
     "source": [
@@ -932,7 +1041,9 @@
       "NBC News",
       "Al Jazeera",
       "Africanews",
-      "Health Policy Watch"
+      "Health Policy Watch",
+      "TIME",
+      "EconomieMatin"
     ],
     "source_history": [
       {
@@ -997,6 +1108,24 @@
         "date_published": "2026-08-07",
         "date_accessed": "2026-08-11",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "TIME",
+        "source_type": "news_outlet",
+        "url": "https://time.com/article/2026/07/22/angry-mobs-are-attacking-health-workers-in-congo-it-will-only-make-the-ebola-outbreak-worse/",
+        "date_published": "2026-07-22",
+        "date_accessed": "2026-08-18",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "EconomieMatin",
+        "source_type": "news_outlet",
+        "url": "https://www.economiematin.fr/ebola-rdc-facture-epidemie-echappe-controle",
+        "date_published": "2026-08-03",
+        "date_accessed": "2026-08-18",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -1007,7 +1136,7 @@
     "starting_date": null,
     "end_date": "2026-08-07",
     "topic": "infection prevention and control among health workers",
-    "effectiveness_description": "Reporting in early August 2026 points to continued failure to protect health workers. The World Socialist Web Site (3 August 2026) reports at least 112 health workers infected by mid-July with 35 deaths. Associated Press copy carried by ABC News (3 August) and the Taipei Times (4 August) reports at least 44 infected health workers had died, and that many other health workers had left their posts over non-payment. NBC News (3 August) carries an account from Dr Sam Mbalivula, who runs a clinic in Bunia, that his clinic lost a nurse to Ebola and that five other health workers he knew in the city had died. The death figures rise across the period rather than conflict outright (35 by mid-July, at least 44 by early August), but no outlet gives a current infection total alongside the higher death count. Later counts continue to rise. Al Jazeera (4 August 2026) reports more than 100 health workers infected; Health Policy Watch (7 August 2026) reports 140 health workers infected. Africanews (7 August 2026) adds a mechanism from the field: Losha Dhedda, head nurse at Bigo Hospital in Bunia, says health workers were afraid to treat Ebola patients because they lacked adequate personal protective equipment. The infection totals are days apart and rising rather than contradictory, but no outlet publishes a matching infections-and-deaths pair for the same date.",
+    "effectiveness_description": "Reporting in early August 2026 points to continued failure to protect health workers. The World Socialist Web Site (3 August 2026) reports at least 112 health workers infected by mid-July with 35 deaths. Associated Press copy carried by ABC News (3 August) and the Taipei Times (4 August) reports at least 44 infected health workers had died, and that many other health workers had left their posts over non-payment. NBC News (3 August) carries an account from Dr Sam Mbalivula, who runs a clinic in Bunia, that his clinic lost a nurse to Ebola and that five other health workers he knew in the city had died. The death figures rise across the period rather than conflict outright (35 by mid-July, at least 44 by early August), but no outlet gives a current infection total alongside the higher death count. Later counts continue to rise. Al Jazeera (4 August 2026) reports more than 100 health workers infected; Health Policy Watch (7 August 2026) reports 140 health workers infected. Africanews (7 August 2026) adds a mechanism from the field: Losha Dhedda, head nurse at Bigo Hospital in Bunia, says health workers were afraid to treat Ebola patients because they lacked adequate personal protective equipment. The infection totals are days apart and rising rather than contradictory, but no outlet publishes a matching infections-and-deaths pair for the same date. Additional counts from outlets not previously logged here. TIME (22 July 2026) reports at least 36 health workers infected and dead at that date. EconomieMatin (3 August 2026, French) reports 151 confirmed cases among health workers and 44 deaths, framing the losses as the removal of scarce expertise from an already thin system. The tallies are days apart and differently worded (infected, versus infected and died), and no outlet publishes a matched infections-and-deaths pair for a single date.",
     "direction": "not_working",
     "confidence": "med"
   },
@@ -1105,7 +1234,9 @@
       "Xinhua",
       "Facebook",
       "Radio Okapi",
-      "Radio Moto"
+      "Radio Moto",
+      "Congo Quotidien",
+      "Outlook India"
     ],
     "source_history": [
       {
@@ -1152,6 +1283,42 @@
         "date_published": "2026-08-09",
         "date_accessed": "2026-08-11",
         "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Congo Quotidien",
+        "source_type": "news_outlet",
+        "url": "https://www.congoquotidien.com/2026/08/16/ambulance-ebola-musienene-nord/",
+        "date_published": "2026-08-16",
+        "date_accessed": "2026-08-18",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Congo Quotidien",
+        "source_type": "news_outlet",
+        "url": "https://www.congoquotidien.com/2026/08/16/haut-uele-ebola-ambulances-zones-sante/",
+        "date_published": "2026-08-16",
+        "date_accessed": "2026-08-18",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/08/14/actualite/sante/ebola-le-personnel-soignant-en-greve-dans-les-centres-de-nizi-et-kasenyi",
+        "date_published": "2026-08-14",
+        "date_accessed": "2026-08-18",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Outlook India",
+        "source_type": "news_outlet",
+        "url": "https://www.outlookindia.com/international/ebola-outbreak-in-congo-update-4449-cases-2061-deaths",
+        "date_published": "2026-08-14",
+        "date_accessed": "2026-08-18",
+        "language": "en"
       }
     ],
     "geography": [
@@ -1160,12 +1327,16 @@
       "Kigonze",
       "Rwankole",
       "North Kivu",
-      "Musienene"
+      "Musienene",
+      "Haut-Uele",
+      "Rungu",
+      "Gombari",
+      "Kasenyi"
     ],
     "starting_date": null,
-    "end_date": "2026-08-09",
+    "end_date": "2026-08-16",
     "topic": "treatment and transit capacity expansion",
-    "effectiveness_description": "The News Agency of Nigeria (3 August 2026), citing UN OCHA, reports that health partners will inaugurate the DRC's largest Ebola treatment centre, with 100 beds, during that week; the article does not name its location. It also reports that UN agencies and partners including the United States and the International Medical Corps set up an Ebola transit centre at the Kigonze displacement camp on the outskirts of Bunia to identify suspected cases faster and refer confirmed patients to treatment centres, with a nurse quoted saying the centre matters because the population is very mobile and contacts frequent. Xinhua (6 July 2026) had reported an emergency health centre opening at the same site on 2 July offering free primary care and Ebola screening. No occupancy, throughput or outcome data are reported, so the impact of the added capacity cannot yet be judged; the WHO warning quoted by NAN is that a substantial scaling up of response activities is still needed. Provider-side occupancy datapoint from social media: MSF's international Facebook page posted (French; the retrieved view shows no date, so no date is asserted here) that the MSF-run Ebola treatment centre in Bunia was then holding 37 patients in a structure originally designed for 38, with works under way to raise capacity to 70 beds. Effectively full occupancy at the main non-governmental centre in the epicentre indicates that the constraint at that point was beds rather than demand, which cuts against a purely avoidance-driven reading of low presentation; it does not by itself show that people were presenting early. The unnamed 100-bed centre is identified in later reporting. Radio Okapi (5 August 2026, French) reports that the 100-bed facility was inaugurated on 4 August at Rwankole near Bunia in Ituri and describes it as the largest treatment centre built since the start of this outbreak; it was opened by Ituri's military governor General Gaby Kasongo Mulumba Batoka alongside the Africa CDC Director-General and the WHO regional director for Africa, with officials saying it should improve patient care and strengthen the intervention capacity of health teams. The same report says community leaders were engaged at the event to raise awareness and counter misinformation, and that motorcycle-taxi drivers in Bunia were given thermometers and hand sanitiser to support early case detection and barrier measures. Radio Moto (9 August 2026, French) reports a further Ebola treatment centre under construction at Musienene in North Kivu to make care more accessible there. No occupancy or outcome data are reported for any of these facilities.",
+    "effectiveness_description": "The News Agency of Nigeria (3 August 2026), citing UN OCHA, reports that health partners will inaugurate the DRC's largest Ebola treatment centre, with 100 beds, during that week; the article does not name its location. It also reports that UN agencies and partners including the United States and the International Medical Corps set up an Ebola transit centre at the Kigonze displacement camp on the outskirts of Bunia to identify suspected cases faster and refer confirmed patients to treatment centres, with a nurse quoted saying the centre matters because the population is very mobile and contacts frequent. Xinhua (6 July 2026) had reported an emergency health centre opening at the same site on 2 July offering free primary care and Ebola screening. No occupancy, throughput or outcome data are reported, so the impact of the added capacity cannot yet be judged; the WHO warning quoted by NAN is that a substantial scaling up of response activities is still needed. Provider-side occupancy datapoint from social media: MSF's international Facebook page posted (French; the retrieved view shows no date, so no date is asserted here) that the MSF-run Ebola treatment centre in Bunia was then holding 37 patients in a structure originally designed for 38, with works under way to raise capacity to 70 beds. Effectively full occupancy at the main non-governmental centre in the epicentre indicates that the constraint at that point was beds rather than demand, which cuts against a purely avoidance-driven reading of low presentation; it does not by itself show that people were presenting early. The unnamed 100-bed centre is identified in later reporting. Radio Okapi (5 August 2026, French) reports that the 100-bed facility was inaugurated on 4 August at Rwankole near Bunia in Ituri and describes it as the largest treatment centre built since the start of this outbreak; it was opened by Ituri's military governor General Gaby Kasongo Mulumba Batoka alongside the Africa CDC Director-General and the WHO regional director for Africa, with officials saying it should improve patient care and strengthen the intervention capacity of health teams. The same report says community leaders were engaged at the event to raise awareness and counter misinformation, and that motorcycle-taxi drivers in Bunia were given thermometers and hand sanitiser to support early case detection and barrier measures. Radio Moto (9 August 2026, French) reports a further Ebola treatment centre under construction at Musienene in North Kivu to make care more accessible there. No occupancy or outcome data are reported for any of these facilities. Further additions in mid-August, alongside evidence that capacity is being absorbed as fast as it is added. Congo Quotidien (16 August 2026, French) reports a medicalised ambulance handed to the Musienene health zone in North Kivu on 15 August by the provincial governor's health adviser Prisca Luanda Kamala, intended to speed evacuation of suspected and confirmed cases to treatment centres, and separately reports two ambulances given by Haut-Uele governor Jean Bakomito Gambu to the Rungu and Gombari health zones on the same day, with the provincial health chief describing the fatality trend in that province as improving. Radio Okapi (14 August 2026, French) says the newly inaugurated Kasenyi centre was running slowly because staff had stopped work over unpaid bonuses. Outlook India (14 August 2026) reports treatment centres in Ituri operating beyond capacity while North Kivu and Haut-Uele lack sufficient facilities. No occupancy, throughput or outcome data accompany the new vehicles.",
     "direction": "too_early",
     "confidence": "med"
   },
@@ -1173,7 +1344,8 @@
     "source": [
       "RTNC",
       "Actualite.cd",
-      "Radio Okapi"
+      "Radio Okapi",
+      "X/Twitter"
     ],
     "source_history": [
       {
@@ -1211,6 +1383,15 @@
         "date_published": "2026-08-10",
         "date_accessed": "2026-08-11",
         "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "X/Twitter",
+        "source_type": "social_media",
+        "url": "https://x.com/Com_mediasRDC/status/2085261266021478891",
+        "date_published": "2026-08-04",
+        "date_accessed": "2026-08-18",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -1223,7 +1404,7 @@
     "starting_date": null,
     "end_date": "2026-08-10",
     "topic": "entry and exit point screening scale-up",
-    "effectiveness_description": "RTNC (2 August 2026) reports Dr Theophile Ponde, head of the control pillar for entry and exit points, announcing in Bunia on Saturday 1 August that sanitary control posts are being progressively reinforced at official barriers and along main circulation routes, with placement guided by mapping of the highest-risk zones, and urging the public to cooperate with response teams. Actualite.cd (2 August), reporting on the 95th council of ministers of 31 July, says Health Minister Samuel Roger Kamba announced intensified field surveillance and strengthened health checks at entry points and checkpoints. Neither report gives coverage figures, numbers of people screened, or any evidence that screening has detected cases or reduced spread, so effectiveness cannot be assessed from this reporting. Screening has since been extended to river traffic toward the capital, and one coverage figure has been published. Radio Okapi (10 August 2026, French) reports that a vessel carrying more than 200 passengers was stopped about 65 kilometres from Kinshasa on the Congo River on 6 August after a suspected Ebola-related death on board, and released on 7 August after seven symptomatic passengers all tested negative; Health Minister Roger Kamba, speaking on 9 August, said a permanent screening post has been established at that point, that every boat heading downstream to Kinshasa will now be inspected, and that new health declaration forms record departure times, passenger numbers and health concerns, describing the resulting monitoring as much more robust. Radio Okapi (6 August 2026, French) separately reports the US State Department crediting Washington-funded programmes with 8.6 million screenings to date - a cumulative activity count with no indication of how many cases were detected by screening, so effectiveness still cannot be judged.",
+    "effectiveness_description": "RTNC (2 August 2026) reports Dr Theophile Ponde, head of the control pillar for entry and exit points, announcing in Bunia on Saturday 1 August that sanitary control posts are being progressively reinforced at official barriers and along main circulation routes, with placement guided by mapping of the highest-risk zones, and urging the public to cooperate with response teams. Actualite.cd (2 August), reporting on the 95th council of ministers of 31 July, says Health Minister Samuel Roger Kamba announced intensified field surveillance and strengthened health checks at entry points and checkpoints. Neither report gives coverage figures, numbers of people screened, or any evidence that screening has detected cases or reduced spread, so effectiveness cannot be assessed from this reporting. Screening has since been extended to river traffic toward the capital, and one coverage figure has been published. Radio Okapi (10 August 2026, French) reports that a vessel carrying more than 200 passengers was stopped about 65 kilometres from Kinshasa on the Congo River on 6 August after a suspected Ebola-related death on board, and released on 7 August after seven symptomatic passengers all tested negative; Health Minister Roger Kamba, speaking on 9 August, said a permanent screening post has been established at that point, that every boat heading downstream to Kinshasa will now be inspected, and that new health declaration forms record departure times, passenger numbers and health concerns, describing the resulting monitoring as much more robust. Radio Okapi (6 August 2026, French) separately reports the US State Department crediting Washington-funded programmes with 8.6 million screenings to date - a cumulative activity count with no indication of how many cases were detected by screening, so effectiveness still cannot be judged. Institutional social-media datapoint retrieved on 18 August 2026: the DRC Ministry of Communication and Media's X situation point of 4 August 2026 (French) states that 96.6 percent of travellers were checked at entry and control points. The post does not say how many points were operating, over what period the figure is computed, what share of routes they cover, or whether any case was detected through screening, so a high stated coverage rate cannot be read as effectiveness; it also sits alongside civil-society complaints, reported elsewhere, that checks on the Mahagi-Kisangani axes are inadequate. Post text taken from search-result extracts because x.com returned HTTP 402 to direct fetching.",
     "direction": "too_early",
     "confidence": "med"
   },
@@ -1231,7 +1412,8 @@
     "source": [
       "STAT News",
       "Al Jazeera",
-      "franceinfo"
+      "franceinfo",
+      "Radio Okapi"
     ],
     "source_history": [
       {
@@ -1260,15 +1442,42 @@
         "date_published": "2026-08-07",
         "date_accessed": "2026-08-11",
         "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "STAT News",
+        "source_type": "news_outlet",
+        "url": "https://www.statnews.com/2026/08/12/ebola-who-drc-ebola-vaccine-trial/",
+        "date_published": "2026-08-12",
+        "date_accessed": "2026-08-18",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/08/11/actualite/sante/ebola-en-rdc-loms-appelle-accelerer-la-riposte-tandis-que-lespoir-dun",
+        "date_published": "2026-08-11",
+        "date_accessed": "2026-08-18",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Al Jazeera",
+        "source_type": "news_outlet",
+        "url": "https://www.aljazeera.com/news/2026/8/11/drc-ebola-death-toll-passes-2000-amid-fastest-growing-outbreak-on-record",
+        "date_published": "2026-08-11",
+        "date_accessed": "2026-08-18",
+        "language": "en"
       }
     ],
     "geography": [
       "Democratic Republic of the Congo"
     ],
     "starting_date": null,
-    "end_date": "2026-08-07",
+    "end_date": "2026-08-12",
     "topic": "repurposing Merck's Ervebo vaccine for Bundibugyo",
-    "effectiveness_description": "STAT News (22 July 2026) reports a New England Journal of Medicine study providing evidence that Merck's Ervebo vaccine, licensed against the Zaire species, may offer some cross-protection against the Bundibugyo species driving the DRC outbreak. It reports, citing Bloomberg, that Africa CDC plans a trial of a two-dose regimen in health workers in partnership with Medecins Sans Frontieres - Ervebo followed by an experimental Sudan-virus vaccine - and that IAVI said it intends to supply doses of its investigational Sudan virus vaccine pending agreement among collaborators. Study first author Edouard Lhomme is quoted arguing the question should be tested in a carefully designed prospective study rather than debated. STAT reports that WHO raised doubts about whether cross-protection would translate into real-world benefit and warned it could create a false sense of security among communities and responders, and that WHO's expert panel would discuss the proposal at its early-October meeting. Bundibugyo-specific vaccines are described as probably still months away from field trials. No efficacy data against Bundibugyo exist and no deployment is reported. Major update: the WHO expert review happened far earlier than STAT reported it would. Al Jazeera and franceinfo (both 7 August 2026) report that WHO experts recommended on Friday that Ervebo be evaluated in a full-scale human trial in the current Bundibugyo outbreak rather than waiting for the previously flagged early-October panel. franceinfo reports that preliminary data are considered sufficient to go directly to a phase 3 trial - normally involving thousands of participants - because of the large existing safety database for Ervebo, and that no major safety concerns were identified. Al Jazeera reports the supporting animal data: three of four non-human primates vaccinated with Ervebo survived Bundibugyo challenge, and a ferret study showed 100 percent protection. On supply, franceinfo reports about 500,000 Ervebo doses exist worldwide in the Gavi-managed stockpile, with some permanently stored in DR Congo; Al Jazeera says doses have already been deployed to DR Congo. Al Jazeera also reports that two Bundibugyo-specific candidates are in early clinical trials and a third in development, and that these remain the preferred approach for this outbreak. No efficacy data in humans against Bundibugyo exist and no trial had begun as of these reports.",
+    "effectiveness_description": "STAT News (22 July 2026) reports a New England Journal of Medicine study providing evidence that Merck's Ervebo vaccine, licensed against the Zaire species, may offer some cross-protection against the Bundibugyo species driving the DRC outbreak. It reports, citing Bloomberg, that Africa CDC plans a trial of a two-dose regimen in health workers in partnership with Medecins Sans Frontieres - Ervebo followed by an experimental Sudan-virus vaccine - and that IAVI said it intends to supply doses of its investigational Sudan virus vaccine pending agreement among collaborators. Study first author Edouard Lhomme is quoted arguing the question should be tested in a carefully designed prospective study rather than debated. STAT reports that WHO raised doubts about whether cross-protection would translate into real-world benefit and warned it could create a false sense of security among communities and responders, and that WHO's expert panel would discuss the proposal at its early-October meeting. Bundibugyo-specific vaccines are described as probably still months away from field trials. No efficacy data against Bundibugyo exist and no deployment is reported. Major update: the WHO expert review happened far earlier than STAT reported it would. Al Jazeera and franceinfo (both 7 August 2026) report that WHO experts recommended on Friday that Ervebo be evaluated in a full-scale human trial in the current Bundibugyo outbreak rather than waiting for the previously flagged early-October panel. franceinfo reports that preliminary data are considered sufficient to go directly to a phase 3 trial - normally involving thousands of participants - because of the large existing safety database for Ervebo, and that no major safety concerns were identified. Al Jazeera reports the supporting animal data: three of four non-human primates vaccinated with Ervebo survived Bundibugyo challenge, and a ferret study showed 100 percent protection. On supply, franceinfo reports about 500,000 Ervebo doses exist worldwide in the Gavi-managed stockpile, with some permanently stored in DR Congo; Al Jazeera says doses have already been deployed to DR Congo. Al Jazeera also reports that two Bundibugyo-specific candidates are in early clinical trials and a third in development, and that these remain the preferred approach for this outbreak. No efficacy data in humans against Bundibugyo exist and no trial had begun as of these reports. Trial design firmed up in mid-August, with an unreconciled difference over randomisation. STAT News (12 August 2026) reports that the planned phase 3 trial would randomise known contacts of cases individually to Ervebo or placebo, that WHO was submitting the protocol to DRC regulatory and ethics committees, that Tedros said WHO hoped to start as soon as possible, and that WHO R&D lead Vasee Moorthy described individual randomisation as more efficient than the ring design used in previous outbreaks; Bundibugyo-specific candidates from Oxford and Moderna could be added in early autumn if phase 1 safety data support it. Radio Okapi (11 August 2026, French), reporting the same WHO advisory process, instead describes a proposed ring-vaccination strategy covering contacts of confirmed cases to speed data collection. Neither outlet acknowledges the other design. Al Jazeera (11 August 2026) reports WHO saying results would likely take months. No trial had started as of these reports.",
     "direction": "too_early",
     "confidence": "med"
   },
@@ -1573,5 +1782,280 @@
     "effectiveness_description": "Congo Quotidien (1 August 2026, French) reports that the UN mission MONUSCO launched a community-focused Ebola prevention project on 30 July 2026 at Miala in Djugu territory, Ituri, mobilising former combatants going through the P-DDRCS disarmament and reintegration programme as community relays to rebuild trust and counter rumours and false narratives that undermine the medical response. A first training session brought together community, religious and traditional leaders and women's and youth representatives; MONUSCO plans to train about 100 beneficiaries and to extend the scheme to Balingina-Sota and Tchomia, aiming to reach more than 20,000 people through community dialogues, radio broadcasts and rumour-tracking, with the local organisations Hope for Peace and Development and the Network of Associations for Sustainable Development implementing. No results, reach achieved or change in community behaviour are reported; the use of former combatants as trusted messengers is unusual and its reception is not documented in the article.",
     "direction": "too_early",
     "confidence": "low"
+  },
+  {
+    "source": [
+      "Radio Okapi",
+      "ABC News (AP)"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/08/14/actualite/sante/ebola-le-personnel-soignant-en-greve-dans-les-centres-de-nizi-et-kasenyi",
+        "date_published": "2026-08-14",
+        "date_accessed": "2026-08-18",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "ABC News (AP)",
+        "source_type": "news_outlet",
+        "url": "https://abcnews.com/International/wireStory/exhausted-health-workers-congo-struggle-ebola-outpaces-contact-135666691",
+        "date_published": "2026-08-15",
+        "date_accessed": "2026-08-18",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Ituri",
+      "Nizi",
+      "Kasenyi",
+      "Djugu"
+    ],
+    "starting_date": "2026-08-12",
+    "end_date": "2026-08-15",
+    "topic": "responder pay: strike halting work at the Nizi and Kasenyi treatment centres (mid-August episode)",
+    "effectiveness_description": "A further pay dispute stopped work at two Ituri treatment centres. Radio Okapi (14 August 2026, French) reports that staff at the Kasenyi Ebola treatment centre, about 50 km from Bunia on Lake Albert, suspended activities from 12 August, and staff at the Nizi centre in Djugu territory, about 30 km from Bunia, from 13 August, both demanding several months of unpaid bonuses. A Kasenyi notable, Wilson Nduru, said government-assigned personnel had not reported to the centre for 48 hours and that the recently inaugurated facility was operating slowly; civil-society figures said they feared patient care would deteriorate, noting that Ituri accounts for about 80 percent of cases. The provincial response coordination had not answered the demands at publication. Associated Press copy carried by ABC News (15 August 2026) reports that the Nizi treatment centre had closed temporarily after workers went more than three months without pay. Recorded as a distinct episode from the late-July and early-August protests at Bunia and Mongbwalu.",
+    "direction": "not_working",
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "Radio Okapi"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/08/11/actualite/sante/loms-mise-sur-lengagement-communautaire-pour-stopper-lepidemie-en-ituri",
+        "date_published": "2026-08-11",
+        "date_accessed": "2026-08-18",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Ituri",
+      "Aru"
+    ],
+    "starting_date": null,
+    "end_date": "2026-08-07",
+    "topic": "localised interruption of transmission in Aru health zone",
+    "effectiveness_description": "Radio Okapi (11 August 2026, French) reports that the Aru health zone in Ituri had recorded no new case for about two weeks on data to 7 August 2026, and attributes this to strengthened epidemiological surveillance and reactive follow-up of patients. This is a single-zone observation from one outlet, with no contact, coverage or testing figures for Aru given and no corroboration elsewhere, so it is recorded as a localised positive signal rather than evidence about the response overall.",
+    "direction": "working",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Congo Quotidien"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Congo Quotidien",
+        "source_type": "news_outlet",
+        "url": "https://www.congoquotidien.com/2026/08/15/campagne-antipaludique-ituri-ebola/",
+        "date_published": "2026-08-15",
+        "date_accessed": "2026-08-18",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Ituri",
+      "Bunia",
+      "Nyakunde",
+      "Mongbwalu",
+      "Rwampara"
+    ],
+    "starting_date": "2026-08-14",
+    "end_date": null,
+    "topic": "mass antimalarial distribution to simplify Ebola case detection",
+    "effectiveness_description": "Congo Quotidien (15 August 2026, French) reports Ituri's provincial health authorities launching a four-day mass antimalarial distribution on 14 August 2026 across the Bunia, Nyakunde, Mongbwalu and Rwampara health zones, targeting more than a million people in a first phase. The stated aim is to cut the number of fever cases, a symptom shared with Ebola, so that facilities can identify Ebola suspects more easily and carry less patient load; response communication officer Delvin Waissala said the drugs reduce pressure on health structures. No coverage or effect data are reported, so the impact on Ebola detection or on treatment-centre load cannot yet be judged, and only one outlet reports the campaign.",
+    "direction": "too_early",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "MediaCongo Press",
+      "Radio Okapi"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "MediaCongo Press",
+        "source_type": "news_outlet",
+        "url": "https://www.congo-press.com/sante/nord-kivu-ebola-le-diocese-de-butembo-beni-suspend-les-messes-de-funerailles-en-presence-des-depouilles/",
+        "date_published": "2026-08-14",
+        "date_accessed": "2026-08-18",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/08/16/actualite/sante/ebola-butembo-mgr-sikuli-appelle-les-familles-la-responsabilite",
+        "date_published": "2026-08-16",
+        "date_accessed": "2026-08-18",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "North Kivu",
+      "Butembo",
+      "Beni"
+    ],
+    "starting_date": "2026-08-13",
+    "end_date": null,
+    "topic": "Catholic diocese restrictions on funeral masses and church gatherings",
+    "effectiveness_description": "MediaCongo Press (14 August 2026, French) reports the Catholic diocese of Butembo-Beni suspending, with effect from 13 August 2026, funeral masses celebrated with the body present in church, together with large gatherings in places of worship, choir practices and inter-parish activities, and requiring handwashing points at church entrances; Bishop Sikuli Paluku Melchisedech announced the measures to reduce transmission risk at gatherings. Radio Okapi (16 August 2026, French) reports the same bishop appealing to families to stop retrieving and handling the bodies of suspected Ebola victims. This is a faith-institution measure rather than a government one; no compliance, attendance or effect data are reported, and neither outlet reports how parishioners responded.",
+    "direction": "too_early",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "The Irish Times"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "The Irish Times",
+        "source_type": "news_outlet",
+        "url": "https://www.irishtimes.com/world/africa/2026/08/02/we-will-all-die-from-ebola-here-virus-stalks-crowded-camps-in-congo/",
+        "date_published": "2026-08-04",
+        "date_accessed": "2026-08-18",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Ituri",
+      "Bunia",
+      "Kigonze",
+      "Tsere"
+    ],
+    "starting_date": null,
+    "end_date": "2026-08-04",
+    "topic": "water and sanitation capacity in displacement camps",
+    "effectiveness_description": "The Irish Times (4 August 2026), reporting from displacement sites near Bunia where Ebola cases have appeared, describes hand hygiene as effectively unavailable: the Kigonze site, with about 20,000 residents, has only minimal communal washing points, and the Tsere site, with about 6,400 residents, shares a single water tank, with a camp president saying they lack taps, sinks and soap. The paper links this to reductions in United States aid, reporting that funding for sanitation fell by more than half between 2024 and 2025, and reports that strikes by unpaid staff and attacks on treatment centres have disrupted services in the same areas. No camp-level case counts accompany the sanitation figures and only one outlet reports them.",
+    "direction": "not_working",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Reporter.cd"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Reporter.cd",
+        "source_type": "news_outlet",
+        "url": "https://www.reporter.cd/nord-kivu-wazalendo-groupes-de-pression-et-mouvements-citoyens-sunissent-pour-freiner-la-propagation-debola-a-butembo/",
+        "date_published": "2026-08-11",
+        "date_accessed": "2026-08-18",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "North Kivu",
+      "Butembo"
+    ],
+    "starting_date": "2026-08-10",
+    "end_date": null,
+    "topic": "self-defence and citizen-movement task force supporting the response in Butembo",
+    "effectiveness_description": "Reporter.cd (11 August 2026, French) reports a special task force set up in Butembo on 10 August 2026 at a meeting led by Abbe Patrick Kasolene, the North Kivu governor's adviser for relations with civil society, bringing together Wazalendo self-defence fighters, VDP volunteers, pressure-group leaders and citizen-movement representatives to support response teams and curb behaviours that spread the virus, particularly the handling of victims' remains. Wazalendo spokesperson Guy Ngabo said young people who had manipulated contaminated bodies should place themselves in quarantine, and the group said it intended to find and confine those who had touched such remains. The report gives no indication that this enforcement took place or of any effect on transmission, and the actors involved are non-state armed and pressure groups rather than health authorities.",
+    "direction": "too_early",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Radio Okapi"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/08/12/actualite/societe/des-professionnelles-de-sante-en-campagne-de-sensibilisation-contre",
+        "date_published": "2026-08-12",
+        "date_accessed": "2026-08-18",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "North Kivu",
+      "Lubero",
+      "Musienene",
+      "Masereka"
+    ],
+    "starting_date": "2026-08-10",
+    "end_date": null,
+    "topic": "RCCE: women health professionals' campaign in Lubero territory",
+    "effectiveness_description": "Radio Okapi (12 August 2026, French) reports an awareness campaign launched on 10 August 2026 in Lubero territory, North Kivu, by the Collective for Women's Innovation and Stabilisation, largely composed of female health professionals, covering the Lubero, Musienene and Masereka health zones. The messaging covers strict application of barrier measures including handwashing and hand gel, safe burials, reporting suspected cases and seeking care at health facilities rather than self-medicating at home, and explicitly targets manipulation and false information; coordinator Dr Joselyne Nzenze also called for handwashing points to be reinstalled at every checkpoint on the Butembo-Lubero road. No reach, audience or effect figures are given.",
+    "direction": "too_early",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "TIME"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "TIME",
+        "source_type": "news_outlet",
+        "url": "https://time.com/article/2026/07/22/angry-mobs-are-attacking-health-workers-in-congo-it-will-only-make-the-ebola-outbreak-worse/",
+        "date_published": "2026-07-22",
+        "date_accessed": "2026-08-18",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Ituri",
+      "Bunia",
+      "Kigonze"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "involving community leaders in response planning",
+    "effectiveness_description": "TIME (22 July 2026) reports that where response teams brought community leaders into planning and decision-making, resistance diminished and cooperation increased, citing Kigonze camp near Bunia as its example, and quotes an expert saying that one day of interrupted operations has a large effect on how the disease spreads. The evidence is qualitative and drawn from interviews rather than from measured coverage or incidence, and the same article reports dozens of attacks on facilities and teams elsewhere, so the finding is a local indication that engagement can work rather than a national assessment.",
+    "direction": "partially_working",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "X/Twitter",
+      "Facebook"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "X/Twitter",
+        "source_type": "social_media",
+        "url": "https://x.com/DrTedros/status/2077049638251540981",
+        "date_published": "2026-07-14",
+        "date_accessed": "2026-08-18",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Facebook",
+        "source_type": "social_media",
+        "url": "https://www.facebook.com/africacdc/videos/the-ebo-pep-clinical-trial-has-officially-launched-in-the-democratic-republic-of/1014316054848936/",
+        "date_published": null,
+        "date_accessed": "2026-08-18",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Uganda"
+    ],
+    "starting_date": "2026-07-14",
+    "end_date": null,
+    "topic": "EBO-PEP post-exposure prophylaxis trial in high-risk contacts",
+    "effectiveness_description": "The WHO Director-General's X account announced on 14 July 2026 (English) the launch of EBO-PEP, described as the first clinical trial evaluating post-exposure prophylaxis with the oral antiviral obeldesivir for Ebola disease caused by Bundibugyo virus, saying that if it proves effective among high-risk contacts after exposure it could mark a major step forward in prevention. Africa CDC's Facebook page separately posted (the retrieved view shows no date) that the trial had officially launched in the DR Congo and Uganda, that it targets people with high-risk exposure, that post-exposure prophylaxis could be an important new tool to protect health workers, families and communities, and that the trial is led by INRB Kinshasa with ANRS MIE/Inserm and ALIMA, with Africa CDC contributing US$1 million directly and helping mobilise a further US$5 million from the DR Congo and South Africa. Neither post reports enrolment to date, a target sample size, refusal rates or any consent or acceptance data, and no efficacy data exist. This is distinct from the PARTNERS therapeutic trial recorded separately: EBO-PEP recruits asymptomatic contacts rather than confirmed patients, so its throughput depends on contact-tracing performance and on contacts' willingness to take a prophylactic drug - both of which are recorded elsewhere in these files as weak points and neither of which is measured in these posts. Text of the X post is taken from search-result extracts because x.com returned HTTP 402 to direct fetching.",
+    "direction": "too_early",
+    "confidence": "med"
   }
 ]

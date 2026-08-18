@@ -886,5 +886,293 @@
     "url": "https://virological.org/latest.json",
     "date_published": null,
     "date_accessed": "2026-08-11"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "medRxiv",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.08.12.26360240v1.full",
+    "date_published": "2026-08-12",
+    "date_accessed": "2026-08-18"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "medRxiv",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.08.12.26360244v1.full",
+    "date_published": "2026-08-12",
+    "date_accessed": "2026-08-18"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "bioRxiv",
+    "url": "https://doi.org/10.64898/2026.08.10.743937",
+    "date_published": "2026-08-12",
+    "date_accessed": "2026-08-18"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "Preprints.org",
+    "url": "https://doi.org/10.20944/preprints202608.0905.v1",
+    "date_published": "2026-08-13",
+    "date_accessed": "2026-08-18"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "medRxiv",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.05.31.26354511v1",
+    "date_published": "2026-06-04",
+    "date_accessed": "2026-08-18"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "bioRxiv",
+    "url": "https://doi.org/10.64898/2026.08.06.743307",
+    "date_published": "2026-08-09",
+    "date_accessed": "2026-08-18"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "WHO Disease Outbreak News",
+    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON615",
+    "date_published": "2026-08-14",
+    "date_accessed": "2026-08-18"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "Gavi",
+    "url": "https://www.gavi.org/news/media-room/gavi-welcomes-recommendation-include-existing-ebola-vaccine-ervebo-clinical-trials",
+    "date_published": "2026-08-07",
+    "date_accessed": "2026-08-18"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "WHO",
+    "url": "https://www.who.int/news/item/22-05-2026-first-meeting-of-the-ihr-emergency-committee-regarding-the-epidemic-of-ebola-bundibugyo-virus-disease-in-the-democratic-republic-of-the-congo-and-uganda-2026-temporary-recommendations",
+    "date_published": "2026-05-22",
+    "date_accessed": "2026-08-18"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "WHO",
+    "url": "https://www.who.int/groups/ihr-emergency-committee-regarding-the-epidemic-of-ebola-bundibugyo-virus-disease-in-the-drc-and-uganda",
+    "date_published": null,
+    "date_accessed": "2026-08-18"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "Africa CDC",
+    "url": "https://africacdc.org/news-item/african-union-high-level-meeting-mobilizes-usd-910-million-in-pledges-for-ebola-bundibugyo-response-in-drc-and-uganda/",
+    "date_published": "2026-06-18",
+    "date_accessed": "2026-08-18"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "Africa CDC",
+    "url": "https://africacdc.org/news-item/africa-cdc-supports-the-immediate-implementation-of-the-drc-governments-decisions-to-control-the-2026-bundibugyo-ebola-emergency/",
+    "date_published": "2026-08-10",
+    "date_accessed": "2026-08-18"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "Africa CDC",
+    "url": "https://africacdc.org/news-item/three-months-into-the-bundibugyo-ebola-outbreak-the-time-for-decisive-action-is-now/",
+    "date_published": "2026-08-17",
+    "date_accessed": "2026-08-18"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "IOM (via ReliefWeb)",
+    "url": "https://reliefweb.int/report/democratic-republic-congo/iom-multi-country-bundibugyo-ebola-virus-disease-outbreak-situation-report-no-13-3-9-august-2026",
+    "date_published": "2026-08-14",
+    "date_accessed": "2026-08-18"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "ACLED",
+    "url": "https://acleddata.com/update/africa-overview-june-2026",
+    "date_published": null,
+    "date_accessed": "2026-08-18"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "ACLED",
+    "url": "https://acleddata.com/update/africa-overview-may-2026",
+    "date_published": null,
+    "date_accessed": "2026-08-18"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "dataset",
+    "source": "GenomicEpi",
+    "url": "https://www.genomicepi.com/outbreaks/ebola-2026/",
+    "date_published": null,
+    "date_accessed": "2026-08-18"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "dataset",
+    "source": "Pathoplexus",
+    "url": "https://pathoplexus.org/news/2026-05-19-ebola-bundibugyo",
+    "date_published": "2026-05-19",
+    "date_accessed": "2026-08-18"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "dataset",
+    "source": "Pathoplexus (LAPIS API)",
+    "url": "https://lapis.pathoplexus.org/ebola-bdbv/sample/aggregated",
+    "date_published": null,
+    "date_accessed": "2026-08-18"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "dataset",
+    "source": "Uganda Ministry of Health (Ebola Updates dashboard)",
+    "url": "https://evd-daily.health.go.ug/",
+    "date_published": null,
+    "date_accessed": "2026-08-18"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "Refugees International",
+    "url": "https://www.refugeesinternational.org/reports-briefs/addressing-the-ebola-crisis-amid-the-humanitarian-emergency-in-eastern-drc/",
+    "date_published": "2026-06-12",
+    "date_accessed": "2026-08-18"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "dataset",
+    "source": "OCHA Financial Tracking Service (API)",
+    "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1509&groupby=plan",
+    "date_published": null,
+    "date_accessed": "2026-08-18"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "dataset",
+    "source": "OCHA Financial Tracking Service (API)",
+    "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1526&groupby=plan",
+    "date_published": null,
+    "date_accessed": "2026-08-18"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "IFRC (via ReliefWeb)",
+    "url": "https://reliefweb.int/report/uganda/uganda-bundibugyo-ebola-virus-disease-outbreak-2026-dref-operational-update-mdrug058",
+    "date_published": "2026-06-26",
+    "date_accessed": "2026-08-18"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "IFRC (via ReliefWeb)",
+    "url": "https://reliefweb.int/report/democratic-republic-congo/africa-region-ebola-bvd-epidemic-operation-update-2-mdrs1007",
+    "date_published": "2026-07-14",
+    "date_accessed": "2026-08-18"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "IFRC (via ReliefWeb)",
+    "url": "https://reliefweb.int/report/democratic-republic-congo/africa-region-ebola-bvd-epidemic-emergency-appeal-no-mdrs1007",
+    "date_published": "2026-05-22",
+    "date_accessed": "2026-08-18"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "IFRC (via ReliefWeb)",
+    "url": "https://reliefweb.int/report/democratic-republic-congo/africa-region-ebola-bvd-emergency-appeal-operational-strategy-mdrs1007",
+    "date_published": "2026-06-06",
+    "date_accessed": "2026-08-18"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "ECDC",
+    "url": "https://www.ecdc.europa.eu/sites/default/files/documents/2026-WCP-0045%20Final%20%283%29.pdf",
+    "date_published": "2026-08-14",
+    "date_accessed": "2026-08-18"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "ECDC",
+    "url": "https://www.ecdc.europa.eu/en/publications-data/communicable-disease-threats-report-8-14-august-2026-week-33",
+    "date_published": "2026-08-14",
+    "date_accessed": "2026-08-18"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "ECDC",
+    "url": "https://www.ecdc.europa.eu/sites/default/files/documents/2026-WCP-0039%20Final.pdf",
+    "date_published": "2026-07-10",
+    "date_accessed": "2026-08-18"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "WHO",
+    "url": "https://www.who.int/publications/m/item/contingency-fund-for-emergencies---mid-year-update-2026",
+    "date_published": "2026-07-17",
+    "date_accessed": "2026-08-18"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "WHO",
+    "url": "https://www.who.int/news-room/speeches/item/who-director-general-s-remarks-at-the-virtual-ministerial-briefing-on-the-bundibugyo-ebola-outbreak-25-may-2026",
+    "date_published": "2026-05-25",
+    "date_accessed": "2026-08-18"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "Institut Pasteur",
+    "url": "https://www.pasteur.fr/fr/journal-recherche/actualites/epidemie-ebola-2026-republique-democratique-du-congo-ouganda-savoir-bundibugyo",
+    "date_published": "2026-06-19",
+    "date_accessed": "2026-08-18"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "other",
+    "source": "Europe PMC REST API (literature discovery, 2026-08-05 to 2026-08-20 window)",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=Bundibugyo%20AND%20FIRST_PDATE:%5B2026-08-05%20TO%202026-08-20%5D",
+    "date_published": null,
+    "date_accessed": "2026-08-18"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "other",
+    "source": "bioRxiv/medRxiv details API (preprint sweep 2026-08-05 to 2026-08-18)",
+    "url": "https://api.biorxiv.org/details/biorxiv/2026-08-05/2026-08-18/0",
+    "date_published": null,
+    "date_accessed": "2026-08-18"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "other",
+    "source": "Virological.org topic index (JSON API, re-checked)",
+    "url": "https://virological.org/latest.json?flexible_run=2026-08-18",
+    "date_published": null,
+    "date_accessed": "2026-08-18"
   }
 ]

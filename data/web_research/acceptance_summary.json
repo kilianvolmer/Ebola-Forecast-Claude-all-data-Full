@@ -8,7 +8,10 @@
       "Facebook",
       "X/Twitter",
       "PBS News (AP)",
-      "NPR"
+      "NPR",
+      "ABC News (AP)",
+      "TIME",
+      "EDMO Belux (AFP Afrique fact-check)"
     ],
     "source_history": [
       {
@@ -82,6 +85,33 @@
         "date_published": "2026-05-29",
         "date_accessed": "2026-08-11",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "ABC News (AP)",
+        "source_type": "news_outlet",
+        "url": "https://abcnews.com/International/wireStory/exhausted-health-workers-congo-struggle-ebola-outpaces-contact-135666691",
+        "date_published": "2026-08-15",
+        "date_accessed": "2026-08-18",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "TIME",
+        "source_type": "news_outlet",
+        "url": "https://time.com/article/2026/07/22/angry-mobs-are-attacking-health-workers-in-congo-it-will-only-make-the-ebola-outbreak-worse/",
+        "date_published": "2026-07-22",
+        "date_accessed": "2026-08-18",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "EDMO Belux (AFP Afrique fact-check)",
+        "source_type": "social_media",
+        "url": "https://belux.edmo.eu/fr/endiguer-lpidmie-debola-une-tche-difficile-freine-par-la-dsinformation/",
+        "date_published": "2026-06-16",
+        "date_accessed": "2026-08-18",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -93,7 +123,7 @@
     "starting_date": null,
     "end_date": null,
     "topic": "safe-burial acceptance",
-    "acceptance_description": "STAT News, carrying Associated Press reporting on 22 July 2026, said some communities refuse to let burial teams operate because they prefer traditional burials, and that on several occasions burial teams have needed security-force escorts to complete safe and dignified burials; it also reported a burial team member injured when assailants threw stones at the team vehicle after a burial in Bunia. Radio Okapi (27 July 2026) reported recurrent refusal of dignified and secure burials alongside refusal of other barrier measures across the five affected provinces. Euronews (24 July 2026, citing AP) listed refusal of safe burials among the factors deterring testing and care-seeking. No outlet quantified the share of burials refused. Social-media corroboration from earlier in the outbreak: an AP Archive video posted to YouTube on 28 May 2026 (footage filmed 23 May 2026 in Rwampara, Ituri) shows Congolese army soldiers and police in riot gear escorting ambulances carrying Ebola victims to cemetery sites, with a named Red Cross team leader saying communities need education on transmission and that bodies must be secured until laid to rest with dignity; the same video reports that residents set fire to an Ebola treatment centre after authorities prevented them from retrieving the body of a local man, and that authorities banned funeral wakes and gatherings of more than 50 people. Further social-media corroboration: CGTN Africa's Facebook page (post date not shown) reported that Ebola burial teams in Bunia, eastern DR Congo, face rising attacks and mistrust and work in 'difficult and complex conditions' shaped by fear and uncertainty, and framed community engagement as central to improving trust. No incident numbers were given and no public comments were retrievable. Responder-side operational account: the DRC Red Cross's own X account posted on 23 May 2026 (French) that its volunteers were carrying out safe and dignified burials of people suspected of having died of Ebola in Bunia, and listed Bunia, Rwampara, Bambu, Nyakunde and Mongbwalu as affected health zones with Mongbwalu as the epicentre. The post documents that the safe-burial system was operating in the epicentre zones in late May but says nothing about refusal rates or community reaction; engagement was very low (around 234 views, 4 likes, no replies). Additional reporting processed on 11 August 2026. Associated Press copy carried by PBS News (18 July 2026) quotes Dr Adelard Lufongola, an operations manager for the response, saying members of the various response teams have been held captive and that burial teams have been threatened in several cemeteries and communities, and reports that restrictions on traditional funerals involving washing and preparing the body have angered residents. NPR (29 May 2026) reports that demands by relatives for a body to be released for traditional burial were the trigger for at least one attack on a treatment centre, and adds two mitigating details: Medecins Sans Frontieres physician Micaela Serafini describes body bags redesigned with a transparent panel through which the face of the deceased can be seen, which NPR says has improved family acceptance, and NPR reports local authorities capping funeral attendance at 50 people. NPR also cites a WHO estimate that funeral practices contributed to about 80 percent of cases in Sierra Leone and 60 percent in Guinea during the 2014-2016 West Africa outbreak, which is historical context rather than a figure for this outbreak.",
+    "acceptance_description": "STAT News, carrying Associated Press reporting on 22 July 2026, said some communities refuse to let burial teams operate because they prefer traditional burials, and that on several occasions burial teams have needed security-force escorts to complete safe and dignified burials; it also reported a burial team member injured when assailants threw stones at the team vehicle after a burial in Bunia. Radio Okapi (27 July 2026) reported recurrent refusal of dignified and secure burials alongside refusal of other barrier measures across the five affected provinces. Euronews (24 July 2026, citing AP) listed refusal of safe burials among the factors deterring testing and care-seeking. No outlet quantified the share of burials refused. Social-media corroboration from earlier in the outbreak: an AP Archive video posted to YouTube on 28 May 2026 (footage filmed 23 May 2026 in Rwampara, Ituri) shows Congolese army soldiers and police in riot gear escorting ambulances carrying Ebola victims to cemetery sites, with a named Red Cross team leader saying communities need education on transmission and that bodies must be secured until laid to rest with dignity; the same video reports that residents set fire to an Ebola treatment centre after authorities prevented them from retrieving the body of a local man, and that authorities banned funeral wakes and gatherings of more than 50 people. Further social-media corroboration: CGTN Africa's Facebook page (post date not shown) reported that Ebola burial teams in Bunia, eastern DR Congo, face rising attacks and mistrust and work in 'difficult and complex conditions' shaped by fear and uncertainty, and framed community engagement as central to improving trust. No incident numbers were given and no public comments were retrievable. Responder-side operational account: the DRC Red Cross's own X account posted on 23 May 2026 (French) that its volunteers were carrying out safe and dignified burials of people suspected of having died of Ebola in Bunia, and listed Bunia, Rwampara, Bambu, Nyakunde and Mongbwalu as affected health zones with Mongbwalu as the epicentre. The post documents that the safe-burial system was operating in the epicentre zones in late May but says nothing about refusal rates or community reaction; engagement was very low (around 234 views, 4 likes, no replies). Additional reporting processed on 11 August 2026. Associated Press copy carried by PBS News (18 July 2026) quotes Dr Adelard Lufongola, an operations manager for the response, saying members of the various response teams have been held captive and that burial teams have been threatened in several cemeteries and communities, and reports that restrictions on traditional funerals involving washing and preparing the body have angered residents. NPR (29 May 2026) reports that demands by relatives for a body to be released for traditional burial were the trigger for at least one attack on a treatment centre, and adds two mitigating details: Medecins Sans Frontieres physician Micaela Serafini describes body bags redesigned with a transparent panel through which the face of the deceased can be seen, which NPR says has improved family acceptance, and NPR reports local authorities capping funeral attendance at 50 people. NPR also cites a WHO estimate that funeral practices contributed to about 80 percent of cases in Sierra Leone and 60 percent in Guinea during the 2014-2016 West Africa outbreak, which is historical context rather than a figure for this outbreak. Mid-August update. Associated Press copy carried by ABC News (15 August 2026) reports that bans on families preparing bodies for burial themselves have angered residents and fed distrust of the response. TIME (22 July 2026) reports that burial teams are frequently targeted in cemeteries and identifies the clash between Ebola burial protocols and traditional rites of washing and preparing the body as a particular source of tension; neither outlet quantifies refusals. Rumour-driven burial violence documented by fact-checkers: an AFP Afrique fact-check published by EDMO Belux on 16 June 2026 (French) reports that some families believe the bodies of relatives are not handed back because health workers traffic the organs of the dead, and describes an incident in Bunia in which relatives beat burial workers close to death because they believed the coffin they had been given was empty. The rumour content itself is recorded separately in its own acceptance record; no share of burials refused is given.",
     "direction": "falling_acceptance",
     "confidence": "high"
   },
@@ -105,7 +135,8 @@
       "STAT News",
       "YouTube",
       "X/Twitter",
-      "Facebook"
+      "Facebook",
+      "EDMO Belux (AFP Afrique fact-check)"
     ],
     "source_history": [
       {
@@ -179,6 +210,24 @@
         "date_published": null,
         "date_accessed": "2026-08-11",
         "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/08/11/actualite/sante/loms-mise-sur-lengagement-communautaire-pour-stopper-lepidemie-en-ituri",
+        "date_published": "2026-08-11",
+        "date_accessed": "2026-08-18",
+        "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "EDMO Belux (AFP Afrique fact-check)",
+        "source_type": "social_media",
+        "url": "https://belux.edmo.eu/fr/endiguer-lpidmie-debola-une-tche-difficile-freine-par-la-dsinformation/",
+        "date_published": "2026-06-16",
+        "date_accessed": "2026-08-18",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -191,7 +240,7 @@
     "starting_date": null,
     "end_date": null,
     "topic": "treatment-centre avoidance and late presentation",
-    "acceptance_description": "Multiple outlets in late July 2026 describe rumours about Ebola treatment centres and fear of isolation pushing people to avoid screening and to present only when critically ill. Euronews (24 July, AP) and Radio Okapi (27 July) both report that rumours about treatment centres, fear of isolation and refusal of safe burials deter testing and delay care-seeking. HumAngle (21 July), quoting a Musienene/North Kivu civil society president, reported a belief that \"those who go to the Ebola treatment centre must die\", and said treatment facilities had been set ablaze by populations dissatisfied with care. STAT News (22 July, AP) reported that more than 60 percent of deaths occur in the community before people access care. Social-media sources corroborate the mechanism at ground level: an AP Archive video posted to YouTube on 10 June 2026 from Mongbwalu, Ituri, quotes the hospital director saying many people hesitate to seek care out of fear of the disease and \"prefer to come when it's too late\", with deaths on arrival or within 12-24 hours, and links this to community mistrust of medical institutions and prior violence against the facility (a treatment tent burned, the hospital attacked). An Al Jazeera English YouTube report of 2 July 2026 from Bunia says containment is hampered by widespread mistrust and misinformation, with some residents questioning whether the disease is genuine and treatment centres having been attacked. The IFRC's official X account (2 June 2026) warned that false information discourages people from seeking treatment, from reporting symptoms and from participating in contact tracing. Further social-media corroboration retrieved on 11 August 2026: MSF's DR Congo Facebook page carries a statement by the organisation's deputy director of operations, published around the time of the WHO Director-General's visit to Bunia (the retrieved view of the post shows no year, so the date is not fixed here), saying that many health facilities are overwhelmed and access to routine care is disrupted \"while many people remain home, too frightened to seek treatment\". This attributes the avoidance to fear of the disease and of the facilities rather than to denial, and comes from the largest clinical provider in the response rather than from a news outlet.",
+    "acceptance_description": "Multiple outlets in late July 2026 describe rumours about Ebola treatment centres and fear of isolation pushing people to avoid screening and to present only when critically ill. Euronews (24 July, AP) and Radio Okapi (27 July) both report that rumours about treatment centres, fear of isolation and refusal of safe burials deter testing and delay care-seeking. HumAngle (21 July), quoting a Musienene/North Kivu civil society president, reported a belief that \"those who go to the Ebola treatment centre must die\", and said treatment facilities had been set ablaze by populations dissatisfied with care. STAT News (22 July, AP) reported that more than 60 percent of deaths occur in the community before people access care. Social-media sources corroborate the mechanism at ground level: an AP Archive video posted to YouTube on 10 June 2026 from Mongbwalu, Ituri, quotes the hospital director saying many people hesitate to seek care out of fear of the disease and \"prefer to come when it's too late\", with deaths on arrival or within 12-24 hours, and links this to community mistrust of medical institutions and prior violence against the facility (a treatment tent burned, the hospital attacked). An Al Jazeera English YouTube report of 2 July 2026 from Bunia says containment is hampered by widespread mistrust and misinformation, with some residents questioning whether the disease is genuine and treatment centres having been attacked. The IFRC's official X account (2 June 2026) warned that false information discourages people from seeking treatment, from reporting symptoms and from participating in contact tracing. Further social-media corroboration retrieved on 11 August 2026: MSF's DR Congo Facebook page carries a statement by the organisation's deputy director of operations, published around the time of the WHO Director-General's visit to Bunia (the retrieved view of the post shows no year, so the date is not fixed here), saying that many health facilities are overwhelmed and access to routine care is disrupted \"while many people remain home, too frightened to seek treatment\". This attributes the avoidance to fear of the disease and of the facilities rather than to denial, and comes from the largest clinical provider in the response rather than from a news outlet. Radio Okapi (11 August 2026, French), reporting a WHO push for community engagement in Ituri, identifies late presentation at treatment centres as a major obstacle in the province, saying it leads to avoidable deaths in communities and homes, and describes the aim of the engagement work as getting residents to report suspected cases early and to seek care as soon as symptoms appear. No measure of the delay is given. Further rumour mechanism documented by fact-checkers: the AFP Afrique fact-check published by EDMO Belux (16 June 2026, French) reports rumours accusing doctors of 'inventing Ebola' and asserting that the treatment centres kill the patients, and says these have pushed some families to hide sick relatives at home, causing further infections. This names active concealment of patients, not only late arrival, as an outcome of the rumour environment; the fact-check gives no measure of how many families do this.",
     "direction": "falling_acceptance",
     "confidence": "high"
   },
@@ -249,7 +298,8 @@
   {
     "source": [
       "The Canberra Times",
-      "PBS News (AP)"
+      "PBS News (AP)",
+      "TIME"
     ],
     "source_history": [
       {
@@ -269,16 +319,25 @@
         "date_published": "2026-07-18",
         "date_accessed": "2026-08-11",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "TIME",
+        "source_type": "news_outlet",
+        "url": "https://time.com/article/2026/07/22/angry-mobs-are-attacking-health-workers-in-congo-it-will-only-make-the-ebola-outbreak-worse/",
+        "date_published": "2026-07-22",
+        "date_accessed": "2026-08-18",
+        "language": "en"
       }
     ],
     "geography": [
       "Ituri",
       "Nyakunde"
     ],
-    "starting_date": null,
-    "end_date": null,
+    "starting_date": "2026-07-15",
+    "end_date": "2026-07-15",
     "topic": "violence at a health facility and patients absconding",
-    "acceptance_description": "The Canberra Times (17 July 2026, Australian Associated Press wire) reported that a crowd, including relatives of a patient, stormed Nyakunde hospital in Ituri province on the preceding Wednesday afternoon and evening, throwing stones and damaging the perimeter fence. The trigger was the death of a woman admitted to give birth who developed severe anaemia; the hospital had refused blood donations offered by her family because transfusions are prohibited during an Ebola outbreak. Up to 10 Ebola patients fled the facility, staff evacuated, and some patients too ill to leave were left without treatment. The article framed the incident as part of a pattern of mistrust of medical teams, community resistance and insecurity disrupting containment. The exact calendar date of the attack is not stated unambiguously in the article. Corroboration: Associated Press copy carried by PBS News (18 July 2026) describes the same episode as the most recent attack at that point, saying residents attacked a hospital and a nearby treatment centre in Nyakunde on the preceding Wednesday and that treatment and care were temporarily halted at the Nyakunde centre afterwards.",
+    "acceptance_description": "The Canberra Times (17 July 2026, Australian Associated Press wire) reported that a crowd, including relatives of a patient, stormed Nyakunde hospital in Ituri province on the preceding Wednesday afternoon and evening, throwing stones and damaging the perimeter fence. The trigger was the death of a woman admitted to give birth who developed severe anaemia; the hospital had refused blood donations offered by her family because transfusions are prohibited during an Ebola outbreak. Up to 10 Ebola patients fled the facility, staff evacuated, and some patients too ill to leave were left without treatment. The article framed the incident as part of a pattern of mistrust of medical teams, community resistance and insecurity disrupting containment. The exact calendar date of the attack is not stated unambiguously in the article. Corroboration: Associated Press copy carried by PBS News (18 July 2026) describes the same episode as the most recent attack at that point, saying residents attacked a hospital and a nearby treatment centre in Nyakunde on the preceding Wednesday and that treatment and care were temporarily halted at the Nyakunde centre afterwards. TIME (22 July 2026) dates the episode to 15 July 2026, saying crowds including relatives of a patient stormed Nyakunde hospital, threw stones and damaged its perimeter fence. That narrows the calendar date left ambiguous in the earlier wire copy, and is consistent with the 'preceding Wednesday' framing used by the 17-18 July reports.",
     "direction": "falling_acceptance",
     "confidence": "med"
   },
@@ -393,7 +452,8 @@
   },
   {
     "source": [
-      "YouTube"
+      "YouTube",
+      "Facebook"
     ],
     "source_history": [
       {
@@ -404,6 +464,15 @@
         "date_published": "2026-05-24",
         "date_accessed": "2026-07-28",
         "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Facebook",
+        "source_type": "social_media",
+        "url": "https://www.facebook.com/anadoluagencyfr/posts/des-habitants-ont-incendi%C3%A9-un-centre-de-traitement-ebola-soutenu-par-m%C3%A9decins-sa/1304791148408084/",
+        "date_published": "2026-05-25",
+        "date_accessed": "2026-08-18",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -413,7 +482,7 @@
     "starting_date": null,
     "end_date": null,
     "topic": "second treatment-centre arson (Mongbwalu) and patients absconding",
-    "acceptance_description": "A YouTube news-aggregation channel (VERTEX) published a video on 24 May 2026 reporting that angry residents burned down a second Ebola treatment centre in one week, this time a Medecins Sans Frontieres facility in Mongbwalu, Ituri, and that 18 suspected Ebola patients fled into surrounding communities and could not subsequently be located by health officials. The video description attributes part of the community resistance to funeral restrictions rather than to misunderstanding alone. Viewer comments on the video expressed shock and frustration, with commenters noting that destroying the facility endangers people and that a lack of trust in authority is driving the violence. Treated as a distinct episode from the Rwampara arson; the account is a secondary aggregator rather than a first-hand local source, so the incident details rest on its reporting.",
+    "acceptance_description": "A YouTube news-aggregation channel (VERTEX) published a video on 24 May 2026 reporting that angry residents burned down a second Ebola treatment centre in one week, this time a Medecins Sans Frontieres facility in Mongbwalu, Ituri, and that 18 suspected Ebola patients fled into surrounding communities and could not subsequently be located by health officials. The video description attributes part of the community resistance to funeral restrictions rather than to misunderstanding alone. Viewer comments on the video expressed shock and frustration, with commenters noting that destroying the facility endangers people and that a lack of trust in authority is driving the violence. Treated as a distinct episode from the Rwampara arson; the account is a secondary aggregator rather than a first-hand local source, so the incident details rest on its reporting. Wire-agency corroboration on social media: Anadolu Agency's French-language Facebook page posted on 25 May 2026 (French) that residents had burned an Ebola treatment centre supported by Medecins Sans Frontieres in eastern DR Congo, causing 13 suspected patients to flee who remained untraceable, and described it as the second attack on Ebola-related health infrastructure in a week against a background of growing tensions between local populations and health authorities. This independently confirms the arson and the absconding of suspected patients, but gives 13 rather than the 18 reported by the aggregator video and does not name the locality, so the count remains unresolved. Visible comments were distant commentary rather than local voices.",
     "direction": "falling_acceptance",
     "confidence": "med"
   },
@@ -422,7 +491,8 @@
       "X/Twitter",
       "ABC News (AP)",
       "Taipei Times (AP)",
-      "PBS News (AP)"
+      "PBS News (AP)",
+      "TIME"
     ],
     "source_history": [
       {
@@ -469,6 +539,15 @@
         "date_published": "2026-07-18",
         "date_accessed": "2026-08-11",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "TIME",
+        "source_type": "news_outlet",
+        "url": "https://time.com/article/2026/07/22/angry-mobs-are-attacking-health-workers-in-congo-it-will-only-make-the-ebola-outbreak-worse/",
+        "date_published": "2026-07-22",
+        "date_accessed": "2026-08-18",
+        "language": "en"
       }
     ],
     "geography": [
@@ -479,7 +558,7 @@
     "starting_date": "2026-05-15",
     "end_date": "2026-07-08",
     "topic": "violence against Ebola responders (aggregate tally)",
-    "acceptance_description": "UN OCHA's official X account posted on 8 July 2026 that escalating violence against Ebola responders in eastern DR Congo is undermining containment, and that since 15 May partners had recorded 76 security incidents targeting response teams and aid workers, with at least 45 people injured. This is the only quantified aggregate of anti-responder violence retrieved from social media in this run; the post does not break the incidents down by province, health zone or perpetrator, and does not distinguish community hostility from armed-group attacks. Update from later reporting: Associated Press copy carried by ABC News (3 August 2026) and the Taipei Times (4 August 2026) reports at least 12 attacks on health facilities since mid-May. That tally is much smaller than OCHA's 76 security incidents because it counts attacks on facilities rather than all security incidents affecting response teams and aid workers; the two figures are not directly comparable and no outlet reconciles them. Independent social-media corroboration of the pattern rather than the tally: Reuters Africa's X account posted on 15 June 2026 that one month after cases were confirmed in eastern Congo the true scale of the outbreak remained unknown, with major data gaps and persistent, sometimes violent, community resistance hampering the response, according to health workers and officials. No incident count is given in the post. Post text taken from search-result extracts (X returned HTTP 402 to direct fetching). Provenance of the AP '12 attacks' figure: PBS News (18 July 2026) carries the earliest AP version found, attributing 'at least 12 attacks' during the outbreak to Pierre Akilimali, incident manager for the Ebola response, speaking at a press briefing, and describing them as angry mobs storming treatment centres and targeting response teams in the field. The same figure was still being reported on 3-4 August, so it appears not to have been updated over roughly two weeks rather than to reflect a halt in incidents.",
+    "acceptance_description": "UN OCHA's official X account posted on 8 July 2026 that escalating violence against Ebola responders in eastern DR Congo is undermining containment, and that since 15 May partners had recorded 76 security incidents targeting response teams and aid workers, with at least 45 people injured. This is the only quantified aggregate of anti-responder violence retrieved from social media in this run; the post does not break the incidents down by province, health zone or perpetrator, and does not distinguish community hostility from armed-group attacks. Update from later reporting: Associated Press copy carried by ABC News (3 August 2026) and the Taipei Times (4 August 2026) reports at least 12 attacks on health facilities since mid-May. That tally is much smaller than OCHA's 76 security incidents because it counts attacks on facilities rather than all security incidents affecting response teams and aid workers; the two figures are not directly comparable and no outlet reconciles them. Independent social-media corroboration of the pattern rather than the tally: Reuters Africa's X account posted on 15 June 2026 that one month after cases were confirmed in eastern Congo the true scale of the outbreak remained unknown, with major data gaps and persistent, sometimes violent, community resistance hampering the response, according to health workers and officials. No incident count is given in the post. Post text taken from search-result extracts (X returned HTTP 402 to direct fetching). Provenance of the AP '12 attacks' figure: PBS News (18 July 2026) carries the earliest AP version found, attributing 'at least 12 attacks' during the outbreak to Pierre Akilimali, incident manager for the Ebola response, speaking at a press briefing, and describing them as angry mobs storming treatment centres and targeting response teams in the field. The same figure was still being reported on 3-4 August, so it appears not to have been updated over roughly two weeks rather than to reflect a halt in incidents. TIME (22 July 2026) reports dozens of attacks against medical facilities and response teams since the outbreak began in May and says health workers have been held captive in some zones. Its 'dozens' sits between the AP count of facility attacks and the OCHA count of security incidents, but the magazine gives no tally of its own, so the aggregate remains unreconciled.",
     "direction": "falling_acceptance",
     "confidence": "med"
   },
@@ -490,7 +569,11 @@
       "X/Twitter",
       "Radio Okapi",
       "Congo Quotidien",
-      "NPR"
+      "NPR",
+      "ABC News (AP)",
+      "NBC News",
+      "EDMO Belux (AFP Afrique fact-check)",
+      "Lokuta Mabe (Kinshasa News Lab fact-check)"
     ],
     "source_history": [
       {
@@ -564,6 +647,42 @@
         "date_published": "2026-05-29",
         "date_accessed": "2026-08-11",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "ABC News (AP)",
+        "source_type": "news_outlet",
+        "url": "https://abcnews.com/International/wireStory/congos-fast-moving-ebola-outbreak-countrys-worst-2300-135706724",
+        "date_published": "2026-08-17",
+        "date_accessed": "2026-08-18",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "NBC News",
+        "source_type": "news_outlet",
+        "url": "https://www.nbcnews.com/health/health-news/ebola-outbreak-congo-worst-record-2300-dead-rcna592949",
+        "date_published": "2026-08-17",
+        "date_accessed": "2026-08-18",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "EDMO Belux (AFP Afrique fact-check)",
+        "source_type": "social_media",
+        "url": "https://belux.edmo.eu/fr/endiguer-lpidmie-debola-une-tche-difficile-freine-par-la-dsinformation/",
+        "date_published": "2026-06-16",
+        "date_accessed": "2026-08-18",
+        "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "Lokuta Mabe (Kinshasa News Lab fact-check)",
+        "source_type": "social_media",
+        "url": "https://lokutamabe.com/2026/05/18/ebola-en-rdc-quand-les-rumeurs-tuent-autant-que-le-virus",
+        "date_published": "2026-05-18",
+        "date_accessed": "2026-08-18",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -576,7 +695,7 @@
     "starting_date": null,
     "end_date": null,
     "topic": "'the disease is not real' denial narrative (MISINFORMATION)",
-    "acceptance_description": "MISINFORMATION - the following claims are false and are recorded because they are circulating, not because they are true. A recurring denial narrative that Ebola is not real is visible across several public social-media posts. KTN News Kenya's Facebook page (11 June 2026) shared a story headlined \"'No Ebola here': misinformation stalls DR Congo response\", saying distrust is spreading alongside the virus. An Al Jazeera English YouTube report from Bunia (2 July 2026) says some residents question whether the disease is genuine and that authorities are countering this through community volunteers, local transport workers and government billboards. An Al Jazeera Facebook video post (date not shown) reporting seven recovered patients leaving an Ebola treatment centre also states that authorities are \"battling claims the outbreak isn't real\". On the Facebook page of an international broadcaster (Arise News, 20 May 2026, post about more than 100 people quarantined in Uganda), a commenter asserted there is no virus, that it is not contagious, that people are being deliberately poisoned and that it is a population-control scheme tied to vaccines - a single conspiratorial comment on an international page rather than a local voice, and weighted accordingly. Search results also surfaced X posts relaying a TikTok video in which a woman said to be from DR Congo claimed Ebola exists only on social media; those posts could not be opened and are logged here as an unverified second-hand rumour rather than a confirmed signal. Additional social-media signal on a related but distinct sub-narrative: a prominent Congolese journalist's X account posted on 19 May 2026 (French) that the epidemic had spread to four health zones with cases in Butembo and Goma, and that the health minister publicly acknowledged the role of mystical beliefs in the spread - i.e. that part of the population attributes the deaths to witchcraft or a curse rather than to a virus. This is an official acknowledgement of the belief circulating, not an endorsement of it; the mystical explanation is false. Post text taken from search-result extracts because X returned HTTP 402 to direct fetching. Update from 10 August 2026 reporting. Radio Okapi and Congo Quotidien (both 10 August 2026, French) carry an assessment by misinformation specialist Andre-Michel Essoungou that false information circulating in communities in North Kivu and Ituri is feeding mistrust, generating resistance to health interventions and delaying patients' care-seeking and hospitalisation; he frames restoring trust between the population and response teams as the central challenge for slowing transmission and recommends genuine dialogue with communities rather than top-down messaging, greater involvement of local and influential leaders, and verification of information by journalists and social-media users. Neither article gives incident counts or case figures. Earlier, NPR (29 May 2026) recorded three specific false claims in circulation - that Ebola is not real, that humanitarian workers are present for profit, and that aid groups are withholding medicines and vaccines that exist - with Africa CDC Director-General Jean Kaseya quoted saying people believe medicines and vaccines exist but are being withheld, while indicating this is a minority view.",
+    "acceptance_description": "MISINFORMATION - the following claims are false and are recorded because they are circulating, not because they are true. A recurring denial narrative that Ebola is not real is visible across several public social-media posts. KTN News Kenya's Facebook page (11 June 2026) shared a story headlined \"'No Ebola here': misinformation stalls DR Congo response\", saying distrust is spreading alongside the virus. An Al Jazeera English YouTube report from Bunia (2 July 2026) says some residents question whether the disease is genuine and that authorities are countering this through community volunteers, local transport workers and government billboards. An Al Jazeera Facebook video post (date not shown) reporting seven recovered patients leaving an Ebola treatment centre also states that authorities are \"battling claims the outbreak isn't real\". On the Facebook page of an international broadcaster (Arise News, 20 May 2026, post about more than 100 people quarantined in Uganda), a commenter asserted there is no virus, that it is not contagious, that people are being deliberately poisoned and that it is a population-control scheme tied to vaccines - a single conspiratorial comment on an international page rather than a local voice, and weighted accordingly. Search results also surfaced X posts relaying a TikTok video in which a woman said to be from DR Congo claimed Ebola exists only on social media; those posts could not be opened and are logged here as an unverified second-hand rumour rather than a confirmed signal. Additional social-media signal on a related but distinct sub-narrative: a prominent Congolese journalist's X account posted on 19 May 2026 (French) that the epidemic had spread to four health zones with cases in Butembo and Goma, and that the health minister publicly acknowledged the role of mystical beliefs in the spread - i.e. that part of the population attributes the deaths to witchcraft or a curse rather than to a virus. This is an official acknowledgement of the belief circulating, not an endorsement of it; the mystical explanation is false. Post text taken from search-result extracts because X returned HTTP 402 to direct fetching. Update from 10 August 2026 reporting. Radio Okapi and Congo Quotidien (both 10 August 2026, French) carry an assessment by misinformation specialist Andre-Michel Essoungou that false information circulating in communities in North Kivu and Ituri is feeding mistrust, generating resistance to health interventions and delaying patients' care-seeking and hospitalisation; he frames restoring trust between the population and response teams as the central challenge for slowing transmission and recommends genuine dialogue with communities rather than top-down messaging, greater involvement of local and influential leaders, and verification of information by journalists and social-media users. Neither article gives incident counts or case figures. Earlier, NPR (29 May 2026) recorded three specific false claims in circulation - that Ebola is not real, that humanitarian workers are present for profit, and that aid groups are withholding medicines and vaccines that exist - with Africa CDC Director-General Jean Kaseya quoted saying people believe medicines and vaccines exist but are being withheld, while indicating this is a minority view. Corroboration in mid-August wire copy: Associated Press stories carried by ABC News and NBC News (both 17 August 2026) list misinformation asserting that Ebola is not real among the main obstacles to the response, alongside strikes by unpaid health workers, rebel-group threats, poor roads and anger in long-traumatised communities. Neither story quantifies how widely the claim is believed. Update from fact-checking sources documenting the social-media vector, retrieved 18 August 2026. An AFP Afrique fact-check published by EDMO Belux on 16 June 2026 (French) identifies a video circulating on X in which the speaker asserts there is no Ebola in the country and that the only place there is Ebola is on social media and in the international media; the fact-checkers report the post had more than 41,000 likes as of 12 June 2026. This corroborates and dates the second-hand denial video logged as unverified in an earlier run, and attaches a reach figure to it. The same fact-check reports that denial delays presentation to hospital and that families refuse to give information about their contacts, and cites an ActionAid estimate that one in three people in Ituri rejected the reality of Ebola at that date - the first quantified estimate of denial prevalence recorded here, from an NGO statement rather than from a survey published with methods. A separate fact-check by Lokuta Mabe, the fact-checking programme of Kinshasa News Lab (18 May 2026, French), documents the mystical sub-narrative at community level in Mongbwalu, Ituri: a rumour that a pastor had burned fetishes and that the deaths were supernatural punishment, which the outlet says led communities to treat the deaths as a mystical affair and not to report them, delaying alerts; it quotes the health minister telling the public that this is not a mystical illness, not sorcery, and that people should not hide with the disease. That piece also notes an early institutional error - a case initially reported as confirmed in Kinshasa that in fact tested negative - as a separate source of public confusion.",
     "direction": "falling_acceptance",
     "confidence": "high"
   },
@@ -609,7 +728,8 @@
   },
   {
     "source": [
-      "X/Twitter"
+      "X/Twitter",
+      "YouTube"
     ],
     "source_history": [
       {
@@ -620,24 +740,36 @@
         "date_published": "2026-06-09",
         "date_accessed": "2026-07-28",
         "language": "sw"
+      },
+      {
+        "agent": "social",
+        "source": "YouTube",
+        "source_type": "social_media",
+        "url": "https://www.youtube.com/watch?v=kcWDy2DF5yo",
+        "date_published": null,
+        "date_accessed": "2026-08-18",
+        "language": "fr"
       }
     ],
     "geography": [
       "Democratic Republic of the Congo",
       "North Kivu",
-      "Ituri"
+      "Ituri",
+      "Bunia"
     ],
     "starting_date": null,
     "end_date": null,
     "topic": "gatherings: weddings continue under leader-imposed attendance limits",
-    "acceptance_description": "TRT Afrika's Swahili X account posted on 9 June 2026 (original in Swahili; translated) that in areas of eastern DR Congo with many reported Ebola infections some families decided to go ahead with relatives' wedding plans, but that local authorities and religious leaders had set out procedures to be followed to reduce the number of people who could attend the celebrations. This is a mixed acceptance signal: social gatherings are not being abandoned, but community and faith leaders are securing partial compliance through negotiated attendance caps rather than outright bans - the same leader-mediated mechanism that Congolese civil society has been urging for the wider response. Single post; no engagement figures or replies retrieved.",
+    "acceptance_description": "TRT Afrika's Swahili X account posted on 9 June 2026 (original in Swahili; translated) that in areas of eastern DR Congo with many reported Ebola infections some families decided to go ahead with relatives' wedding plans, but that local authorities and religious leaders had set out procedures to be followed to reduce the number of people who could attend the celebrations. This is a mixed acceptance signal: social gatherings are not being abandoned, but community and faith leaders are securing partial compliance through negotiated attendance caps rather than outright bans - the same leader-mediated mechanism that Congolese civil society has been urging for the wider response. Single post; no engagement figures or replies retrieved. Further partial-compliance signal from the same period, retrieved 18 August 2026: an AFP video report circulated on YouTube (late May 2026; the exact publication date was not visible in the retrieved view) shows Catholic worshippers attending mass in a church in Bunia, Ituri, despite the ban on gatherings of more than 50 people, with handwashing and disinfection points installed at the church entrance and a deacon distributing hand sanitiser to those attending. The attendance restriction was therefore not observed while barrier measures were - the same mixed pattern of partial, leader-mediated compliance rather than outright refusal or full compliance. The video could not be opened directly (YouTube returned a redirect to a rate-limit page), so its content is taken from search-result extracts.",
     "direction": "mixed",
     "confidence": "low"
   },
   {
     "source": [
       "Facebook",
-      "Radio Okapi"
+      "Radio Okapi",
+      "The Irish Times",
+      "YouTube"
     ],
     "source_history": [
       {
@@ -657,6 +789,24 @@
         "date_published": "2026-08-07",
         "date_accessed": "2026-08-11",
         "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "The Irish Times",
+        "source_type": "news_outlet",
+        "url": "https://www.irishtimes.com/world/africa/2026/08/02/we-will-all-die-from-ebola-here-virus-stalks-crowded-camps-in-congo/",
+        "date_published": "2026-08-04",
+        "date_accessed": "2026-08-18",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "YouTube",
+        "source_type": "social_media",
+        "url": "https://www.youtube.com/watch?v=7ynccHi7T2I",
+        "date_published": "2026-06-14",
+        "date_accessed": "2026-08-18",
+        "language": "en"
       }
     ],
     "geography": [
@@ -667,7 +817,7 @@
     "starting_date": null,
     "end_date": null,
     "topic": "growing distrust in displacement camps",
-    "acceptance_description": "Reuters' Facebook page posted on 14 June 2026 that health workers are struggling to contain Ebola in Congo's displacement camps as distrust grows, pointing to camp populations as a specific setting where community confidence in the response is deteriorating. The Facebook caption itself carries little detail beyond the headline (roughly 188 reactions). Visible comments on the post included speculation about the disease's origins and calls for alternative treatments - MISINFORMATION-adjacent audience reactions on an international wire service's page rather than local voices, so weighted low. Recorded as a distinct setting (displacement camps) not covered by the other acceptance records; no post retrieved in this run names the specific camps or provinces. Radio Okapi (7 August 2026, French) reports that Ebola has reached displacement camps in Ituri and North Kivu and that fear of Ebola is itself reducing attendance at health facilities among displaced people, alongside extreme overcrowding and lack of access to basic care in the sites. The article gives no camp-level case figures and no direct measure of trust in responders.",
+    "acceptance_description": "Reuters' Facebook page posted on 14 June 2026 that health workers are struggling to contain Ebola in Congo's displacement camps as distrust grows, pointing to camp populations as a specific setting where community confidence in the response is deteriorating. The Facebook caption itself carries little detail beyond the headline (roughly 188 reactions). Visible comments on the post included speculation about the disease's origins and calls for alternative treatments - MISINFORMATION-adjacent audience reactions on an international wire service's page rather than local voices, so weighted low. Recorded as a distinct setting (displacement camps) not covered by the other acceptance records; no post retrieved in this run names the specific camps or provinces. Radio Okapi (7 August 2026, French) reports that Ebola has reached displacement camps in Ituri and North Kivu and that fear of Ebola is itself reducing attendance at health facilities among displaced people, alongside extreme overcrowding and lack of access to basic care in the sites. The article gives no camp-level case figures and no direct measure of trust in responders. The Irish Times (4 August 2026), reporting from displacement sites around Bunia, found residents both frightened and sceptical: a site president said he feared everyone in the camp would die of Ebola, while another resident described responders as people who come, carry out investigations and then leave saying the funding has run out. The paper reports that a number of families declined testing because they did not trust the authorities, after years of perceived neglect. No proportion of refusals is given. Social-media corroboration retrieved 18 August 2026: a YouTube news-aggregation channel (VERTEX) published a video on 14 June 2026 whose description states that health officials in eastern DR Congo say disbelief and mistrust are hindering efforts to contain Ebola in and around a displacement camp, and whose title frames scepticism, the absence of a vaccine and rising deaths as the central problem. The channel is a secondary aggregator relaying agency material rather than a local source, no camp is named, and the video itself could not be opened (YouTube returned a redirect to a rate-limit page), so this is taken from search-result extracts.",
     "direction": "falling_acceptance",
     "confidence": "low"
   },
@@ -676,7 +826,8 @@
       "Radio Okapi",
       "Congo Quotidien",
       "Radio Moto",
-      "X/Twitter"
+      "X/Twitter",
+      "Reporter.cd"
     ],
     "source_history": [
       {
@@ -714,20 +865,49 @@
         "date_published": "2026-07-29",
         "date_accessed": "2026-08-11",
         "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/08/12/actualite/sante/ebola-butembo-long-rehdo-appelle-les-autorites-sanctionner-la-resistance",
+        "date_published": "2026-08-12",
+        "date_accessed": "2026-08-18",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/08/16/actualite/sante/ebola-butembo-mgr-sikuli-appelle-les-familles-la-responsabilite",
+        "date_published": "2026-08-16",
+        "date_accessed": "2026-08-18",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Reporter.cd",
+        "source_type": "news_outlet",
+        "url": "https://www.reporter.cd/nord-kivu-wazalendo-groupes-de-pression-et-mouvements-citoyens-sunissent-pour-freiner-la-propagation-debola-a-butembo/",
+        "date_published": "2026-08-11",
+        "date_accessed": "2026-08-18",
+        "language": "fr"
       }
     ],
     "geography": [
       "North Kivu",
       "Butembo",
       "Beni",
-      "Katwa"
+      "Katwa",
+      "Kyaghala",
+      "Mizebere"
     ],
     "starting_date": "2026-07-30",
-    "end_date": "2026-08-01",
+    "end_date": "2026-08-16",
     "topic": "new wave of resistance to burials and patient evacuation in Butembo and Beni",
-    "acceptance_description": "Radio Okapi and Congo Quotidien (both 3 August 2026) report a fresh cluster of resistance to Ebola response teams in North Kivu, in the cities of Butembo and Beni, distinct from the earlier Ituri incidents. In Butembo's Kyaghala neighbourhood on Friday 31 July a safe-burial team was confronted by residents who demanded the coffin be opened to verify the identity of the deceased, who was suspected of having died of Ebola; both outlets say a video circulating on social media showed several young people handling the body despite safe-burial precautions. In Beni's Cite Belge neighbourhood on Saturday 1 August residents opposed the transfer of a suspected Ebola patient to a treatment centre and the ambulance was stoned, requiring police intervention. Both outlets also report that Crinovic hospital and the Zawadi health post in Butembo were burned between 30 July and 1 August, and recall an attempted attack on the Katwa Ebola treatment centre on 11 June; local sources attribute the acts to rumours about the response teams. Butembo is described as the epicentre of the epidemic in the province. Authorities are quoted warning that each refused evacuation or unsecured burial risks generating further cases, and both outlets draw a comparison with the rumour-driven disruption of the 2018-2020 North Kivu response. Additional local detail on the Kyaghala episode, and an instance of community self-policing: the Butembo community radio Radio Moto reported on 30 July 2026 (French) that members of the transport association ACMPROBENNE handled the body of a person confirmed positive for Ebola at the Kyaghala parking area in Bulengera commune without safety protocols; the association's president held a press conference, said five members had been identified and suspended (adding that those men had since disappeared), banned association meetings at that parking area indefinitely, described the men as a danger to the community and to the association, and used the occasion to brief drivers on Ebola prevention. This report is dated one day before the 31 July coffin-opening confrontation reported by Radio Okapi and Congo Quotidien, so the two accounts may concern the same body or two separate incidents in the same neighbourhood; the sources do not reconcile them. Note on provenance: this is a community-radio website report, not a social-media post, logged here because it independently corroborates and extends the incident this record describes. Divergent social-media account of the same arson attacks: a Congolese press-review account on X posted on 29 July 2026 (French) that the Zawadi health post was attacked on 27 July and the Crinovic hospital centre during the night of 28-29 July, i.e. several days earlier than the 30 July-1 August window given by Radio Okapi and Congo Quotidien, and that both were attacked by unknown persons \"against a background of rumours accusing health workers of deliberately spreading Ebola\" (that accusation is false). The same post says no deaths were reported in the attacks and puts Butembo at 220 cases as the North Kivu epicentre. The dating conflict is unresolved and is logged separately in the other-findings file; it is not clear whether the two accounts describe one episode dated differently or two waves of attacks on the same two facilities.",
+    "acceptance_description": "Radio Okapi and Congo Quotidien (both 3 August 2026) report a fresh cluster of resistance to Ebola response teams in North Kivu, in the cities of Butembo and Beni, distinct from the earlier Ituri incidents. In Butembo's Kyaghala neighbourhood on Friday 31 July a safe-burial team was confronted by residents who demanded the coffin be opened to verify the identity of the deceased, who was suspected of having died of Ebola; both outlets say a video circulating on social media showed several young people handling the body despite safe-burial precautions. In Beni's Cite Belge neighbourhood on Saturday 1 August residents opposed the transfer of a suspected Ebola patient to a treatment centre and the ambulance was stoned, requiring police intervention. Both outlets also report that Crinovic hospital and the Zawadi health post in Butembo were burned between 30 July and 1 August, and recall an attempted attack on the Katwa Ebola treatment centre on 11 June; local sources attribute the acts to rumours about the response teams. Butembo is described as the epicentre of the epidemic in the province. Authorities are quoted warning that each refused evacuation or unsecured burial risks generating further cases, and both outlets draw a comparison with the rumour-driven disruption of the 2018-2020 North Kivu response. Additional local detail on the Kyaghala episode, and an instance of community self-policing: the Butembo community radio Radio Moto reported on 30 July 2026 (French) that members of the transport association ACMPROBENNE handled the body of a person confirmed positive for Ebola at the Kyaghala parking area in Bulengera commune without safety protocols; the association's president held a press conference, said five members had been identified and suspended (adding that those men had since disappeared), banned association meetings at that parking area indefinitely, described the men as a danger to the community and to the association, and used the occasion to brief drivers on Ebola prevention. This report is dated one day before the 31 July coffin-opening confrontation reported by Radio Okapi and Congo Quotidien, so the two accounts may concern the same body or two separate incidents in the same neighbourhood; the sources do not reconcile them. Note on provenance: this is a community-radio website report, not a social-media post, logged here because it independently corroborates and extends the incident this record describes. Divergent social-media account of the same arson attacks: a Congolese press-review account on X posted on 29 July 2026 (French) that the Zawadi health post was attacked on 27 July and the Crinovic hospital centre during the night of 28-29 July, i.e. several days earlier than the 30 July-1 August window given by Radio Okapi and Congo Quotidien, and that both were attacked by unknown persons \"against a background of rumours accusing health workers of deliberately spreading Ebola\" (that accusation is false). The same post says no deaths were reported in the attacks and puts Butembo at 220 cases as the North Kivu epicentre. The dating conflict is unresolved and is logged separately in the other-findings file; it is not clear whether the two accounts describe one episode dated differently or two waves of attacks on the same two facilities. The episode extended through mid-August and broadened from single incidents to a near-daily pattern. Radio Okapi (12 August 2026, French) reports the human-rights NGO REHDO, through coordinator Muhindo Wasivinywa, saying assaults on responders and arson of health structures occur almost every day in Butembo, with four health facilities burned and seven further arson attempts prevented, and asking security and judicial authorities to identify and try those responsible. Reporter.cd (11 August 2026, French) reports young people handling the bodies and coffins of Ebola victims in the Kyaghala and Mizebere neighbourhoods of Butembo. Radio Okapi (16 August 2026, French) reports Bishop Melchisedech Sikuli Paluku of Butembo-Beni publicly appealing to families who retrieve and handle the bodies of suspected Ebola victims before response teams arrive, warning that the practice endangers whole families and communities. None of these reports gives a rate of refused burials or evacuations.",
     "direction": "falling_acceptance",
-    "confidence": "med"
+    "confidence": "high"
   },
   {
     "source": [
@@ -804,7 +984,8 @@
   },
   {
     "source": [
-      "Radio Okapi"
+      "Radio Okapi",
+      "TIME"
     ],
     "source_history": [
       {
@@ -815,6 +996,15 @@
         "date_published": "2026-07-13",
         "date_accessed": "2026-08-04",
         "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "TIME",
+        "source_type": "news_outlet",
+        "url": "https://time.com/article/2026/07/22/angry-mobs-are-attacking-health-workers-in-congo-it-will-only-make-the-ebola-outbreak-worse/",
+        "date_published": "2026-07-22",
+        "date_accessed": "2026-08-18",
+        "language": "en"
       }
     ],
     "geography": [
@@ -825,7 +1015,7 @@
     "starting_date": null,
     "end_date": null,
     "topic": "community relays: assaults alongside emerging acceptance",
-    "acceptance_description": "Radio Okapi (13 July 2026) reports community health relays in Bunia facing daily insults, threats and physical assaults from residents resistant to Ebola messaging, while also describing partial gains. Three relays are assigned per avenue in the Bigo health area, and at the Kigonze displacement site relays were recruited from the displaced population themselves, which the report says reduced language and cultural barriers and was accompanied by a significant fall in community mortality linked to the virus. Relay Samuel Rehema is quoted saying the population is beginning to understand that the disease exists and that some people have even accepted voluntary testing. The article says relays are too few to cover all accessible zones of Bunia and that actors warn protecting community agents is essential to avoid uncontrolled transmission chains. Single outlet; acceptance is described as improving in awareness terms while violent resistance persists.",
+    "acceptance_description": "Radio Okapi (13 July 2026) reports community health relays in Bunia facing daily insults, threats and physical assaults from residents resistant to Ebola messaging, while also describing partial gains. Three relays are assigned per avenue in the Bigo health area, and at the Kigonze displacement site relays were recruited from the displaced population themselves, which the report says reduced language and cultural barriers and was accompanied by a significant fall in community mortality linked to the virus. Relay Samuel Rehema is quoted saying the population is beginning to understand that the disease exists and that some people have even accepted voluntary testing. The article says relays are too few to cover all accessible zones of Bunia and that actors warn protecting community agents is essential to avoid uncontrolled transmission chains. Single outlet; acceptance is described as improving in awareness terms while violent resistance persists. TIME (22 July 2026) reports the same site as an example in the other direction: where response teams brought community leaders into planning and decision-making, which the magazine illustrates with Kigonze camp, resistance fell and cooperation increased. The account is qualitative and drawn from interviews rather than from measured coverage.",
     "direction": "mixed",
     "confidence": "low"
   },
@@ -1197,6 +1387,228 @@
     "end_date": null,
     "topic": "fear-driven avoidance of routine (non-Ebola) health services",
     "acceptance_description": "Africanews and Radio Okapi (both 7 August 2026) report UNICEF figures showing that use of essential health services in the four main outbreak hotspots - Bunia, Mongbwalu, Nizi and Rwampara - fell by about 42 percent between April and June 2026, against a roughly 13 percent decline across Ituri province as a whole. Radio Okapi adds, from the same UNICEF material, that assisted deliveries fell 38 percent in Bunia, 30 percent in Rwampara and 70 percent in Nizi, that first antenatal consultations fell by about 28 percent in those three zones, and that first-dose measles vaccination in Mongbwalu fell 69 percent over the same period; it also cites one health centre whose monthly patient numbers dropped from about 500 before the epidemic to close to zero. UNICEF's DRC representative John Agbor is quoted attributing the fall to fear of infection combined with service disruption deterring children and families from seeking care. Africanews adds a facility-level account from Losha Dhedda, head nurse at Bigo Hospital in Bunia, that deaths among patients the hospital had referred increased fear in the community and discouraged people from attending, and that health workers themselves were afraid to treat Ebola patients because of inadequate personal protective equipment. Both outlets draw on the same UNICEF release, so this is effectively one underlying data source reported by two outlets; the period covered ends in June 2026 and is therefore several weeks older than the publication date.",
+    "direction": "falling_acceptance",
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "ABC News (AP)"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "ABC News (AP)",
+        "source_type": "news_outlet",
+        "url": "https://abcnews.com/International/wireStory/exhausted-health-workers-congo-struggle-ebola-outpaces-contact-135666691",
+        "date_published": "2026-08-15",
+        "date_accessed": "2026-08-18",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Ituri",
+      "Nizi",
+      "Djugu"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "surveillance-team cooperation improving in Nizi",
+    "acceptance_description": "Associated Press copy carried by ABC News (15 August 2026), reporting from Nizi in Ituri, says surveillance teams there describe cooperation from residents as having improved as people became more familiar with their work. This is a localised counter-signal inside a story that otherwise stresses mistrust and a failing surveillance system; no metric or baseline for the improvement is given, and the same report says the Nizi treatment centre had closed temporarily because staff had gone unpaid for more than three months. Single outlet, single locality.",
+    "direction": "rising_acceptance",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Radio Okapi"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/08/12/actualite/societe/des-professionnelles-de-sante-en-campagne-de-sensibilisation-contre",
+        "date_published": "2026-08-12",
+        "date_accessed": "2026-08-18",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "North Kivu",
+      "Lubero",
+      "Musienene",
+      "Masereka"
+    ],
+    "starting_date": "2026-08-10",
+    "end_date": null,
+    "topic": "resistance among young people and home self-medication in Lubero",
+    "acceptance_description": "Radio Okapi (12 August 2026, French) reports an awareness campaign launched on 10 August 2026 in Lubero territory, North Kivu, by the Collective for Women's Innovation and Stabilisation, made up mainly of female health professionals and covering the Lubero, Musienene and Masereka health zones. Its coordinator, Dr Joselyne Nzenze, describes pockets of resistance sustained by false information, particularly among young people, and says the campaign urges residents to report suspected cases and to seek care at health facilities rather than treat themselves at home. The report gives no estimate of how widespread the resistance or the self-medication is, and comes from the organisers rather than from independent observation.",
+    "direction": "falling_acceptance",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Congo Quotidien"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Congo Quotidien",
+        "source_type": "news_outlet",
+        "url": "https://www.congoquotidien.com/2026/08/15/campagne-antipaludique-ituri-ebola/",
+        "date_published": "2026-08-15",
+        "date_accessed": "2026-08-18",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Ituri",
+      "Bunia",
+      "Nyakunde",
+      "Mongbwalu",
+      "Rwampara"
+    ],
+    "starting_date": "2026-08-14",
+    "end_date": null,
+    "topic": "religious and community leaders endorsing a mass antimalarial campaign",
+    "acceptance_description": "Congo Quotidien (15 August 2026, French) reports that religious and community leaders in Ituri publicly backed the mass antimalarial distribution launched on 14 August 2026 in the Bunia, Nyakunde, Mongbwalu and Rwampara health zones, with Reverend Banga Beshing saying it would help people avoid unnecessary fevers and unnecessary hospital visits for Ebola testing. This is leader-level endorsement recorded at launch rather than measured uptake; no participation or coverage figures are reported, and no outlet reports how residents responded.",
+    "direction": "rising_acceptance",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "TIME"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "TIME",
+        "source_type": "news_outlet",
+        "url": "https://time.com/article/2026/07/22/angry-mobs-are-attacking-health-workers-in-congo-it-will-only-make-the-ebola-outbreak-worse/",
+        "date_published": "2026-07-22",
+        "date_accessed": "2026-08-18",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "absence of an approved treatment used to argue against isolation",
+    "acceptance_description": "TIME (22 July 2026) reports that when residents are told there is no approved vaccine or treatment for the Bundibugyo virus, some ask why they should be separated from relatives at all, and the magazine presents this reasoning as an underpinning of resistance to isolation. It adds that because routine health services are weak, concentrating resources on a single disease looks suspicious to communities. The account comes from responders and experts interviewed by the magazine; no survey data are given.",
+    "direction": "falling_acceptance",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "U-Report (UNICEF poll)"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "U-Report (UNICEF poll)",
+        "source_type": "social_media",
+        "url": "https://allafrica.com/stories/202606120431.html",
+        "date_published": "2026-06-12",
+        "date_accessed": "2026-08-18",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "U-Report (UNICEF poll)",
+        "source_type": "social_media",
+        "url": "https://www.medangel.org/young-community-volunteers-ebola/",
+        "date_published": "2026-07-27",
+        "date_accessed": "2026-08-18",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "U-Report poll: knowledge, disbelief and survivor stigma",
+    "acceptance_description": "UNICEF's U-Report platform - a text/social-messaging polling tool that reaches young subscribers directly - ran a poll in the DR Congo in May 2026 with about 50,000 participants. As reported by UNICEF at a press briefing on 12 June 2026 (text carried by allAfrica) and in a Gavi VaccinesWork account of the community programme republished on 27 July 2026: two thirds of respondents did not know how Ebola spreads or how to protect themselves (64 percent did not understand how it is transmitted, 63 percent did not know how to protect themselves); about one in five, given as 20 percent, did not believe the disease is real; nearly a third said they would not welcome a survivor back into their community; 57 percent said they would go to a health centre as soon as they had first symptoms; and radio was named the most reliable source of information. This is the largest quantified acceptance signal found on a social platform in this outbreak, but U-Report respondents are self-selected subscribers skewing young, literate and connected rather than a representative population sample, and the poll predates the July-August escalation, so it reads as a baseline. Direction is mixed: a stated majority intention to present early sits alongside a substantial denial minority and widespread stated stigma toward survivors.",
+    "direction": "mixed",
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "EDMO Belux (AFP Afrique fact-check)"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "EDMO Belux (AFP Afrique fact-check)",
+        "source_type": "social_media",
+        "url": "https://belux.edmo.eu/fr/endiguer-lpidmie-debola-une-tche-difficile-freine-par-la-dsinformation/",
+        "date_published": "2026-06-16",
+        "date_accessed": "2026-08-18",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Bunia"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "'bodies are withheld because organs are trafficked' rumour (MISINFORMATION)",
+    "acceptance_description": "MISINFORMATION - the claim below is false and is recorded because it is circulating, not because it is true. An AFP Afrique fact-check published by EDMO Belux on 16 June 2026 (French) reports that among the rumours circulating around the outbreak, families believe the bodies of their relatives are not returned to them because health workers traffic the organs of the dead. The same piece records a linked incident in Bunia in which relatives beat burial workers close to death because they believed the coffin handed to them was empty. This is a distinct claim from the 'the disease is not real' denial narrative and from the 'responders deliberately spread Ebola' rumour: it accepts that people die but explains the safe-burial protocol - sealed body bags, no washing or viewing of the body - as concealment of organ theft, which bears directly on refusal of safe and dignified burial. The fact-check gives no measure of how widely the belief is held and no reach figures for specific posts, so this is logged as a documented rumour rather than a measured trend.",
+    "direction": "falling_acceptance",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "EDMO Belux (AFP Afrique fact-check)"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "EDMO Belux (AFP Afrique fact-check)",
+        "source_type": "social_media",
+        "url": "https://belux.edmo.eu/fr/endiguer-lpidmie-debola-une-tche-difficile-freine-par-la-dsinformation/",
+        "date_published": "2026-06-16",
+        "date_accessed": "2026-08-18",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "'the virus was introduced deliberately to attract funding' conspiracy (MISINFORMATION)",
+    "acceptance_description": "MISINFORMATION - the claims below are false and are recorded because they are circulating, not because they are true. An AFP Afrique fact-check published by EDMO Belux on 16 June 2026 (French) records conspiracy claims circulating on social media and in communities alleging that the authorities or NGOs deliberately introduced the virus in order to secure foreign funding, and quotes a commenter asserting that what is called Ebola is in fact arsenic poisoning. These are stronger variants of the 'the epidemic is a business' cynicism recorded separately from comment threads in Tshopo, and they attribute intent to the responders rather than only self-interest, which is the framing most closely associated elsewhere in this file with refusal of evacuation and with violence against facilities. No reach figures are given for these particular claims and no geography narrower than the country is specified, so confidence is low.",
+    "direction": "falling_acceptance",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Ground Truth Solutions (community feedback survey)"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Ground Truth Solutions (community feedback survey)",
+        "source_type": "social_media",
+        "url": "https://www.groundtruthsolutions.org/projects/drc-ebola-outbreak-2026-community-perceptions-suggestions-and-fears",
+        "date_published": null,
+        "date_accessed": "2026-08-18",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Ituri",
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": "2026-06-03",
+    "end_date": "2026-06-05",
+    "topic": "community perception survey: mistrust, treatment refusal and burial conflict (Ituri)",
+    "acceptance_description": "Ground Truth Solutions, which collects structured community feedback in humanitarian responses, surveyed 391 people by telephone in Ebola-affected areas of Ituri province between 3 and 5 June 2026. Its published project summary reports that lack of information, misinformation and mistrust hindered the response from the start; distrust of the authorities and conspiracy theories about the origin of the disease, including rumours that Ebola was created or introduced by outside actors; resistance to treatment, including families removing suspected patients from care; conflict over burial measures; widespread fear; and attacks on health facilities. The summary page does not publish the underlying percentages or the sampling frame, so this is a qualitative read-out of a structured sample rather than a quantified one; 'families removing suspected patients from care' is the most operationally specific item and matches the absconding reported around the treatment-centre arson incidents.",
     "direction": "falling_acceptance",
     "confidence": "med"
   }
