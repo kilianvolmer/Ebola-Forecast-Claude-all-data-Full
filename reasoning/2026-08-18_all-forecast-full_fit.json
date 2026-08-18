@@ -1,0 +1,378 @@
+{
+ "forecast_date": "2026-08-18",
+ "anchor_date": "2026-08-15",
+ "horizons": [
+  "2026-08-23",
+  "2026-08-30",
+  "2026-09-06",
+  "2026-09-13"
+ ],
+ "days_from_anchor": [
+  8,
+  15,
+  22,
+  29
+ ],
+ "current_week_ending": "2026-08-16",
+ "affected_countries": [
+  "DRC"
+ ],
+ "countries": [
+  "DRC",
+  "Uganda"
+ ],
+ "anchor": {
+  "DRC": {
+   "cases": 4945,
+   "deaths": 2325
+  },
+  "Uganda": {
+   "cases": 20,
+   "deaths": 2
+  }
+ },
+ "crosschecked_days_vs_mirror": 44,
+ "weekly": [
+  {
+   "week_ending": "2026-06-28",
+   "days_in_hand": 7,
+   "cum_cases": 1303.5,
+   "cum_deaths": 379.5,
+   "new_cases": 255.5,
+   "new_deaths": 112.5
+  },
+  {
+   "week_ending": "2026-07-05",
+   "days_in_hand": 7,
+   "cum_cases": 1624,
+   "cum_deaths": 521,
+   "new_cases": 320.5,
+   "new_deaths": 141.5
+  },
+  {
+   "week_ending": "2026-07-12",
+   "days_in_hand": 7,
+   "cum_cases": 1963,
+   "cum_deaths": 719,
+   "new_cases": 339,
+   "new_deaths": 198
+  },
+  {
+   "week_ending": "2026-07-19",
+   "days_in_hand": 7,
+   "cum_cases": 2423,
+   "cum_deaths": 967,
+   "new_cases": 460,
+   "new_deaths": 248
+  },
+  {
+   "week_ending": "2026-07-26",
+   "days_in_hand": 7,
+   "cum_cases": 3262,
+   "cum_deaths": 1437,
+   "new_cases": 839,
+   "new_deaths": 470
+  },
+  {
+   "week_ending": "2026-08-02",
+   "days_in_hand": 7,
+   "cum_cases": 3802,
+   "cum_deaths": 1707,
+   "new_cases": 540,
+   "new_deaths": 270
+  },
+  {
+   "week_ending": "2026-08-09",
+   "days_in_hand": 7,
+   "cum_cases": 4381,
+   "cum_deaths": 2011,
+   "new_cases": 579,
+   "new_deaths": 304
+  },
+  {
+   "week_ending": "2026-08-16",
+   "days_in_hand": 6,
+   "cum_cases": 4945,
+   "cum_deaths": 2325,
+   "new_cases": 564,
+   "new_deaths": 314
+  }
+ ],
+ "organic": [
+  {
+   "week_ending": "2026-06-28",
+   "reported_cases": 255.5,
+   "reported_deaths": 112.5,
+   "organic_cases": 255.5,
+   "organic_deaths": 112.5
+  },
+  {
+   "week_ending": "2026-07-05",
+   "reported_cases": 320.5,
+   "reported_deaths": 141.5,
+   "organic_cases": 320.5,
+   "organic_deaths": 141.5
+  },
+  {
+   "week_ending": "2026-07-12",
+   "reported_cases": 339,
+   "reported_deaths": 198,
+   "organic_cases": 339,
+   "organic_deaths": 198
+  },
+  {
+   "week_ending": "2026-07-19",
+   "reported_cases": 460,
+   "reported_deaths": 248,
+   "organic_cases": 460,
+   "organic_deaths": 248
+  },
+  {
+   "week_ending": "2026-07-26",
+   "reported_cases": 839,
+   "reported_deaths": 470,
+   "organic_cases": 567,
+   "organic_deaths": 296
+  },
+  {
+   "week_ending": "2026-08-02",
+   "reported_cases": 540,
+   "reported_deaths": 270,
+   "organic_cases": 540,
+   "organic_deaths": 257
+  },
+  {
+   "week_ending": "2026-08-09",
+   "reported_cases": 579,
+   "reported_deaths": 304,
+   "organic_cases": 567.42,
+   "organic_deaths": 291.84
+  },
+  {
+   "week_ending": "2026-08-16",
+   "reported_cases": 650.3582682348696,
+   "reported_deaths": 368.11259546001384,
+   "organic_cases": 637.3511028701722,
+   "organic_deaths": 353.38809164161324
+  }
+ ],
+ "monsat_shares": {
+  "cases": [
+   0.8908554572271387,
+   0.8282608695652174,
+   0.9,
+   0.8497409326424871
+  ],
+  "deaths": [
+   0.9141414141414141,
+   0.8508064516129032,
+   0.8148148148148148,
+   0.8322368421052632
+  ],
+  "mean_cases": 0.8672143148587107,
+  "mean_deaths": 0.8529998806685989,
+  "sd_cases": 0.03394355485692611,
+  "sd_deaths": 0.04332936368126567
+ },
+ "cohort_fullweek": {
+  "cases": 650.3582682348696,
+  "deaths": 368.11259546001384,
+  "in_hand_cases": 564,
+  "in_hand_deaths": 314,
+  "days_in_hand": 6
+ },
+ "growth_cases": {
+  "2wk": 0.116220915371537,
+  "3wk": 0.08287577303434635,
+  "4wk": 0.04004147763949399,
+  "5wk": 0.06529288588154687
+ },
+ "growth_deaths": {
+  "2wk": 0.19136115588863234,
+  "3wk": 0.1592453889396892,
+  "4wk": 0.06587518473423612,
+  "5wk": 0.06941224857811382
+ },
+ "provincial": {
+  "Ituri": {
+   "wk32": 444,
+   "wk33_scaled": 505.1666666666667,
+   "log_growth": 0.1290638453975235
+  },
+  "North Kivu": {
+   "wk32": 75,
+   "wk33_scaled": 117.83333333333333,
+   "log_growth": 0.45178308313220733
+  },
+  "Haut-Uele": {
+   "wk32": 57,
+   "wk33_scaled": 31.5,
+   "log_growth": -0.5930637220029626
+  },
+  "Tshopo": {
+   "wk32": 3,
+   "wk33_scaled": 3.5,
+   "log_growth": 0.15415067982725836
+  },
+  "Bas-Uele": {
+   "wk32": 0,
+   "wk33_scaled": 1.1666666666666667,
+   "log_growth": null
+  }
+ },
+ "provincial_weighted_log_growth": 0.09990656040885817,
+ "Rt": {
+  "r_used": 0.085,
+  "Rt": 1.1968424997983305,
+  "Rt_2wk": 1.2748160323867628,
+  "Rt_4wk": 1.0899523730144522,
+  "doubling_time_weeks": 8.154672712469944,
+  "gi_mean": 15.3,
+  "gi_sd": 9.3
+ },
+ "cfr_eff_weekly": [
+  0.49692712906057945,
+  0.6021439975670949,
+  0.6303215148049307,
+  0.5825051657975007,
+  0.46318824907632694,
+  0.5283711633616311,
+  0.5900727744704818
+ ],
+ "cfr_eff_recent3": 0.52721072896948,
+ "resid_sd": {
+  "cases": 0.06641667645413105,
+  "deaths": 0.09978761887472554
+ },
+ "uganda": {
+  "cases": 20,
+  "deaths": 2,
+  "last_case": "2026-06-21",
+  "last_confirming_source": "2026-08-08",
+  "declared_over": "2026-07-28",
+  "p1_weeks": 5.571428571428571,
+  "p1_imports": 15,
+  "p1_rate": 2.6923076923076925,
+  "p2_weeks": 8.142857142857142,
+  "jeffreys_shape": 0.5,
+  "jeffreys_rate": 8.142857142857142,
+  "jeffreys_mean": 0.06140350877192983
+ },
+ "mobility": {
+  "poe_daily": {
+   "Ariwara": 448,
+   "Aru": 566,
+   "Binza": 131,
+   "Boga": 264,
+   "Kamango": 1308,
+   "Mahagi": 593,
+   "Mutwanga": 1047
+  },
+  "poe_total_daily": 4357,
+  "flowminder_border_flow": {
+   "Uganda": 13426.0,
+   "South Sudan": 6252.0,
+   "Central African Republic": 872.0,
+   "Rwanda": 606.0,
+   "Burundi": 0.0,
+   "Tanzania": 0.0,
+   "Zambia": 0.0,
+   "Angola": 0.0,
+   "Republic of the Congo": 290.0
+  },
+  "flowminder_border_share": {
+   "Uganda": 0.6260374895085331,
+   "South Sudan": 0.29152289471230064,
+   "Central African Republic": 0.04066026298610464,
+   "Rwanda": 0.02825701762566446,
+   "Burundi": 0.0,
+   "Tanzania": 0.0,
+   "Zambia": 0.0,
+   "Angola": 0.0,
+   "Republic of the Congo": 0.013522335167397183
+  },
+  "buta_to_car_border": 547.0,
+  "gombari_to_ssd_border": 2128.0
+ },
+ "params": {
+  "L0_mean": 637.3511028701722,
+  "L0_sd_frac": 0.07,
+  "r_now": 0.085,
+  "r_now_sd": 0.075,
+  "phi": 0.75,
+  "r_inf": -0.015,
+  "r_inf_sd": 0.06,
+  "p_up": 0.12,
+  "up_lo": 0.1,
+  "up_hi": 0.3,
+  "p_dn": 0.1,
+  "dn_lo": -0.25,
+  "dn_hi": -0.08,
+  "cfr_eff0": 0.555,
+  "cfr_eff0_sd": 0.055,
+  "cfr_eff_lo": 0.35,
+  "cfr_eff_hi": 0.7,
+  "cfr_drift": -0.005,
+  "cfr_drift_sd": 0.014,
+  "lag_days": 4,
+  "nb_size_cases": 90.0,
+  "nb_size_deaths": 70.0,
+  "batch_lo": 0.02,
+  "batch_hi": 0.07,
+  "batch_lump_p": 0.1,
+  "batch_lump_med": 0.28,
+  "cfr_obs_mean": 0.495,
+  "cfr_obs_sd": 0.033,
+  "cfr_obs_lo": 0.42,
+  "cfr_obs_hi": 0.58,
+  "cfr_true_a": 16.5,
+  "cfr_true_b": 31.4,
+  "rr_deaths_a": 11.5,
+  "rr_deaths_b": 8.5,
+  "uga_rr_cases_a": 17.1,
+  "uga_rr_cases_b": 2.65,
+  "uga_rr_deaths_a": 12.6,
+  "uga_rr_deaths_b": 3.35,
+  "Fnow_c_mean": 0.8672143148587107,
+  "Fnow_d_mean": 0.8529998806685989,
+  "Fnow_c_kappa": 95.0,
+  "Fnow_d_kappa": 80.0,
+  "rho_c": 0.88,
+  "rho_d": 0.8,
+  "rho_kappa": 22.0,
+  "F_max": 0.995,
+  "uga_Fnow_c": 0.78,
+  "uga_Fnow_d": 0.8,
+  "uga_rho_c": 0.88,
+  "uga_rho_d": 0.85,
+  "hazard_shape": 1.6,
+  "lam_mean": {
+   "Uganda": 0.072,
+   "South Sudan": 0.033,
+   "Central African Republic": 0.0115,
+   "Rwanda": 0.013,
+   "Kenya": 0.0055,
+   "Burundi": 0.0052,
+   "Republic of the Congo": 0.005,
+   "Tanzania": 0.004,
+   "Zambia": 0.0025,
+   "Angola": 0.0025
+  },
+  "p_local_given_import": {
+   "Uganda": 0.3,
+   "South Sudan": 0.45,
+   "Central African Republic": 0.5,
+   "Rwanda": 0.15,
+   "Kenya": 0.2,
+   "Burundi": 0.35,
+   "Republic of the Congo": 0.35,
+   "Tanzania": 0.3,
+   "Zambia": 0.3,
+   "Angola": 0.3
+  },
+  "band_plateau_lo": -0.06,
+  "band_plateau_hi": 0.02,
+  "band_reaccel_base": 0.05,
+  "band_reaccel_factor": 1.35
+ }
+}
