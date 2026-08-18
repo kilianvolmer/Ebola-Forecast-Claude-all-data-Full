@@ -110,11 +110,12 @@ using the R values of Toth, Gundlapalli, Khader, Pettey, Rubin, Adler & Samore,
 "Estimates of Outbreak Risk from New Introductions of Ebola with Immediate and
 Delayed Transmission Control", Emerg Infect Dis 21(8), Aug 2015.  q_j is placed in
 [0.162, 0.400] by readiness.  The revision is downward and is corroborated by the
-realised in-repo record: ~19 detected introductions in this outbreak (Uganda 15,
-France 1, Germany 2 medevacs, Czechia 1 contact transfer, UK 1 precautionary) have
-produced onward transmission in essentially one chain (Uganda's 5 locally acquired
-cases, 4 of them health workers of the facility that admitted case 1) -- an empirical
-per-introduction rate of roughly 0.1-0.2.
+realised in-repo record: ~18 detected introductions of infected people in this
+outbreak (Uganda 15, Germany 2 medevacs, France 1; the Czech transfer was a contact and
+the UK evacuation an asymptomatic precaution, neither a confirmed case) have produced
+onward transmission in essentially one chain (Uganda's 5 locally acquired cases, 4 of
+them health workers of the facility that admitted case 1) -- an empirical
+per-introduction rate of roughly 0.05-0.20.
 
 f(d) = P(the onward generation is confirmed within d further weeks) =
 [0.05, 0.35, 0.72, 0.90], from BDBV mean incubation 6.3 days (in-repo

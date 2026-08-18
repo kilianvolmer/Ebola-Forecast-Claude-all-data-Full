@@ -434,9 +434,11 @@ week *k* with probability `q_j · f(k−i)`, so
   **0.162** (R = 0.3, immediate isolation) — **0.400** (R = 2.9, delayed recognition). `q_j`
   is placed in that interval by readiness: Rwanda 0.17; Uganda, Kenya 0.18; Tanzania, Zambia,
   Angola 0.20; Republic of the Congo 0.24; South Sudan, Burundi 0.32; **CAR 0.36** (largest
-  readiness gap). The revision is corroborated by the realised in-repo record: about **19
-  detected introductions** in this outbreak (Uganda 15, France 1, Germany 2 medevacs,
-  Czechia 1, UK 1) have produced onward transmission in essentially **one** chain — Uganda's
+  readiness gap). The revision is corroborated by the realised in-repo record: about **18
+  detected introductions of infected people** in this outbreak (Uganda 15, Germany 2
+  medevacs, France 1 — the Czech transfer was a contact and the UK evacuation an
+  asymptomatic precaution, neither a confirmed case) have produced onward transmission in
+  essentially **one** chain — Uganda's
   5 locally acquired cases, four of them health workers of the facility that admitted case 1 —
   an empirical per-introduction rate of roughly **0.05–0.20**, at or below the interval's
   lower bound. The chosen values sit above that point estimate deliberately, because the
@@ -497,7 +499,7 @@ and Arua**; holding facilities and mandatory digital Passenger Locator Forms; th
 90-day cross-border plan whose **80-bed Kasenyi ETC was inaugurated on 9 August** directly
 opposite Ntoroko; the Aru cross-border ETC; >40 contacts listed per patient; and WHO's 42-day
 post-declaration monitoring running to ~8 September, i.e. across horizons +1 to +3, which
-keeps ascertainment high. Compositionally, the **Ituri West Nile belt has cooled**: Ariwara
+keeps ascertainment high until 8 September. Compositionally, the **Ituri West Nile belt has cooled**: Ariwara
 is silent (26 days), Mahagi 19, Adja 20, Boga 25. Part of the fall is also a **data
 correction** — last week's 21-day incidence of 1,942 was inflated 24% by the 22 July
 harmonisation jump; the artifact-corrected forward/calibration ratio moved 1.11 → 1.33, not
@@ -602,7 +604,8 @@ negative** — all seven symptomatic passengers tested negative and the boat was
 inspected** and new health-declaration forms; isolation facilities are under construction at
 Kabondo, Madula and Simisimi; Tshopo's activity is still tiny (8 cases in the 21-day window);
 and no confirmed case has ever been reported in Kinshasa. WHO Priority 2. The two sides net
-out and `H_RoC` stays at 0.14; the published cell falls from 0.02 only because `kappa` fell.
+out, `H_RoC` stays at 0.14, and the published +4 cell holds at 0.02 (raw hazard 0.0057 →
+0.0047/wk, the fall being entirely the `kappa` reduction).
 **This remains the neighbour most likely to be under-estimated by the model's structure.**
 
 **Tanzania — 0.01 / 0.01 / 0.01 / 0.02.** Coupled only via Lake Tanganyika ferries (Kalemie,
@@ -674,16 +677,18 @@ and #61 records that EAC preparedness rests on donor funding that has been decli
 **Against the published model.** The Lancet SEIRD 12-week probabilities imply four-week
 equivalents of Uganda 0.66, South Sudan 0.34, Rwanda 0.03, Burundi 0.007. This forecast gives
 0.35 / 0.12 / 0.05 / 0.01 — lower for Uganda and South Sudan (neither has produced an
-importation in the 7.9 and ~13 weeks respectively since that model was calibrated to 598 cases
-on 8 June), higher for Rwanda and Burundi. Ordering preserved.
+importation: Uganda in 7.9 weeks, South Sudan in the whole 13 weeks of the outbreak, and 9.8
+weeks have passed since that model was calibrated to 598 cases on 8 June), higher for Rwanda
+and Burundi. Ordering preserved.
 
 **Against historical precedent.** The 2018–2020 Nord-Kivu outbreak reached a comparable final
 size on the same border and exported only **4 confirmed cases to Uganda** in ~23 months
 (≈0.04 detected exportation events/week) and **zero** to Rwanda, Burundi, South Sudan or
 Tanzania. That argues strongly for keeping the non-Uganda neighbours low, and this forecast
 does. But the 2026 outbreak exported **15 detected cases to Uganda in ~5 weeks** (≈2.8/week)
-before the border closed, plus five intercontinental medevacs/exports (Germany ×2, France,
-Czechia, UK). Uganda's published 0.104/week sits between those two regimes, which is where an
+before the border closed, plus **three confirmed intercontinental exportations**
+(Germany ×2, France ×1) and two non-case transfers (a contact to Czechia, an asymptomatic
+precautionary evacuation to the UK). Uganda's published 0.104/week sits between those two regimes, which is where an
 honest estimate belongs.
 
 **Against the continental ranking.** #39 finds neighbours account for **85%** of estimated
@@ -775,7 +780,7 @@ equal to the day difference from 2026-08-15; DRC absent from `neighbour_country`
    Madi-Okollo).** Still the second-most-likely arrival shape, via Ariwara–Aru–Mahagi and
    Lake Albert. Watch the **Arua** mobile laboratory, and whether Uganda's post-declaration
    surveillance intensity falls once WHO's 42-day monitoring ends around **8 September** —
-   inside horizon +3.
+   two days after horizon +3 and inside the +4 week.
 5. **Haut-Uélé's northern axis: Wamba, Isiro, Pawa, Boma Mangbetu, Gombari — and the first
    confirmed case in a DRC health zone that physically touches South Sudan (Aba, Faradje,
    Doruma, Dungu).** Wamba is now the province's largest zone; Gombari is 231 minutes from
@@ -890,7 +895,7 @@ Haut-Uélé northern axis and, newly, the Bas Uélé/CAR and Kisangani/river axe
    the true importation hazard exceeds the observed zero and Uganda's 0.35 is too low.
    Conversely, if the closure and PoE regime genuinely works, it is too high. WHO's 42-day
    post-declaration monitoring to ~8 September and `alpha` = 1.15 partly offset the first
-   risk — but that monitoring **ends inside horizon +3**.
+   risk — but that monitoring **expires between horizons +3 and +4** (8 September).
 2. **The forward hazard is held constant at the observed current level.** DRC incidence has
    risen in each of the last two weeks and the sibling in-repo forecast projects ~812/wk over
    the horizon against the 658/wk used here. On that path Uganda's +4 would be 0.42 and
@@ -937,8 +942,8 @@ Haut-Uélé northern axis and, newly, the Bas Uélé/CAR and Kisangani/river axe
    surge correlates the risks, and one index case travelling Ituri → Uganda → Kenya would
    produce two correlated events. The published aggregate (0.52 at +4 for `imported_case`)
    should be read as an upper-leaning estimate within its `[0.35, 0.65]` bounds.
-10. **Nine of the twenty published `imported_case` cells and most `local_transmission` cells
-    sit at the 0.01 floor.** Their true model values are differentiated in §5's table
+10. **Twenty-four of the forty published `imported_case` cells and 37 of the 40
+    `local_transmission` cells sit at the 0.01 floor.** Their true model values are differentiated in §5's table
     (CAR 0.004, Angola 0.008, Zambia 0.010, Burundi 0.010, Tanzania 0.016) and should be
     compared there, not in the CSV.
 11. **BDBV-specific gaps.** There is still **no BDBV-specific evidence on viral persistence in

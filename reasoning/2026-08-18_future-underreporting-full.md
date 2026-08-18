@@ -539,7 +539,8 @@ week, via the enlarged fast treatment-centre channel) with a similar far tail.
 | Uganda | cases | **0.958** (0.810–0.995) | 0.569 | 0.148 | 0.053 | 0.024 | **0.794** | **0.165** (0.061–0.331) |
 | Uganda | deaths | **0.978** (0.887–0.995) | 0.379 | 0.135 | 0.057 | 0.028 | **0.599** | **0.380** (0.222–0.559) |
 
-Half of the recoverable backfill arrives in week **+1** for every series. DRC cases
+At least half of the recoverable backfill arrives in week **+1** for every series
+(0.176 of 0.352 for DRC cases, 0.250 of 0.438 for DRC deaths). DRC cases
 carry the largest never-recovered residual (0.610 of the cohort still missing at
 +4, i.e. roughly **63% of the case gap is not recoverable within four weeks**);
 for DRC deaths the recoverable half is now slightly the larger one (0.438
@@ -555,8 +556,10 @@ recovered against 0.427 still missing).
 So for **cases** almost the whole change is mechanical — one extra report-day in
 hand (`cut_0` 4/5 → 5); at a common convention the estimate moved only 0.002. For
 **deaths** there is a genuine improvement of ~0.023 at a common convention, of
-which ~0.019 comes from the treatment-centre share of announced deaths rising from
-~30% to ~43% and ~0.004 from the imported ascertainment (0.625 → 0.640).
+which ~0.019 comes from this run's delay-model updates — dominated by the
+treatment-centre share of announced deaths rising from ~30% to ~43%, `w_fast`
+0.29 → 0.35 — and ~0.004 from the imported ascertainment (0.625 → 0.640); the
+two were separated by re-running with the previous `alpha` held fixed.
 Sensitivities computed by the model script: with `cut_0 = 6` (all seven
 report-days credited) horizon 0 is **0.944 / 0.822** for DRC cases/deaths; with
 `cut_0 = 4` it is **0.977 / 0.904**. The `+4` residual is invariant to the
