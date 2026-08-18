@@ -4,7 +4,7 @@ forecast_date,anchor_date,current_week_ending,country,metric,quantity,horizon,ho
 2026-08-18,2026-08-15,2026-08-16,DRC,cases,late_report_fraction,+2,2026-08-30,0.004,0.003,0.007,0.001,0.012
 2026-08-18,2026-08-15,2026-08-16,DRC,cases,late_report_fraction,+3,2026-09-06,0.000,0.000,0.001,0.000,0.003
 2026-08-18,2026-08-15,2026-08-16,DRC,cases,late_report_fraction,+4,2026-09-13,0.000,0.000,0.000,0.000,0.001
-2026-08-18,2026-08-15,2026-08-16,DRC,cases,still_unreported_fraction,+1,2026-08-23,0.618,0.536,0.686,0.408,0.773
+2026-08-18,2026-08-15,2026-08-16,DRC,cases,still_unreported_fraction,+1,2026-08-23,0.618,0.536,0.687,0.408,0.773
 2026-08-18,2026-08-15,2026-08-16,DRC,cases,still_unreported_fraction,+2,2026-08-30,0.614,0.530,0.682,0.400,0.770
 2026-08-18,2026-08-15,2026-08-16,DRC,cases,still_unreported_fraction,+3,2026-09-06,0.613,0.529,0.682,0.399,0.769
 2026-08-18,2026-08-15,2026-08-16,DRC,cases,still_unreported_fraction,+4,2026-09-13,0.613,0.529,0.682,0.399,0.769
@@ -15,7 +15,7 @@ forecast_date,anchor_date,current_week_ending,country,metric,quantity,horizon,ho
 2026-08-18,2026-08-15,2026-08-16,DRC,deaths,late_report_fraction,+4,2026-09-13,0.000,0.000,0.001,0.000,0.002
 2026-08-18,2026-08-15,2026-08-16,DRC,deaths,still_unreported_fraction,+1,2026-08-23,0.446,0.370,0.516,0.276,0.620
 2026-08-18,2026-08-15,2026-08-16,DRC,deaths,still_unreported_fraction,+2,2026-08-30,0.435,0.356,0.505,0.260,0.611
-2026-08-18,2026-08-15,2026-08-16,DRC,deaths,still_unreported_fraction,+3,2026-09-06,0.432,0.353,0.502,0.257,0.609
+2026-08-18,2026-08-15,2026-08-16,DRC,deaths,still_unreported_fraction,+3,2026-09-06,0.433,0.353,0.502,0.257,0.609
 2026-08-18,2026-08-15,2026-08-16,DRC,deaths,still_unreported_fraction,+4,2026-09-13,0.432,0.352,0.502,0.256,0.609
 2026-08-18,2026-08-15,2026-08-16,Uganda,cases,unreported_this_week,0,2026-08-16,0.320,0.272,0.372,0.211,0.455
 2026-08-18,2026-08-15,2026-08-16,Uganda,cases,late_report_fraction,+1,2026-08-23,0.160,0.132,0.193,0.096,0.244
@@ -27,7 +27,7 @@ forecast_date,anchor_date,current_week_ending,country,metric,quantity,horizon,ho
 2026-08-18,2026-08-15,2026-08-16,Uganda,cases,still_unreported_fraction,+3,2026-09-06,0.140,0.083,0.182,0.041,0.279
 2026-08-18,2026-08-15,2026-08-16,Uganda,cases,still_unreported_fraction,+4,2026-09-13,0.140,0.082,0.181,0.040,0.278
 2026-08-18,2026-08-15,2026-08-16,Uganda,deaths,unreported_this_week,0,2026-08-16,0.360,0.304,0.420,0.233,0.507
-2026-08-18,2026-08-15,2026-08-16,Uganda,deaths,late_report_fraction,+1,2026-08-23,0.128,0.103,0.157,0.073,0.204
+2026-08-18,2026-08-15,2026-08-16,Uganda,deaths,late_report_fraction,+1,2026-08-23,0.128,0.103,0.157,0.073,0.203
 2026-08-18,2026-08-15,2026-08-16,Uganda,deaths,late_report_fraction,+2,2026-08-30,0.018,0.012,0.025,0.006,0.037
 2026-08-18,2026-08-15,2026-08-16,Uganda,deaths,late_report_fraction,+3,2026-09-06,0.002,0.001,0.005,0.000,0.010
 2026-08-18,2026-08-15,2026-08-16,Uganda,deaths,late_report_fraction,+4,2026-09-13,0.000,0.000,0.001,0.000,0.003

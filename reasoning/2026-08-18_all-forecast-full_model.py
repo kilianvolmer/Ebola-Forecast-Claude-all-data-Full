@@ -369,10 +369,10 @@ def number_block(country, metric, new_arr, cum_arr, anchor, floor_hi=None):
         vals = [med, int(round(lo50)), int(round(hi50)), int(round(lo90)), int(round(hi90))]
         vals = [max(0, v) for v in vals]
         if floor_hi is not None:                    # never a degenerate zero interval
-            vals[2] = max(vals[2], 0)
             vals[4] = max(vals[4], floor_hi)
-        vals[1] = min(vals[1], vals[0]); vals[3] = max(vals[3], vals[0])
-        vals[2] = min(vals[2], vals[1]); vals[4] = max(vals[4], vals[3])
+        # columns are [median, lo50, hi50, lo90, hi90]
+        vals[1] = min(vals[1], vals[0]); vals[3] = min(vals[3], vals[1])
+        vals[2] = max(vals[2], vals[0]); vals[4] = max(vals[4], vals[2])
         rows.append(("new", k, vals))
     run = anchor
     for k in range(4):
@@ -383,9 +383,9 @@ def number_block(country, metric, new_arr, cum_arr, anchor, floor_hi=None):
         vals = [max(anchor, v) for v in vals]
         if floor_hi is not None:
             vals[4] = max(vals[4], anchor + floor_hi)
-            vals[2] = max(vals[2], anchor)
-        vals[1] = min(vals[1], vals[0]); vals[3] = max(vals[3], vals[0])
-        vals[2] = min(vals[2], vals[1]); vals[4] = max(vals[4], vals[3])
+        # columns are [median, lo50, hi50, lo90, hi90]
+        vals[1] = min(vals[1], vals[0]); vals[3] = min(vals[3], vals[1])
+        vals[2] = max(vals[2], vals[0]); vals[4] = max(vals[4], vals[2])
         rows.append(("cumulative", k, vals))
     for typ, k, v in rows:
         num_rows.append([FORECAST_DATE, ANCHOR_DATE, DFA[k], country, metric, typ,

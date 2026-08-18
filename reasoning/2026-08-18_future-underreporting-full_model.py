@@ -51,10 +51,10 @@ For horizon k with cut-off cut_k days after Monday 2026-08-10
 
 alpha  : fraction of true occurrences EVER reported - imported from the
          separately estimated permanent undercount
-         (forecasts/underreporting/2026-08-11_full.csv; anchors DRC 2026-08-08 /
-         Uganda 2026-07-28), so that the +4 residual is a genuine bridge and not
-         a second independent claim.  One week stale this run (no 2026-08-18
-         vintage exists yet), hence a slightly larger WIDEN than last run.
+         (forecasts/underreporting/2026-08-18_full.csv), so that the +4 residual
+         is a genuine bridge and not a second independent claim.  Same-day and
+         same-anchor this run (DRC 2026-08-15, Uganda 2026-07-28), so no
+         staleness allowance is needed.
 q      : share of ever-reported occurrences that arrive ONLY through database
          harmonisation / batch reporting (recalibrated on WHO's week-30
          measurement and the INSP 22-July dump, divided by the CURRENT weekly
@@ -190,38 +190,38 @@ def day_weights(r):
 # per-country / per-metric parameter blocks
 # ----------------------------------------------------------------------------
 # alpha (ultimate ascertainment) is imported from the separately estimated
-# permanent undercount, forecasts/underreporting/2026-08-11_full.csv - the most
-# recent same-pipeline estimate (no 2026-08-18 vintage exists at run time):
-#   DRC    cases  reporting_rate 0.440 (90% 0.329-0.581)  [factor 2.27]
-#   DRC    deaths reporting_rate 0.625 (90% 0.518-0.740)  [factor 1.60]
-#   Uganda cases  reporting_rate 0.853 (90% 0.685-0.950)  [factor 1.17]
-#   Uganda deaths reporting_rate 0.651 (90% 0.454-0.793)  [factor 1.54]
-# (vintage history: DRC cases 0.400 -> 0.434 -> 0.440; DRC deaths 0.550 ->
-#  0.621 -> 0.625.)
-# WIDEN carries (i) the allowance used by the previous two runs for the imported
-# figure being a CUMULATIVE-outbreak ascertainment applied here to a single
-# recent week's cohort, and (ii) this run's extra one-week staleness of the
-# imported anchor (DRC 2026-08-08 against this run's 2026-08-15).
-WIDEN = 1.15
+# permanent undercount, forecasts/underreporting/2026-08-18_full.csv - the
+# SAME-DAY, same-pipeline estimate, whose anchors (DRC 2026-08-15,
+# Uganda 2026-07-28) match this run's exactly:
+#   DRC    cases  reporting_rate 0.439 (90% 0.326-0.583)  [factor 2.28]
+#   DRC    deaths reporting_rate 0.640 (90% 0.533-0.752)  [factor 1.56]
+#   Uganda cases  reporting_rate 0.861 (90% 0.697-0.952)  [factor 1.16]
+#   Uganda deaths reporting_rate 0.656 (90% 0.465-0.797)  [factor 1.52]
+# (vintage history: DRC cases 0.400 -> 0.434 -> 0.440 -> 0.439; DRC deaths
+#  0.550 -> 0.621 -> 0.625 -> 0.640.)
+# WIDEN is the same small allowance as the previous runs for the imported figure
+# being a CUMULATIVE-outbreak ascertainment applied here to a single recent
+# week's cohort, whose ascertainment could differ in either direction.
+WIDEN = 1.06
 
 
 def alpha_drc_cases():
-    return beta_from_quantiles(0.440, 0.329, 0.581, N, widen=WIDEN,
+    return beta_from_quantiles(0.439, 0.326, 0.583, N, widen=WIDEN,
                                clip=(0.12, 0.92))
 
 
 def alpha_drc_deaths():
-    return beta_from_quantiles(0.625, 0.518, 0.740, N, widen=WIDEN,
+    return beta_from_quantiles(0.640, 0.533, 0.752, N, widen=WIDEN,
                                clip=(0.25, 0.96))
 
 
 def alpha_uga_cases():
-    return beta_from_quantiles(0.853, 0.685, 0.950, N, widen=WIDEN,
+    return beta_from_quantiles(0.861, 0.697, 0.952, N, widen=WIDEN,
                                clip=(0.25, 0.98))
 
 
 def alpha_uga_deaths():
-    return beta_from_quantiles(0.651, 0.454, 0.793, N, widen=WIDEN,
+    return beta_from_quantiles(0.656, 0.465, 0.797, N, widen=WIDEN,
                                clip=(0.20, 0.96))
 
 
