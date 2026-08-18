@@ -1,0 +1,89 @@
+forecast_date,anchor_date,days_from_anchor,source_countries,neighbour_country,event,horizon,horizon_date,probability
+2026-08-18,2026-08-15,8,DRC,Uganda,imported_case,+1,2026-08-23,0.0771
+2026-08-18,2026-08-15,15,DRC,Uganda,imported_case,+2,2026-08-30,0.1370
+2026-08-18,2026-08-15,22,DRC,Uganda,imported_case,+3,2026-09-06,0.1908
+2026-08-18,2026-08-15,29,DRC,Uganda,imported_case,+4,2026-09-13,0.2393
+2026-08-18,2026-08-15,8,DRC,Uganda,local_transmission,+1,2026-08-23,0.0231
+2026-08-18,2026-08-15,15,DRC,Uganda,local_transmission,+2,2026-08-30,0.0411
+2026-08-18,2026-08-15,22,DRC,Uganda,local_transmission,+3,2026-09-06,0.0572
+2026-08-18,2026-08-15,29,DRC,Uganda,local_transmission,+4,2026-09-13,0.0718
+2026-08-18,2026-08-15,8,DRC,South Sudan,imported_case,+1,2026-08-23,0.0366
+2026-08-18,2026-08-15,15,DRC,South Sudan,imported_case,+2,2026-08-30,0.0669
+2026-08-18,2026-08-15,22,DRC,South Sudan,imported_case,+3,2026-09-06,0.0956
+2026-08-18,2026-08-15,29,DRC,South Sudan,imported_case,+4,2026-09-13,0.1229
+2026-08-18,2026-08-15,8,DRC,South Sudan,local_transmission,+1,2026-08-23,0.0165
+2026-08-18,2026-08-15,15,DRC,South Sudan,local_transmission,+2,2026-08-30,0.0301
+2026-08-18,2026-08-15,22,DRC,South Sudan,local_transmission,+3,2026-09-06,0.0430
+2026-08-18,2026-08-15,29,DRC,South Sudan,local_transmission,+4,2026-09-13,0.0553
+2026-08-18,2026-08-15,8,DRC,Rwanda,imported_case,+1,2026-08-23,0.0147
+2026-08-18,2026-08-15,15,DRC,Rwanda,imported_case,+2,2026-08-30,0.0272
+2026-08-18,2026-08-15,22,DRC,Rwanda,imported_case,+3,2026-09-06,0.0395
+2026-08-18,2026-08-15,29,DRC,Rwanda,imported_case,+4,2026-09-13,0.0516
+2026-08-18,2026-08-15,8,DRC,Rwanda,local_transmission,+1,2026-08-23,0.0022
+2026-08-18,2026-08-15,15,DRC,Rwanda,local_transmission,+2,2026-08-30,0.0041
+2026-08-18,2026-08-15,22,DRC,Rwanda,local_transmission,+3,2026-09-06,0.0059
+2026-08-18,2026-08-15,29,DRC,Rwanda,local_transmission,+4,2026-09-13,0.0077
+2026-08-18,2026-08-15,8,DRC,Central African Republic,imported_case,+1,2026-08-23,0.0130
+2026-08-18,2026-08-15,15,DRC,Central African Republic,imported_case,+2,2026-08-30,0.0242
+2026-08-18,2026-08-15,22,DRC,Central African Republic,imported_case,+3,2026-09-06,0.0351
+2026-08-18,2026-08-15,29,DRC,Central African Republic,imported_case,+4,2026-09-13,0.0459
+2026-08-18,2026-08-15,8,DRC,Central African Republic,local_transmission,+1,2026-08-23,0.0065
+2026-08-18,2026-08-15,15,DRC,Central African Republic,local_transmission,+2,2026-08-30,0.0121
+2026-08-18,2026-08-15,22,DRC,Central African Republic,local_transmission,+3,2026-09-06,0.0176
+2026-08-18,2026-08-15,29,DRC,Central African Republic,local_transmission,+4,2026-09-13,0.0229
+2026-08-18,2026-08-15,8,DRC,Kenya,imported_case,+1,2026-08-23,0.0063
+2026-08-18,2026-08-15,15,DRC,Kenya,imported_case,+2,2026-08-30,0.0117
+2026-08-18,2026-08-15,22,DRC,Kenya,imported_case,+3,2026-09-06,0.0170
+2026-08-18,2026-08-15,29,DRC,Kenya,imported_case,+4,2026-09-13,0.0224
+2026-08-18,2026-08-15,8,DRC,Kenya,local_transmission,+1,2026-08-23,0.0013
+2026-08-18,2026-08-15,15,DRC,Kenya,local_transmission,+2,2026-08-30,0.0023
+2026-08-18,2026-08-15,22,DRC,Kenya,local_transmission,+3,2026-09-06,0.0034
+2026-08-18,2026-08-15,29,DRC,Kenya,local_transmission,+4,2026-09-13,0.0045
+2026-08-18,2026-08-15,8,DRC,Burundi,imported_case,+1,2026-08-23,0.0059
+2026-08-18,2026-08-15,15,DRC,Burundi,imported_case,+2,2026-08-30,0.0110
+2026-08-18,2026-08-15,22,DRC,Burundi,imported_case,+3,2026-09-06,0.0161
+2026-08-18,2026-08-15,29,DRC,Burundi,imported_case,+4,2026-09-13,0.0212
+2026-08-18,2026-08-15,8,DRC,Burundi,local_transmission,+1,2026-08-23,0.0021
+2026-08-18,2026-08-15,15,DRC,Burundi,local_transmission,+2,2026-08-30,0.0039
+2026-08-18,2026-08-15,22,DRC,Burundi,local_transmission,+3,2026-09-06,0.0056
+2026-08-18,2026-08-15,29,DRC,Burundi,local_transmission,+4,2026-09-13,0.0074
+2026-08-18,2026-08-15,8,DRC,Republic of the Congo,imported_case,+1,2026-08-23,0.0057
+2026-08-18,2026-08-15,15,DRC,Republic of the Congo,imported_case,+2,2026-08-30,0.0106
+2026-08-18,2026-08-15,22,DRC,Republic of the Congo,imported_case,+3,2026-09-06,0.0155
+2026-08-18,2026-08-15,29,DRC,Republic of the Congo,imported_case,+4,2026-09-13,0.0204
+2026-08-18,2026-08-15,8,DRC,Republic of the Congo,local_transmission,+1,2026-08-23,0.0020
+2026-08-18,2026-08-15,15,DRC,Republic of the Congo,local_transmission,+2,2026-08-30,0.0037
+2026-08-18,2026-08-15,22,DRC,Republic of the Congo,local_transmission,+3,2026-09-06,0.0054
+2026-08-18,2026-08-15,29,DRC,Republic of the Congo,local_transmission,+4,2026-09-13,0.0071
+2026-08-18,2026-08-15,8,DRC,Tanzania,imported_case,+1,2026-08-23,0.0046
+2026-08-18,2026-08-15,15,DRC,Tanzania,imported_case,+2,2026-08-30,0.0085
+2026-08-18,2026-08-15,22,DRC,Tanzania,imported_case,+3,2026-09-06,0.0124
+2026-08-18,2026-08-15,29,DRC,Tanzania,imported_case,+4,2026-09-13,0.0164
+2026-08-18,2026-08-15,8,DRC,Tanzania,local_transmission,+1,2026-08-23,0.0014
+2026-08-18,2026-08-15,15,DRC,Tanzania,local_transmission,+2,2026-08-30,0.0026
+2026-08-18,2026-08-15,22,DRC,Tanzania,local_transmission,+3,2026-09-06,0.0037
+2026-08-18,2026-08-15,29,DRC,Tanzania,local_transmission,+4,2026-09-13,0.0049
+2026-08-18,2026-08-15,8,DRC,Zambia,imported_case,+1,2026-08-23,0.0029
+2026-08-18,2026-08-15,15,DRC,Zambia,imported_case,+2,2026-08-30,0.0053
+2026-08-18,2026-08-15,22,DRC,Zambia,imported_case,+3,2026-09-06,0.0078
+2026-08-18,2026-08-15,29,DRC,Zambia,imported_case,+4,2026-09-13,0.0103
+2026-08-18,2026-08-15,8,DRC,Zambia,local_transmission,+1,2026-08-23,0.0009
+2026-08-18,2026-08-15,15,DRC,Zambia,local_transmission,+2,2026-08-30,0.0016
+2026-08-18,2026-08-15,22,DRC,Zambia,local_transmission,+3,2026-09-06,0.0023
+2026-08-18,2026-08-15,29,DRC,Zambia,local_transmission,+4,2026-09-13,0.0031
+2026-08-18,2026-08-15,8,DRC,Angola,imported_case,+1,2026-08-23,0.0029
+2026-08-18,2026-08-15,15,DRC,Angola,imported_case,+2,2026-08-30,0.0053
+2026-08-18,2026-08-15,22,DRC,Angola,imported_case,+3,2026-09-06,0.0078
+2026-08-18,2026-08-15,29,DRC,Angola,imported_case,+4,2026-09-13,0.0103
+2026-08-18,2026-08-15,8,DRC,Angola,local_transmission,+1,2026-08-23,0.0009
+2026-08-18,2026-08-15,15,DRC,Angola,local_transmission,+2,2026-08-30,0.0016
+2026-08-18,2026-08-15,22,DRC,Angola,local_transmission,+3,2026-09-06,0.0023
+2026-08-18,2026-08-15,29,DRC,Angola,local_transmission,+4,2026-09-13,0.0031
+2026-08-18,2026-08-15,8,DRC,ANY_NEIGHBOUR,imported_case,+1,2026-08-23,0.1593
+2026-08-18,2026-08-15,15,DRC,ANY_NEIGHBOUR,imported_case,+2,2026-08-30,0.2748
+2026-08-18,2026-08-15,22,DRC,ANY_NEIGHBOUR,imported_case,+3,2026-09-06,0.3722
+2026-08-18,2026-08-15,29,DRC,ANY_NEIGHBOUR,imported_case,+4,2026-09-13,0.4547
+2026-08-18,2026-08-15,8,DRC,ANY_NEIGHBOUR,local_transmission,+1,2026-08-23,0.0555
+2026-08-18,2026-08-15,15,DRC,ANY_NEIGHBOUR,local_transmission,+2,2026-08-30,0.0992
+2026-08-18,2026-08-15,22,DRC,ANY_NEIGHBOUR,local_transmission,+3,2026-09-06,0.1389
+2026-08-18,2026-08-15,29,DRC,ANY_NEIGHBOUR,local_transmission,+4,2026-09-13,0.1751
