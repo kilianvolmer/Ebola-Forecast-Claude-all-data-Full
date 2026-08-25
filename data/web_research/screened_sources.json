@@ -1406,5 +1406,381 @@
     "url": "https://www.facebook.com/georges.kisando/videos/-butembo-le-maire-de-la-ville-appelle-la-population-au-calme-et-au-strict-respec/4347617718837742/",
     "date_published": "2026-05-19",
     "date_accessed": "2026-08-18"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/8/18/congo-ebola-outbreak-global-emergency-as-infections-pass-5000-who",
+    "date_published": "2026-08-18",
+    "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/8/21/ebola-outbreak-growing-faster-%E2%81%A0%E2%81%A0wider-as-drc-death-toll-passes-2500-un",
+    "date_published": "2026-08-21",
+    "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/8/20/dr-congo-to-receive-70000-doses-of-ervebo-vaccine-as-ebola-infections-surge",
+    "date_published": "2026-08-20",
+    "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/8/22/more-than-16000-doses-of-ervebo-vaccine-arrive-in-ebola-hit-dr-congo",
+    "date_published": "2026-08-22",
+    "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/8/24/ebola-cases-in-drc-top-5515-as-pope-leo-urges-global-action-to-save-lives",
+    "date_published": "2026-08-24",
+    "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "PBS News (AP)",
+    "url": "https://www.pbs.org/newshour/health/congo-to-receive-70000-doses-of-ervebo-ebola-vaccine-which-was-effective-in-past-outbreaks",
+    "date_published": "2026-08-20",
+    "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/08/21/actualite/sante/ebola-beni-les-jeunes-appeles-accompagner-la-riposte",
+    "date_published": "2026-08-21",
+    "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/08/19/actualite/sante/loms-renforce-sa-riposte-face-un-risque-de-propagation-tres-eleve-debla",
+    "date_published": "2026-08-19",
+    "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Euronews",
+    "url": "https://www.euronews.com/health/2026/08/24/attacks-on-health-workers-in-dr-congo-making-ebola-fight-harder-red-cross-says",
+    "date_published": "2026-08-24",
+    "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Congo Quotidien",
+    "url": "https://www.congoquotidien.com/2026/08/21/ebola-beni-jeunes-riposte/",
+    "date_published": "2026-08-21",
+    "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Moto",
+    "url": "https://www.radiomoto.net/2026/08/19/butembo-la-societe-civile-sante-denonce-les-attaques-ciblant-les-equipes-de-la-riposte-contre-ebola/",
+    "date_published": "2026-08-19",
+    "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/08/17/actualite/education/les-parents-appellent-renforcer-les-mesures-contre-ebola-avant-la",
+    "date_published": "2026-08-17",
+    "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/08/19/actualite/education/lenseignement-distance-prevu-dans-18-zones-de-sante-haut-risque",
+    "date_published": "2026-08-19",
+    "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Arab News (Reuters)",
+    "url": "https://www.arabnews.com/node/2653344/amp",
+    "date_published": "2026-08-04",
+    "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "The Canadian Press News (AP)",
+    "url": "https://www.thecanadianpressnews.ca/health/here-s-data-that-shows-congo-s-ebola-outbreak-is-on-track-to-surpass-history/article_27e1e5fb-74c0-5050-9397-1b20e6f4b66e.html",
+    "date_published": "2026-08-21",
+    "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "ABC News (AP)",
+    "url": "https://abcnews.com/International/wireStory/mobile-gold-miners-eastern-congo-complicate-health-workers-135762598",
+    "date_published": "2026-08-19",
+    "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Africanews",
+    "url": "https://www.africanews.com/2026/08/23/ebola-artisanal-miners-keep-digging-for-gold-despite-virus-risk/",
+    "date_published": "2026-08-23",
+    "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "MediaCongo",
+    "url": "https://www.mediacongo.net/article-actualite-166694_le_ministre_roger_kamba_annonce_l_arrivee_de_16_520_doses_de_vaccin_ervebo_contre_ebola.html",
+    "date_published": "2026-08-22",
+    "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Congo Quotidien",
+    "url": "https://www.congoquotidien.com/2026/08/22/reception-vaccins-ebola-rvbo-kinshasa/",
+    "date_published": "2026-08-22",
+    "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Actualite.cd",
+    "url": "https://actualite.cd/2026/08/18/ebola-en-rdc-la-riposte-renforcee-dans-les-six-provinces-touchees-un-dispositif-special",
+    "date_published": "2026-08-18",
+    "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/08/18/actualite/sante/par-peur-debola-les-habitants-de-bunia-refusent-de-frequenter-les-centres",
+    "date_published": "2026-08-18",
+    "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/08/21/actualite/sante/la-gratuite-des-soins-hors-ebola-toujours-pas-appliquee-en-ituri-3-mois",
+    "date_published": "2026-08-21",
+    "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Africanews",
+    "url": "https://www.africanews.com/2026/08/20/drc-m23-tightens-movement-controls-as-ebola-outbreak-surpasses-5000-cases/",
+    "date_published": "2026-08-20",
+    "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Deutsche Welle (via allAfrica)",
+    "url": "https://fr.allafrica.com/stories/202608220103.html",
+    "date_published": "2026-08-21",
+    "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Congo Quotidien",
+    "url": "https://www.congoquotidien.com/2026/08/18/gouvernement-antiviraux-ebola-kinshasa/",
+    "date_published": "2026-08-18",
+    "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "L'Observateur Paalga (via allAfrica)",
+    "url": "https://fr.allafrica.com/stories/202608240200.html",
+    "date_published": "2026-08-23",
+    "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "PressAfrik (RFI)",
+    "url": "https://www.pressafrik.com/Ebola-en-RDC-lourd-bilan-apres-cent-jours-d-une-epidemie-toujours-pas-maitrisee_a310364.html",
+    "date_published": "2026-08-23",
+    "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Facebook",
+    "url": "https://www.facebook.com/RFI/posts/-cent-uni%C3%A8me-jour-de-l%C3%A9pid%C3%A9mie-debola-en-r%C3%A9publique-d%C3%A9mocratique-du-congo-la-cro/1566404868862335/",
+    "date_published": "2026-08-24",
+    "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Facebook",
+    "url": "https://www.facebook.com/WHOUganda/posts/in-response-to-the-ebola-disease-outbreak-uganda-has-rapidly-scaled-up-screening/1441251098046351/",
+    "date_published": "2026-06-03",
+    "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Facebook",
+    "url": "https://www.facebook.com/actualiteCD/posts/ebola-une-mission-gouvernementale-%C3%A0-bunia-notamment-pour-%C3%A9valuer-les-dispositifs/1404505038377389/",
+    "date_published": "2026-05-28",
+    "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Facebook",
+    "url": "https://www.facebook.com/actualiteCD/posts/vrai-ou-faux-non-tshisekedi-na-pas-d%C3%A9cr%C3%A9t%C3%A9-la-fermeture-des-%C3%A9coles-pour-deux-ans/1400353892125837/",
+    "date_published": "2026-05-23",
+    "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Facebook",
+    "url": "https://www.facebook.com/FRANCE24Afrique/posts/ebola-en-rdc-loms-appelle-%C3%A0-un-essai-clinique-du-vaccin-ervebo/1460941309404578/",
+    "date_published": "2026-08-11",
+    "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Facebook",
+    "url": "https://www.facebook.com/CGTNFrancais/posts/le-centre-africain-de-contr%C3%B4le-et-de-pr%C3%A9vention-des-maladies-cdc-afrique-a-appel%C3%A9/1379535907676227/",
+    "date_published": "2026-08-15",
+    "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Facebook",
+    "url": "https://www.facebook.com/lfm.ch/posts/ebola-plus-de-16000-doses-de-vaccin-ervebo-livr%C3%A9es-en-rdc-%EF%B8%8F/1697449015721751/",
+    "date_published": "2026-08-23",
+    "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Facebook",
+    "url": "https://www.facebook.com/www.defimedia.info/posts/epid%C3%A9mie-debola-70-000-doses-de-vaccin-ervebo-mises-%C3%A0-disposition-de-la-rdc-omsf/1501249828693973/",
+    "date_published": "2026-08-21",
+    "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Telegram",
+    "url": "https://t.me/s/congonet24?q=vaccin",
+    "date_published": null,
+    "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Telegram",
+    "url": "https://t.me/s/congonet24?q=riposte",
+    "date_published": null,
+    "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Telegram",
+    "url": "https://t.me/s/congonet24?q=Croix-Rouge",
+    "date_published": null,
+    "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "GeoPoll (nationwide mobile survey)",
+    "url": "https://www.geopoll.com/blog/drc-ebola-kap-report-2026/",
+    "date_published": "2026-08-19",
+    "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "ACP (Congolese news agency fact-check of social-media claims)",
+    "url": "https://acp.cd/debunkage/ebola-en-rdc-comprendre-lepidemie-demeler-les-rumeurs-et-connaitre-les-vraies-precautions/",
+    "date_published": "2026-05-23",
+    "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/Com_mediasRDC/status/2091135769242935636",
+    "date_published": "2026-08-20",
+    "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/OMSRDCONGO/status/2090404358756167826",
+    "date_published": null,
+    "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/julienmh/status/2090395604203548771",
+    "date_published": null,
+    "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/RTPNoticias/status/2091110632846491802",
+    "date_published": null,
+    "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/Zoom_eco/status/2089798032405536873",
+    "date_published": null,
+    "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/NewsCentralTV/status/2087556821439397969",
+    "date_published": null,
+    "date_accessed": "2026-08-25"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/TV5MONDEINFO/status/2060325615836844042",
+    "date_published": null,
+    "date_accessed": "2026-08-25"
   }
 ]

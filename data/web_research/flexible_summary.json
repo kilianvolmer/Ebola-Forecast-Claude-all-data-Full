@@ -905,7 +905,7 @@
     "end_date": null,
     "topic": "WHO event page document inventory",
     "domain": "data-source",
-    "flexible_description": "The WHO event page for the outbreak aggregates technical documents other pipelines do not read: clinical management guidelines (11-15 June 2026), diagnostic testing interim guidance (9 July 2026), treatment-centre technical specifications (25 June 2026), emergency vaccine use guidance (28 May 2026), WHO Rapid Risk Assessments dated 26 May and 9 June 2026, therapeutics and vaccine prioritisation meeting reports (28 May 2026), a continental preparedness and response plan for June-November 2026, Director-General media-briefing remarks (16 and 24 June, 2 and 16 July 2026), OpenWHO training resources, links to EWARS, and an external Imperial College outbreak-size estimation report. The WHO Rapid Risk Assessments in particular are a distinct series from the AFRO situation-report PDFs.",
+    "flexible_description": "The WHO event page for the outbreak aggregates technical documents other pipelines do not read: clinical management guidelines (11-15 June 2026), diagnostic testing interim guidance (9 July 2026), treatment-centre technical specifications (25 June 2026), emergency vaccine use guidance (28 May 2026), WHO Rapid Risk Assessments dated 26 May and 9 June 2026, therapeutics and vaccine prioritisation meeting reports (28 May 2026), a continental preparedness and response plan for June-November 2026, Director-General media-briefing remarks (16 and 24 June, 2 and 16 July 2026), OpenWHO training resources, links to EWARS, and an external Imperial College outbreak-size estimation report. The WHO Rapid Risk Assessments in particular are a distinct series from the AFRO situation-report PDFs. Inventory update (page reviewed 25 August 2026). Items added during August 2026 include: the third meeting report of the WHO Technical Advisory Group on candidate vaccine prioritisation (7 August); 'Strengthening the Bundibugyo virus disease response through community evidence' (11 August); 'Protecting health care during the Bundibugyo virus disease response in the eastern Democratic Republic of the Congo: operational guidance' (reference B09866, 17 August); the WHO/Africa CDC statement welcoming the vaccine allocation to the DRC (20 August); infection prevention and control guidance for routine immunization during the outbreak (24 August); and the second IHR Emergency Committee Temporary Recommendations (24 August). The versioned WHO Rapid Risk Assessment series continues, with 'WHO Rapid Risk Assessment - Ebola disease caused by Bundibugyo virus, Democratic Republic of the Congo v4' updated around 20 August 2026 (https://www.who.int/publications/m/item/who-rapid-risk-assessment-ebola-disease-caused-by-bundibugyo-virus--democratic-republic-of-the-congo-v4); the RRA is a WHO technical output distinct from the WHO AFRO weekly situation-report PDF series. Earlier 2026 items listed include WHO clinical-management guidelines for filovirus disease (11 and 15 June), guidance on allocation and disbursement of funds during health emergencies (19 June), technical specifications for filovirus treatment centres (25 June), the Emergency Use Listing of the first Bundibugyo diagnostic test (2 July) and interim diagnostic testing guidance for Ebola and Marburg (13 July). The Disease Outbreak News series for this event stood at DON615 (14 August 2026) with no newer item as of 25 August 2026 per the WHO DON API.",
     "direction": null,
     "confidence": "high"
   },
@@ -1143,7 +1143,8 @@
   },
   {
     "source": [
-      "WHO AFRO statement"
+      "WHO AFRO statement",
+      "WHO (100-day statement)"
     ],
     "source_history": [
       {
@@ -1154,16 +1155,25 @@
         "date_published": "2026-07-17",
         "date_accessed": "2026-07-28",
         "language": "en"
+      },
+      {
+        "agent": "flexible",
+        "source": "WHO (100-day statement)",
+        "source_type": "institutional",
+        "url": "https://reliefweb.int/report/democratic-republic-congo/over-5200-cases-recorded-democratic-republic-congo-crosses-100-days-ebola-outbreak-declaration",
+        "date_published": "2026-08-24",
+        "date_accessed": "2026-08-25",
+        "language": "en"
       }
     ],
     "geography": [
       "DR Congo"
     ],
     "starting_date": "2026-05-15",
-    "end_date": "2026-07-17",
+    "end_date": "2026-08-24",
     "topic": "response capacity scale-up metrics (two-month mark)",
     "domain": "institutional",
-    "flexible_description": "In a 17 July 2026 statement marking two months of the emergency, WHO Regional Director for Africa Dr Mohamed Yakub Janabi reported that response capacity had been scaled to over 800 treatment beds, laboratories increased from 1 to 16, and over 21,000 community workers trained, with 377 people supported to recovery. He also stated that more than 80% of new cases were being identified outside known contact lists (indicating transmission chains still being missed), that treatment facilities in the hardest-hit areas were operating at or near capacity, and that approximately two-thirds of deaths were occurring in communities among people who never reached a health facility. Cited resource needs were trained personnel, protective equipment, medicines, laboratory supplies, transport and sustained operational support. These capacity denominators come from an AFRO media statement rather than the AFRO situation-report PDF series.",
+    "flexible_description": "In a 17 July 2026 statement marking two months of the emergency, WHO Regional Director for Africa Dr Mohamed Yakub Janabi reported that response capacity had been scaled to over 800 treatment beds, laboratories increased from 1 to 16, and over 21,000 community workers trained, with 377 people supported to recovery. He also stated that more than 80% of new cases were being identified outside known contact lists (indicating transmission chains still being missed), that treatment facilities in the hardest-hit areas were operating at or near capacity, and that approximately two-thirds of deaths were occurring in communities among people who never reached a health facility. Cited resource needs were trained personnel, protective equipment, medicines, laboratory supplies, transport and sustained operational support. These capacity denominators come from an AFRO media statement rather than the AFRO situation-report PDF series. Update at the 100-day mark (WHO statement, 24 August 2026): laboratory capacity had expanded from one testing site to 19 laboratories able to process more than 3,000 samples a day; treatment capacity had grown from fewer than 10 beds to more than 1,300; more than 900 health facilities had received infection prevention and control support; community engagement activities had reached more than 2.5 million people; contact follow-up had improved from 9% in the first week of the outbreak to 84% as of 18 August 2026; and WHO had deployed over 260 experts and delivered more than 330 tonnes of essential medical and operational supplies. WHO simultaneously stated that transmission is outpacing control efforts and that incremental gains will not be enough, citing insecurity and recurrent conflict, population displacement, attacks on health facilities, community reluctance and difficult access, and calling for a halt in conflict to enable frontline teams to reach affected communities.",
     "direction": "capacity expanding but response pace judged insufficient to outrun transmission",
     "confidence": "high"
   },
@@ -1571,6 +1581,15 @@
         "date_published": "2026-08-14",
         "date_accessed": "2026-08-18",
         "language": "en"
+      },
+      {
+        "agent": "flexible",
+        "source": "WHO",
+        "source_type": "institutional",
+        "url": "https://www.who.int/news/item/24-08-2026-second-meeting-of-the-ihr-emergency-committee-on-the-epidemic-of-ebola-bundibugyo-virus-disease-in-the-democratic-republic-of-the-congo-temporary-recommendations",
+        "date_published": "2026-08-24",
+        "date_accessed": "2026-08-25",
+        "language": "en"
       }
     ],
     "geography": [
@@ -1578,10 +1597,10 @@
       "Uganda"
     ],
     "starting_date": "2026-07-28",
-    "end_date": "2026-08-18",
+    "end_date": "2026-08-24",
     "topic": "IHR Emergency Committee timetable and monitoring windows",
     "domain": "institutional",
-    "flexible_description": "WHO Disease Outbreak News DON614 (1 August 2026) states that the next (second) meeting of the IHR Emergency Committee on the Bundibugyo virus disease epidemic is scheduled for 18 August 2026 and that an updated Rapid Risk Assessment is being developed in advance of it - a defined decision point for continuation or modification of the PHEIC and temporary recommendations. WHO's serial rapid risk assessment product for the event (version 3, published 9 June 2026, covering DRC, Uganda and countries with land borders adjoining countries with documented BDBV detection) was produced by WHO Health Emergency Alert and Response Operations under IHR transparency provisions and assesses public health impact, potential geographic spread and capacity constraints. DON614 also records that WHO monitoring continues for 42 days from Uganda's outbreak end declaration date of 28 July 2026 to confirm no missed transmission chains, and that WHO's Strategic Advisory Group of Experts on Immunization assessed candidate vaccines and therapeutics with recommendations published on 28 May 2026. Update (WHO Disease Outbreak News DON615, 14 August 2026): DON615 restates that the second IHR Emergency Committee meeting is scheduled for 18 August 2026 and that an updated Rapid Risk Assessment is being developed ahead of it, confirming the decision point remains on that date as of four days beforehand.",
+    "flexible_description": "WHO Disease Outbreak News DON614 (1 August 2026) states that the next (second) meeting of the IHR Emergency Committee on the Bundibugyo virus disease epidemic is scheduled for 18 August 2026 and that an updated Rapid Risk Assessment is being developed in advance of it - a defined decision point for continuation or modification of the PHEIC and temporary recommendations. WHO's serial rapid risk assessment product for the event (version 3, published 9 June 2026, covering DRC, Uganda and countries with land borders adjoining countries with documented BDBV detection) was produced by WHO Health Emergency Alert and Response Operations under IHR transparency provisions and assesses public health impact, potential geographic spread and capacity constraints. DON614 also records that WHO monitoring continues for 42 days from Uganda's outbreak end declaration date of 28 July 2026 to confirm no missed transmission chains, and that WHO's Strategic Advisory Group of Experts on Immunization assessed candidate vaccines and therapeutics with recommendations published on 28 May 2026. Update (WHO Disease Outbreak News DON615, 14 August 2026): DON615 restates that the second IHR Emergency Committee meeting is scheduled for 18 August 2026 and that an updated Rapid Risk Assessment is being developed ahead of it, confirming the decision point remains on that date as of four days beforehand. Update: the second meeting of the IHR Emergency Committee took place on 18 August 2026, with the Director-General's updated Temporary Recommendations published on 24 August 2026; the PHEIC was maintained and updated recommendations issued. The published statement sets a reporting cadence of monthly reporting to WHO by the DRC and quarterly reporting by the nine neighbouring/at-risk States Parties, but does not state a fixed date for the next Committee meeting.",
     "direction": null,
     "confidence": "high"
   },
@@ -1654,6 +1673,15 @@
         "date_published": "2026-08-14",
         "date_accessed": "2026-08-18",
         "language": "en"
+      },
+      {
+        "agent": "flexible",
+        "source": "WHO",
+        "source_type": "institutional",
+        "url": "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-high-level-cross-border-consultative-meeting-on-bundibugyo-virus-disease-risk-17-august-2026",
+        "date_published": "2026-08-17",
+        "date_accessed": "2026-08-25",
+        "language": "en"
       }
     ],
     "geography": [
@@ -1665,8 +1693,8 @@
     "end_date": null,
     "topic": "PARTNERS therapeutic trial (ISRCTN30355388)",
     "domain": "institutional",
-    "flexible_description": "PARTNERS (Platform Adaptive Randomised Trial for New and Repurposed Filovirus TreatmentS), registration ISRCTN30355388, opened patient enrolment in the Democratic Republic of the Congo on 2 July 2026. It is a randomised adaptive platform trial with four groups - optimised standard care alone; standard care plus the monoclonal antibody MBP134 (Mapp Biopharmaceutical); standard care plus remdesivir (Gilead); and the two antivirals combined - designed to run for six months and to recruit 700-1,000 participants, with treatment sites in Bunia. The primary endpoint is mortality 28 days after treatment initiation, with follow-up for at least 28 days after enrolment and regular review by an independent data and safety monitoring board; further treatments can be added to the platform. It is coordinated by INRB (DRC) with the Institute of Tropical Medicine Antwerp and the University of Oxford, sponsored by WHO with Africa CDC support and implemented with ALIMA and MSF; funders listed are the Belgian DGD, Wellcome, the Gates Foundation, the UK FCDO and the UK Medical Research Council (UKRI). Progress update (WHO Disease Outbreak News DON615, 14 August 2026): since enrolment opened on 2 July 2026 the PARTNERS trial has enrolled over 100 confirmed cases across three clinical facilities in Ituri province.",
-    "direction": null,
+    "flexible_description": "PARTNERS (Platform Adaptive Randomised Trial for New and Repurposed Filovirus TreatmentS), registration ISRCTN30355388, opened patient enrolment in the Democratic Republic of the Congo on 2 July 2026. It is a randomised adaptive platform trial with four groups - optimised standard care alone; standard care plus the monoclonal antibody MBP134 (Mapp Biopharmaceutical); standard care plus remdesivir (Gilead); and the two antivirals combined - designed to run for six months and to recruit 700-1,000 participants, with treatment sites in Bunia. The primary endpoint is mortality 28 days after treatment initiation, with follow-up for at least 28 days after enrolment and regular review by an independent data and safety monitoring board; further treatments can be added to the platform. It is coordinated by INRB (DRC) with the Institute of Tropical Medicine Antwerp and the University of Oxford, sponsored by WHO with Africa CDC support and implemented with ALIMA and MSF; funders listed are the Belgian DGD, Wellcome, the Gates Foundation, the UK FCDO and the UK Medical Research Council (UKRI). Progress update (WHO Disease Outbreak News DON615, 14 August 2026): since enrolment opened on 2 July 2026 the PARTNERS trial has enrolled over 100 confirmed cases across three clinical facilities in Ituri province. Enrolment update: in remarks to the Bangui high-level cross-border consultative meeting on 17 August 2026 the WHO Director-General stated that 100 patients had been enrolled in the PARTNERS treatment trial, and that two Bundibugyo-specific vaccines were in human trials with a cross-protective vaccine advancing to Phase 3.",
+    "direction": "trial enrolment reaching 100 patients by mid-August 2026",
     "confidence": "high"
   },
   {
@@ -1703,7 +1731,8 @@
     "source": [
       "CEPI",
       "University of Oxford Medical Sciences Division",
-      "IPPS"
+      "IPPS",
+      "ISRCTN registry"
     ],
     "source_history": [
       {
@@ -1732,6 +1761,15 @@
         "date_published": "2026-07-16",
         "date_accessed": "2026-08-04",
         "language": "en"
+      },
+      {
+        "agent": "flexible",
+        "source": "ISRCTN registry",
+        "source_type": "dataset",
+        "url": "https://www.isrctn.com/api/query/format/default?q=Bundibugyo&limit=20",
+        "date_published": "2026-07-14",
+        "date_accessed": "2026-08-25",
+        "language": "en"
       }
     ],
     "geography": [
@@ -1743,7 +1781,7 @@
     "end_date": null,
     "topic": "first BDBV vaccine Phase 1 trial and dose manufacturing",
     "domain": "institutional",
-    "flexible_description": "The Oxford Vaccine Group's BD-Ebov study (trial identifier BD-EBOV-01 per the IPPS tracker) is the first Bundibugyo ebolavirus vaccine to enter Phase 1 clinical trials: conducted in Oxford, UK, it assesses safety and immune response of ChAdOx1 BDBV in 50 healthy adults aged 18-55 years. Recruitment opened following conditional regulatory approval by the UK MHRA (announced 13 July 2026) and the first volunteer was vaccinated on 24 July 2026, the first administration of ChAdOx1 BDBV to humans; the team will continue recruiting and vaccinating while monitoring safety and immune responses. The Serum Institute of India manufactured 620,000 doses in advance, of which 4,000 were supplied for the Phase 1 trial. The candidate is one of four in CEPI's initial BDBV portfolio, and CEPI states its aim is to advance at least two candidates to emergency use authorisation.",
+    "flexible_description": "The Oxford Vaccine Group's BD-Ebov study (trial identifier BD-EBOV-01 per the IPPS tracker) is the first Bundibugyo ebolavirus vaccine to enter Phase 1 clinical trials: conducted in Oxford, UK, it assesses safety and immune response of ChAdOx1 BDBV in 50 healthy adults aged 18-55 years. Recruitment opened following conditional regulatory approval by the UK MHRA (announced 13 July 2026) and the first volunteer was vaccinated on 24 July 2026, the first administration of ChAdOx1 BDBV to humans; the team will continue recruiting and vaccinating while monitoring safety and immune responses. The Serum Institute of India manufactured 620,000 doses in advance, of which 4,000 were supplied for the Phase 1 trial. The candidate is one of four in CEPI's initial BDBV portfolio, and CEPI states its aim is to advance at least two candidates to emergency use authorisation. Registry detail (ISRCTN72157798, registered 13 July 2026, record version 11 last updated 14 July 2026, retrieved via the ISRCTN API on 25 August 2026): the trial's scientific title is 'A Phase Ia randomised double-blinded placebo-controlled study of a Bundibugyo virus disease vaccine, ChAdOx1 Ebola BDBV Vaccine (Recombinant), in healthy volunteers aged 18-55 years in the UK', acronym BD-Ebov-01, sponsor University of Oxford, principal investigator Dr Katrina Pollock at the Oxford Vaccine Group. Registered recruitment runs from 20 July 2026 to 30 September 2026 with a target enrolment of 50 and total final enrolment recorded as 0 at the time of retrieval. Primary objective is safety and tolerability of a single dose, secondary objective immunogenicity. An ISRCTN API sweep for 'Bundibugyo' returned only two records in total: this trial and the SeroMARV serosurvey.",
     "direction": null,
     "confidence": "high"
   },
@@ -1769,6 +1807,15 @@
         "date_published": "2026-08-14",
         "date_accessed": "2026-08-18",
         "language": "en"
+      },
+      {
+        "agent": "flexible",
+        "source": "ECDC",
+        "source_type": "institutional",
+        "url": "https://www.ecdc.europa.eu/sites/default/files/documents/communicable-disease-threats-report-week-34-2026.pdf",
+        "date_published": "2026-08-21",
+        "date_accessed": "2026-08-25",
+        "language": "en"
       }
     ],
     "geography": [
@@ -1782,7 +1829,7 @@
     "end_date": null,
     "topic": "EU Health Task Force and GOARN expert deployments",
     "domain": "institutional",
-    "flexible_description": "ECDC Weekly Communicable Disease Threats Report, week 27 (27 June - 3 July 2026), records EU deployments for the outbreak that are not in the WHO AFRO/INSP/Africa CDC situation-report series. Since 19 May 2026 the EU Health Task Force has deployed experts for preparedness and response in DRC and Uganda: five experts on a rotating basis supporting Africa CDC, initially at its Addis Ababa headquarters and, since 23 June, within the Continental Incident Management Support Team in Uganda, funded through the DG INTPA 'Health Security and One Health in Africa - Africa CDC' project (PHASE II) with ECDC and EFSA. Between 15 and 22 June the EUHTF deployed three ECDC experts and two Member State experts to Kinshasa and Kampala for a Point of Entry fact-finding mission. On 16 June 2026, in response to a Global Outbreak Alert and Response Network (GOARN) request for assistance, an ECDC risk communication and community engagement expert was deployed to the WHO country office in Juba, South Sudan. Activities are coordinated with national authorities, EU delegations, DG ECHO and DG INTPA. Update (ECDC Weekly Communicable Disease Threats Report week 33, published 14 August 2026): the number of ECDC experts deployed on a rotational basis to support Africa CDC has risen from five to eight, still initially at Addis Ababa headquarters and, since 23 June 2026, within the Continental Incident Management Support Team in Uganda, with the experts supporting surveillance and liaison activities. The GOARN-requested ECDC risk communication and community engagement expert was deployed to the WHO country office in Juba, South Sudan from 16 June to 8 July 2026 to implement the country's RCCE field plan in high-risk areas, and since 14 July 2026 two ECDC fellows have additionally been deployed through GOARN to the same WHO country office to support surveillance and data analysis.",
+    "flexible_description": "ECDC Weekly Communicable Disease Threats Report, week 27 (27 June - 3 July 2026), records EU deployments for the outbreak that are not in the WHO AFRO/INSP/Africa CDC situation-report series. Since 19 May 2026 the EU Health Task Force has deployed experts for preparedness and response in DRC and Uganda: five experts on a rotating basis supporting Africa CDC, initially at its Addis Ababa headquarters and, since 23 June, within the Continental Incident Management Support Team in Uganda, funded through the DG INTPA 'Health Security and One Health in Africa - Africa CDC' project (PHASE II) with ECDC and EFSA. Between 15 and 22 June the EUHTF deployed three ECDC experts and two Member State experts to Kinshasa and Kampala for a Point of Entry fact-finding mission. On 16 June 2026, in response to a Global Outbreak Alert and Response Network (GOARN) request for assistance, an ECDC risk communication and community engagement expert was deployed to the WHO country office in Juba, South Sudan. Activities are coordinated with national authorities, EU delegations, DG ECHO and DG INTPA. Update (ECDC Weekly Communicable Disease Threats Report week 33, published 14 August 2026): the number of ECDC experts deployed on a rotational basis to support Africa CDC has risen from five to eight, still initially at Addis Ababa headquarters and, since 23 June 2026, within the Continental Incident Management Support Team in Uganda, with the experts supporting surveillance and liaison activities. The GOARN-requested ECDC risk communication and community engagement expert was deployed to the WHO country office in Juba, South Sudan from 16 June to 8 July 2026 to implement the country's RCCE field plan in high-risk areas, and since 14 July 2026 two ECDC fellows have additionally been deployed through GOARN to the same WHO country office to support surveillance and data analysis. Update (ECDC Weekly Communicable Disease Threats Report week 34, 15-21 August 2026): since 14 July two ECDC fellows remain deployed through GOARN to the WHO country office in Juba, South Sudan, to support surveillance and data analysis; and since 18 August 2026 one expert is deployed to support Africa CDC within the Continental Incident Management Support Team in Uganda. The deployments continue under the DG INTPA-funded 'Health Security and One Health in Africa - Africa CDC' project (PHASE II) with ECDC and EFSA, coordinated with national authorities, EU delegations, DG ECHO and DG INTPA. The same report restates the ECDC assessment that the likelihood of infection for EU/EEA people living in or travelling to affected areas is low and for those living in the EU/EEA very low, and reports no new exported case or medical evacuation during week 34.",
     "direction": null,
     "confidence": "high"
   },
@@ -2407,7 +2454,8 @@
   {
     "source": [
       "The New England Journal of Medicine (abstract via Europe PMC)",
-      "Emerging Infectious Diseases (abstract via Europe PMC)"
+      "Emerging Infectious Diseases (abstract via Europe PMC)",
+      "npj Vaccines"
     ],
     "source_history": [
       {
@@ -2427,6 +2475,15 @@
         "date_published": "2026-06-24",
         "date_accessed": "2026-08-11",
         "language": "en"
+      },
+      {
+        "agent": "flexible",
+        "source": "npj Vaccines",
+        "source_type": "literature",
+        "url": "https://www.nature.com/articles/s41541-026-01569-8",
+        "date_published": "2026-08-22",
+        "date_accessed": "2026-08-25",
+        "language": "en"
       }
     ],
     "geography": [
@@ -2437,7 +2494,7 @@
     "end_date": null,
     "topic": "cross-protection evidence for EBOV-directed countermeasures against BDBV",
     "domain": "literature",
-    "flexible_description": "Two peer-reviewed sources describe the state of evidence on whether Ebola-virus-directed countermeasures cross-react with Bundibugyo virus. Nancy J. Sullivan's NEJM review 'Bundibugyo Virus Disease in 2026 - Clinical and Public Health Responses' (24 June 2026) states that although no licensed vaccines or approved therapeutics specific to BVD are currently available, experimental evidence from non-human primate studies, serologic investigations with human samples and monoclonal antibody research suggests that vaccines and therapeutics developed against Ebola virus may provide cross-protective activity against Bundibugyo virus, supporting prototype-pathogen approaches to preparedness while underscoring the need for pathogen-specific countermeasures; the review also states that advances in supportive care have improved outcomes in recent filovirus outbreaks. Separately, Wight, Schulz and Banadyga (Emerging Infectious Diseases, 24 June 2026) report that banked serum from ferrets previously immunised with an Ebola virus vaccine showed a 'prominent but limited' humoral response cross-reacting with Bundibugyo virus. A related NEJM correspondence by the PREVAC Study Team, 'Cross-Reactive Bundibugyo Antibody Responses after Receipt of Licensed Ebola Vaccines' (Lhomme, Wiedemann, Ayouba and colleagues, 22 July 2026), was identified but its content could not be retrieved. Both retrieved sources were read at abstract level; these are immunological and evidentiary findings, not statements about any deployed vaccination programme.",
+    "flexible_description": "Two peer-reviewed sources describe the state of evidence on whether Ebola-virus-directed countermeasures cross-react with Bundibugyo virus. Nancy J. Sullivan's NEJM review 'Bundibugyo Virus Disease in 2026 - Clinical and Public Health Responses' (24 June 2026) states that although no licensed vaccines or approved therapeutics specific to BVD are currently available, experimental evidence from non-human primate studies, serologic investigations with human samples and monoclonal antibody research suggests that vaccines and therapeutics developed against Ebola virus may provide cross-protective activity against Bundibugyo virus, supporting prototype-pathogen approaches to preparedness while underscoring the need for pathogen-specific countermeasures; the review also states that advances in supportive care have improved outcomes in recent filovirus outbreaks. Separately, Wight, Schulz and Banadyga (Emerging Infectious Diseases, 24 June 2026) report that banked serum from ferrets previously immunised with an Ebola virus vaccine showed a 'prominent but limited' humoral response cross-reacting with Bundibugyo virus. A related NEJM correspondence by the PREVAC Study Team, 'Cross-Reactive Bundibugyo Antibody Responses after Receipt of Licensed Ebola Vaccines' (Lhomme, Wiedemann, Ayouba and colleagues, 22 July 2026), was identified but its content could not be retrieved. Both retrieved sources were read at abstract level; these are immunological and evidentiary findings, not statements about any deployed vaccination programme. Further corroboration: the npj Vaccines review by Pletschette and Biedenkopf (22 August 2026) states that Ervebo (rVSV-EBOV-GP) showed partial protection against Bundibugyo challenge in limited animal work, with three of four animals surviving, and that clinical data indicate detectable but reduced cross-reactive antibodies against BDBV; it reports the same pattern of reduced cross-reactive antibodies for the Zabdeno/Mvabea (Ad26 prime, MVA boost) regimen, whose regulatory approval is limited to Ebola virus prophylaxis.",
     "direction": null,
     "confidence": "med"
   },
@@ -2494,6 +2551,15 @@
         "date_published": "2026-07-30",
         "date_accessed": "2026-08-11",
         "language": "en"
+      },
+      {
+        "agent": "flexible",
+        "source": "ClinicalTrials.gov API v2",
+        "source_type": "dataset",
+        "url": "https://clinicaltrials.gov/api/v2/studies?query.term=Bundibugyo&pageSize=50&fields=NCTId,BriefTitle,OverallStatus,StudyFirstPostDate,LastUpdatePostDate,Phase,EnrollmentCount,LeadSponsorName,LocationCountry,StartDate",
+        "date_published": null,
+        "date_accessed": "2026-08-25",
+        "language": "en"
       }
     ],
     "geography": [
@@ -2504,8 +2570,8 @@
     "end_date": null,
     "topic": "regulatory authorisation of second BDBV vaccine Phase 1 trial",
     "domain": "institutional",
-    "flexible_description": "Health Canada announced on 4 August 2026 that on 30 July 2026 it authorised Moderna to proceed with a Phase 1 clinical trial of an mRNA vaccine candidate against Ebola disease caused by Bundibugyo virus, making Canada the second country to authorise a Phase 1 BDBV vaccine trial after the United Kingdom. The release notes that the Public Health Agency of Canada supports research through its National Microbiology Laboratory in Winnipeg and holds a collaboration agreement with Moderna to support domestic mRNA bio-manufacturing, and that there have been no cases of Ebola disease in Canada. A ClinicalTrials.gov registry query (accessed 11 August 2026) returns the corresponding record NCT07737717, 'A Study to Investigate the Safety, Reactogenicity, and Immunogenicity of mRNA-1469 Vaccine to Prevent Ebola-Bundibugyo Virus Disease', sponsor ModernaTX Inc., Phase 1, planned enrolment 84, study start date 31 July 2026, first posted 30 July 2026, status 'not yet recruiting' at the time of query. A registry sweep of ClinicalTrials.gov for 'Bundibugyo' returned no other 2026 outbreak-specific interventional studies (other hits were a 2021 Sabin Ebola-S/Marburg Phase 1 and unrelated historical studies), indicating that the DRC-based PARTNERS and EBO-PEP platform trials are registered elsewhere (ISRCTN and equivalent registries).",
-    "direction": null,
+    "flexible_description": "Health Canada announced on 4 August 2026 that on 30 July 2026 it authorised Moderna to proceed with a Phase 1 clinical trial of an mRNA vaccine candidate against Ebola disease caused by Bundibugyo virus, making Canada the second country to authorise a Phase 1 BDBV vaccine trial after the United Kingdom. The release notes that the Public Health Agency of Canada supports research through its National Microbiology Laboratory in Winnipeg and holds a collaboration agreement with Moderna to support domestic mRNA bio-manufacturing, and that there have been no cases of Ebola disease in Canada. A ClinicalTrials.gov registry query (accessed 11 August 2026) returns the corresponding record NCT07737717, 'A Study to Investigate the Safety, Reactogenicity, and Immunogenicity of mRNA-1469 Vaccine to Prevent Ebola-Bundibugyo Virus Disease', sponsor ModernaTX Inc., Phase 1, planned enrolment 84, study start date 31 July 2026, first posted 30 July 2026, status 'not yet recruiting' at the time of query. A registry sweep of ClinicalTrials.gov for 'Bundibugyo' returned no other 2026 outbreak-specific interventional studies (other hits were a 2021 Sabin Ebola-S/Marburg Phase 1 and unrelated historical studies), indicating that the DRC-based PARTNERS and EBO-PEP platform trials are registered elsewhere (ISRCTN and equivalent registries). Status update from a ClinicalTrials.gov API sweep on 25 August 2026: NCT07737717 (mRNA-1469, ModernaTX, Phase 1, planned enrolment 84) has moved from 'not yet recruiting' to 'RECRUITING', with a last update posted 11 August 2026. The same sweep returned no registration for the recommended Ervebo Phase 3 Bundibugyo ring trial on ClinicalTrials.gov as of 25 August 2026; the only other Bundibugyo-matching records remain a completed 2021 Sabin Ebola-S/Marburg Phase 1 study and unrelated historical studies.",
+    "direction": "Phase 1 mRNA trial now actively recruiting",
     "confidence": "high"
   },
   {
@@ -2976,7 +3042,8 @@
   {
     "source": [
       "WHO Disease Outbreak News",
-      "Gavi"
+      "Gavi",
+      "WHO (via ReliefWeb)"
     ],
     "source_history": [
       {
@@ -2996,6 +3063,15 @@
         "date_published": "2026-08-07",
         "date_accessed": "2026-08-18",
         "language": "en"
+      },
+      {
+        "agent": "flexible",
+        "source": "WHO (via ReliefWeb)",
+        "source_type": "institutional",
+        "url": "https://reliefweb.int/report/democratic-republic-congo/who-and-africa-cdc-welcome-allocation-ebola-vaccines-democratic-republic-congo",
+        "date_published": "2026-08-20",
+        "date_accessed": "2026-08-25",
+        "language": "en"
       }
     ],
     "geography": [
@@ -3005,13 +3081,14 @@
     "end_date": null,
     "topic": "WHO TAG recommendation to move Ervebo into a Phase 3 ring trial for Bundibugyo",
     "domain": "institutional",
-    "flexible_description": "On 7 August 2026 the WHO Technical Advisory Group on candidate vaccine prioritisation for the Bundibugyo virus disease outbreak response recommended that Ervebo (rVSV-ZEBOV), the only licensed Ebola vaccine and licensed against Zaire ebolavirus, be prioritised for inclusion in a Phase 3 randomised clinical trial in the context of the ongoing outbreak - described by Gavi as a ring trial in the DRC around the contacts of known cases. WHO Disease Outbreak News DON615 (14 August 2026) records the recommendation. WHO cited the large body of existing safety and immunogenicity data for Ervebo as making it suitable to enter Phase 3 evaluation directly, and the group cited new data reviewed since its May meeting, including a study in which three of four non-human primates vaccinated with Ervebo survived Bundibugyo challenge versus one of four controls, and an as-yet unpublished ferret study in which a research-grade version of Ervebo gave 100% protection against Bundibugyo while all control animals died within 10 days. This is a regulatory/advisory change of position relative to the 28 May 2026 WHO expert advice that Ervebo should not be used outside carefully designed research settings. Recorded here as a research-governance and product-prioritisation development; any subsequent deployment of vaccine in the response belongs to the pharmaceutical-intervention pipeline.",
+    "flexible_description": "On 7 August 2026 the WHO Technical Advisory Group on candidate vaccine prioritisation for the Bundibugyo virus disease outbreak response recommended that Ervebo (rVSV-ZEBOV), the only licensed Ebola vaccine and licensed against Zaire ebolavirus, be prioritised for inclusion in a Phase 3 randomised clinical trial in the context of the ongoing outbreak - described by Gavi as a ring trial in the DRC around the contacts of known cases. WHO Disease Outbreak News DON615 (14 August 2026) records the recommendation. WHO cited the large body of existing safety and immunogenicity data for Ervebo as making it suitable to enter Phase 3 evaluation directly, and the group cited new data reviewed since its May meeting, including a study in which three of four non-human primates vaccinated with Ervebo survived Bundibugyo challenge versus one of four controls, and an as-yet unpublished ferret study in which a research-grade version of Ervebo gave 100% protection against Bundibugyo while all control animals died within 10 days. This is a regulatory/advisory change of position relative to the 28 May 2026 WHO expert advice that Ervebo should not be used outside carefully designed research settings. Recorded here as a research-governance and product-prioritisation development; any subsequent deployment of vaccine in the response belongs to the pharmaceutical-intervention pipeline. Operational follow-through: on 17 August 2026 the ICG released 70,000 Ervebo doses to the DRC, of which 20,000 are earmarked specifically for the Phase 3 clinical trial to understand the vaccine's impact on Bundibugyo virus, with the remaining 50,000 for frontline and health workers; WHO and Africa CDC welcomed the allocation on 20 August 2026.",
     "direction": "policy shift toward trialling an existing licensed vaccine",
     "confidence": "high"
   },
   {
     "source": [
-      "Gavi"
+      "Gavi",
+      "WHO (via ReliefWeb)"
     ],
     "source_history": [
       {
@@ -3021,6 +3098,15 @@
         "url": "https://www.gavi.org/news/media-room/gavi-welcomes-recommendation-include-existing-ebola-vaccine-ervebo-clinical-trials",
         "date_published": "2026-08-07",
         "date_accessed": "2026-08-18",
+        "language": "en"
+      },
+      {
+        "agent": "flexible",
+        "source": "WHO (via ReliefWeb)",
+        "source_type": "institutional",
+        "url": "https://reliefweb.int/report/democratic-republic-congo/who-and-africa-cdc-welcome-allocation-ebola-vaccines-democratic-republic-congo",
+        "date_published": "2026-08-20",
+        "date_accessed": "2026-08-25",
         "language": "en"
       }
     ],
@@ -3033,8 +3119,8 @@
     "end_date": null,
     "topic": "global Ebola vaccine stockpile size, governance and Gavi financing",
     "domain": "economic",
-    "flexible_description": "Gavi statement of 7 August 2026 sets out the supply and financing context for any Ervebo-based trial or use in the Bundibugyo outbreak. The global Ebola vaccine stockpile is maintained at 500,000 Ervebo doses, funded by Gavi, with decisions on its use in outbreaks governed by the WHO-convened International Coordinating Group on Vaccine Provision (WHO, UNICEF, IFRC and MSF, with Gavi as observer); some stock is permanently pre-positioned in the DRC and doses are available to support Phase 3 trials for Bundibugyo virus disease. Gavi states it has committed US$40 million from its First Response Fund to accelerate and scale access to Bundibugyo-specific vaccine candidates. On pre-existing immunity, Gavi states that approximately 55,000 frontline workers in Ituri and North Kivu provinces of DRC have previously received Ervebo through preventive campaigns, and that more than 47,000 individuals were rapidly vaccinated in September 2025 during an Ebola Zaire outbreak response.",
-    "direction": null,
+    "flexible_description": "Gavi statement of 7 August 2026 sets out the supply and financing context for any Ervebo-based trial or use in the Bundibugyo outbreak. The global Ebola vaccine stockpile is maintained at 500,000 Ervebo doses, funded by Gavi, with decisions on its use in outbreaks governed by the WHO-convened International Coordinating Group on Vaccine Provision (WHO, UNICEF, IFRC and MSF, with Gavi as observer); some stock is permanently pre-positioned in the DRC and doses are available to support Phase 3 trials for Bundibugyo virus disease. Gavi states it has committed US$40 million from its First Response Fund to accelerate and scale access to Bundibugyo-specific vaccine candidates. On pre-existing immunity, Gavi states that approximately 55,000 frontline workers in Ituri and North Kivu provinces of DRC have previously received Ervebo through preventive campaigns, and that more than 47,000 individuals were rapidly vaccinated in September 2025 during an Ebola Zaire outbreak response. Update: WHO and Africa CDC announced on 20 August 2026 that, following a DRC government request the previous week for release of Ervebo from the ICG-managed global stockpile, the International Coordinating Group informed the DRC government on Monday 17 August 2026 of an immediate initial release of 70,000 doses - 20,000 for a Phase 3 clinical trial to assess the vaccine's impact against Bundibugyo virus and 50,000 for frontline and health workers in line with current WHO SAGE recommendations. WHO states it is not known whether Ervebo protects against Bundibugyo virus in humans, that early laboratory and animal data suggest it may provide some protection, and that informed consent with clear communication of risks, potential benefits and limitations is required both inside and outside the trial. The same release gives historical stockpile benchmarks: since the ICG Ebola mechanism was established in 2021 and up to July 2026, over 56,000 doses of Ervebo had been allocated to respond to Ebola virus outbreaks in the DRC, and a further 167,000 doses had been used in preventive campaigns for health and frontline workers in the DRC, Guinea-Bissau, Kenya, Sierra Leone and Uganda. Africa CDC's independent Emergency Consultative Group met on 13 August 2026 and Africa CDC endorsed the DRC submission to the ICG.",
+    "direction": "first drawdown of the global Ervebo stockpile for this outbreak",
     "confidence": "high"
   },
   {
@@ -3059,6 +3145,15 @@
         "date_published": null,
         "date_accessed": "2026-08-18",
         "language": "en"
+      },
+      {
+        "agent": "flexible",
+        "source": "WHO",
+        "source_type": "institutional",
+        "url": "https://www.who.int/news/item/24-08-2026-second-meeting-of-the-ihr-emergency-committee-on-the-epidemic-of-ebola-bundibugyo-virus-disease-in-the-democratic-republic-of-the-congo-temporary-recommendations",
+        "date_published": "2026-08-24",
+        "date_accessed": "2026-08-25",
+        "language": "en"
       }
     ],
     "geography": [
@@ -3069,7 +3164,7 @@
     "end_date": null,
     "topic": "content of the IHR Emergency Committee Temporary Recommendations",
     "domain": "institutional",
-    "flexible_description": "WHO statement of 22 May 2026 setting out the outcome of the first IHR Emergency Committee meeting, held 19 May 2026. The Committee agreed with the Director-General's determination that the epidemic constitutes a public health emergency of international concern but explicitly concluded that it does not meet the criteria for a pandemic emergency, and acknowledged challenging operational environments requiring context-adapted response. The Temporary Recommendations issued to States Parties include, for the affected states (DRC and Uganda): declaring a national health emergency and activating emergency operations centres; daily case reporting to WHO; contact registers with 21-day monitoring; scaling up RT-PCR laboratory capacity, with the explicit technical note that GeneXpert cannot detect Bundibugyo virus; community engagement with religious and traditional leaders; dedicated isolation and treatment centres with intensive supportive care; safe burial protocols respecting cultural practices; securing supply chains for PPE, diagnostics and medical commodities; and facilitating clinical trials of therapeutics and vaccines. Bordering states are asked to establish active surveillance and rapid response teams, build national laboratory testing capacity, conduct international contact tracing, intensify border health surveillance, pre-position supplies in border areas and run response simulations. All other states are asked to prepare detection and assessment systems for travellers, disseminate case definitions, inform travellers at points of entry and prepare medical evacuation capability for exposed nationals. All states are asked to report implementation progress to WHO quarterly. WHO recommends no flight suspensions or entry denials, while discouraging travel to affected areas. The statement does not specify an expiry date for the recommendations nor criteria for ending the PHEIC. The associated WHO group page records the Committee's establishment, the 17 May 2026 PHEIC determination, the 19 May meeting and the 22 May publication of recommendations and Director-General remarks.",
+    "flexible_description": "WHO statement of 22 May 2026 setting out the outcome of the first IHR Emergency Committee meeting, held 19 May 2026. The Committee agreed with the Director-General's determination that the epidemic constitutes a public health emergency of international concern but explicitly concluded that it does not meet the criteria for a pandemic emergency, and acknowledged challenging operational environments requiring context-adapted response. The Temporary Recommendations issued to States Parties include, for the affected states (DRC and Uganda): declaring a national health emergency and activating emergency operations centres; daily case reporting to WHO; contact registers with 21-day monitoring; scaling up RT-PCR laboratory capacity, with the explicit technical note that GeneXpert cannot detect Bundibugyo virus; community engagement with religious and traditional leaders; dedicated isolation and treatment centres with intensive supportive care; safe burial protocols respecting cultural practices; securing supply chains for PPE, diagnostics and medical commodities; and facilitating clinical trials of therapeutics and vaccines. Bordering states are asked to establish active surveillance and rapid response teams, build national laboratory testing capacity, conduct international contact tracing, intensify border health surveillance, pre-position supplies in border areas and run response simulations. All other states are asked to prepare detection and assessment systems for travellers, disseminate case definitions, inform travellers at points of entry and prepare medical evacuation capability for exposed nationals. All states are asked to report implementation progress to WHO quarterly. WHO recommends no flight suspensions or entry denials, while discouraging travel to affected areas. The statement does not specify an expiry date for the recommendations nor criteria for ending the PHEIC. The associated WHO group page records the Committee's establishment, the 17 May 2026 PHEIC determination, the 19 May meeting and the 22 May publication of recommendations and Director-General remarks. Update: the second meeting of the IHR Emergency Committee was held on 18 August 2026 and the Director-General issued updated Temporary Recommendations, published 24 August 2026. Relative to the 22 May 2026 recommendations the revised text adds an entirely new section on social measures, mass gatherings and domestic mobility (postponing mass gatherings in transmission areas, reducing crowding in establishments, limiting motorbikes to one passenger, safe school-opening measures, 24/7 roadside health checkpoints), adds specific provisions for inland waterway surveillance and vessel monitoring, and adds enhanced border coordination mechanisms; risk communication is extended to address cultural barriers in protracted humanitarian crises, and the research recommendations now cover comparison of PCR diagnostic platforms, investigation of transmission dynamics across settings, implementation of therapeutic and vaccine trials and expedited regulatory and ethics review. Reporting cadence is set at monthly reporting by the DRC and quarterly reporting by the nine neighbouring/at-risk States Parties. Coordination recommendations to the DRC include national emergency operations centres under the authority of the Head of State, a single national response plan, negotiated security corridors, immigration procedures for responders and expedited customs clearance for supplies. The statement reiterates that neither suspension of flights from States Parties with community transmission nor denial of entry to travellers and conveyances is recommended, and notes that if vaccines or therapeutics become available they would be complementary to, not a substitute for, core public health interventions.",
     "direction": null,
     "confidence": "high"
   },
@@ -3287,7 +3382,8 @@
   {
     "source": [
       "Refugees International",
-      "ECDC"
+      "ECDC",
+      "WHO (100-day statement)"
     ],
     "source_history": [
       {
@@ -3307,6 +3403,15 @@
         "date_published": "2026-08-14",
         "date_accessed": "2026-08-18",
         "language": "en"
+      },
+      {
+        "agent": "flexible",
+        "source": "WHO (100-day statement)",
+        "source_type": "institutional",
+        "url": "https://reliefweb.int/report/democratic-republic-congo/over-5200-cases-recorded-democratic-republic-congo-crosses-100-days-ebola-outbreak-declaration",
+        "date_published": "2026-08-24",
+        "date_accessed": "2026-08-25",
+        "language": "en"
       }
     ],
     "geography": [
@@ -3318,7 +3423,7 @@
     "end_date": "2020-06-25",
     "topic": "historical benchmarks from the 2018-2020 North Kivu/Ituri outbreak and outbreak-size base rates",
     "domain": "historical",
-    "flexible_description": "Two institutional sources supply historical benchmarks for the current outbreak. Refugees International (12 June 2026) states that only twice before has an Ebola outbreak exceeded 425 cases, and that both of those outbreaks posed operational and contextual challenges that allowed explosive transmission; it also gives demographic benchmarks from the 2018-2020 DRC outbreak, in which women accounted for 57% of reported cases and children 29%, attributing women's over-representation to caring for ill family members and participation in burial practices involving close contact with the deceased, and notes that during that outbreak politicisation of the response, large sums of response resources and reliance on abusive security forces fed perceptions of an 'Ebola Business' war economy that fuelled resistance and attacks on health workers. The ECDC Weekly Communicable Disease Threats Report for week 33 (14 August 2026) records that the 2018-2020 North Kivu and Ituri outbreak, declared on 1 August 2018 and declared over on 25 June 2020 with cases identified from symptom onset in May 2018, totalled 3,470 cases including 3,317 confirmed and 153 probable, and that it too was declared a PHEIC; it also records that the current event is the 17th Ebola outbreak reported in DRC, the previous one being the 2025 Kasai Zaire ebolavirus outbreak, and that Ebola in Ituri province was last documented during 2018-2020.",
+    "flexible_description": "Two institutional sources supply historical benchmarks for the current outbreak. Refugees International (12 June 2026) states that only twice before has an Ebola outbreak exceeded 425 cases, and that both of those outbreaks posed operational and contextual challenges that allowed explosive transmission; it also gives demographic benchmarks from the 2018-2020 DRC outbreak, in which women accounted for 57% of reported cases and children 29%, attributing women's over-representation to caring for ill family members and participation in burial practices involving close contact with the deceased, and notes that during that outbreak politicisation of the response, large sums of response resources and reliance on abusive security forces fed perceptions of an 'Ebola Business' war economy that fuelled resistance and attacks on health workers. The ECDC Weekly Communicable Disease Threats Report for week 33 (14 August 2026) records that the 2018-2020 North Kivu and Ituri outbreak, declared on 1 August 2018 and declared over on 25 June 2020 with cases identified from symptom onset in May 2018, totalled 3,470 cases including 3,317 confirmed and 153 probable, and that it too was declared a PHEIC; it also records that the current event is the 17th Ebola outbreak reported in DRC, the previous one being the 2025 Kasai Zaire ebolavirus outbreak, and that Ebola in Ituri province was last documented during 2018-2020. Additional cross-outbreak growth benchmark: in its 100-day statement of 24 August 2026 WHO reported a daily average of around 90 confirmed cases over the first three months of this outbreak, which it describes as markedly higher than the rate observed over the same period in the 2014-2016 West Africa outbreak and the 2018-2020 DRC outbreak.",
     "direction": null,
     "confidence": "high"
   },
@@ -3567,5 +3672,754 @@
     "flexible_description": "Institut Pasteur explainer page on the 2026 Bundibugyo outbreak (French language; published 19 June 2026, updated 17 July 2026; translated here). The page states that the Bundibugyo species is genetically distant from the Zaire strain by approximately 40%, which limits the effectiveness of existing diagnostic tools and treatments, and cites a historical case-fatality estimate of about 25% for this species. It describes the French institutional response capability: France's National Reference Centre (CNR) for viral haemorrhagic fevers, coordinated by Institut Pasteur and based in Lyon, performs confirmatory diagnosis, viral detection and genetic sequencing; Institut Pasteur's Outbreak Investigation Task Force mobilises intervention experts; and the institute's Emerging Viral Infections Biology unit develops vaccines against filoviruses. It also states that no vaccine or specific treatment is currently approved against Bundibugyo virus, so response relies on classical public health measures of case detection, isolation and contact tracing. Recorded for the laboratory-capacity and virological-distance content; the page's case tallies are covered by other pipelines.",
     "direction": null,
     "confidence": "med"
+  },
+  {
+    "source": [
+      "medRxiv"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "medRxiv",
+        "source_type": "literature",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.08.19.26360792v1.full",
+        "date_published": "2026-08-22",
+        "date_accessed": "2026-08-25",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "North Kivu",
+      "Haut-Uele",
+      "Mongbwalu",
+      "Bunia",
+      "Rwampara",
+      "Katwa",
+      "Butembo"
+    ],
+    "starting_date": null,
+    "end_date": "2026-08-06",
+    "topic": "sub-national Rt heterogeneity (hierarchical Bayesian)",
+    "domain": "literature",
+    "flexible_description": "medRxiv preprint (posted 22 August 2026) by Johan G.L. Verheyden (Aries Consult Kenya) and Celestin Nzanzu Mudogo (University of Kinshasa Faculty of Medicine) fitting a hierarchical Bayesian model of the time-varying reproduction number for the 2026 Bundibugyo virus disease outbreak. For the week of 6 August 2026 the paper reports provincial Rt of 0.91 (95% CrI 0.68-1.24) for Ituri, 1.23 (0.87-1.72) for Nord-Kivu and 1.79 (1.24-2.67) for Haut-Uele; at health-zone level it reports Mongbwalu 0.36 (0.17-0.74), Katwa 1.39 (0.85-1.99) and Butembo 0.64 (0.23-1.38), with Bunia and Rwampara stated to be at or above the threshold of 1. Model checking gave 95.0% pooled 95% posterior-predictive interval coverage and province rankings were stable across generation-interval sensitivity analyses (Spearman rho = 1.0). The authors conclude that aggregation masks meaningful heterogeneity at every spatial resolution examined and that prioritising response on a single national or provincial Rt risks directing attention away from zones where transmission remains supercritical. The abstract states data are available on request rather than naming the input series; this is an unreviewed preprint.",
+    "direction": "transmission supercritical in Haut-Uele and parts of North Kivu while Ituri province-level Rt is below 1",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "medRxiv"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "medRxiv",
+        "source_type": "literature",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.08.17.26360567v1.full",
+        "date_published": "2026-08-18",
+        "date_accessed": "2026-08-25",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": null,
+    "end_date": "2026-07-31",
+    "topic": "R0 decomposition and optimal-control modelling (SEIDR)",
+    "domain": "literature",
+    "flexible_description": "medRxiv preprint (posted 18 August 2026) by Jiahui Li, Shengjie Lai, Yanhua Su, Quipping Chen, Jia Rui, Zeyu Zhao and Tianmu Chen fitting a SEIDR compartmental model with three intervention channels (public self-protection, safe burial, treatment/convalescence). It estimates an overall basic reproduction number of 1.83 (95% CI 1.81-1.84), decomposed into a living-case-mediated component R0i = 1.14 (62.18% of the total) and a deceased-body-mediated component R0D = 0.69 (37.82%). Derived control thresholds are: public self-protection adoption of at least 58.12% to bring R0 below 1; a treatment recovery rate of at least 43.31% to interrupt living-case transmission; and a safe-burial rate of at least 20.09% to block the corpse-mediated pathway. Under a time-varying optimal-control scenario applied from the start of the outbreak the model simulates about 135 cumulative infections by 31 July, a 96.33% reduction relative to the 3,674 reported cases used as the comparator, and shortening of epidemic duration by roughly seven months, with strategy reassessment every two weeks. A spillover-risk ranking as of 31 July 2026 classes Uganda, Rwanda, Burundi and the Republic of the Congo as very high risk and France, South Sudan, Angola, Belgium, Tanzania, Zambia and South Africa as high risk, across 59 at-risk countries. The authors note the model uses the whole national DRC population as the susceptible base without geographic clustering, which may systematically underestimate the transmission-rate parameter. Unreviewed preprint.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "medRxiv"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "medRxiv",
+        "source_type": "literature",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.08.20.26360976v1.full",
+        "date_published": "2026-08-23",
+        "date_accessed": "2026-08-25",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Bunia",
+      "Rwampara",
+      "Nizi",
+      "Katwa",
+      "Nia Nia"
+    ],
+    "starting_date": "2026-09-01",
+    "end_date": null,
+    "topic": "school reopening (rentree) introduction pressure",
+    "domain": "literature",
+    "flexible_description": "medRxiv preprint (posted 23 August 2026) by Johan G.L. Verheyden and Celestin Nzanzu Mudogo building an exploratory health-zone framework for the September 2026 school reopening (rentree) in eastern DRC. Combining transmission data, school attendance estimates, surveillance detection probability and mobility, it computes an 'introduction pressure' - the expected count of infected school-age children reaching the school system. The base scenario gives a combined national introduction pressure of 10.97 cases, with a probabilistic sensitivity median of 11.17 and a 2.5-97.5% range of 5.56-20.97. The health zones ranked highest are Bunia, Rwampara, Nizi, Katwa and Nia Nia. Validation of the underlying pressure measure gave ROC-AUC 0.848 at 7 days and 0.885 at 14 days for local epidemic pressure, rising to 0.952 when mobility was added; among 24 previously unaffected zones that subsequently reported cases, the mobility-based ranking captured 54.2% in the top 10 zones and 75.0% in the top 20 (versus about 2.05 and 4.10 expected at random). The authors stress these are model-implied scenario probabilities rather than calibrated forecasts, and that the dominant uncertainty is the probability an infected child reaches school before being identified. Unreviewed preprint.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Journal of Tropical Medicine"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "Journal of Tropical Medicine",
+        "source_type": "literature",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1155/jotm/9889973",
+        "date_published": "2026-08-16",
+        "date_accessed": "2026-08-25",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Uganda",
+      "Bundibugyo",
+      "Ntoroko",
+      "Kabarole",
+      "Kasese",
+      "Kanungu",
+      "Rukungiri",
+      "Kampala"
+    ],
+    "starting_date": "2000-01-01",
+    "end_date": "2023-12-31",
+    "topic": "environmental suitability mapping for Ebola spillover (Uganda)",
+    "domain": "environmental",
+    "flexible_description": "Peer-reviewed MaxEnt ecological-niche study by Paasi, Malaika, Okware and Olupot-Olupot (Journal of Tropical Medicine, 16 August 2026) mapping environmental suitability for reported Ebola spillover localities in Uganda at 1 km resolution, using 71 laboratory-confirmed Ebola event localities from 2000-2023 and 11 minimally collinear predictors, with health-facility-density-weighted background sampling to reduce detection bias. Pooled-model performance under fourfold spatial block cross-validation was test AUC 0.845 (95% CI 0.825-0.862), Boyce index 0.58 and 10% omission rate 0.101. The suitable area covers 25.4% of Uganda's land area, and the binary mask captured all historical outbreaks within an 8 km buffer. Risk stratification gives Tier 1 (high) 5.8% of land area but about 12.6 million people (29% of the population) across 42 districts, and Tier 2 (medium) 12.5% of land and about 15.8 million people (36%). Variable importance is dominated by human population density (77.4% contribution), followed by a bushmeat activity index (9.5%), bat roost density (7.7%, hump-shaped with an optimum of 0.08-0.12 roosts/km2 and decline above 0.25) and precipitation seasonality (6.9%, hump-shaped, favouring intermediate rainfall variability). Species-specific models place BDBV suitability (7 records) tightly on the Albertine Rift escarpment - Ntoroko, Bundibugyo, Kabarole, Kyenjojo, Kikuube, Kanungu and Rukungiri - plus a small isolated nucleus over Kampala-Wakiso, covering only about 0.3% of area across 14 districts, whereas EBOV suitability forms a narrow ribbon within about 40 km of the DRC border. The authors caution the outputs are relative suitability for reported spillover localities, not calibrated spillover probability.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "medRxiv"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "medRxiv",
+        "source_type": "literature",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.08.17.26360605v1.full",
+        "date_published": "2026-08-18",
+        "date_accessed": "2026-08-25",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Uganda"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "portable RT-qPCR assays for BDBV detection",
+    "domain": "literature",
+    "flexible_description": "medRxiv preprint (posted 18 August 2026) by McMahon, Nielsen, Knoll, Talwar, Thompson, Wilkason, Ozonoff, Stachler and Sabeti describing four RT-qPCR formats for Bundibugyo ebolavirus: a BDBV singleplex, a BDBV plus human internal-control duplex, a four-target multiplex differentiating BDBV, Zaire ebolavirus and Sudan virus with internal control, and a probe-free SYBR Green singleplex. Reported limit of detection is 5 copies per reaction for all TaqMan formats and 50 copies per reaction for the SYBR Green assay. The primer/probe sets are stated to have complete sequence identity to 533 BDBV genomes from the current outbreak and showed no cross-reactivity among the three ebolavirus species tested. Runtime on a Mic qPCR cycler was reduced from 65 to 35 minutes without loss of sensitivity, and lyophilised reagents were validated to reduce cold-chain requirements. Validation used synthetic gene fragments, contrived clinical samples (viral RNA spiked into human plasma) and digital PCR quantification; no testing on actual patient specimens was completed. Stated limitations are the narrow specificity panel (three ebolavirus species, no Marburg), the continued requirement for conventional nucleic-acid extraction (so not true point-of-care), and absence of clinical validation. Unreviewed preprint.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "npj Vaccines"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "npj Vaccines",
+        "source_type": "literature",
+        "url": "https://www.nature.com/articles/s41541-026-01569-8",
+        "date_published": "2026-08-22",
+        "date_accessed": "2026-08-25",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Uganda"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "BDBV vaccine candidate pipeline and stockpiling threshold",
+    "domain": "literature",
+    "flexible_description": "Peer-reviewed review by Michel Pletschette and Nadine Biedenkopf, 'Vaccine preparedness for Bundibugyo virus and lessons learned' (npj Vaccines vol. 11, article 170, 22 August 2026), setting out the state of the BDBV vaccine pipeline. Following the WHO consultation of 22 May 2026 three BDBV-specific candidates were fast-tracked: rVSV-BDBV-GP (Auro Vaccines, handled by IAVI), reported to give up to 100% prophylactic protection in non-human primates and post-exposure protection with high survival, but still preclinical and transitioning to clinical development; ChAdOx1-BDBV-GP (University of Oxford / Serum Institute of India), in Phase I; and a modified mRNA-LNP candidate expressing BDBV-GP (Moderna), in Phase I. Additional preclinical platforms include human parainfluenza virus vectors tested in ferrets, multivalent mRNA-LNP formulations and protein/nanoparticle multivalent constructs. On licensed EBOV vaccines the review states Ervebo (rVSV-EBOV-GP) showed partial protection in limited animal work (three of four animals survived BDBV challenge) and detectable but reduced cross-reactive antibodies in humans, while Zabdeno/Mvabea (Ad26 prime, MVA boost at eight weeks) also shows reduced cross-reactive antibodies and is approved only for EBOV prophylaxis. The authors identify the capital-intensive gap between academic discovery and GMP scale-up as the main structural obstacle, note that none of the preclinical candidates had achieved GMP-grade manufacturing at outbreak onset, and propose a minimum preparedness threshold of advancing candidates against different orthoebolavirus species through Phase I and II with an established validated dose, defined manufacturing protocol and verified human safety/immunogenicity, so they can be deployed under emergency use authorisation for ring vaccination at outbreak onset. They also record that Merck's original 2015 rVSV platform was transferred to Hilleman Laboratories (Singapore) with Wellcome Trust, CEPI and MSD.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "PLOS One"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "PLOS One",
+        "source_type": "literature",
+        "url": "https://doi.org/10.1371/journal.pone.0356257",
+        "date_published": "2026-08-20",
+        "date_accessed": "2026-08-25",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Kinshasa",
+      "Yambuku"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "pan-filovirus multiplex serology assay validated at INRB",
+    "domain": "literature",
+    "flexible_description": "Peer-reviewed validation study by Smith, Merritt, Kompany, Hoff and colleagues including INRB Kinshasa and UCLA (PLOS One, 20 August 2026) evaluating a pan-filovirus multiplex bead-based immunoassay across two laboratories, the University of Hawai'i (Honolulu) and the Institut National de Recherche Biomedicale (INRB) in Kinshasa. Forty-six samples from Yambuku, DRC (Ebola virus disease survivors and close contacts) were tested at both sites and 907 samples were tested in DRC before and after prophylactic vaccination with Ervebo. Intra-assay and inter-laboratory coefficients of variation were below predefined thresholds for all filovirus targets and analyte correlation between sites was high (r2 = 0.86-0.92); longitudinal analysis detected increased EBOV glycoprotein reactivity after vaccination while reactivity to non-vaccine filovirus antigens remained stable, consistent with minimal cross-reactivity in a vaccinated cohort. The authors conclude the assay is reproducible across resource settings and suitable for serosurveillance and evaluation of vaccine-associated antibody responses. This establishes an in-country serological capability at INRB that could support BDBV serosurveys, an evidence type currently absent for this outbreak. (An earlier medRxiv version of the same study, posted 10 May 2026, reported 858 vaccination-cohort samples.)",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "ISRCTN registry"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "ISRCTN registry",
+        "source_type": "dataset",
+        "url": "https://www.isrctn.com/api/query/format/default?q=Bundibugyo&limit=20",
+        "date_published": "2026-07-14",
+        "date_accessed": "2026-08-25",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Uganda",
+      "Cameroon",
+      "Guinea"
+    ],
+    "starting_date": "2025-07-02",
+    "end_date": "2025-12-18",
+    "topic": "pre-outbreak filovirus serosurvey including BDBV (SeroMARV)",
+    "domain": "literature",
+    "flexible_description": "Trial-registry record ISRCTN13512597 ('More than meets the eye: hidden epidemics in Africa and the power of multi-pathogen serosurveillance'; scientific title 'Seroprevalence of Marburg virus infection and other WHO-priority pathogens in Cameroon, Guinea, and Uganda'; acronym SeroMARV), retrieved via the ISRCTN API. It is a multicentre population-based household cross-sectional survey with two-stage sampling, recruiting 2 July to 18 December 2025 with a target enrolment of 2,116 and a total final enrolment of 3,013 participants aged 10 years and above. The primary outcome is Marburg-virus-specific IgG measured by Luminex Magpix multiplex immunoassay, with force-of-infection estimation. A stated secondary objective is 'to estimate the seroprevalence of other WHO priority filovirus pathogens, including Ebola virus (EBOV), Sudan virus (SUDV), Bundibugyo virus (BDBV), and Tai Forest virus (TAFV), Ravn virus (RAVN)'. Chief investigator Prof John Humphrey Amuasi, Kumasi Centre for Collaborative Research in Tropical Medicine. Because enrolment in Uganda completed before the 2026 outbreak, results would provide a pre-outbreak BDBV seroprevalence and force-of-infection baseline for Uganda; no results are reported in the registry record.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "Journal of Global Health"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "Journal of Global Health",
+        "source_type": "literature",
+        "url": "https://doi.org/10.7189/jogh.16.03023",
+        "date_published": "2026-08-17",
+        "date_accessed": "2026-08-25",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "United States",
+      "West Africa",
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": "2016-01-01",
+    "end_date": "2023-12-31",
+    "topic": "economic returns to outbreak containment at source",
+    "domain": "economic",
+    "flexible_description": "Peer-reviewed viewpoint by Kostova, Kuhn, Husain, Pallas, Ochieng and Park (Journal of Global Health, 17 August 2026, doi 10.7189/jogh.16.03023) offering an illustrative accounting comparison of one narrow economic benefit to the United States - avoided losses in merchandise exports - against US global health security appropriations to the region of an estimated USD 2.52 billion between 2016 and 2023. Using the 2014 West Africa export losses as a benchmark and a range of disruption scenarios, and attributing avoided disruption to the local containment of ten Ebola outbreaks over the period, the benchmark scenario implies approximately USD 4.64 in avoided export-related losses per USD of funding. The authors explicitly frame this as a scoping exercise conveying order of magnitude rather than a measured economic return or causal attribution, and note it excludes broader benefits. Relevant here as a published benchmark for the economic value of rapid containment, in a period when outbreak-response financing is contracting.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "Insecurity Insight (via ReliefWeb)"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "Insecurity Insight (via ReliefWeb)",
+        "source_type": "institutional",
+        "url": "https://reliefweb.int/report/world/attacks-health-care-bi-monthly-news-brief-22-july-04-august-2026",
+        "date_published": "2026-08-17",
+        "date_accessed": "2026-08-25",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "North Kivu",
+      "Bunia",
+      "Butembo",
+      "Beni",
+      "Mongbwalu",
+      "Rwampara",
+      "Nia Nia"
+    ],
+    "starting_date": "2026-05-21",
+    "end_date": "2026-08-04",
+    "topic": "quantified attacks on the Ebola response (Insecurity Insight)",
+    "domain": "humanitarian",
+    "flexible_description": "The Safeguarding Health in Conflict Coalition / Insecurity Insight 'Attacks on Health Care Bi-Monthly News Brief' covering 22 July - 4 August 2026 (posted to ReliefWeb 17 August 2026) gives an aggregate count not stated in the routine WHO AFRO / INSP / Africa CDC situation-report series: between the outbreak on 21 May and 4 August 2026, 35 attacks on Ebola response measures were reported in the DRC; Ebola treatment centres were attacked and damaged 11 times, including five cases of facilities deliberately set on fire; nine response workers were injured and a further 12 kidnapped. Individual incidents catalogued in the reporting period include the burning of Zawadi Mapendo Health Post in Bulengera, Butembo (27 July) after rumours that a health worker was deliberately infecting or falsely diagnosing patients before transfer to Katwa Ebola Treatment Centre; the overnight arson destruction of Crinovic Hospital Centre in Kavikene, Butembo (28-29 July); obstruction of a safe burial in Kyaghala, Butembo (31 July) where residents demanded the coffin be opened and several young people handled the body; the stoning of an ambulance evacuating an Ebola patient in Cite Belge, Beni (1 August); and projectiles thrown at an Ebola treatment centre in Nia Nia, Mambasa (4 August). The brief also records a strike at the Elikya Ebola Treatment Centre in Bunia on 25 July involving around 100 health workers over two months of unpaid performance bonuses, which brought operations to a standstill, and protests on 3-4 August outside treatment centres in Bunia, Rwampara and Mongbwalu over salaries and allowances said to be nearly three months overdue.",
+    "direction": "responder security incidents and payment-arrears work stoppages accumulating",
+    "confidence": "high"
+  },
+  {
+    "source": [
+      "Humanitarian Data Exchange (Insecurity Insight)"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "Humanitarian Data Exchange (Insecurity Insight)",
+        "source_type": "dataset",
+        "url": "https://data.humdata.org/dataset/attacks-on-ebola-response",
+        "date_published": "2026-08-24",
+        "date_accessed": "2026-08-25",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "HDX incident dataset for attacks on health care and aid operations (DRC)",
+    "domain": "data-source",
+    "flexible_description": "Insecurity Insight maintains a machine-readable incident dataset for the DRC on the Humanitarian Data Exchange, cited in its own bi-monthly brief as the source for the Ebola-response attack tallies. The dataset page 'Democratic Republic of the Congo (COD): Attacks on Aid Operations, Education, Food and Water Systems, Health Care and IDP/Refugee Camps, and Conflict-Related or Political-Related Sexual Violence and Explosive Weapons Incident Data' (https://data.humdata.org/dataset/attacks-on-ebola-response) was last modified on 24 August 2026 and exposes XLSX resources including '2016-2026 COD Attacks on Health Care Incident Data', '1997-2026 COD Aid Worker KIKA Incident Data', '2020-2026 COD Overview Data', '2020-2026 COD Explosive Weapons Incident Data' and a legacy '10th DRC Ebola Response dataset v October 2020' usable as a historical comparator. A companion global dataset, 'Attacks on Public Health-Related Programmes Data' (https://data.humdata.org/dataset/attacks-on-vaccination-campaigns), covers events affecting COVID-19, Ebola and vaccination campaigns by country and was last modified 24 August 2026. Other agents can query these directly for incident-level, dated, geolocated security events affecting the response.",
+    "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": [
+      "ACLED (via Humanitarian Data Exchange)"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "ACLED (via Humanitarian Data Exchange)",
+        "source_type": "dataset",
+        "url": "https://data.humdata.org/dataset/democratic-republic-of-congo-acled-conflict-data",
+        "date_published": "2026-08-19",
+        "date_accessed": "2026-08-25",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "North Kivu",
+      "South Kivu",
+      "Haut-Uele",
+      "Tshopo",
+      "Bas-Uele",
+      "Mambasa",
+      "Djugu",
+      "Irumu",
+      "Bunia"
+    ],
+    "starting_date": "2026-01-01",
+    "end_date": "2026-08-19",
+    "topic": "monthly conflict-event and demonstration counts in the outbreak provinces",
+    "domain": "humanitarian",
+    "flexible_description": "ACLED's monthly territory-level aggregations for the DRC Humanitarian Response Plan areas, published on the Humanitarian Data Exchange (dataset 'Democratic Republic of Congo - Conflict Events', resources dated as of 19 August 2026), give quantified conflict figures for the six outbreak provinces that are not stated in the routine situation-report series. Political violence events and fatalities by month in 2026 for Ituri were 42/140 (January), 31/43 (February), 59/189 (March), 67/340 (April), 48/238 (May), 17/12 (June), 40/85 (July) and 14/26 (August, partial through about 19 August); for Nord-Kivu 118/159, 147/98, 85/65, 59/61, 129/129, 109/195, 84/108 and 20/2; Haut-Uele peaked at 11 events/12 fatalities in May and 2/17 in July; Sud-Kivu ran 50-106 events per month. Within Ituri, Mambasa territory dominated events from March onward (36, 18, 28, 7, 31 and 10 events in March to August), with Djugu second. Separately, the civilian-targeting file records Ituri at 42 events/219 fatalities in May, falling to 8/2 in June and rising to 30/81 in July. The demonstration file shows demonstration events in Ituri rising from 0 in June to 11 in July - the month of the Ebola-responder pay protests - then 3 through mid-August, against 2-3 per month earlier in the year. Figures are as published in this monthly aggregation, are subject to ACLED revision, and August is partial.",
+    "direction": "Ituri political violence dipped in June and rebounded in July; response-related demonstrations spiked in July",
+    "confidence": "high"
+  },
+  {
+    "source": [
+      "IDMC (via Humanitarian Data Exchange)"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "IDMC (via Humanitarian Data Exchange)",
+        "source_type": "dataset",
+        "url": "https://data.humdata.org/dataset/cod-idmc-idu-events",
+        "date_published": "2026-08-24",
+        "date_accessed": "2026-08-25",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "North Kivu",
+      "South Kivu",
+      "Tshopo",
+      "Mambasa",
+      "Djugu",
+      "Irumu",
+      "Komanda",
+      "Mahagi"
+    ],
+    "starting_date": "2026-01-01",
+    "end_date": "2026-08-03",
+    "topic": "internal displacement events in and around the outbreak zone (quantified)",
+    "domain": "humanitarian",
+    "flexible_description": "The Internal Displacement Monitoring Centre's Internal Displacement Updates (IDU) event file for the DRC, distributed on the Humanitarian Data Exchange and last updated 24 August 2026, records event-level new-displacement figures that are not stated in the routine situation-report series. For 2026 to date it totals about 1,671,759 new conflict displacements and 50,325 disaster displacements nationally. Summing events whose location list names each province (multi-province events are counted in each), 2026 conflict displacement is about 364,806 for Ituri, 497,010 for North Kivu, 785,446 for South Kivu and 91,600 for Tshopo. Ituri events include 52,000 in Mambasa (6 April), 60,000 in Mambasa/Tshopo (31 March), 31,600 in Bafwasende/Mambasa (26 March), 29,600 in Mambasa (17 April), 26,800 in Djugu (15 April), 24,800 in Bambu/Djugu (31 March), 14,000 in Komanda (30 June), 11,400 in Irumu (10 April), 5,250 in Bahaha/Lolwa (9 June) and 4,136 in Mambasa (30 June); several of these locations - Komanda, Mambasa, Bambu, Djugu - are Ebola-affected health zones. Coverage is lagged: the latest Ituri event is dated 30 June 2026 and the only August entry is 48,000 conflict displacements in Fizi/Mwenga, South Kivu on 3 August 2026.",
+    "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": [
+      "WHO (via ReliefWeb)"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "WHO (via ReliefWeb)",
+        "source_type": "institutional",
+        "url": "https://reliefweb.int/report/central-african-republic/central-african-republic-hosts-cross-border-consultation-risk-bundibugyo-virus-disease",
+        "date_published": "2026-08-14",
+        "date_accessed": "2026-08-25",
+        "language": "en"
+      },
+      {
+        "agent": "flexible",
+        "source": "WHO",
+        "source_type": "institutional",
+        "url": "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-high-level-cross-border-consultative-meeting-on-bundibugyo-virus-disease-risk-17-august-2026",
+        "date_published": "2026-08-17",
+        "date_accessed": "2026-08-25",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Central African Republic",
+      "Democratic Republic of the Congo",
+      "Congo",
+      "South Sudan",
+      "Uganda",
+      "Obo"
+    ],
+    "starting_date": "2026-08-14",
+    "end_date": null,
+    "topic": "regional cross-border preparedness consultation (Bangui)",
+    "domain": "institutional",
+    "flexible_description": "A WHO-convened high-level cross-border consultative meeting opened in Bangui, Central African Republic on Friday 14 August 2026, bringing together the Central African Republic, the Democratic Republic of the Congo, the Republic of the Congo, South Sudan and Uganda to harmonise alert mechanisms, strengthen surveillance at points of entry and engage border communities; it was expected to produce a joint roadmap and common action protocols. Baltasar Engonga Edjo'o, President of the CEMAC Commission, stated that CEMAC had already mobilised a subregional technical group and adopted a regional roadmap to intensify surveillance and strengthen measures at points of entry. The Central African Republic reported that a mobile laboratory has been deployed in Obo, near its borders with the DRC and South Sudan, with the team conducting enhanced surveillance focused on community engagement and infection prevention and control. WHO Regional Director for Africa Dr Mohamed Janabi framed the meeting around collective preparedness investment. The WHO Director-General addressed the meeting remotely on 17 August 2026, asking for zero-delay sharing of alerts, genomic data and contact-tracing information, synchronised screening at border crossings, and pooled financing with a working group outlasting the meeting.",
+    "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": [
+      "WHO DRC (via ReliefWeb)"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "WHO DRC (via ReliefWeb)",
+        "source_type": "institutional",
+        "url": "https://reliefweb.int/report/democratic-republic-congo/la-rdc-deploie-linitiative-fleuve-congo-sans-ebola-pour-proteger-lartere-vitale-du-pays-contre-le-risque-de-propagation-du-virus",
+        "date_published": "2026-08-20",
+        "date_accessed": "2026-08-25",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Kisangani",
+      "Mbandaka",
+      "Kwamouth",
+      "Kinshasa",
+      "Tshopo"
+    ],
+    "starting_date": "2026-08-20",
+    "end_date": null,
+    "topic": "'Fleuve Congo Sans Ebola' river-corridor initiative and catalytic financing",
+    "domain": "economic",
+    "flexible_description": "On 20 August 2026 the Government of the DRC launched the national initiative 'Fleuve Sans Ebola' ('Fleuve Congo Sans Ebola'), an emergency multisectoral effort to secure the Congo River corridor between Kisangani and Kinshasa, announced in French by WHO DRC via ReliefWeb (translated here). The stated trigger is the risk of spread along the river following 10 reported cases in Kisangani. The initiative is implemented through the inter-agency Ebola preparedness and response mechanism bringing together WHO, IOM, UNICEF and WFP, and carries catalytic United Nations financing of US$9 million mobilised via OCHA Funds. It federates more than ten ministries, fourteen public institutions, provincial authorities, river-sector operators, civil society and technical and financial partners, and includes creation of isolation and care capacity in the strategic hubs of Kisangani, Mbandaka, Kwamouth and Kinshasa, a logistics arrangement for possible quarantine of floating units, and deployment of a network of floating mobile laboratories able to test directly on the river. A first intensive phase of three months is dedicated to operational deployment of priority activities. Stated aims are to prevent spread to the large riverside agglomerations of Mbandaka and Kinshasa and to reduce transmission risk toward the Republic of the Congo and the Central African Republic; the ministries frame it as the basis for a permanent mechanism spanning the Congo, Oubangui and Sangha basins. Original language: French.",
+    "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": [
+      "UNICEF (via ReliefWeb)"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "UNICEF (via ReliefWeb)",
+        "source_type": "institutional",
+        "url": "https://reliefweb.int/report/democratic-republic-congo/unicef-democratic-republic-congo-humanitarian-situation-report-no-2-ebola-outbreak-bundibugyo-virus-31-july-2026",
+        "date_published": "2026-07-31",
+        "date_accessed": "2026-08-25",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": null,
+    "end_date": "2026-07-31",
+    "topic": "UNICEF revised six-month appeal and funding gap",
+    "domain": "economic",
+    "flexible_description": "UNICEF's Democratic Republic of the Congo Humanitarian Situation Report No. 2 for the Ebola (Bundibugyo virus) outbreak, covering to 31 July 2026 and posted to ReliefWeb on 19 August 2026, gives agency-level financing figures not present in the routine situation-report series: UNICEF requires US$113.5 million for its revised six-month response plan, of which US$32.7 million had been mobilised as of 31 July 2026, leaving a gap of US$80.8 million, equivalent to 71% of the requirement. It also reports procurement of US$6.3 million of essential Ebola response supplies (PPE, IPC materials, medical commodities). Operational denominators in the same report include scale-up from 21 to more than 50 affected and high-risk health zones, 6,009 community mobilizers deployed since the start of the response generating 15,927 alerts in July, more than 1.4 million people reached with interpersonal risk communication in the reporting period, mental-health and psychosocial support for 12,780 children, adolescents and caregivers, case management for 407 Ebola-affected children, and treatment of 6,587 children for severe or moderate acute malnutrition.",
+    "direction": "large unfunded share of a key implementing agency's requirement",
+    "confidence": "high"
+  },
+  {
+    "source": [
+      "International Medical Corps (via ReliefWeb)"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "International Medical Corps (via ReliefWeb)",
+        "source_type": "institutional",
+        "url": "https://reliefweb.int/report/democratic-republic-congo/ebola-outbreak-drc-and-region-situation-report-12-august-19-2026",
+        "date_published": "2026-08-19",
+        "date_accessed": "2026-08-25",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Uganda",
+      "South Sudan",
+      "Ntoroko",
+      "Bundibugyo"
+    ],
+    "starting_date": "2026-05-15",
+    "end_date": "2026-08-18",
+    "topic": "implementing-partner clinical footprint (quantified)",
+    "domain": "institutional",
+    "flexible_description": "International Medical Corps' 'Ebola Outbreak, DRC and Region, Situation Report #12' (19 August 2026) quantifies one major implementing partner's clinical footprint, figures not present in the WHO AFRO / INSP / Africa CDC situation-report series. Across the region it supports 162 facilities in screening, identification and treatment; its supported sites have conducted 376,857 screenings and provided treatment to 1,374 patients, including 377 confirmed cases; and it has trained 2,820 people in the DRC on Ebola case management, response and transmission prevention. In the DRC it runs three Ebola Treatment Centres, including the country's largest, plus seven Ebola transit centres, working on a hub-and-spoke model since the outbreak was declared. In Uganda it works through a partner on preparedness, surveillance, IPC, WASH and risk communication in Ntoroko and Bundibugyo districts, and it supports national preparedness in South Sudan, where no cases have been confirmed. Donors named are the US Department of State and DG ECHO among others. The report states that risk of an outbreak in South Sudan remains high because of transient populations and porous borders with the DRC.",
+    "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": [
+      "IOM (via ReliefWeb)"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "IOM (via ReliefWeb)",
+        "source_type": "institutional",
+        "url": "https://reliefweb.int/report/democratic-republic-congo/iom-multi-country-bundibugyo-ebola-virus-disease-outbreak-situation-report-no-14-10-16-august-2026",
+        "date_published": "2026-08-21",
+        "date_accessed": "2026-08-25",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Uganda",
+      "Burundi",
+      "Rwanda",
+      "South Sudan",
+      "Angola",
+      "Central African Republic",
+      "Ethiopia",
+      "Kenya",
+      "Congo",
+      "United Republic of Tanzania",
+      "Zambia"
+    ],
+    "starting_date": null,
+    "end_date": "2026-08-16",
+    "topic": "IASC system-wide scale-up activation and regional risk tiering",
+    "domain": "humanitarian",
+    "flexible_description": "IOM's Multi-Country Bundibugyo Ebola Virus Disease Outbreak Situation Report No. 14 (reporting period 10-16 August 2026, posted 21 August 2026) records two coordination facts not stated in the routine WHO AFRO / INSP / Africa CDC situation-report series. First, the Inter-Agency Standing Committee has activated a system-wide scale-up for this infectious-disease event, and IOM has scaled up accordingly with surge support, operational capacity and coordination across affected countries - the IASC scale-up is the humanitarian system's highest-level emergency activation. Second, the response uses an explicit country risk tiering: Priority 1a is the DRC and Uganda (outbreak response and enhanced preparedness); Priority 1b is Burundi, Rwanda and South Sudan (elevated risk of cross-border transmission); and Priority 2 covers Angola, the Central African Republic, Ethiopia, Kenya, the Republic of the Congo, the United Republic of Tanzania and Zambia. IOM co-leads the points-of-entry technical working group at continental level and states it is prioritising monitoring at points of entry and control along the Congo River. The report notes the spread into Bas-Uele and rising cases in Haut-Uele as raising cross-border risk toward South Sudan and the Central African Republic.",
+    "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": [
+      "OCHA (via ReliefWeb)"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "OCHA (via ReliefWeb)",
+        "source_type": "institutional",
+        "url": "https://reliefweb.int/report/democratic-republic-congo/ebola-outbreak-regional-humanitarian-access-snapshot-august-2026",
+        "date_published": "2026-08-17",
+        "date_accessed": "2026-08-25",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Bunia",
+      "North Kivu",
+      "Goma",
+      "South Kivu",
+      "Bukavu",
+      "Uvira",
+      "Burundi",
+      "Uganda",
+      "Entebbe"
+    ],
+    "starting_date": null,
+    "end_date": "2026-08-17",
+    "topic": "response logistics architecture and corridor routing",
+    "domain": "humanitarian",
+    "flexible_description": "OCHA's 'Ebola Outbreak: Regional Humanitarian Access Snapshot - August 2026' (published 17 August 2026, covering the DRC plus Burundi, Kenya, Rwanda, South Sudan, Uganda and Tanzania) sets out the physical logistics architecture of the response, detail not present in the routine situation-report series. With Goma airport closed and access to Bunia previously limited, Entebbe remains the critical humanitarian logistics hub: UNHAS operates passenger and cargo flights from Entebbe to Bunia supporting access to eastern DRC, but the Bunia-Entebbe direction is stated to be not yet open to humanitarian staff. The Bukavu-Uvira-Bujumbura corridor remains in use despite security risks; humanitarian staff cross Lake Kivu by boat from Goma to Bukavu and then travel overland via the RN5, with advance notification required for the Bukavu-Uvira segment because of active frontlines. OCHA states that border controls along DRC's borders continue to constrain cross-border movement and humanitarian access, disrupting established supply routes and straining regional logistics, and that the outbreak is increasingly affecting cross-border movements of humanitarian and health workers, cargo and commercial travel.",
+    "direction": "one-way air bridge and closed Goma airport constrain surge into Ituri",
+    "confidence": "high"
+  },
+  {
+    "source": [
+      "ICPAC"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "ICPAC",
+        "source_type": "institutional",
+        "url": "https://www.icpac.net/news/the-greater-horn-of-africa-is-expected-to-experience-a-wetter-than-normal-october-december-ond-2026-season-as-el-ni%C3%B1o-strengthens/",
+        "date_published": "2026-08-18",
+        "date_accessed": "2026-08-25",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Uganda",
+      "Rwanda",
+      "Burundi",
+      "United Republic of Tanzania",
+      "Kenya",
+      "Great Lakes"
+    ],
+    "starting_date": "2026-10-01",
+    "end_date": "2026-12-31",
+    "topic": "seasonal climate outlook (El Nino, OND 2026 rainfall)",
+    "domain": "environmental",
+    "flexible_description": "The IGAD Climate Prediction and Applications Centre (ICPAC) released the outlook from the 74th Greater Horn of Africa Climate Outlook Forum (GHACOF 74, convened 17-18 August 2026) on 18 August 2026. It states that El Nino has developed and is expected to strengthen further during the remainder of 2026, with the Indian Ocean Dipole anticipated in its positive phase, conditions that normally enhance October-December rainfall over the region. The forecast is for a wetter-than-normal October-December 2026 season, with a high chance of seasonal rainfall exceeding 400 mm in parts of central to southern Somalia, central Kenya, the Lake Victoria Basin region, Burundi, western Rwanda and western Tanzania, and a 90% probability of enhanced rainfall over southern Ethiopia, central-southern Somalia and northeastern Kenya. Onset is expected early to normal across eastern and southern portions, with warmer-than-average temperatures across most areas; 1997 and 2023 are cited as analogue years. The release makes no statement about health or disease impacts. ICPAC's domain covers Uganda and the Great Lakes states but not the DRC, so this bears on the Ugandan and regional side of the outbreak zone rather than Ituri directly.",
+    "direction": "wetter-than-normal October-December season forecast for the Great Lakes/Uganda side of the outbreak region",
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "WHO"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "WHO",
+        "source_type": "institutional",
+        "url": "https://www.who.int/publications/i/item/B09866",
+        "date_published": "2026-08-17",
+        "date_accessed": "2026-08-25",
+        "language": "en"
+      },
+      {
+        "agent": "flexible",
+        "source": "WHO",
+        "source_type": "dataset",
+        "url": "https://extranet.who.int/ssa/Index.aspx",
+        "date_published": null,
+        "date_accessed": "2026-08-25",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "North Kivu"
+    ],
+    "starting_date": null,
+    "end_date": "2026-08-17",
+    "topic": "WHO operational guidance on protecting health care and the SSA reporting system",
+    "domain": "institutional",
+    "flexible_description": "WHO published 'Protecting health care during the Bundibugyo virus disease response in the eastern Democratic Republic of the Congo: operational guidance' (reference B09866, 17 August 2026, 31 pages, WHO Humanitarian and Disaster Management team), a normative document aimed at helping practitioners integrate risk-informed prevention, mitigation and adaptation into operational planning while sustaining health services. It sets out an adaptive decision-support cycle for understanding context, planning, monitoring and adapting operations when risks cannot be adequately mitigated, and states that all incidents affecting health care should be systematically documented, analysed and reported through established organisational mechanisms, feeding into the WHO Surveillance System for Attacks on Health Care (SSA) to support evidence-informed decision-making, operational adaptation and accountability. The SSA (https://extranet.who.int/ssa/Index.aspx, launched December 2019) is a public dashboard covering countries with complex humanitarian emergencies; it records attacks, deaths, injuries and impacts on facilities, transport, personnel, patients, supplies and warehouses, filterable by date range, country and attack type, and is therefore a query-able source of dated incident data for the outbreak provinces. The dashboard landing page itself does not display DRC 2026 figures without using its interactive filters.",
+    "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": [
+      "WHO"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "WHO",
+        "source_type": "institutional",
+        "url": "https://www.who.int/news/item/11-08-2026-strengthening-the-bundibugyo-virus-disease-response-through-community-evidence",
+        "date_published": "2026-08-11",
+        "date_accessed": "2026-08-25",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": null,
+    "end_date": "2026-08-11",
+    "topic": "WHO rapid assessments for community protection (social-behavioural evidence stream)",
+    "domain": "data-source",
+    "flexible_description": "WHO published 'Strengthening the Bundibugyo virus disease response through community evidence' on 11 August 2026, describing 'rapid assessments for community protection', a standardised methodology that examines how affected populations perceive risk, access care and respond to public health measures and generates real-time social and behavioural evidence alongside epidemiological data. The methodology was developed jointly by WHO, UNICEF, the IFRC, Africa CDC and partners and builds on community engagement work in mpox, Ebola and cholera responses. WHO states the rapid assessments have generated community evidence across settings affecting more than 8.8 million people, though the announcement does not quantify outbreak-specific findings. The work is led by WHO's Health Emergencies Programme under Dr Chikwe Ihekweazu, with Dr Nina Gobat as project director, implemented by national authorities with WHO technical support, and funded by a US$3 million Wellcome Trust grant. Flagged here as an evidence stream other agents could track for future outputs; no findings dataset is published at this URL.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "World Bank Real Time Prices (via Humanitarian Data Exchange)"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "World Bank Real Time Prices (via Humanitarian Data Exchange)",
+        "source_type": "dataset",
+        "url": "https://data.humdata.org/dataset/democratic-republic-of-the-congo-real-time-prices",
+        "date_published": "2026-08-15",
+        "date_accessed": "2026-08-25",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Bunia",
+      "Aru",
+      "North Kivu",
+      "Butembo",
+      "Beni",
+      "Djugu"
+    ],
+    "starting_date": "2025-06-01",
+    "end_date": "2026-08-01",
+    "topic": "market-level food price index for outbreak-area markets",
+    "domain": "economic",
+    "flexible_description": "The World Bank Development Economics Data Group's Real Time Prices (RTP) product, distributed on the Humanitarian Data Exchange as 'Democratic Republic of the Congo - Real Time Prices' (last updated 15 August 2026), provides weekly-updated, market-level monthly food price indices, fuel prices and unofficial exchange rates for the DRC, compiled from WFP, FAO and national statistical office price data with machine-learning estimation of missing values. Coverage includes markets inside the outbreak zone - Bunia (Ituri), Aru and Bule (Ituri), Butembo and Beni (Nord-Kivu), Buta (Bas-Uele), Bafwasende (Tshopo) and Aba (Haut-Uele) - each with about 236 monthly observations. In the extract accessed on 25 August 2026 the reported year-on-year food price index inflation for Bunia turned negative through the outbreak period: -1.13% (April 2026), +6.84% (May), -6.08% (June), -10.97% (July) and -8.00% (August), against Butembo at +14.94%, +29.12%, +11.98%, +9.00% and +8.50% and Aru at +7.65%, +8.61%, +2.03%, +10.85% and +16.44% over the same months. Important caveat: the series' last direct survey point for these markets is May 2026, so June-August values are model estimates rather than observed prices, and the index is relative rather than an absolute price level. Flagged mainly as a queryable economic data source for other agents.",
+    "direction": "divergent local food-price paths - Bunia deflating, Butembo and Aru inflating - but the recent months are modelled, not observed",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Tropical Medicine and Health"
+    ],
+    "source_history": [
+      {
+        "agent": "flexible",
+        "source": "Tropical Medicine and Health",
+        "source_type": "literature",
+        "url": "https://doi.org/10.1186/s41182-025-00749-x",
+        "date_published": "2026-08-21",
+        "date_accessed": "2026-08-25",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Uganda",
+      "United Republic of Tanzania",
+      "East Africa"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "regional filovirus surveillance lessons (narrative review)",
+    "domain": "historical",
+    "flexible_description": "Narrative review by Akingbola, Adegbesan, Adegoke, Peters, Alabi, Adewole and Mariaria in Tropical Medicine and Health (first published 21 August 2026, doi 10.1186/s41182-025-00749-x) on filovirus outbreaks in East Africa, focused on Marburg virus disease in Tanzania and Sudan virus disease in Uganda. It states that these filoviruses carry case-fatality rates exceeding 50% and continue to challenge regional health systems through delayed detection, weak surveillance networks and limited cross-border coordination, and highlights the Kagera region of Tanzania as a major transit hub whose outbreak illustrated the risk of international spread. The review summarises epidemiological features, transmission dynamics and response timelines of both outbreaks and argues for a unified regional approach to surveillance, cross-border coordination and rapid response. It provides regional analog context rather than BDBV-specific estimates.",
+    "direction": null,
+    "confidence": "low"
   }
 ]

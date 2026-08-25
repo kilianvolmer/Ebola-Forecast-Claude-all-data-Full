@@ -13,7 +13,10 @@
       "Radio Okapi",
       "Outlook India",
       "EconomieMatin",
-      "The Irish Times"
+      "The Irish Times",
+      "The Canadian Press News (AP)",
+      "Arab News (Reuters)",
+      "X/Twitter"
     ],
     "source_history": [
       {
@@ -159,6 +162,42 @@
         "date_published": "2026-08-15",
         "date_accessed": "2026-08-18",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "The Canadian Press News (AP)",
+        "source_type": "news_outlet",
+        "url": "https://www.thecanadianpressnews.ca/health/here-s-data-that-shows-congo-s-ebola-outbreak-is-on-track-to-surpass-history/article_27e1e5fb-74c0-5050-9397-1b20e6f4b66e.html",
+        "date_published": "2026-08-21",
+        "date_accessed": "2026-08-25",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Al Jazeera",
+        "source_type": "news_outlet",
+        "url": "https://www.aljazeera.com/news/2026/8/24/ebola-cases-in-drc-top-5515-as-pope-leo-urges-global-action-to-save-lives",
+        "date_published": "2026-08-24",
+        "date_accessed": "2026-08-25",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Arab News (Reuters)",
+        "source_type": "news_outlet",
+        "url": "https://www.arabnews.com/node/2653344/amp",
+        "date_published": "2026-08-04",
+        "date_accessed": "2026-08-25",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "X/Twitter",
+        "source_type": "social_media",
+        "url": "https://x.com/Com_mediasRDC/status/2091135769242935636",
+        "date_published": "2026-08-20",
+        "date_accessed": "2026-08-25",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -168,16 +207,17 @@
       "Tshopo"
     ],
     "starting_date": "2026-07-21",
-    "end_date": "2026-08-15",
+    "end_date": "2026-08-20",
     "topic": "reporting discrepancy: contact-tracing coverage",
-    "finding_description": "Outlets published sharply divergent contact-tracing coverage figures for essentially the same period. STAT News (22 July 2026, AP) said less than 9 percent of expected contacts were being monitored; Euronews (24 July, AP) reported 77 percent of identified contacts followed against a 95 percent requirement; Al Jazeera (25 July) reported roughly 80 percent of known contacts reached; HumAngle (21 July) reported an 87 percent follow-up rate over 3,009 active contacts in North Kivu. Xinhua (22 July), citing Africa CDC, partially explains the gap: about 97,000 contacts should have been traced but only ~10,000 were identified and 8,500 actively followed. The low and high figures therefore appear to use different denominators (expected contacts versus already-listed contacts), but no outlet states this explicitly. Flagged as unresolved rather than reconciled. The discrepancy persisted into August 2026 and acquired a second axis. On the share of new cases arising outside monitored contacts, Associated Press copy carried by ABC News (5 August) and PBS News (10 August) and Al Jazeera (6 August) all report 60 to 70 percent attributed to Africa CDC's Jean Kaseya, while Mongabay (3 August) reports 80 percent citing WHO - a 10 to 20 point gap for essentially the same period, with no outlet acknowledging the other figure. On coverage of listed contacts, Al Jazeera reported about 80 percent followed up daily on 4 August and at least 75 percent traced on 6 August. Health Policy Watch (7 August) adds that Kaseya considers the underlying lists themselves unreliable, at about 10 contacts per patient in DR Congo against more than 40 in Uganda, which would make any percentage-of-listed-contacts measure a weak indicator of real coverage. Flagged as unresolved. The spread widened again in mid-August. Radio Okapi (11 August 2026) reported 84.6 percent of contacts under monitoring; Outlook India (14 August 2026) reported national coverage above 85 percent but Haut-Uele at 58 percent; EconomieMatin (3 August 2026) reported only about 13,000 of an estimated 130,000 contacts under follow-up, roughly a tenth. On the detection axis, Associated Press copy carried by ABC News (15 August 2026) again gives 60 to 70 percent of new cases arising outside monitored contacts while the Irish Times (4 August 2026) gives over 80 percent. Both axes remain unreconciled by any outlet, and the coverage percentages and the detection percentages continue to point in opposite directions about whether tracing is functioning.",
+    "finding_description": "Outlets published sharply divergent contact-tracing coverage figures for essentially the same period. STAT News (22 July 2026, AP) said less than 9 percent of expected contacts were being monitored; Euronews (24 July, AP) reported 77 percent of identified contacts followed against a 95 percent requirement; Al Jazeera (25 July) reported roughly 80 percent of known contacts reached; HumAngle (21 July) reported an 87 percent follow-up rate over 3,009 active contacts in North Kivu. Xinhua (22 July), citing Africa CDC, partially explains the gap: about 97,000 contacts should have been traced but only ~10,000 were identified and 8,500 actively followed. The low and high figures therefore appear to use different denominators (expected contacts versus already-listed contacts), but no outlet states this explicitly. Flagged as unresolved rather than reconciled. The discrepancy persisted into August 2026 and acquired a second axis. On the share of new cases arising outside monitored contacts, Associated Press copy carried by ABC News (5 August) and PBS News (10 August) and Al Jazeera (6 August) all report 60 to 70 percent attributed to Africa CDC's Jean Kaseya, while Mongabay (3 August) reports 80 percent citing WHO - a 10 to 20 point gap for essentially the same period, with no outlet acknowledging the other figure. On coverage of listed contacts, Al Jazeera reported about 80 percent followed up daily on 4 August and at least 75 percent traced on 6 August. Health Policy Watch (7 August) adds that Kaseya considers the underlying lists themselves unreliable, at about 10 contacts per patient in DR Congo against more than 40 in Uganda, which would make any percentage-of-listed-contacts measure a weak indicator of real coverage. Flagged as unresolved. The spread widened again in mid-August. Radio Okapi (11 August 2026) reported 84.6 percent of contacts under monitoring; Outlook India (14 August 2026) reported national coverage above 85 percent but Haut-Uele at 58 percent; EconomieMatin (3 August 2026) reported only about 13,000 of an estimated 130,000 contacts under follow-up, roughly a tenth. On the detection axis, Associated Press copy carried by ABC News (15 August 2026) again gives 60 to 70 percent of new cases arising outside monitored contacts while the Irish Times (4 August 2026) gives over 80 percent. Both axes remain unreconciled by any outlet, and the coverage percentages and the detection percentages continue to point in opposite directions about whether tracing is functioning. The gap widened again in the third and fourth weeks of August 2026 and now spans a factor of five on the same metric family. Associated Press copy carried by The Canadian Press News (21 August 2026) puts the contact-tracing rate at 16 percent of expected contacts and says less than 10 percent of cases are coming from known contacts against a stated 90-95 percent control benchmark, while Al Jazeera (24 August 2026) reports tracing improving sharply from 30 percent in June to more than 85 percent. Reuters copy carried by Arab News (4 August 2026) sits between them with about 17,000 contacts under monitoring and roughly 80 percent receiving daily check-ups. Neither the AP nor the Al Jazeera version acknowledges the other figure, and neither states its denominator explicitly. Flagged as unresolved. The divergence widened again on 20 August 2026, when the DRC Ministry of Communication and Media posted on X (French) that contact-tracing follow-up had reached 85.5 percent, above the national target of 85 percent - a figure computed on contacts already registered, and not comparable with the far lower coverage reported by international outlets against an estimate of contacts that should have been traced.",
     "direction": null,
     "confidence": "high"
   },
   {
     "source": [
       "Al Jazeera",
-      "STAT News"
+      "STAT News",
+      "The Canadian Press News (AP)"
     ],
     "source_history": [
       {
@@ -197,6 +237,15 @@
         "date_published": "2026-07-22",
         "date_accessed": "2026-07-28",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "The Canadian Press News (AP)",
+        "source_type": "news_outlet",
+        "url": "https://www.thecanadianpressnews.ca/health/here-s-data-that-shows-congo-s-ebola-outbreak-is-on-track-to-surpass-history/article_27e1e5fb-74c0-5050-9397-1b20e6f4b66e.html",
+        "date_published": "2026-08-21",
+        "date_accessed": "2026-08-25",
+        "language": "en"
       }
     ],
     "geography": [
@@ -205,7 +254,7 @@
     "starting_date": null,
     "end_date": null,
     "topic": "gap between reported and estimated true burden",
-    "finding_description": "Two outlets report that officially confirmed figures substantially understate the outbreak, but give different multipliers. Al Jazeera (25 July 2026) reported the WHO Director-General warning that actual cases could be more than double the government figures. STAT News (22 July 2026, AP) reported WHO estimating the true scale at two to four times official figures. Recorded as a stated reported-versus-true-burden gap; the specific multiplier is not resolved here.",
+    "finding_description": "Two outlets report that officially confirmed figures substantially understate the outbreak, but give different multipliers. Al Jazeera (25 July 2026) reported the WHO Director-General warning that actual cases could be more than double the government figures. STAT News (22 July 2026, AP) reported WHO estimating the true scale at two to four times official figures. Recorded as a stated reported-versus-true-burden gap; the specific multiplier is not resolved here. A more specific detection estimate appeared in late August. Associated Press copy carried by The Canadian Press News (21 August 2026) quotes Africa CDC's Yap Boum saying only 30 to 40 percent of cases have been detected, which the wire says would mean the outbreak could be three times the currently known size. This is broadly consistent with, but narrower than, the earlier WHO-attributed range of two to four times.",
     "direction": null,
     "confidence": "med"
   },
@@ -219,7 +268,9 @@
       "Health Policy Watch",
       "ABC News (AP)",
       "NBC News",
-      "Facebook"
+      "Facebook",
+      "PressAfrik (RFI)",
+      "L'Observateur Paalga (via allAfrica)"
     ],
     "source_history": [
       {
@@ -329,6 +380,42 @@
         "date_published": null,
         "date_accessed": "2026-08-18",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Al Jazeera",
+        "source_type": "news_outlet",
+        "url": "https://www.aljazeera.com/news/2026/8/21/ebola-outbreak-growing-faster-%E2%81%A0%E2%81%A0wider-as-drc-death-toll-passes-2500-un",
+        "date_published": "2026-08-21",
+        "date_accessed": "2026-08-25",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "PressAfrik (RFI)",
+        "source_type": "news_outlet",
+        "url": "https://www.pressafrik.com/Ebola-en-RDC-lourd-bilan-apres-cent-jours-d-une-epidemie-toujours-pas-maitrisee_a310364.html",
+        "date_published": "2026-08-23",
+        "date_accessed": "2026-08-25",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "L'Observateur Paalga (via allAfrica)",
+        "source_type": "news_outlet",
+        "url": "https://fr.allafrica.com/stories/202608240200.html",
+        "date_published": "2026-08-23",
+        "date_accessed": "2026-08-25",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Al Jazeera",
+        "source_type": "news_outlet",
+        "url": "https://www.aljazeera.com/news/2026/8/20/dr-congo-to-receive-70000-doses-of-ervebo-vaccine-as-ebola-infections-surge",
+        "date_published": "2026-08-20",
+        "date_accessed": "2026-08-25",
+        "language": "en"
       }
     ],
     "geography": [
@@ -338,7 +425,7 @@
     "starting_date": null,
     "end_date": "2026-08-17",
     "topic": "response funding pledges and appeals as reported",
-    "finding_description": "Xinhua (22 July 2026) reported Africa CDC Director-General Jean Kaseya renewing an appeal for at least US$1.4 billion to contain the outbreak, up sharply from an initial US$518 million estimate presented the previous month, and citing more than 1.15 million internally displaced people in DR Congo as part of the operating context. Al Jazeera (22 July 2026, citing AP and Reuters) reported Kaseya attributing deaths to the absence of vaccines, medicines and funding. Radio Okapi (24 July 2026) reported Prime Minister Judith Suminwa Tuluka stating during her Ituri visit that the DRC government had already released US$50 million for the Ebola response. The reported appeal and the reported national allocation are of very different magnitudes; no outlet reported how much of either had actually been disbursed. Al Jazeera (31 July 2026) reports the Africa CDC estimate of US$1.4 billion needed to contain the outbreak as triple its earlier estimate, and notes foreign aid has been cut substantially. That 'triple' characterisation does not match the US$518 million to US$1.4 billion step reported by Xinhua on 22 July, which is closer to a near-tripling; the underlying baseline is not stated by Al Jazeera. Additional pledges and a disbursement figure, as reported. Radio Okapi (6 August 2026, French) reports the US State Department announcing on 5 August a further US$242 million for the response, taking total direct US assistance past US$512 million, earmarked for epidemiological surveillance, screening at entry points and borders, patient care and awareness work countering misinformation and vaccine hesitancy, and reports Washington calling on other international partners to increase their contributions; Health Policy Watch (7 August 2026) reports the same US$242 million and US$512 million figures. Africanews (7 August 2026) reports the same US$242 million-plus allocation but dates the announcement to 8 August, a day after its own publication date and three days after the date given by Radio Okapi and Health Policy Watch - a minor but unexplained date discrepancy. On the appeal side, Mongabay (3 August 2026) reports the Africa CDC Director-General saying only 13 percent of pledged funds had actually been released against the US$1.4 billion he says is needed, which is the first disbursement-versus-pledge figure found in this coverage. Mid-August pledge, reported inconsistently within the same wire. Associated Press copy carried by ABC News (15 August 2026) and by NBC News (17 August 2026) reports the UN humanitarian chief announcing US$30.5 million in emergency funding on Friday 14 August, with NBC adding the deployment of 20 further staff to the frontline response; AP copy carried by ABC News on 17 August gives the same announcement as US$30 million. The half-million-dollar difference between versions of the same wire story is not explained by either outlet, and none of them reports disbursement. Trial-specific financing reported on social media (retrieved 18 August 2026): Africa CDC's Facebook page, announcing the launch of the EBO-PEP post-exposure prophylaxis trial (the retrieved view shows no date), states that Africa CDC is contributing US$1 million directly to that trial and is helping to mobilise a further US$5 million from the DR Congo and South Africa. This is earmarked research financing announced by the funder itself rather than a component of the response appeal figures above, and no disbursement is confirmed in the post.",
+    "finding_description": "Xinhua (22 July 2026) reported Africa CDC Director-General Jean Kaseya renewing an appeal for at least US$1.4 billion to contain the outbreak, up sharply from an initial US$518 million estimate presented the previous month, and citing more than 1.15 million internally displaced people in DR Congo as part of the operating context. Al Jazeera (22 July 2026, citing AP and Reuters) reported Kaseya attributing deaths to the absence of vaccines, medicines and funding. Radio Okapi (24 July 2026) reported Prime Minister Judith Suminwa Tuluka stating during her Ituri visit that the DRC government had already released US$50 million for the Ebola response. The reported appeal and the reported national allocation are of very different magnitudes; no outlet reported how much of either had actually been disbursed. Al Jazeera (31 July 2026) reports the Africa CDC estimate of US$1.4 billion needed to contain the outbreak as triple its earlier estimate, and notes foreign aid has been cut substantially. That 'triple' characterisation does not match the US$518 million to US$1.4 billion step reported by Xinhua on 22 July, which is closer to a near-tripling; the underlying baseline is not stated by Al Jazeera. Additional pledges and a disbursement figure, as reported. Radio Okapi (6 August 2026, French) reports the US State Department announcing on 5 August a further US$242 million for the response, taking total direct US assistance past US$512 million, earmarked for epidemiological surveillance, screening at entry points and borders, patient care and awareness work countering misinformation and vaccine hesitancy, and reports Washington calling on other international partners to increase their contributions; Health Policy Watch (7 August 2026) reports the same US$242 million and US$512 million figures. Africanews (7 August 2026) reports the same US$242 million-plus allocation but dates the announcement to 8 August, a day after its own publication date and three days after the date given by Radio Okapi and Health Policy Watch - a minor but unexplained date discrepancy. On the appeal side, Mongabay (3 August 2026) reports the Africa CDC Director-General saying only 13 percent of pledged funds had actually been released against the US$1.4 billion he says is needed, which is the first disbursement-versus-pledge figure found in this coverage. Mid-August pledge, reported inconsistently within the same wire. Associated Press copy carried by ABC News (15 August 2026) and by NBC News (17 August 2026) reports the UN humanitarian chief announcing US$30.5 million in emergency funding on Friday 14 August, with NBC adding the deployment of 20 further staff to the frontline response; AP copy carried by ABC News on 17 August gives the same announcement as US$30 million. The half-million-dollar difference between versions of the same wire story is not explained by either outlet, and none of them reports disbursement. Trial-specific financing reported on social media (retrieved 18 August 2026): Africa CDC's Facebook page, announcing the launch of the EBO-PEP post-exposure prophylaxis trial (the retrieved view shows no date), states that Africa CDC is contributing US$1 million directly to that trial and is helping to mobilise a further US$5 million from the DR Congo and South Africa. This is earmarked research financing announced by the funder itself rather than a component of the response appeal figures above, and no disbursement is confirmed in the post. Late-August reporting adds a runway warning and two more mutually inconsistent pledge totals. Al Jazeera (21 August 2026), reporting UN Senior Ebola Coordinator Julien Harneis, says the existing pool of money will run out within weeks without additional allocations. RFI copy carried by PressAfrik (23 August 2026, French) reports international pledges totalling about US$1 billion of which roughly US$700 million has been inventoried by Africa CDC partners, while L'Observateur Paalga via allAfrica (23 August 2026, French) gives international commitments of about US$1.5 billion with US$700 million pledged via Africa CDC, and both describe disbursement held up by bureaucratic delay and donor conditions, with Africa CDC's Jean Kaseya saying a government acts rather than complains. The US$1 billion and US$1.5 billion totals are not reconciled by either outlet. Separately, Al Jazeera (20 August 2026) reports Gavi allocating US$7 million for the Ervebo shipment and a further US$6 million for vaccination in high-risk areas.",
     "direction": null,
     "confidence": "high"
   },
@@ -892,7 +979,8 @@
   },
   {
     "source": [
-      "Actualite.cd"
+      "Actualite.cd",
+      "Radio Okapi"
     ],
     "source_history": [
       {
@@ -903,6 +991,15 @@
         "date_published": "2026-08-02",
         "date_accessed": "2026-08-04",
         "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/08/21/actualite/sante/la-gratuite-des-soins-hors-ebola-toujours-pas-appliquee-en-ituri-3-mois",
+        "date_published": "2026-08-21",
+        "date_accessed": "2026-08-25",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -912,7 +1009,7 @@
     "starting_date": null,
     "end_date": "2026-08-02",
     "topic": "governance: council of ministers measures and pledge on responder pay",
-    "finding_description": "Actualite.cd (2 August 2026) reports Health Minister Samuel Roger Kamba announcing at the 95th council of ministers on 31 July 2026 a package of reinforced measures including free healthcare in Ituri province, intensified field surveillance and strengthened health checks at entry points, saying efforts continue to ensure better medical care for patients. The article says the government maintains it will address the grievances of health workers demanding overdue bonuses, better working conditions and delivery on earlier commitments, and cites strikes in Ituri and armed-group attacks on treatment centres as the principal obstacles. Single outlet.",
+    "finding_description": "Actualite.cd (2 August 2026) reports Health Minister Samuel Roger Kamba announcing at the 95th council of ministers on 31 July 2026 a package of reinforced measures including free healthcare in Ituri province, intensified field surveillance and strengthened health checks at entry points, saying efforts continue to ensure better medical care for patients. The article says the government maintains it will address the grievances of health workers demanding overdue bonuses, better working conditions and delivery on earlier commitments, and cites strikes in Ituri and armed-group attacks on treatment centres as the principal obstacles. Single outlet. Follow-up on the free-healthcare component. Radio Okapi (21 August 2026, French) reports that free care for non-Ebola patients in Ituri health facilities was still not being applied about three months after it was announced, with the Ituri civil society coalition denouncing the delay on Friday 21 August and its coordinator Dieudonne Lossa warning that the delay risks limiting access to care and urging the government to make the decision concrete. The outlet says Prime Minister Judith Suminwa indicated during a recent Ituri visit that central government was still finalising implementation procedures, and notes Ebola patients themselves are already treated free under the response. Radio Okapi dates the original announcement to June 2026, whereas Actualite.cd dated the free-healthcare measure to the council of ministers of 31 July 2026; the two dates are not reconciled.",
     "direction": null,
     "confidence": "low"
   },
@@ -1442,6 +1539,378 @@
     "end_date": null,
     "topic": "misinformation dynamic: false claims of spread to West Africa and reuse of old images",
     "finding_description": "MISINFORMATION - the claims below are false and are recorded because they circulated, not because they are true. An AFP Afrique fact-check published by EDMO Belux on 16 June 2026 (French) reports that posts on TikTok and other platforms falsely asserted the 2026 Bundibugyo outbreak had reached Liberia, Ghana and Sierra Leone, and that old or out-of-context photographs were repeatedly reused to illustrate the current outbreak, feeding fear. No cases were reported in those countries in this outbreak. Recorded here rather than in the acceptance file because the claims concern countries outside the affected zones and carry no direct read on care-seeking or intervention acceptance in DR Congo or Uganda; the fact-check gives no reach figures for the individual posts, so confidence is low.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Al Jazeera",
+      "Deutsche Welle (via allAfrica)",
+      "Euronews",
+      "Facebook"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Al Jazeera",
+        "source_type": "news_outlet",
+        "url": "https://www.aljazeera.com/news/2026/8/21/ebola-outbreak-growing-faster-%E2%81%A0%E2%81%A0wider-as-drc-death-toll-passes-2500-un",
+        "date_published": "2026-08-21",
+        "date_accessed": "2026-08-25",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Deutsche Welle (via allAfrica)",
+        "source_type": "news_outlet",
+        "url": "https://fr.allafrica.com/stories/202608220103.html",
+        "date_published": "2026-08-21",
+        "date_accessed": "2026-08-25",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Euronews",
+        "source_type": "news_outlet",
+        "url": "https://www.euronews.com/health/2026/08/24/attacks-on-health-workers-in-dr-congo-making-ebola-fight-harder-red-cross-says",
+        "date_published": "2026-08-24",
+        "date_accessed": "2026-08-25",
+        "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "Facebook",
+        "source_type": "social_media",
+        "url": "https://www.facebook.com/RFI/posts/-cent-uni%C3%A8me-jour-de-l%C3%A9pid%C3%A9mie-debola-en-r%C3%A9publique-d%C3%A9mocratique-du-congo-la-cro/1566404868862335/",
+        "date_published": "2026-08-24",
+        "date_accessed": "2026-08-25",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "North Kivu",
+      "Haut-Uele"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "reporting discrepancy: number of attacks on Ebola responders",
+    "finding_description": "Three outlets published attack tallies within four days that differ by more than a factor of two and use different scopes and windows. Al Jazeera (21 August 2026), citing UN Senior Ebola Coordinator Julien Harneis, reported more than 260 attacks on health workers in the past six months with eight health workers killed - a window longer than the 15 May 2026 outbreak declaration. Deutsche Welle via allAfrica (21 August 2026, French) quoted Africa CDC's Dr Yap Boum saying more than 100 attacks had been recorded since the start of the epidemic. Euronews (24 August 2026), reporting the Red Cross, gave 12 volunteers injured in 11 violent incidents since 15 May, which appears to count only Red Cross incidents. Earlier reporting in this dataset had UN OCHA at 76 security incidents since 15 May as of 8 July. The counts are not reconciled by any outlet and the underlying definitions of an attack are not stated. Flagged rather than resolved. A further divergence on 24 August 2026: RFI's Facebook post that day (French) reported the Red Cross saying nine of its volunteers had been injured, with ambulances attacked and intervention equipment destroyed, while Euronews on the same date reported six response workers injured in attacks 'last week'. The two figures may use different windows (cumulative versus the preceding week) or different categories of worker; neither post states the window explicitly.",
+    "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": [
+      "Actualite.cd",
+      "PBS News (AP)",
+      "Al Jazeera"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Actualite.cd",
+        "source_type": "news_outlet",
+        "url": "https://actualite.cd/2026/08/18/ebola-en-rdc-la-riposte-renforcee-dans-les-six-provinces-touchees-un-dispositif-special",
+        "date_published": "2026-08-18",
+        "date_accessed": "2026-08-25",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "PBS News (AP)",
+        "source_type": "news_outlet",
+        "url": "https://www.pbs.org/newshour/health/congo-to-receive-70000-doses-of-ervebo-ebola-vaccine-which-was-effective-in-past-outbreaks",
+        "date_published": "2026-08-20",
+        "date_accessed": "2026-08-25",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Al Jazeera",
+        "source_type": "news_outlet",
+        "url": "https://www.aljazeera.com/news/2026/8/20/dr-congo-to-receive-70000-doses-of-ervebo-vaccine-as-ebola-infections-surge",
+        "date_published": "2026-08-20",
+        "date_accessed": "2026-08-25",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Al Jazeera",
+        "source_type": "news_outlet",
+        "url": "https://www.aljazeera.com/news/2026/8/22/more-than-16000-doses-of-ervebo-vaccine-arrive-in-ebola-hit-dr-congo",
+        "date_published": "2026-08-22",
+        "date_accessed": "2026-08-25",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "reporting discrepancy: what Ervebo is licensed against",
+    "finding_description": "Congolese and international reporting state incompatible things about the regulatory status of the vaccine being deployed. Actualite.cd (18 August 2026, French), reporting the government's strengthened response, describes Ervebo as approved against the Zaire and Bundibugyo strains. Associated Press copy carried by PBS News (20 August 2026) and Al Jazeera (20 and 22 August 2026) state the opposite: Ervebo is licensed for Ebola virus (Zaire species) only, is not licensed for Bundibugyo virus, and WHO says it is not known whether it protects against Bundibugyo in humans, with only early laboratory and animal data suggesting possible cross-protection. This matters because the same doses are described in one account as an approved product and in the other as an unproven off-label and trial intervention. Recorded as an unresolved discrepancy in reporting.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "Al Jazeera",
+      "MediaCongo",
+      "Congo Quotidien"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Al Jazeera",
+        "source_type": "news_outlet",
+        "url": "https://www.aljazeera.com/news/2026/8/22/more-than-16000-doses-of-ervebo-vaccine-arrive-in-ebola-hit-dr-congo",
+        "date_published": "2026-08-22",
+        "date_accessed": "2026-08-25",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "MediaCongo",
+        "source_type": "news_outlet",
+        "url": "https://www.mediacongo.net/article-actualite-166694_le_ministre_roger_kamba_annonce_l_arrivee_de_16_520_doses_de_vaccin_ervebo_contre_ebola.html",
+        "date_published": "2026-08-22",
+        "date_accessed": "2026-08-25",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Congo Quotidien",
+        "source_type": "news_outlet",
+        "url": "https://www.congoquotidien.com/2026/08/22/reception-vaccins-ebola-rvbo-kinshasa/",
+        "date_published": "2026-08-22",
+        "date_accessed": "2026-08-25",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Kinshasa"
+    ],
+    "starting_date": "2026-08-21",
+    "end_date": "2026-08-22",
+    "topic": "reporting discrepancy: size and schedule of the first vaccine consignment",
+    "finding_description": "Accounts of the first Ervebo consignment differ. Al Jazeera (22 August 2026), following WHO-sourced wire reporting, says 16,250 doses arrived in Kinshasa on the Friday evening as the first instalment of 70,000 doses, with more expected the following week. MediaCongo (22 August 2026, French) reports Health Minister Samuel Roger Kamba announcing 16,520 doses arriving on 21 August 2026 and a total of 50,120 doses expected between 21 and 24 August 2026, routed via Switzerland, Luxembourg and Belgium. Congo Quotidien (22 August 2026, French) says more than 16,000 doses arrived on 21 August in addition to 2,000 doses already sent to Tshopo province. The 16,250 versus 16,520 difference looks like a transposition but is not corrected by any outlet, and the 50,120-dose delivery window reported by the minister is not mentioned in the international coverage. Recorded as a discrepancy; the underlying totals are report-extractor territory.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "Africanews"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Africanews",
+        "source_type": "news_outlet",
+        "url": "https://www.africanews.com/2026/08/20/drc-m23-tightens-movement-controls-as-ebola-outbreak-surpasses-5000-cases/",
+        "date_published": "2026-08-20",
+        "date_accessed": "2026-08-25",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "North Kivu",
+      "Goma",
+      "Kirumba",
+      "Lubero",
+      "Lake Edward"
+    ],
+    "starting_date": "2026-08-22",
+    "end_date": null,
+    "topic": "governance: armed group imposes Ebola movement controls in territory it holds",
+    "finding_description": "Associated Press copy carried by Africanews (20 August 2026) reports that the AFC/M23 administration in eastern DR Congo tightened movement restrictions after two travellers from the government-held town of Lubero tested positive for Ebola in a village under its control, according to a member of the rebel-established response team. Shared taxis on the Goma-Kirumba road were to be suspended for one month from Saturday and passenger boats on some Lake Edward routes halted, while taxi-buses were allowed to continue under health and safety controls and goods trucks to operate. The outlet reports the rebels presenting their Ebola response as evidence of an ability to govern, and says they had declared the areas under their control Ebola-free in late June. This is a separate episode from the AFC/M23 suspension of Goma-Butembo passenger transport reported in May 2026.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "Radio Moto",
+      "Euronews",
+      "Radio Okapi",
+      "Congo Quotidien",
+      "Deutsche Welle (via allAfrica)"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Radio Moto",
+        "source_type": "news_outlet",
+        "url": "https://www.radiomoto.net/2026/08/19/butembo-la-societe-civile-sante-denonce-les-attaques-ciblant-les-equipes-de-la-riposte-contre-ebola/",
+        "date_published": "2026-08-19",
+        "date_accessed": "2026-08-25",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Euronews",
+        "source_type": "news_outlet",
+        "url": "https://www.euronews.com/health/2026/08/24/attacks-on-health-workers-in-dr-congo-making-ebola-fight-harder-red-cross-says",
+        "date_published": "2026-08-24",
+        "date_accessed": "2026-08-25",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/08/21/actualite/sante/ebola-beni-les-jeunes-appeles-accompagner-la-riposte",
+        "date_published": "2026-08-21",
+        "date_accessed": "2026-08-25",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Congo Quotidien",
+        "source_type": "news_outlet",
+        "url": "https://www.congoquotidien.com/2026/08/21/ebola-beni-jeunes-riposte/",
+        "date_published": "2026-08-21",
+        "date_accessed": "2026-08-25",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Deutsche Welle (via allAfrica)",
+        "source_type": "news_outlet",
+        "url": "https://fr.allafrica.com/stories/202608220103.html",
+        "date_published": "2026-08-21",
+        "date_accessed": "2026-08-25",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "North Kivu",
+      "Butembo",
+      "Beni",
+      "Ituri",
+      "Irumu",
+      "Mungamba",
+      "Haut-Uele",
+      "Aru"
+    ],
+    "starting_date": "2026-08-17",
+    "end_date": "2026-08-19",
+    "topic": "discrete incidents: attacks on responders and ambulances, 17-19 August",
+    "finding_description": "A dated log of individual incidents reported between 17 and 19 August 2026, recorded separately from the acceptance signal they carry. Radio Moto (19 August 2026, French): on 17 August, roughly between 3pm and 4pm in the Kyaghala neighbourhood of Bulengera commune, Butembo, a dignified-burial and security team member taking a swab from a dead body was cut on the hand and knee with a machete and the team's vehicle was attacked. Euronews (24 August 2026), reporting the Red Cross: on 17 August a Ugandan Red Cross convoy supporting the response was attacked in Ituri, one person seriously injured and two ambulances stoned and vandalised; on 18 August two volunteers were injured attempting a burial in Haut-Uele and two vehicles were damaged during their medical evacuation; on the Wednesday (19 August) three volunteers were attacked in Beni, North Kivu, and response equipment was destroyed. Radio Okapi and Congo Quotidien (both 21 August 2026, French): on 19 August a response team doing awareness work in Kasanga-Tuha, Mulekera commune, Beni, was attacked with several agents injured, and a team accompanying the health-zone chief at Mungamba in Irumu territory, Ituri, was attacked with members wounded and health-zone vehicles vandalised; the Irumu military administrator ordered an investigation and prosecutions. Deutsche Welle via allAfrica (21 August 2026, French) additionally reports two ambulances burned at Aru near the Ugandan border, an assault on a response worker in Beni, an attack on a health team during a funeral in Haut-Uele and an ambulance that fell into a river and was recovered on 17 August. Radio Okapi (19 August 2026) separately reports an attack on a response team at Kandoy in which an ambulance driver was injured and three vehicles were damaged.",
+    "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": [
+      "Al Jazeera"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Al Jazeera",
+        "source_type": "news_outlet",
+        "url": "https://www.aljazeera.com/news/2026/8/24/ebola-cases-in-drc-top-5515-as-pope-leo-urges-global-action-to-save-lives",
+        "date_published": "2026-08-24",
+        "date_accessed": "2026-08-25",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "diplomacy: papal appeal for internationally supported, community-involving response",
+    "finding_description": "Al Jazeera (24 August 2026) reports Pope Leo urging the international community to respond in a way that also involves local communities in prevention efforts in order to save as many lives as possible, and offering prayers for the DR Congo. The article carries no pledge, funding commitment or operational measure attached to the appeal.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "ABC News (AP)",
+      "Africanews"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "ABC News (AP)",
+        "source_type": "news_outlet",
+        "url": "https://abcnews.com/International/wireStory/mobile-gold-miners-eastern-congo-complicate-health-workers-135762598",
+        "date_published": "2026-08-19",
+        "date_accessed": "2026-08-25",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Africanews",
+        "source_type": "news_outlet",
+        "url": "https://www.africanews.com/2026/08/23/ebola-artisanal-miners-keep-digging-for-gold-despite-virus-risk/",
+        "date_published": "2026-08-23",
+        "date_accessed": "2026-08-25",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Ituri",
+      "Iga-Barriere",
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "livelihoods: artisanal mining continues through the outbreak",
+    "finding_description": "Associated Press copy carried by ABC News (19 August 2026) reports that artisanal gold mining continues through the outbreak in Ituri because it is the main source of income, with workers at the Iga-Barriere site earning about US$2 a day, and cites a 2024 OECD report estimating about 2 million people working in artisanal and small-scale mining across DR Congo and a UNICEF estimate that 15 percent of Congolese children aged 5 to 17 are in child labour; an eleven-year-old was among those working at the site. Africanews (23 August 2026), reporting from the same area and nearby villages including Ngatsupka and Ladile, says many of the miners are internally displaced people who fled decades of conflict and quotes one, Esperance Acheni Nyango, saying earning even 10,000 francs (about US$4.36) so the children can eat helps. Both outlets present mining income as the reason people keep working despite the epidemic.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "Facebook"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Facebook",
+        "source_type": "social_media",
+        "url": "https://www.facebook.com/actualiteCD/posts/vrai-ou-faux-non-tshisekedi-na-pas-d%C3%A9cr%C3%A9t%C3%A9-la-fermeture-des-%C3%A9coles-pour-deux-ans/1400353892125837/",
+        "date_published": "2026-05-23",
+        "date_accessed": "2026-08-25",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "misinformation dynamic: false claim of a two-year school closure",
+    "finding_description": "MISINFORMATION - the claim below is false. The Congolese outlet Actualite.cd published a 'Vrai ou Faux' fact-check on its Facebook page on 23 May 2026 (French), credited to the Kinshasa fact-checking initiative Lokuta Mabe, rebutting a claim circulating on social media that President Felix Tshisekedi had decreed the closure of schools for two years. The post drew 139 reactions, 21 comments and 4 shares, with the visible comment agreeing that no such statement had been made. The item is recorded as an information-environment observation rather than an acceptance signal: school measures are a live policy question in the outbreak zones - a differentiated reopening with distance learning in 18 high-risk health zones is planned from 1 September 2026 - and fabricated closure decrees circulating alongside the real policy raise the risk of confusion about what schools are actually required to do.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "X/Twitter"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "X/Twitter",
+        "source_type": "social_media",
+        "url": "https://x.com/TV5MONDEINFO/status/2060325615836844042",
+        "date_published": null,
+        "date_accessed": "2026-08-25",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Russia"
+    ],
+    "starting_date": null,
+    "end_date": null,
+    "topic": "unverified claims about a Russian vaccine against the Bundibugyo strain",
+    "finding_description": "UNVERIFIED CLAIM - recorded as an information-environment item, not as established fact. TV5MONDE Info posted on X (French) that Russia says it has developed a vaccine that could be effective against the Bundibugyo variant. The post itself is hedged ('could be'), and no published animal or human efficacy data against Bundibugyo virus was cited. The claim has been picked up widely enough in francophone coverage aimed at Congolese audiences to prompt fact-checking treatment, and it matters for forecasting because an expectation that a fully protective vaccine already exists elsewhere can undercut the framing of the Ervebo rollout - which is explicitly partial and trial-based - and feed the 'we are being given the second-best product' reading. Confidence is low: this rests on a single retrievable social post plus search-surfaced secondary coverage that could not be opened.",
     "direction": null,
     "confidence": "low"
   }
