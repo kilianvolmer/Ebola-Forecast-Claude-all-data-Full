@@ -1,0 +1,23 @@
+{
+ "forecast_date": "2026-08-25",
+ "drc_anchor": "2026-08-22",
+ "drc_anchor_cases": 5514,
+ "drc_anchor_deaths": 2642,
+ "uganda_anchor": "2026-07-28",
+ "horizons": [
+  "2026-08-30",
+  "2026-09-06",
+  "2026-09-13",
+  "2026-09-20"
+ ],
+ "week_ending_0816_cases": 640,
+ "week_ending_0816_deaths": 367,
+ "week_ending_0823_est_cases": 563,
+ "week_ending_0823_est_deaths": 302,
+ "week_ending_0823_adj_cases": 597,
+ "week_ending_0823_adj_deaths": 313,
+ "matched_wow_cases": 0.8741,
+ "matched_wow_deaths": 0.8408,
+ "sd_weekly_logratio_cases": 0.0678,
+ "sd_weekly_logratio_deaths": 0.0807
+}
