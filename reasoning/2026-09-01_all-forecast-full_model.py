@@ -65,7 +65,7 @@ trunc_corr = RNG.normal(0.0015, 0.0010, N)
 beta = beta + trunc_corr
 
 # level uncertainty at the anchor (trailing-7d 73.7/day, model-average 73.1, trailing-14d 77.1)
-alpha = alpha + RNG.normal(0.0, 0.050, N)
+alpha = alpha + RNG.normal(0.0, 0.040, N)
 
 G_HAT = float(np.average([FIT["fits_cases"][w]["beta"] for w in wins], weights=wts) + 0.0015)
 

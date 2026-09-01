@@ -49,7 +49,7 @@ NDRAW = 200_000
 # --------------------------------------------------------------------------
 # DRC parameters (every value justified in the .md, section 5)
 # --------------------------------------------------------------------------
-LAM0_MED, LAM0_LSD, LAM0_LO, LAM0_HI = 529.0, 0.10, 330.0, 840.0
+LAM0_MED, LAM0_LSD, LAM0_LO, LAM0_HI = 532.0, 0.10, 330.0, 845.0
 R1_MU, R1_SD, R1_LO, R1_HI = -0.080, 0.19, -0.52, 0.40
 PHI_MU, PHI_SD, PHI_LO, PHI_HI = 0.90, 0.15, 0.60, 1.12
 PROC_LSD = 0.14                       # per-block process noise, cases
@@ -60,7 +60,7 @@ W_NOW, W_LAG = 0.65, 0.35
 LUMP_P, LUMP_MED, LUMP_LSD = 0.13, 80.0, 0.85     # retrospective case+death reconciliation
 LUMP_DSHARE = (0.45, 0.75)
 DLUMP_P, DLUMP_MED, DLUMP_LSD = 0.18, 12.0, 0.70  # death-only harmonisation
-SUPP_P, SUPP_LO, SUPP_HI, SUPP_BACK = 0.20, 0.70, 0.93, 0.55
+SUPP_P, SUPP_LO, SUPP_HI, SUPP_BACK = 0.22, 0.70, 0.93, 0.55
 
 # --------------------------------------------------------------------------
 # Uganda parameters
