@@ -211,12 +211,15 @@ for c in COUNTRIES:
         un = asc([b["unreported_this_week"][x] for x in KEYS])
         lates = [asc([b["late"][k][x] for x in KEYS]) for k in range(4)]
         # enforce the identity on the medians: still_+k = unrep - sum_{j<=k} late_+j
-        med_un = un[2]
-        med_l = [lates[k][2] for k in range(4)]
+        med_un = round(un[2], 3)
+        un[2] = med_un
+        med_l = [round(lates[k][2], 3) for k in range(4)]
+        for k in range(4):
+            lates[k][2] = med_l[k]
         med_still = []
         run = med_un
         for k in range(4):
-            run = run - med_l[k]
+            run = round(run - med_l[k], 3)
             med_still.append(max(run, 0.0))
         stills = []
         for k in range(4):

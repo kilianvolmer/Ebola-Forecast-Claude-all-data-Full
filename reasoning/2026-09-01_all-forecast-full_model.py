@@ -206,8 +206,12 @@ rD_ug = np.clip(rD_ug, 0.20, 0.667)
 # week to 30 Aug is published (SitRep n.108 covers reporting day 30 Aug), so the only
 # recoverable delay is retrospective reconciliation and laboratory catch-up -- much
 # smaller than in rounds where the 7th day was still missing.
-rho0_c = np.clip(RNG.normal(0.845, 0.070, N), 0.55, 0.985)
-rho0_d = np.clip(RNG.normal(0.825, 0.080, N), 0.50, 0.985)
+# The cohort is the OCCURRENCE week (cases that truly became cases in the week to
+# 30 Aug), not the publication week -- the only reading under which "that week's TRUE
+# cases" is meaningful.  rho_0 therefore also absorbs onset-to-confirmation delay, not
+# just publication completeness.
+rho0_c = np.clip(RNG.normal(0.780, 0.080, N), 0.45, 0.975)
+rho0_d = np.clip(RNG.normal(0.755, 0.090, N), 0.40, 0.975)
 resid_c = RNG.beta(2, 60, N)                     # never-closing residual of the cohort
 resid_d = RNG.beta(2, 55, N)
 rho_inf_c = np.clip(1.0 - resid_c, rho0_c + 0.005, 1.0)
@@ -226,8 +230,8 @@ def rho_path(rho0, rho_inf, h):
 RHO_C = rho_path(rho0_c, rho_inf_c, h_c)
 RHO_D = rho_path(rho0_d, rho_inf_d, h_d)
 
-rho0_c_ug = np.clip(RNG.normal(0.930, 0.045, N), 0.70, 0.99)
-rho0_d_ug = np.clip(RNG.normal(0.910, 0.055, N), 0.65, 0.99)
+rho0_c_ug = np.clip(RNG.normal(0.900, 0.055, N), 0.62, 0.985)
+rho0_d_ug = np.clip(RNG.normal(0.875, 0.065, N), 0.58, 0.985)
 RHO_C_UG = rho_path(rho0_c_ug, np.clip(1 - RNG.beta(2, 80, N), rho0_c_ug + 0.004, 1.0),
                     np.clip(RNG.normal(0.62, 0.12, N), 0.2, 0.92))
 RHO_D_UG = rho_path(rho0_d_ug, np.clip(1 - RNG.beta(2, 75, N), rho0_d_ug + 0.004, 1.0),
