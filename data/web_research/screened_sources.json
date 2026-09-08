@@ -2182,5 +2182,405 @@
     "url": "https://x.com/UN_News_Centre/status/2087131921679896827",
     "date_published": null,
     "date_accessed": "2026-09-01"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Telegram",
+    "url": "https://t.me/s/congonet24?q=refus",
+    "date_published": "2026-09-03",
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Telegram",
+    "url": "https://t.me/s/congonet24?q=enterrement",
+    "date_published": null,
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Telegram",
+    "url": "https://t.me/s/congonet24?q=Ituri",
+    "date_published": "2026-09-03",
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Telegram",
+    "url": "https://t.me/s/congonet24?q=soignants",
+    "date_published": null,
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Telegram",
+    "url": "https://t.me/s/congonet24?q=moto",
+    "date_published": "2026-09-03",
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Telegram",
+    "url": "https://t.me/s/congonet24?q=%C3%A9cole",
+    "date_published": "2026-09-07",
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Telegram",
+    "url": "https://t.me/s/congonet24?q=Mambasa",
+    "date_published": "2026-09-07",
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Telegram",
+    "url": "https://t.me/s/congonet24?q=Beni",
+    "date_published": "2026-09-07",
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Telegram",
+    "url": "https://t.me/s/congonet24?q=plan",
+    "date_published": "2026-09-05",
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Telegram",
+    "url": "https://t.me/s/africaintel?q=Ebola",
+    "date_published": "2026-09-06",
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Telegram",
+    "url": "https://t.me/s/africaintel?q=Bunia",
+    "date_published": "2026-08-19",
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Telegram",
+    "url": "https://t.me/s/africaintel?q=Ituri",
+    "date_published": "2026-09-06",
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Telegram",
+    "url": "https://t.me/s/africaintel?q=vaccine",
+    "date_published": "2026-08-28",
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Telegram",
+    "url": "https://t.me/s/africaintel?q=strike",
+    "date_published": "2026-08-28",
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Telegram",
+    "url": "https://t.me/s/RFI_Fr?q=Ebola",
+    "date_published": "2026-09-08",
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Telegram",
+    "url": "https://t.me/s/RFI_Fr?q=Ituri",
+    "date_published": "2026-09-01",
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Telegram",
+    "url": "https://t.me/s/RFI_Fr?q=vaccin",
+    "date_published": null,
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Telegram",
+    "url": "https://t.me/s/RFI_Fr?q=Nord-Kivu",
+    "date_published": "2026-09-04",
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Telegram",
+    "url": "https://t.me/s/launerdc",
+    "date_published": null,
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Facebook",
+    "url": "https://www.facebook.com/actualiteCD/posts/rdc-l%C3%A9pid%C3%A9mie-debola-d%C3%A9passe-les-3000-morts/1491198296374729/",
+    "date_published": "2026-09-03",
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Facebook",
+    "url": "https://www.facebook.com/actualiteCD/posts/ebola-sans-un-effort-collectif-cette-crise-va-saggraver-alerte-save-the-children/1399173155577244/",
+    "date_published": "2026-05-21",
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Facebook",
+    "url": "https://www.facebook.com/cnn/posts/locals-in-ituri-and-north-kivu-the-two-provinces-most-heavily-impacted-by-the-eb/1366554795337168/",
+    "date_published": "2026-05-24",
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Facebook",
+    "url": "https://www.facebook.com/OMSRegionAfrique/videos/%C3%A0-beni-en-rdc-la-riposte-contre-ebola-continue-de-se-renforcer-gr%C3%A2ce-%C3%A0-lengageme/1040561375340303/",
+    "date_published": null,
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Instagram",
+    "url": "https://www.instagram.com/reel/DZ7ofFqiTXM/",
+    "date_published": "2026-06-23",
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Radio Moto (community radio, Butembo)",
+    "url": "https://www.radiomoto.net/2026/09/01/butembo-medair-renforce-limplication-des-autorites-coutumieres-dans-la-lutte-contre-ebola/",
+    "date_published": "2026-09-01",
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Radio Moto (community radio, Butembo)",
+    "url": "https://www.radiomoto.net/2026/08/22/butembo-malgre-la-reticence-de-certains-parents-la-campagne-de-vaccination-contre-la-polio-la-rougeole-et-la-rubeole-se-poursuit/",
+    "date_published": "2026-08-22",
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/9/2/who-chief-warns-ebola-response-must-ramp-up-to-stem-drc-outbreak",
+    "date_published": "2026-09-02",
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/9/1/drc-ebola-fears-grow-as-children-return-to-school",
+    "date_published": "2026-09-01",
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Actualite.cd",
+    "url": "https://actualite.cd/2026/09/07/ebolardc-refus-disolement-evasions-et-menaces-les-goulots-detranglement-de-la-riposte",
+    "date_published": "2026-09-07",
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Actualite.cd",
+    "url": "https://actualite.cd/2026/09/06/ebola-chiffre-13-milliard-usd-le-plan-revise-de-180-jours-lance-par-la-rdc-et-ses",
+    "date_published": "2026-09-06",
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Actualite.cd",
+    "url": "https://actualite.cd/2026/09/07/rdc-ebola-le-taux-national-de-suivi-des-contacts-masque-les-difficultes-de-quatre",
+    "date_published": "2026-09-07",
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Actualite.cd",
+    "url": "https://actualite.cd/2026/09/07/ebola-en-ituri-lita-la-capacite-du-centre-de-traitement-renforcee-face-lafflux-des",
+    "date_published": "2026-09-07",
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/09/06/actualite/sante/des-partenaires-se-mobilisent-pour-renfoncer-la-riposte-contre-ebola-lita",
+    "date_published": "2026-09-06",
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/09/05/actualite/sante/les-habitants-de-rwampara-ancien-epicentre-debola-deviennent-acteurs-de",
+    "date_published": "2026-09-05",
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/09/07/actualite/education/face-la-progression-debola-les-enseignants-de-mambasa-demandent-la",
+    "date_published": "2026-09-07",
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/09/03/actualite/sante/20-nouveaux-cas-debola-portent-le-cumul-875-au-nord-kivu-avec-un-taux-de",
+    "date_published": "2026-09-03",
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/09/03/actualite/sante/lutte-contre-ebola-bunia-la-police-interdit-le-transport-de-plus-dun",
+    "date_published": "2026-09-03",
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/09/04/actualite/education/plus-de-1-000-eleves-deplaces-exposes-au-manque-deau-et-dequipements",
+    "date_published": "2026-09-04",
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/09/04/actualite/sante/la-cenco-appelle-une-mobilisation-accrue-contre-ebola-en-rdc",
+    "date_published": "2026-09-04",
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/09/01/actualite/sante/beni-5-nouveaux-patients-gueris-debola-quittent-les-centres-de-traitement",
+    "date_published": "2026-09-01",
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/09/03/actualite/sante/plus-de-900-000-enfants-attendus-pour-la-vaccination-contre-la-polio",
+    "date_published": "2026-09-03",
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Congo Quotidien",
+    "url": "https://www.congoquotidien.com/2026/09/07/ebola-refus-isolement-resistances-riposte/",
+    "date_published": "2026-09-07",
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Congo Quotidien",
+    "url": "https://www.congoquotidien.com/2026/09/02/ebola-depasse-morts-drc/",
+    "date_published": "2026-09-02",
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Congo Quotidien",
+    "url": "https://www.congoquotidien.com/2026/09/06/plan-riposte-ebola-jours/",
+    "date_published": "2026-09-06",
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Congo Quotidien",
+    "url": "https://www.congoquotidien.com/2026/09/01/rentree-scolaire-ebola-kisangani/",
+    "date_published": "2026-09-01",
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "ABC News (AP)",
+    "url": "https://abcnews.com/Health/wireStory/congos-ebola-outbreak-shows-signs-slowing-deaths-top-136137479",
+    "date_published": "2026-09-02",
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "NBC News",
+    "url": "https://www.nbcnews.com/world/africa/congo-ebola-outbreak-deaths-virus-spreads-unprecedented-speed-rcna595671",
+    "date_published": "2026-09-02",
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "7sur7.cd",
+    "url": "https://7sur7.cd/2026/09/01/ebola-en-rdc-6-100-cas-confirmes-dans-les-6-provinces-touchees",
+    "date_published": "2026-09-01",
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "RFI (via allAfrica)",
+    "url": "https://fr.allafrica.com/stories/202609010516.html",
+    "date_published": "2026-09-01",
+    "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "RFI (via allAfrica)",
+    "url": "https://fr.allafrica.com/stories/202609050109.html",
+    "date_published": "2026-09-05",
+    "date_accessed": "2026-09-08"
   }
 ]
