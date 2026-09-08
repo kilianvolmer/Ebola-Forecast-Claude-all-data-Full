@@ -14,7 +14,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CSV = os.path.join(ROOT, "forecasts", "future_underreporting", "2026-09-08_full.csv")
-UNDER = os.path.join(ROOT, "forecasts", "underreporting", "2026-09-01_full.csv")
+UNDER = os.path.join(ROOT, "forecasts", "underreporting", "2026-09-08_full.csv")
 DAILY = os.path.join(ROOT, "data", "processed", "DRC_numerical_data_daily.csv")
 UGA = os.path.join(ROOT, "data", "processed", "uganda", "numerical_data_uganda_cases.csv")
 

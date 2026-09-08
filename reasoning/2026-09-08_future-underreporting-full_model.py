@@ -23,7 +23,7 @@ the reports available at that horizon:
     still_unreported_+k     = 1 - p_k
 
 alpha  = fraction of true occurrences EVER reported (permanent ascertainment),
-         imported from forecasts/underreporting/2026-09-01_full.csv.
+         imported from forecasts/underreporting/2026-09-08_full.csv.
 q      = share of ever-reported occurrences that arrive only via database
          harmonisation / batch reconciliation.
 H_k    = cumulative harmonisation delivery by horizon k (Dirichlet weekly shares).

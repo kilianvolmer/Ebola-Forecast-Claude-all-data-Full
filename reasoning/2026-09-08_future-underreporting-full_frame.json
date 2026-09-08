@@ -25,32 +25,161 @@
   "week36_daily_reconstruction_DRC": {
     "note": "INSP SitReps N.109-114, reporting days 2026-08-31 .. 2026-09-05; source data/spread-summaries/spread_summary.json",
     "rows": [
-      {"day": "2026-08-30", "sitrep": 108, "cum_cases": 6100, "cum_deaths": 2950, "new_cases": 59, "community_pm_deaths": 19, "cte_deaths": 20, "new_deaths": 39},
-      {"day": "2026-08-31", "sitrep": 109, "cum_cases": 6186, "cum_deaths": 3007, "new_cases": 86, "community_pm_deaths": 43, "cte_deaths": 14, "new_deaths": 57},
-      {"day": "2026-09-01", "sitrep": 110, "cum_cases": 6250, "cum_deaths": 3039, "new_cases": 64, "community_pm_deaths": 25, "cte_deaths": 7, "new_deaths": 32},
-      {"day": "2026-09-02", "sitrep": 111, "cum_cases": 6342, "cum_deaths": 3072, "new_cases": 92, "community_pm_deaths": 24, "cte_deaths": 9, "new_deaths": 33},
-      {"day": "2026-09-03", "sitrep": 112, "cum_cases": 6436, "cum_deaths": 3095, "new_cases": 94, "community_pm_deaths": 17, "cte_deaths": 6, "new_deaths": 23},
-      {"day": "2026-09-04", "sitrep": 113, "cum_cases": 6522, "cum_deaths": 3134, "new_cases": 86, "community_pm_deaths": 30, "cte_deaths": 9, "new_deaths": 39},
-      {"day": "2026-09-05", "sitrep": 114, "cum_cases": 6604, "cum_deaths": 3175, "new_cases": 82, "community_pm_deaths": 32, "cte_deaths": 9, "new_deaths": 41}
+      {
+        "day": "2026-08-30",
+        "sitrep": 108,
+        "cum_cases": 6100,
+        "cum_deaths": 2950,
+        "new_cases": 59,
+        "community_pm_deaths": 19,
+        "cte_deaths": 20,
+        "new_deaths": 39
+      },
+      {
+        "day": "2026-08-31",
+        "sitrep": 109,
+        "cum_cases": 6186,
+        "cum_deaths": 3007,
+        "new_cases": 86,
+        "community_pm_deaths": 43,
+        "cte_deaths": 14,
+        "new_deaths": 57
+      },
+      {
+        "day": "2026-09-01",
+        "sitrep": 110,
+        "cum_cases": 6250,
+        "cum_deaths": 3039,
+        "new_cases": 64,
+        "community_pm_deaths": 25,
+        "cte_deaths": 7,
+        "new_deaths": 32
+      },
+      {
+        "day": "2026-09-02",
+        "sitrep": 111,
+        "cum_cases": 6342,
+        "cum_deaths": 3072,
+        "new_cases": 92,
+        "community_pm_deaths": 24,
+        "cte_deaths": 9,
+        "new_deaths": 33
+      },
+      {
+        "day": "2026-09-03",
+        "sitrep": 112,
+        "cum_cases": 6436,
+        "cum_deaths": 3095,
+        "new_cases": 94,
+        "community_pm_deaths": 17,
+        "cte_deaths": 6,
+        "new_deaths": 23
+      },
+      {
+        "day": "2026-09-04",
+        "sitrep": 113,
+        "cum_cases": 6522,
+        "cum_deaths": 3134,
+        "new_cases": 86,
+        "community_pm_deaths": 30,
+        "cte_deaths": 9,
+        "new_deaths": 39
+      },
+      {
+        "day": "2026-09-05",
+        "sitrep": 114,
+        "cum_cases": 6604,
+        "cum_deaths": 3175,
+        "new_cases": 82,
+        "community_pm_deaths": 32,
+        "cte_deaths": 9,
+        "new_deaths": 41
+      }
     ]
   },
-  "alpha_source": "forecasts/underreporting/2026-09-01_full.csv (permanent ascertainment, anchors DRC 2026-08-30 / Uganda 2026-07-28)",
+  "alpha_source": "forecasts/underreporting/2026-09-08_full.csv (permanent ascertainment, SAME forecast_date and SAME anchors: DRC 2026-09-05 / Uganda 2026-07-28)",
   "alpha": {
-    "DRC_cases":   {"median": 0.420, "lo90": 0.317, "hi90": 0.549},
-    "DRC_deaths":  {"median": 0.645, "lo90": 0.535, "hi90": 0.757},
-    "Uganda_cases":{"median": 0.872, "lo90": 0.717, "hi90": 0.956},
-    "Uganda_deaths":{"median": 0.664, "lo90": 0.483, "hi90": 0.802}
+    "DRC_cases": {
+      "median": 0.413,
+      "lo90": 0.313,
+      "hi90": 0.537
+    },
+    "DRC_deaths": {
+      "median": 0.624,
+      "lo90": 0.516,
+      "hi90": 0.737
+    },
+    "Uganda_cases": {
+      "median": 0.874,
+      "lo90": 0.721,
+      "hi90": 0.956
+    },
+    "Uganda_deaths": {
+      "median": 0.665,
+      "lo90": 0.486,
+      "hi90": 0.803
+    }
   },
-  "alpha_conc_divisor": 1.10,
-  "q_batch": {"DRC_cases": [0.130, 36], "DRC_deaths": [0.155, 34], "Uganda_cases": [0.06, 32], "Uganda_deaths": [0.06, 32]},
+  "alpha_conc_divisor": 1.06,
+  "q_batch": {
+    "DRC_cases": [
+      0.13,
+      36
+    ],
+    "DRC_deaths": [
+      0.155,
+      34
+    ],
+    "Uganda_cases": [
+      0.06,
+      32
+    ],
+    "Uganda_deaths": [
+      0.06,
+      32
+    ]
+  },
   "H_weekly_shares": {
-    "DRC_cases":    [0.20, 0.26, 0.20, 0.13, 0.21],
-    "DRC_deaths":   [0.21, 0.26, 0.19, 0.13, 0.21],
-    "Uganda_cases": [0.45, 0.30, 0.13, 0.07, 0.05],
-    "Uganda_deaths":[0.45, 0.30, 0.13, 0.07, 0.05],
+    "DRC_cases": [
+      0.2,
+      0.26,
+      0.2,
+      0.13,
+      0.21
+    ],
+    "DRC_deaths": [
+      0.21,
+      0.26,
+      0.19,
+      0.13,
+      0.21
+    ],
+    "Uganda_cases": [
+      0.45,
+      0.3,
+      0.13,
+      0.07,
+      0.05
+    ],
+    "Uganda_deaths": [
+      0.45,
+      0.3,
+      0.13,
+      0.07,
+      0.05
+    ],
     "conc": 13
   },
-  "growth_r_per_day": {"DRC": [0.002, 0.015], "Uganda": [0.0, 0.0]},
+  "growth_r_per_day": {
+    "DRC": [
+      0.002,
+      0.015
+    ],
+    "Uganda": [
+      0.0,
+      0.0
+    ]
+  },
   "seed": 20260908,
   "draws": 400000
 }

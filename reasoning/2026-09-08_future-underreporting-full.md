@@ -27,18 +27,18 @@ permanent undercount (§7).
 
 | country | metric | `unreported_this_week` (90%) | Σ late `+1..+4` | `still_unreported_+4` (90%) |
 |---|---|---|---|---|
-| DRC | cases | **0.957** (0.923–0.979) | 0.338 | **0.619** (0.502–0.728) |
-| DRC | deaths | **0.836** (0.767–0.893) | 0.426 | **0.410** (0.301–0.526) |
-| Uganda | cases | **0.918** (0.712–0.995) | 0.775 | **0.143** (0.048–0.304) |
-| Uganda | deaths | **0.955** (0.823–0.995) | 0.583 | **0.372** (0.219–0.547) |
+| DRC | cases | **0.957** (0.924–0.979) | 0.332 | **0.625** (0.514–0.729) |
+| DRC | deaths | **0.841** (0.774–0.897) | 0.412 | **0.429** (0.322–0.542) |
+| Uganda | cases | **0.917** (0.711–0.995) | 0.775 | **0.142** (0.049–0.298) |
+| Uganda | deaths | **0.955** (0.823–0.995) | 0.583 | **0.372** (0.221–0.542) |
 
 > **Read horizon 0 with care.** The current reporting week is **one report-day
 > short**: the repo holds SitReps N° 109–114 (reporting days 31 Aug – 5 Sep) but
 > not the Sunday 6 September report, so **`cut_0 = 5`**, against `cut_0 = 6` in
 > last week's vintage. Horizon 0 is therefore not directly comparable with the
 > 2026-09-01 note; `still_unreported_+4` is (it is invariant to the convention).
-> On a matched `cut_0 = 6` convention this week's horizon 0 would be **0.936**
-> (DRC cases) and **0.785** (DRC deaths), against 0.944 and 0.828 last week —
+> On a matched `cut_0 = 6` convention this week's horizon 0 would be **0.937**
+> (DRC cases) and **0.792** (DRC deaths), against 0.944 and 0.828 last week —
 > i.e. the underlying pipeline got **faster**, especially for deaths (§5).
 
 ---
@@ -52,7 +52,7 @@ permanent undercount (§7).
 | `data/processed/DRC_numerical_data_daily.csv` | national cumulative confirmed cases / deaths / recoveries by report date, **2026-05-14 → 2026-09-05**. Week-36 rows used as-is (see §3.1). **Unlike the 2026-09-01 vintage, this snapshot needs no repairs** — the three mis-mapped rows of 27, 29 and 30 August (which last week's note had to fix by hand) now read **5 863 / 2 824**, **6 041 / 2 911** and **6 100 / 2 950**, matching the SitReps. `national_cumulative_suspected_cases` has still not advanced since 2026-08-04, so the suspected-case channel contributes nothing. |
 | `data/processed/DRC_numerical_data_daily_metadata.json` | provenance. `github` block: <https://raw.githubusercontent.com/INRB-UMIE/BDBV2026-Data/main/data/insp_sitrep/processed/>, `latest_date` **2026-09-05**, `latest_value` **6 604 cases / 3 175 deaths**. `insp_fallback` (the anchor row): SitRep **N° 114**, post <https://insp.cd/sitrep-n114-mvebdb-06-09-2026/>, PDF <https://insp.cd/wp-content/uploads/2026/09/SitRep_MVEBDB_114_05_09_2026.pdf>. |
 | `data/processed/uganda/numerical_data_uganda_cases.csv`, `..._numerical_values.csv`, `..._metadata.json` | Uganda: **0 new confirmed cases on every day 2026-06-22 → 2026-07-28**; 20 cumulative confirmed, 2 deaths, 18 recoveries, **0 contacts under follow-up**, `latest_total_persons_tested` **3 525** (unchanged from the previous two vintages — no retroactive edit observed). `dashboard_as_of_date` **2026-07-28**, `dashboard_updated_relative` **"Updated 42 days ago"**. |
-| `forecasts/underreporting/2026-09-01_full.csv` | the separately estimated **permanent** undercount, imported as `alpha` (§4). Its anchors are DRC 2026-08-30 / Uganda 2026-07-28; the DRC anchor is **six days older** than this note's, so `alpha`'s concentration is divided by 1.10 rather than last week's 1.06. |
+| `forecasts/underreporting/2026-09-08_full.csv` | the separately estimated **permanent** undercount, imported as `alpha` (§4). **Same `forecast_date` and identical anchors** (DRC **2026-09-05**, Uganda **2026-07-28**), so no staleness allowance is needed and the concentration divisor stays at **1.06**. Values: DRC cases `reporting_rate` **0.413** (90% 0.313–0.537), DRC deaths **0.624** (0.516–0.737), Uganda cases **0.874** (0.721–0.956), Uganda deaths **0.665** (0.486–0.803). |
 
 ### 1.2 In-repo qualitative summaries (the reporting-dynamics signal)
 
@@ -440,15 +440,18 @@ The identity `unreported_this_week = Σ_k late_+k + still_+4` is algebraic:
   for *k* = 1…4 (12, 19, 26, 33), i.e. the Sundays 09-13, 09-20, 09-27, 10-04.
   Uganda: the three-regime publication mixture of §3.6.
 * **`alpha`** — fraction of true occurrences **ever** captured, **imported** from
-  `forecasts/underreporting/2026-09-01_full.csv` so the `+4` residual is a
-  genuine bridge and not a second, independent claim: DRC cases **0.420**
-  (90% 0.317–0.549), DRC deaths **0.645** (0.535–0.757), Uganda cases **0.872**
-  (0.717–0.956), Uganda deaths **0.664** (0.483–0.802). Concentrations divided by
-  **1.10** (last week 1.06) — the DRC anchor there is 2026-08-30, six days older
-  than this note's, and the within-week signals on ascertainment point both ways
-  (Ituri swab coverage down, North Kivu positivity up, contact follow-up up).
-  Centres are **not** re-estimated here: the permanent undercount is a separate
-  task's product.
+  `forecasts/underreporting/2026-09-08_full.csv` so the `+4` residual is a genuine
+  bridge and not a second, independent claim: DRC cases **0.413**
+  (90% 0.313–0.537), DRC deaths **0.624** (0.516–0.737), Uganda cases **0.874**
+  (0.721–0.956), Uganda deaths **0.665** (0.486–0.803). That vintage carries the
+  **same `forecast_date` and the same anchors** as this note (DRC 2026-09-05,
+  Uganda 2026-07-28), so no staleness allowance is applied and the concentration
+  divisor is **1.06**, the standing allowance for applying a *cumulative-outbreak*
+  ascertainment level to a single recent week's cohort. Both DRC values moved down
+  against the 2026-09-01 vintage (cases 0.420 → 0.413, deaths 0.645 → 0.624),
+  consistent with this week's ascertainment deterioration (Ituri post-mortem swab
+  coverage 70.6% → 58.6%, North Kivu positivity 9.1% → 18.1%). Centres are **not**
+  re-estimated here: the permanent undercount is a separate task's product.
 * **`q`** — **0.130** for cases (Beta conc 36) and **0.155** for deaths (conc 34),
   calibrated in §3.3 and asserted inside their brackets by the check script.
 * **`F_routine`** — routine occurrence → national-report delay, specified as a
@@ -531,10 +534,10 @@ clipped to [0.005, 0.995].
 
 | country / metric | α (ever reported) | lag 0 | +1 | +2 | +3 | +4 | >+4 |
 |---|---|---|---|---|---|---|---|
-| DRC cases | 0.420 | 0.103 | 0.410 | 0.231 | 0.109 | 0.057 | 0.091 |
-| DRC deaths | 0.645 | 0.253 | 0.410 | 0.137 | 0.070 | 0.042 | 0.088 |
-| Uganda cases | 0.872 | 0.093 | 0.503 | 0.253 | 0.084 | 0.034 | 0.033 |
-| Uganda deaths | 0.664 | 0.067 | 0.428 | 0.279 | 0.114 | 0.051 | 0.061 |
+| DRC cases | 0.413 | 0.103 | 0.410 | 0.231 | 0.109 | 0.057 | 0.090 |
+| DRC deaths | 0.624 | 0.254 | 0.410 | 0.137 | 0.070 | 0.042 | 0.088 |
+| Uganda cases | 0.874 | 0.093 | 0.504 | 0.253 | 0.084 | 0.034 | 0.033 |
+| Uganda deaths | 0.665 | 0.067 | 0.428 | 0.278 | 0.114 | 0.051 | 0.062 |
 
 Read as: of every 100 DRC cases of this cohort that will **ever** be reported,
 ~10 were in the SitReps available at the anchor, ~41 arrive in the week to
@@ -548,17 +551,17 @@ far tail.
 
 | country | metric | `unreported_this_week` (90%) | late +1 | +2 | +3 | +4 | Σ late | `still_unreported_+4` (90%) |
 |---|---|---|---|---|---|---|---|---|
-| DRC | cases | **0.957** (0.923–0.979) | 0.172 | 0.097 | 0.045 | 0.024 | **0.338** | **0.619** (0.502–0.728) |
-| DRC | deaths | **0.836** (0.767–0.893) | 0.265 | 0.089 | 0.045 | 0.027 | **0.426** | **0.410** (0.301–0.526) |
-| Uganda | cases | **0.918** (0.712–0.995) | 0.446 | 0.225 | 0.074 | 0.030 | **0.775** | **0.143** (0.048–0.304) |
-| Uganda | deaths | **0.955** (0.823–0.995) | 0.286 | 0.186 | 0.077 | 0.034 | **0.583** | **0.372** (0.219–0.547) |
+| DRC | cases | **0.957** (0.924–0.979) | 0.168 | 0.095 | 0.045 | 0.024 | **0.332** | **0.625** (0.514–0.729) |
+| DRC | deaths | **0.841** (0.774–0.897) | 0.256 | 0.086 | 0.043 | 0.027 | **0.412** | **0.429** (0.322–0.542) |
+| Uganda | cases | **0.917** (0.711–0.995) | 0.447 | 0.224 | 0.075 | 0.029 | **0.775** | **0.142** (0.049–0.298) |
+| Uganda | deaths | **0.955** (0.823–0.995) | 0.287 | 0.186 | 0.076 | 0.034 | **0.583** | **0.372** (0.221–0.542) |
 
-About half of DRC's recoverable backfill arrives in week **+1** (0.172 of 0.338
-for cases, 0.265 of 0.426 for deaths). DRC **cases** carry by far the largest
-non-recoverable residual — 0.619 of the cohort still missing at +4, so roughly
+About half of DRC's recoverable backfill arrives in week **+1** (0.168 of 0.332
+for cases, 0.256 of 0.412 for deaths). DRC **cases** carry by far the largest
+non-recoverable residual — 0.625 of the cohort still missing at +4, so roughly
 **two-thirds of the case gap is not recoverable within four weeks**. For DRC
-**deaths** the recoverable share now **exceeds** the residual for the first time
-in this series (0.426 against 0.410).
+**deaths** the recoverable and non-recoverable shares are now essentially even
+(0.412 against 0.429), against 0.406 vs 0.422 last week.
 
 **Implied counts for context** (`..._implied_counts.py`; these need the extra
 ingredient of a week-36 seven-day reported flow, ≈ 574 cases / 261 deaths, and a
@@ -566,12 +569,12 @@ steady-state assumption that a week's eventual total equals its reported flow):
 
 | DRC | true week-36 cohort | on time | late +1 | +2 | +3 | +4 | recoverable | still missing at +4 | of which never captured |
 |---|---|---|---|---|---|---|---|---|---|
-| cases | ≈ **1 367** | 59 | 235 | 133 | 62 | 33 | **462** | 846 | 793 (permanent) + 53 after +4 |
-| deaths | ≈ **405** | 66 | 107 | 36 | 18 | 11 | **173** | 166 | 144 (permanent) + 22 after +4 |
+| cases | ≈ **1 390** | 60 | 234 | 132 | 63 | 33 | **461** | 869 | 816 (permanent) + 53 after +4 |
+| deaths | ≈ **419** | 67 | 107 | 36 | 18 | 11 | **173** | 180 | 157 (permanent) + 22 after +4 |
 
-So of the ~504 confirmed cases printed in week 36's six reports, only ~59
-actually belong to week-36 onsets; ~462 more week-36 cases should surface over
-the following four weeks, and ~846 never will within that window.
+So of the ~504 confirmed cases printed in week 36's six reports, only ~60
+actually belong to week-36 onsets; ~461 more week-36 cases should surface over
+the following four weeks, and ~869 will not within that window.
 
 **Vintage comparison.** The two vintages use different `cut_0` (5 now, 6 last
 week), so horizon 0 must be compared on a matched convention; the model script
@@ -579,20 +582,23 @@ computes the counterfactual on a separate RNG stream.
 
 | series | horizon 0 last week (`cut_0`=6) | horizon 0 now, **matched** (`cut_0`=6) | horizon 0 now, **published** (`cut_0`=5) | `still_+4` last week | `still_+4` now |
 |---|---|---|---|---|---|
-| DRC cases | 0.944 | **0.936** | **0.957** | 0.630 | **0.619** |
-| DRC deaths | 0.828 | **0.785** | **0.836** | 0.422 | **0.410** |
-| Uganda cases | 0.971 | — (random `cut_0`) | **0.918** | 0.154 | **0.143** |
+| DRC cases | 0.944 | **0.937** | **0.957** | 0.630 | **0.625** |
+| DRC deaths | 0.828 | **0.792** | **0.841** | 0.422 | **0.429** |
+| Uganda cases | 0.971 | — (random `cut_0`) | **0.917** | 0.154 | **0.142** |
 | Uganda deaths | 0.985 | — | **0.955** | 0.375 | **0.372** |
 
-On the matched convention **DRC cases improved 0.008** (0.944 → 0.936) and **DRC
-deaths improved 0.043** (0.828 → 0.785). The case move is small and is the net of
+On the matched convention **DRC cases improved 0.007** (0.944 → 0.937) and **DRC
+deaths improved 0.036** (0.828 → 0.792). The case move is small and is the net of
 a faster delay (new species-matched anchor, deceased share down, contact
-follow-up up) against unchanged `alpha` and a marginally larger `q`. The death
-move is large and deliberate: it is the re-specification of the community-death
-channel from ~10 d to ~4 d on the identity between INSP's daily "community deaths
-confirmed by swab" and that day's deceased-positive laboratory output (§3.5). The
-`+4` residuals fell slightly for both metrics because the lighter delay tail
-leaves less mass beyond four weeks; `alpha` is unchanged.
+follow-up up) against a slightly lower `alpha` (0.420 → 0.413) and a marginally
+larger `q`. The death move is large and deliberate: it is the re-specification of
+the community-death channel from a ~10 d median to ~4 d, on the identity between
+INSP's daily "community deaths confirmed by swab" and that day's
+deceased-positive laboratory output (§3.5); a lower `alpha` (0.645 → 0.624) takes
+back about a fifth of it. The `+4` residual **fell** for cases (0.630 → 0.625,
+lighter delay tail) but **rose** for deaths (0.422 → 0.429), because the
+same-day permanent-undercount vintage moved deaths' floor up from 0.355 to
+0.376.
 
 ---
 
@@ -606,7 +612,7 @@ leaves less mass beyond four weeks; `alpha` is unchanged.
 | `q` cases / deaths | 0.128 / 0.152, conc 40 / 38 | **0.130 / 0.155, conc 36 / 34** | recalibrated on weeks 32–36 volumes (brackets 0.097–0.166 and 0.119–0.203); concentration loosened for a sixth clean week |
 | `H_k` | cases (0.18→0.19, 0.26, 0.20, 0.13–0.14, 0.22) | **cases (0.20, 0.26, 0.20, 0.13, 0.21)**, deaths (0.21, 0.26, 0.19, 0.13, 0.21) | the remaining dump window (6–17 Sep) now sits in +1/+2 of this cohort |
 | growth `r` | N(−0.007, 0.015)/day | **N(+0.002, 0.015)/day** | reported case flow rebounded 516 → ≈574 (×1.11); WHO North Kivu +32.5%, Haut-Uélé +122.2%; new zone at Kayna |
-| `alpha` | imported, conc ÷ 1.06 | **imported unchanged, conc ÷ 1.10** | the underreporting vintage's DRC anchor is now six days older than this note's |
+| `alpha` | imported from the 2026-09-01 underreporting vintage (DRC cases 0.420, deaths 0.645), conc ÷ 1.06 | **imported from the same-day 2026-09-08 vintage (DRC cases 0.413, deaths 0.624), conc ÷ 1.06** | that vintage shares this note's `forecast_date` and anchors exactly, so the bridge in §7 is now anchor-for-anchor rather than six days stale |
 | Uganda `cut_0` | `U{1..5}`, P(0) = 0.15 | **0.35 → 6, 0.50 → U{1..5}, 0.15 → 0** | a re-introduction after a formal end-of-outbreak declaration is announced nationally the same day; the frozen dashboard is not the only channel |
 | delay-parameter jitter | log-sd 0.18–0.20, narrow `s` ranges | **log-sd 0.25, wider `s` ranges** | the literature anchors span 7.4 d (BDBV 2007) to 11.7 d (North Kivu 2018–19) to 25.7 d (Feb 2019); the previous intervals were too tight for that spread |
 
@@ -617,15 +623,15 @@ leaves less mass beyond four weeks; `alpha` is unchanged.
 `still_unreported_+4` is the fraction of the week-36 true cohort still missing
 four weeks on. It is **not** the permanent undercount; it is an upper bound on it,
 because a little more arrives after +4. The separately estimated permanent
-undercount (`forecasts/underreporting/2026-09-01_full.csv`, `underreporting_rate`)
-and this note's residual:
+undercount (`forecasts/underreporting/2026-09-08_full.csv`, `underreporting_rate`
+— same `forecast_date`, same anchors) and this note's residual:
 
 | country | metric | permanent undercount (never captured) | `still_unreported_+4` | gap = arrives after +4 |
 |---|---|---|---|---|
-| DRC | cases | 0.580 | **0.619** | 0.039 |
-| DRC | deaths | 0.355 | **0.410** | 0.055 |
-| Uganda | cases | 0.128 | **0.143** | 0.015 |
-| Uganda | deaths | 0.336 | **0.372** | 0.036 |
+| DRC | cases | 0.587 | **0.625** | 0.038 |
+| DRC | deaths | 0.376 | **0.429** | 0.053 |
+| Uganda | cases | 0.126 | **0.142** | 0.016 |
+| Uganda | deaths | 0.335 | **0.372** | 0.037 |
 
 The check script asserts `still_+4 ≥ permanent` for all four series (and that the
 gap stays below 0.12). Two distinctions matter for reading this note:
@@ -634,8 +640,8 @@ gap stays below 0.12). Two distinctions matter for reading this note:
    that ~4% of week-36 onsets were in that week's SitReps; a third of the cohort
    arrives as late reports within four weeks. Unreported *this week* is
    overwhelmingly a timing statement.
-2. **The residual is where the permanent undercount lives.** Of the 0.619 still
-   missing at +4, 0.580 is the separately estimated share that will never be
+2. **The residual is where the permanent undercount lives.** Of the 0.625 still
+   missing at +4, 0.587 is the separately estimated share that will never be
    captured at all — cases in zones with no active case-finding, community deaths
    buried unswabbed (108 in Ituri in six days), the ~74–88% of expected contacts
    never listed. This note does not re-estimate that; it inherits it.
@@ -651,7 +657,7 @@ gap stays below 0.12). Two distinctions matter for reading this note:
    onset→report distribution; the 90% intervals are wide for that reason.
 2. **The death re-specification is the biggest single judgement in this run.**
    Moving the community-death channel median from ~10 d to ~4 d changed DRC deaths'
-   matched horizon 0 by 0.043. It rests on an inference — that INSP's daily
+   matched horizon 0 by 0.036 (net of the lower `alpha`). It rests on an inference — that INSP's daily
    "community deaths confirmed by swab" equals that day's deceased-positive
    laboratory output — which is verified numerically on all six days of week 36
    but is not stated as such by INSP.
@@ -669,10 +675,10 @@ gap stays below 0.12). Two distinctions matter for reading this note:
    the composition shift back toward living-at-confirmation, or the aftermath of
    the unexplained 31 August +50.2% alert spike that INSP itself flagged for
    completeness verification. The growth prior straddles all three.
-6. **`alpha` is imported and six days stale**, and within-week ascertainment
-   signals point both ways (Ituri post-mortem swab coverage 70.6% → 58.6%; North
-   Kivu positivity 9.1% → 18.1%; contact follow-up up). Widening its
-   concentration is a blunt instrument for this.
+6. **`alpha` is imported, not estimated here.** It now shares this note's
+   forecast date and anchors, which removes the staleness problem but not the
+   dependence: if the permanent-undercount task is wrong, every number in this
+   note moves with it, and the `+4` residual moves almost one-for-one.
 7. **Uganda's rows are conditional on an event with expected count zero.** Their
    width (0.712–0.995 for cases at horizon 0) is dominated by the publication
    regime, not by epidemiology, and the regime weights (0.35 / 0.50 / 0.15) are a

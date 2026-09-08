@@ -13,7 +13,7 @@ import os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DAILY = os.path.join(ROOT, "data", "processed", "DRC_numerical_data_daily.csv")
 CSVP = os.path.join(ROOT, "forecasts", "future_underreporting", "2026-09-08_full.csv")
-UNDER = os.path.join(ROOT, "forecasts", "underreporting", "2026-09-01_full.csv")
+UNDER = os.path.join(ROOT, "forecasts", "underreporting", "2026-09-08_full.csv")
 
 d = {r["date"]: r for r in csv.DictReader(open(DAILY))}
 C = lambda x: int(d[x]["national_cumulative_confirmed_cases"])
