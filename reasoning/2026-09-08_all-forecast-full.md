@@ -554,7 +554,7 @@ to [0.18, 0.62], spanning the 25–51% historical range (BMC Infect Dis scoping 
 Both DRC rates fall relative to 2026-09-01 (cases 0.330 → 0.307, deaths 0.507 → 0.456), for
 the reasons above. Implied true DRC burden at the anchor: **≈ 21,500 cases** (50% CI
 18,400–25,200; 90% CI 14,800–31,500) and **≈ 7,000 deaths** (50% CI 6,200–8,000), true CFR
-**0.328** (50% CI 0.281–0.384) — inside the 25–51% historical BDBV range, and the case
+**0.328** (50% CI 0.281–0.384; 0.324 implied by the published median rates) — inside the 25–51% historical BDBV range, and the case
 multiplier 3.26× sits squarely inside WHO's stated 3–4× and just above Africa CDC's 3×.
 
 **Uganda** is anchored on a hard in-repo datapoint rather than a hidden-chain prior alone:
@@ -657,9 +657,12 @@ non-increasing, late ≥ 0, late increments decaying, fractions in [0,1]).
    ascertainment-drift term (σ 0.0050/day, ±15% over four weeks) is the explicit channel by
    which detection uncertainty widens the reported-count intervals — and it is wider than
    last round's 0.0045 exactly because the reporting rate widened. The CFR path matches the
-   case-versus-death ascertainment gap: `r_D/r_C = 0.456/0.307 = 1.49`, so the *reported* CFR
-   (0.4808) must exceed the true CFR (0.328) by about that factor — 0.328 × 1.49 = 0.489,
-   within 2% of the observed 0.481 — and it must now stop rising, because the incident
+   case-versus-death ascertainment gap: `r_D/r_C = 0.456/0.307 = 1.485`, so the *reported* CFR must exceed
+   the true CFR by about that factor. The true CFR implied by the two published median rates
+   is `0.4808 × 0.307/0.456 = 0.324`, and 0.324 × 1.485 = 0.481 reproduces the observed
+   reported CFR of 0.4808 to three decimals. (The median of the simulated true-CFR draws is
+   0.328 rather than 0.324 because a median of a ratio is not the ratio of the medians.) The
+   reported CFR must now stop rising, because the incident
    death:case ratio (0.469) has fallen to just below the cumulative CFR as the case mix moves
    to poorly-ascertained North Kivu. The forecast has the reported CFR going
    0.4808 → 0.4755 while the implied true CFR stays at 0.328.
