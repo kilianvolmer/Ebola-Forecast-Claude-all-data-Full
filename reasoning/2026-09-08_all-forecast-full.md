@@ -78,8 +78,10 @@ with the SitRep narrative in `spread_summary.json`:
 
 Each day: `cum(t) − cum(t−1) = new(t)` and `deaths(t) − deaths(t−1) = community + CTE`.
 Provincial cumulatives at 5 Sep sum to the national total: Ituri 5,326 / 2,398 (CFR 45.0%),
-North Kivu 1,000 / 659 (**66.0%**, the highest of the affected provinces), Haut-Uélé 249 /
-105 (42.2%), Tshopo 22 / 9, Bas-Uélé 4 / 3, South Kivu 1 / 1 → 6,602–6,604 / 3,175. ✓
+North Kivu 1,000 / 659 (**65.9%**, the highest of the affected provinces), Haut-Uélé 249 /
+105 (42.2%), Tshopo 22 / 9, Bas-Uélé 4 / 3, South Kivu 1 / 1 → 6,602 cases and
+**3,175 deaths** against the national 6,604 / 3,175; the two-case gap is the residual block
+of confirmed cases not yet attributed to a province, and the death total reconciles exactly. ✓
 
 The one documented artefact excluded from every trend fit is the **2026-07-22** interval
 (+369 cases, +236 deaths in one day): WHO quantified that of the 839 cases and 470 deaths in
@@ -101,6 +103,28 @@ reconciliation rather than new infections.
   `days_from_anchor`.
 * Anchors: **DRC 6,604 confirmed cases / 3,175 confirmed deaths** (cumulative CFR 48.08%);
   **Uganda 20 confirmed cases / 2 confirmed deaths**.
+
+### Why `anchor_date = 2026-09-05` also carries the Uganda rows
+
+`anchor_date` is a **single shared-frame field** — the brief requires that `forecast_date`,
+`anchor_date`, `days_from_anchor` and `horizon_date` be *identical across every CSV that
+carries them* — so it cannot be country-specific, and the Uganda rows of `numbers/` and
+`turning_points/` correctly carry 2026-09-05, not 2026-07-28. That is not a provenance
+error: the *provenance* of Uganda's dashboard snapshot is 2026-07-28
+(`numerical_data_uganda_metadata.json`: `dashboard_as_of_date: 2026-07-28`, "updated 42 days
+ago"), but the *value* it reports is still the correct cumulative as of 2026-09-05, because
+the chain closed on 2026-06-21 and WHO formally declared the outbreak over on 2026-08-25
+after the full 42 case-free days. No confirmed case has been added since, and the in-repo
+`spread_summary.json` Uganda entry independently carries status **ended** with
+`last_confirmed_case_date = 2026-06-21`. So Uganda's *latest reliable cumulative* at the
+shared anchor date is 20 / 2, and the anchor date is the date at which that cumulative is
+asserted, not the date the dashboard was last refreshed.
+
+The 40-day staleness is not ignored — it is carried where it belongs, as a modelling input
+rather than a frame field: it lowers `ρ₀` in the late-reporting deliverable (0.880 for cases
+and 0.855 for deaths, §9) and it is one reason Uganda's `reporting_rate` is capped below 1.0
+in the underreporting deliverable (§8). It is also recorded as
+`uganda_data_as_of: 2026-07-28` in `…_frame.json` for traceability.
 * Horizons: `+1` 2026-09-13 (**8** d), `+2` 2026-09-20 (**15**), `+3` 2026-09-27 (**22**),
   `+4` 2026-10-04 (**29**). `+0` = `anchor_date`.
 * `current_week_ending` = **2026-09-06** — the most recent reporting week, which closed two
@@ -180,7 +204,7 @@ artefact alone:
    established targets, "uncontrolled expansion", up to 80% of new cases outside known
    contacts.
 
-North Kivu's cumulative CFR is **66.0%** against Ituri's 45.0%, and on 5 Sep 17 of its 31
+North Kivu's cumulative CFR is **65.9%** against Ituri's 45.0%, and on 5 Sep 17 of its 31
 confirmed cases were deceased at confirmation. That is the signature of much poorer
 live-case ascertainment there, and it is the mechanical reason the *national* reported CFR
 should stop rising as the case mix shifts (it went 48.6% on 31 Aug → 48.1% on 5 Sep).
@@ -485,7 +509,7 @@ data" ⇒ `r_C ∈ [0.25, 0.333]`. Africa CDC's Yap Boum (21 Aug) put detection 
   measures are below established response targets;
 * only ~20% of cases are found through listed contacts and only ~40% are ever linked to a
   chain (IHR EC), with 13 listed contacts per case;
-* the epidemic's centre of gravity is moving to **North Kivu, whose reported CFR is 66.0%
+* the epidemic's centre of gravity is moving to **North Kivu, whose reported CFR is 65.9%
   against Ituri's 45.0%** — direct evidence that live cases are much less well ascertained
   there, so the national mix is deteriorating;
 * health-service use down >40% in transmission areas; refusals of isolation and of

@@ -528,7 +528,9 @@ out = dict(
                affected=AFFECTED, neighbours=NEIGHBOURS,
                anchor=ANCHOR, b_hat=b_hat, g_week=g_week, Rt_hat=Rt_hat,
                lambda29=LAMBDA29, weights=W, Rc=RC,
-               uganda_reimport=[float((ug_cases_cum[:, d - 1] > U_C).mean()) for d in DAYS]),
+               uganda_reimport=[float((ug_cases_cum[:, d - 1] > U_C).mean()) for d in DAYS],
+               uganda_data_as_of="2026-07-28",
+               drc_data_as_of="2026-09-05"),
     numbers=dict(), turning_points=tp, spread=spill,
     underreporting=dict(), future_underreporting=dict(),
 )
