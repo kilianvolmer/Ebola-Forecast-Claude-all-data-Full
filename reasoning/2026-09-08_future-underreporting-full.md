@@ -412,7 +412,7 @@ the observed ×1.11 rebound in reported cases.
   three-regime mixture: **0.35** immediate national announcement (`cut_0 = 6`),
   **0.50** the record reaches us only through a lagged bulletin (`U{1..5}`),
   **0.15** nothing published inside the cohort week (`cut_0 = 0`). This is the
-  main reason Uganda's horizon 0 falls from 0.971/0.985 to 0.918/0.955 (§6).
+  main reason Uganda's horizon 0 falls from 0.971/0.985 to 0.917/0.955 (§6).
 
 ---
 
