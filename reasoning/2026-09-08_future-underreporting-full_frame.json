@@ -1,0 +1,185 @@
+{
+  "forecast_date": "2026-09-08",
+  "current_week_ending": "2026-09-06",
+  "iso_week": "2026-W36 (Mon 2026-08-31 -> Sun 2026-09-06)",
+  "anchor_date": {
+    "DRC": "2026-09-05",
+    "Uganda": "2026-07-28"
+  },
+  "cut0_days_after_monday": {
+    "DRC": 5,
+    "Uganda": "random U{0..5}, P(0)=0.18"
+  },
+  "horizon_week_endings": {
+    "0": "2026-09-06",
+    "+1": "2026-09-13",
+    "+2": "2026-09-20",
+    "+3": "2026-09-27",
+    "+4": "2026-10-04"
+  },
+  "countries": {
+    "DRC": "active transmission, 61 of 151 health zones in six provinces (INSP SitRep N.114, data of 2026-09-05)",
+    "Uganda": "NO active transmission - MoH declared the outbreak over 2026-07-28, WHO end-of-outbreak declaration reported 25-27 Aug 2026; rows are a CONDITIONAL re-introduction-detection profile, expected true week-36 cohort = 0",
+    "excluded": "France (single imported case, discharged 2026-07-04, 50 days case-free at WHO SitRep 15) and Germany (single medevac) - imported/medevac only, no local transmission"
+  },
+  "week36_daily_reconstruction_DRC": {
+    "note": "INSP SitReps N.109-114, reporting days 2026-08-31 .. 2026-09-05; source data/spread-summaries/spread_summary.json",
+    "rows": [
+      {
+        "day": "2026-08-30",
+        "sitrep": 108,
+        "cum_cases": 6100,
+        "cum_deaths": 2950,
+        "new_cases": 59,
+        "community_pm_deaths": 19,
+        "cte_deaths": 20,
+        "new_deaths": 39
+      },
+      {
+        "day": "2026-08-31",
+        "sitrep": 109,
+        "cum_cases": 6186,
+        "cum_deaths": 3007,
+        "new_cases": 86,
+        "community_pm_deaths": 43,
+        "cte_deaths": 14,
+        "new_deaths": 57
+      },
+      {
+        "day": "2026-09-01",
+        "sitrep": 110,
+        "cum_cases": 6250,
+        "cum_deaths": 3039,
+        "new_cases": 64,
+        "community_pm_deaths": 25,
+        "cte_deaths": 7,
+        "new_deaths": 32
+      },
+      {
+        "day": "2026-09-02",
+        "sitrep": 111,
+        "cum_cases": 6342,
+        "cum_deaths": 3072,
+        "new_cases": 92,
+        "community_pm_deaths": 24,
+        "cte_deaths": 9,
+        "new_deaths": 33
+      },
+      {
+        "day": "2026-09-03",
+        "sitrep": 112,
+        "cum_cases": 6436,
+        "cum_deaths": 3095,
+        "new_cases": 94,
+        "community_pm_deaths": 17,
+        "cte_deaths": 6,
+        "new_deaths": 23
+      },
+      {
+        "day": "2026-09-04",
+        "sitrep": 113,
+        "cum_cases": 6522,
+        "cum_deaths": 3134,
+        "new_cases": 86,
+        "community_pm_deaths": 30,
+        "cte_deaths": 9,
+        "new_deaths": 39
+      },
+      {
+        "day": "2026-09-05",
+        "sitrep": 114,
+        "cum_cases": 6604,
+        "cum_deaths": 3175,
+        "new_cases": 82,
+        "community_pm_deaths": 32,
+        "cte_deaths": 9,
+        "new_deaths": 41
+      }
+    ]
+  },
+  "alpha_source": "forecasts/underreporting/2026-09-08_full.csv (permanent ascertainment, SAME forecast_date and SAME anchors: DRC 2026-09-05 / Uganda 2026-07-28)",
+  "alpha": {
+    "DRC_cases": {
+      "median": 0.413,
+      "lo90": 0.313,
+      "hi90": 0.537
+    },
+    "DRC_deaths": {
+      "median": 0.624,
+      "lo90": 0.516,
+      "hi90": 0.737
+    },
+    "Uganda_cases": {
+      "median": 0.874,
+      "lo90": 0.721,
+      "hi90": 0.956
+    },
+    "Uganda_deaths": {
+      "median": 0.665,
+      "lo90": 0.486,
+      "hi90": 0.803
+    }
+  },
+  "alpha_conc_divisor": 1.06,
+  "q_batch": {
+    "DRC_cases": [
+      0.13,
+      36
+    ],
+    "DRC_deaths": [
+      0.155,
+      34
+    ],
+    "Uganda_cases": [
+      0.06,
+      32
+    ],
+    "Uganda_deaths": [
+      0.06,
+      32
+    ]
+  },
+  "H_weekly_shares": {
+    "DRC_cases": [
+      0.2,
+      0.26,
+      0.2,
+      0.13,
+      0.21
+    ],
+    "DRC_deaths": [
+      0.21,
+      0.26,
+      0.19,
+      0.13,
+      0.21
+    ],
+    "Uganda_cases": [
+      0.45,
+      0.3,
+      0.13,
+      0.07,
+      0.05
+    ],
+    "Uganda_deaths": [
+      0.45,
+      0.3,
+      0.13,
+      0.07,
+      0.05
+    ],
+    "conc": 13
+  },
+  "growth_r_per_day": {
+    "DRC": [
+      0.002,
+      0.015
+    ],
+    "Uganda": [
+      0.0,
+      0.0
+    ]
+  },
+  "seed": 20260908,
+  "draws": 400000
+}
