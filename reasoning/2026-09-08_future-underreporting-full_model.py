@@ -79,79 +79,18 @@ def lognorm_cdf(t, med, s):
 def beta_from_median_ci(med, lo90, hi90, conc_divisor=1.0):
     """Beta(a, b) with mean = med and a 90% interval as close as possible to
     (lo90, hi90); concentration is then divided by conc_divisor (widening)."""
-    from math import isfinite
-
-    def q(conc, p):
-        a = med * conc
-        b = (1.0 - med) * conc
-        # invert the Beta CDF by bisection on a fine grid
-        xs = np.linspace(1e-6, 1 - 1e-6, 20001)
-        cdf = beta_cdf(xs, a, b)
-        return float(np.interp(p, cdf, xs))
-
-    lo, hi = 2.0, 4000.0
+    lo, hi = 2.0, 5000.0
     target = hi90 - lo90
-    for _ in range(60):
+    for _ in range(80):
         mid = math.sqrt(lo * hi)
-        w = q(mid, 0.95) - q(mid, 0.05)
-        if not isfinite(w):
-            break
+        a, b = med * mid, (1.0 - med) * mid
+        w = _beta_dist.ppf(0.95, a, b) - _beta_dist.ppf(0.05, a, b)
         if w > target:
             lo = mid
         else:
             hi = mid
     conc = math.sqrt(lo * hi) / conc_divisor
     return med * conc, (1.0 - med) * conc
-
-
-def beta_cdf(x, a, b):
-    """Regularised incomplete beta via a continued fraction (vectorised over x)."""
-    from math import lgamma
-
-    x = np.asarray(x, dtype=float)
-    out = np.zeros_like(x)
-    lnbeta = lgamma(a) + lgamma(b) - lgamma(a + b)
-
-    def betacf(xx, aa, bb):
-        MAXIT, EPS, FPMIN = 300, 3e-14, 1e-300
-        qab, qap, qam = aa + bb, aa + 1.0, aa - 1.0
-        c = np.ones_like(xx)
-        d = 1.0 - qab * xx / qap
-        d = np.where(np.abs(d) < FPMIN, FPMIN, d)
-        d = 1.0 / d
-        h = d.copy()
-        for m in range(1, MAXIT + 1):
-            m2 = 2 * m
-            aa1 = m * (bb - m) * xx / ((qam + m2) * (aa + m2))
-            d = 1.0 + aa1 * d
-            d = np.where(np.abs(d) < FPMIN, FPMIN, d)
-            c = 1.0 + aa1 / c
-            c = np.where(np.abs(c) < FPMIN, FPMIN, c)
-            d = 1.0 / d
-            h *= d * c
-            aa2 = -(aa + m) * (qab + m) * xx / ((aa + m2) * (qap + m2))
-            d = 1.0 + aa2 * d
-            d = np.where(np.abs(d) < FPMIN, FPMIN, d)
-            c = 1.0 + aa2 / c
-            c = np.where(np.abs(c) < FPMIN, FPMIN, c)
-            d = 1.0 / d
-            de = d * c
-            h *= de
-            if np.all(np.abs(de - 1.0) < EPS):
-                break
-        return h
-
-    lo = x < (a + 1.0) / (a + b + 2.0)
-    if np.any(lo):
-        xx = x[lo]
-        front = np.exp(a * np.log(np.clip(xx, 1e-300, 1)) + b * np.log(np.clip(1 - xx, 1e-300, 1)) - lnbeta) / a
-        out[lo] = front * betacf(xx, a, b)
-    hi = ~lo
-    if np.any(hi):
-        xx = 1.0 - x[hi]
-        front = np.exp(b * np.log(np.clip(xx, 1e-300, 1)) + a * np.log(np.clip(1 - xx, 1e-300, 1)) - lnbeta) / b
-        out[hi] = 1.0 - front * betacf(xx, b, a)
-    return np.clip(out, 0.0, 1.0)
 
 
 def draw_median(centre, log_sd, lo, hi, n):
@@ -178,11 +117,11 @@ def make_drc_cases(n):
     (Weibull mean 11.7 d, sd 7.0 d); marginal median ~8.0 d sits just above the
     Bundibugyo-2007 onset->confirmation mean of 7.4 d (range 2-16).
     """
-    w_dec = rng.beta(0.357 * 30, (1 - 0.357) * 30, n)
-    m_liv = draw_median(7.0, 0.18, 4.5, 11.0, n)
-    s_liv = rng.uniform(0.60, 0.90, n)
-    m_dec = draw_median(10.5, 0.18, 7.0, 16.0, n)
-    s_dec = rng.uniform(0.70, 1.05, n)
+    w_dec = rng.beta(0.357 * 24, (1 - 0.357) * 24, n)
+    m_liv = draw_median(7.0, 0.25, 4.0, 12.0, n)
+    s_liv = rng.uniform(0.55, 1.00, n)
+    m_dec = draw_median(10.5, 0.25, 6.5, 18.0, n)
+    s_dec = rng.uniform(0.65, 1.20, n)
 
     def F(t):
         return (1 - w_dec) * lognorm_cdf(t, m_liv, s_liv) + w_dec * lognorm_cdf(t, m_dec, s_dec)
@@ -207,8 +146,8 @@ def make_drc_deaths(n):
     slow   - deaths never alerted at the time and surfaced only by later
              community-death investigation, record review or re-sampling.
     """
-    w_fast = rng.beta(0.20 * 22, 0.80 * 22, n)
-    w_slow = rng.beta(0.20 * 20, 0.80 * 20, n)
+    w_fast = rng.beta(0.20 * 18, 0.80 * 18, n)
+    w_slow = rng.beta(0.20 * 16, 0.80 * 16, n)
     tot = w_fast + w_slow
     over = tot > 0.85
     if np.any(over):
@@ -217,12 +156,12 @@ def make_drc_deaths(n):
         w_slow[over] *= scale
     w_med = 1.0 - w_fast - w_slow
 
-    m_f = draw_median(1.6, 0.18, 0.8, 3.5, n)
-    s_f = rng.uniform(0.45, 0.75, n)
-    m_m = draw_median(4.0, 0.18, 2.2, 7.0, n)
-    s_m = rng.uniform(0.70, 1.00, n)
-    m_s = draw_median(16.0, 0.20, 9.0, 28.0, n)
-    s_s = rng.uniform(0.85, 1.25, n)
+    m_f = draw_median(1.6, 0.25, 0.7, 4.0, n)
+    s_f = rng.uniform(0.45, 0.85, n)
+    m_m = draw_median(4.0, 0.25, 2.0, 8.0, n)
+    s_m = rng.uniform(0.65, 1.10, n)
+    m_s = draw_median(16.0, 0.25, 8.0, 32.0, n)
+    s_s = rng.uniform(0.80, 1.35, n)
 
     def F(t):
         return (w_fast * lognorm_cdf(t, m_f, s_f)
@@ -233,7 +172,7 @@ def make_drc_deaths(n):
 
 
 def make_uganda(n, centre, lo, hi, s_lo, s_hi):
-    m = draw_median(centre, 0.20, lo, hi, n)
+    m = draw_median(centre, 0.25, lo, hi, n)
     s = rng.uniform(s_lo, s_hi, n)
 
     def F(t):
@@ -259,7 +198,7 @@ HS = FRAME["H_weekly_shares"]
 GROWTH = FRAME["growth_r_per_day"]
 
 
-def run_series(country, metric):
+def run_series(country, metric, cut0_drc=5):
     key = f"{country}_{metric}"
     n = N
 
@@ -290,11 +229,16 @@ def run_series(country, metric):
 
     # --- cut_0 ---------------------------------------------------------------
     if country == "DRC":
-        cut0 = np.full(n, 5.0)                          # anchor Sat 2026-09-05
+        cut0 = np.full(n, float(cut0_drc))              # 5 = anchor Sat 2026-09-05
     else:
-        # frozen dashboard: the publication window is itself uncertain
+        # Uganda's outbreak is closed and its dashboard has been frozen for 42
+        # days, so the publication channel is itself uncertain:
+        #   0.35  a re-introduction is announced nationally the same day (cut0=6)
+        #   0.50  it reaches the record only through a lagged bulletin (U{1..5})
+        #   0.15  nothing is published inside the cohort week at all (cut0=0)
         u = rng.random(n)
-        cut0 = np.where(u < 0.18, 0.0, rng.integers(1, 6, n).astype(float))
+        lagged = rng.integers(1, 6, n).astype(float)
+        cut0 = np.where(u < 0.35, 6.0, np.where(u < 0.85, lagged, 0.0))
 
     # --- occurrence-day weights ---------------------------------------------
     rmu, rsd = GROWTH[country]
@@ -360,6 +304,7 @@ def clip3(v):
 
 
 def main():
+    global rng
     rows = []
     diag = {}
     for country, metric in SERIES:
@@ -427,6 +372,15 @@ def main():
             "late_medians": late_med,
             "still_medians": still_med,
         }
+
+    # ---- vintage-comparability counterfactual (separate RNG stream) ---------
+    rng = np.random.default_rng(SEED + 1)
+    for country, metric in SERIES:
+        if country != "DRC":
+            continue
+        p6 = run_series(country, metric, cut0_drc=6)
+        diag[f"{country}_{metric}"]["unreported_this_week_if_cut0_6"] = round(
+            float(np.median(1.0 - p6[:, 0])), 3)
 
     outdir = os.path.join(ROOT, "forecasts", "future_underreporting")
     os.makedirs(outdir, exist_ok=True)

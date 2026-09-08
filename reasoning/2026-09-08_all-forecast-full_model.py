@@ -290,21 +290,27 @@ ug_rC, ug_rD = np.clip(ug_rC, 0.05, 0.98), np.clip(ug_rD, 0.05, 0.98)
 #   0.86 (six of seven days) x ~0.81 (onset-to-confirmation and reconciliation) ~ 0.70.
 RHO0 = dict(DRC_cases=(0.700, 0.085), DRC_deaths=(0.675, 0.095),
             Uganda_cases=(0.880, 0.060), Uganda_deaths=(0.855, 0.070))
+# The weekly catch-up hazard is itself uncertain - the deliverable asks explicitly to
+# weigh "fast lab catch-up vs dragged backlog".  Drawn per path from a Beta with
+# concentration 8 (sd ~0.17), so the late_report increments carry real spread.
 CATCH = dict(DRC_cases=0.55, DRC_deaths=0.48, Uganda_cases=0.60, Uganda_deaths=0.55)
+CATCH_CONC = 8.0
 
 
 def rho_path(key):
     m, s = RHO0[key]
     r0 = np.clip(RNG.normal(m, s, NP), 0.25, 0.97)
     resid = RNG.beta(2, 60, NP)                # a residual that never closes
-    h = CATCH[key]
+    ceil = np.maximum(1 - resid, r0)           # rho can never fall below where it starts
+    hm = CATCH[key]
+    h = RNG.beta(hm * CATCH_CONC, (1 - hm) * CATCH_CONC, NP)
     out = [r0]
     cur = r0
     for k in range(4):
-        cur = cur + (1 - resid - cur) * h * np.exp(-0.35 * k)
-        cur = np.minimum(cur, 1 - resid)
+        cur = cur + np.maximum(ceil - cur, 0.0) * h * math.exp(-0.35 * k)
+        cur = np.minimum(cur, ceil)
         out.append(cur.copy())
-    return out                                  # rho_0 .. rho_4
+    return out                                  # rho_0 .. rho_4, non-decreasing
 
 
 # ------------------------------------------------------ 6. spillover (3.3) hazards
@@ -417,8 +423,16 @@ for ev in ("imported", "local"):
             prod *= (1 - spill[nb_name][ev][i])
         any_.append(1 - prod)
     spill.setdefault("ANY_NEIGHBOUR", {})[ev] = any_
-print("spillover ANY imported:", [round(x, 4) for x in spill["ANY_NEIGHBOUR"]["imported"]])
-print("spillover ANY local   :", [round(x, 4) for x in spill["ANY_NEIGHBOUR"]["local"]])
+print("spillover per neighbour, imported / local at +1..+4:")
+for nb_name in NEIGHBOURS + ["ANY_NEIGHBOUR"]:
+    print("  %-26s imp %s  loc %s" % (nb_name,
+          [round(x, 4) for x in spill[nb_name]["imported"]],
+          [round(x, 4) for x in spill[nb_name]["local"]]))
+for i in range(4):
+    mx = max(spill[n]["imported"][i] for n in NEIGHBOURS)
+    sm = sum(spill[n]["imported"][i] for n in NEIGHBOURS)
+    print("  bounds +%d imported: max %.4f <= ANY %.4f <= sum %.4f"
+          % (i + 1, mx, spill["ANY_NEIGHBOUR"]["imported"][i], sm))
 
 # --------------------------------------------------------- 7. turning points (3.2)
 # Regimes are classified on the LATENT transmission path (day-of-week factors, NB
@@ -453,8 +467,11 @@ def latent_week_d(dend):
     return lat_d[:, dend - 7:dend].sum(axis=1)
 
 
+C_TOL = 0.60          # continued_trend tolerance, chosen in ..._bands.py (see reasoning)
+
+
 def regimes(x, m):
-    w = 0.85 * (m + U)
+    w = C_TOL * (m + U)
     pd_ = x <= -U
     pl_ = (~pd_) & (x <= m - w)
     re_ = x > m + w
