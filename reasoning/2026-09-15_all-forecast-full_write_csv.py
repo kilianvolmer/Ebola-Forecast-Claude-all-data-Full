@@ -71,8 +71,17 @@ for country in F["affected"]:
             n_hi90 = max(n_hi90, 1)        # a ~0 median must not have a zero upper bound
             new[k] = [n_lo90, n_lo50, nmed[k], n_hi50, n_hi90]
 
-        # 90% width must widen with horizon
+        # 90% width must widen with horizon -- but only where the predictive distribution is
+        # non-degenerate.  Uganda's chain is closed, so its median path is flat at the anchor and
+        # the upper bound is a genuine exceedance quantile of a rare re-importation, not a width:
+        # forcing it to widen every week would manufacture an interval the draws do not support.
+        # There it is enough that the bound never collapses onto the anchor and never falls.
+        degenerate = all(new[k][2] == 0 for k in range(4))
         for k in range(1, 4):
+            if degenerate:
+                cum[k][4] = max(cum[k][4], cum[k - 1][4])
+                new[k][4] = max(new[k][4], new[k - 1][4])
+                continue
             w_prev = cum[k - 1][4] - cum[k - 1][0]
             if cum[k][4] - cum[k][0] <= w_prev:
                 cum[k][4] = cum[k][0] + w_prev + 1
@@ -227,7 +236,8 @@ for country in F["affected"]:
     for metric in ("cases", "deaths"):
         L = D["late_reporting"][f"{country}_{metric}"]
         unrep = asc([min(max(x, 0.0), 1.0) for x in L["unreported"]])
-        late = [asc([min(max(x, 0.0), 1.0) for x in L["late"][k]]) for k in range(4)]
+        # keep the backfill increment strictly interior: some catch-up always happens
+        late = [asc([min(max(x, 0.001), 1.0) for x in L["late"][k]]) for k in range(4)]
         still = [asc([min(max(x, 0.0), 1.0) for x in L["still"][k]]) for k in range(4)]
 
         # identities enforced EXACTLY on the medians:
