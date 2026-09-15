@@ -1,0 +1,168 @@
+{
+ "DRC_cases": {
+  "p_k_median": [
+   0.0432,
+   0.2133,
+   0.3081,
+   0.3519,
+   0.3745
+  ],
+  "alpha_median": 0.4118,
+  "conditional_pmf_lag0_to_gt4": [
+   0.1049,
+   0.413,
+   0.2303,
+   0.1063,
+   0.055,
+   0.0905
+  ],
+  "unreported_this_week_median": 0.957,
+  "late_medians": [
+   0.17,
+   0.095,
+   0.044,
+   0.022
+  ],
+  "still_medians": [
+   0.787,
+   0.692,
+   0.648,
+   0.626
+  ],
+  "routine_delay_marginal": {
+   "label": "DRC_cases",
+   "median_d": 8.0,
+   "mean_d": 12.41,
+   "F2": 0.057,
+   "F7": 0.442,
+   "F14": 0.74,
+   "F21": 0.86,
+   "F28": 0.916
+  },
+  "unreported_this_week_if_cut0_6": 0.936
+ },
+ "DRC_deaths": {
+  "p_k_median": [
+   0.1682,
+   0.4253,
+   0.5084,
+   0.5495,
+   0.5739
+  ],
+  "alpha_median": 0.6258,
+  "conditional_pmf_lag0_to_gt4": [
+   0.2688,
+   0.4108,
+   0.1328,
+   0.0656,
+   0.039,
+   0.0829
+  ],
+  "unreported_this_week_median": 0.832,
+  "late_medians": [
+   0.257,
+   0.083,
+   0.041,
+   0.025
+  ],
+  "still_medians": [
+   0.575,
+   0.492,
+   0.451,
+   0.426
+  ],
+  "routine_delay_marginal": {
+   "label": "DRC_deaths",
+   "median_d": 3.75,
+   "mean_d": 9.11,
+   "F2": 0.286,
+   "F7": 0.699,
+   "F14": 0.848,
+   "F21": 0.904,
+   "F28": 0.932
+  },
+  "unreported_this_week_if_cut0_6": 0.781
+ },
+ "Uganda_cases": {
+  "p_k_median": [
+   0.082,
+   0.5294,
+   0.7544,
+   0.8291,
+   0.8592
+  ],
+  "alpha_median": 0.8882,
+  "conditional_pmf_lag0_to_gt4": [
+   0.0923,
+   0.5037,
+   0.2534,
+   0.0841,
+   0.0339,
+   0.0327
+  ],
+  "unreported_this_week_median": 0.918,
+  "late_medians": [
+   0.447,
+   0.225,
+   0.075,
+   0.03
+  ],
+  "still_medians": [
+   0.471,
+   0.246,
+   0.171,
+   0.141
+  ],
+  "routine_delay_marginal": {
+   "label": "Uganda_cases",
+   "median_d": 6.25,
+   "mean_d": 8.59,
+   "F2": 0.089,
+   "F7": 0.576,
+   "F14": 0.853,
+   "F21": 0.937,
+   "F28": 0.968
+  }
+ },
+ "Uganda_deaths": {
+  "p_k_median": [
+   0.045,
+   0.3316,
+   0.5179,
+   0.5945,
+   0.6287
+  ],
+  "alpha_median": 0.6707,
+  "conditional_pmf_lag0_to_gt4": [
+   0.0671,
+   0.4273,
+   0.2779,
+   0.1141,
+   0.051,
+   0.0626
+  ],
+  "unreported_this_week_median": 0.955,
+  "late_medians": [
+   0.287,
+   0.186,
+   0.076,
+   0.035
+  ],
+  "still_medians": [
+   0.668,
+   0.482,
+   0.406,
+   0.371
+  ],
+  "routine_delay_marginal": {
+   "label": "Uganda_deaths",
+   "median_d": 7.5,
+   "mean_d": 11.09,
+   "F2": 0.064,
+   "F7": 0.468,
+   "F14": 0.769,
+   "F21": 0.885,
+   "F28": 0.936
+  }
+ }
+}
