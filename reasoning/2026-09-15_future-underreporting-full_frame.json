@@ -1,0 +1,95 @@
+{
+  "forecast_date": "2026-09-15",
+  "current_week_ending": "2026-09-13",
+  "iso_week": "2026-W37 (Mon 2026-09-07 -> Sun 2026-09-13)",
+  "anchor_date": {
+    "DRC": "2026-09-12",
+    "Uganda": "2026-07-28"
+  },
+  "_anchor_note": "DRC 2026-09-12 = last data day in data/processed/DRC_numerical_data_daily.csv, INSP SitRep N.121 (https://insp.cd/sitrep-n121-mvebdb-12-09-2026/), published 2026-09-13. Uganda 2026-07-28 = frozen dashboard as-of date (numerical_data_uganda_metadata.json, 'Updated 49 days ago').",
+  "cut0_days_after_monday": {
+    "DRC": 5,
+    "Uganda": "mixture: 0.35 -> 6, 0.50 -> U{1..5}, 0.15 -> 0"
+  },
+  "cut_convention": "cut_k = 5 + 7k counts days after Monday 2026-09-07. cut_0 = 5 is the data day Saturday 2026-09-12, whose SitRep (N.121) was PUBLISHED on Sunday 2026-09-13 = current_week_ending; likewise cut_1..cut_4 = 12/19/26/33 are the data days Sat 09-19, 09-26, 10-03, 10-10, published on the horizon week-endings 09-20, 09-27, 10-04, 10-11. So p_k is exactly 'everything published up to and including horizon_week_ending'.",
+  "horizon_week_endings": {
+    "0": "2026-09-13",
+    "+1": "2026-09-20",
+    "+2": "2026-09-27",
+    "+3": "2026-10-04",
+    "+4": "2026-10-11"
+  },
+  "countries": {
+    "DRC": "active transmission; 62 of 167 health zones in SEVEN provinces (INSP SitRep N.121, data of 2026-09-12). Sud Ubangi became the seventh affected province on 2026-09-10 via Bulu health zone.",
+    "Uganda": "NO active transmission - MoH declared the outbreak over 2026-07-28; WHO external SitRep 17 (data as of 2026-09-06) lists Uganda's status as 'ended'. Rows are a CONDITIONAL re-introduction-detection profile; expected true week-37 cohort = 0.",
+    "excluded": "France (single imported case, WHO SitRep 17 status 'ended') and Germany (single medevac humanitarian worker) - imported/medevac only, no local transmission."
+  },
+  "week37_daily_reconstruction_DRC": {
+    "note": "INSP SitReps N.116-121, reporting (data) days 2026-09-07 .. 2026-09-12; source data/spread-summaries/spread_summary.json, cross-checked against data/processed/DRC_numerical_data_daily.csv",
+    "rows": [
+      {"day": "2026-09-06", "sitrep": 115, "cum_cases": 6686, "cum_deaths": 3226, "new_cases": null, "community_pm_deaths": null, "cte_deaths": null, "new_deaths": null},
+      {"day": "2026-09-07", "sitrep": 116, "cum_cases": 6757, "cum_deaths": 3267, "new_cases": 71, "community_pm_deaths": 31, "cte_deaths": 10, "new_deaths": 41},
+      {"day": "2026-09-08", "sitrep": 117, "cum_cases": 6843, "cum_deaths": 3310, "new_cases": 86, "community_pm_deaths": 19, "cte_deaths": 24, "new_deaths": 43},
+      {"day": "2026-09-09", "sitrep": 118, "cum_cases": 6942, "cum_deaths": 3349, "new_cases": 99, "community_pm_deaths": 29, "cte_deaths": 10, "new_deaths": 39},
+      {"day": "2026-09-10", "sitrep": 119, "cum_cases": 7022, "cum_deaths": 3398, "new_cases": 80, "community_pm_deaths": 31, "cte_deaths": 18, "new_deaths": 49},
+      {"day": "2026-09-11", "sitrep": 120, "cum_cases": 7113, "cum_deaths": 3437, "new_cases": 91, "community_pm_deaths": 32, "cte_deaths": 7, "new_deaths": 39},
+      {"day": "2026-09-12", "sitrep": 121, "cum_cases": 7200, "cum_deaths": 3475, "new_cases": 87, "community_pm_deaths": 28, "cte_deaths": 10, "new_deaths": 38}
+    ],
+    "totals": {"cases": 514, "deaths": 249, "community_pm_deaths": 170, "cte_deaths": 79},
+    "reconciles": "514 = 7200-6686 and 249 = 3475-3226; 170+79 = 249. No identifiable retrospective content -> SEVENTH consecutive clean week."
+  },
+  "sunday_truncation": {
+    "sunday_share_of_week_cases": {"wk33": 0.11875, "wk34": 0.12433, "wk35": 0.11434, "wk36": 0.13993, "mean": 0.12434},
+    "sunday_share_of_week_deaths": {"wk33": 0.14441, "wk34": 0.12583, "wk35": 0.14444, "wk36": 0.18478, "mean": 0.14987},
+    "week37_7day_equivalent": {"cases": 587.0, "deaths": 292.9},
+    "ex_post_test_of_the_2026_09_08_vintage": {"predicted_wk36": [574, 261], "actual_wk36": [586, 276], "error_pct": [-2.0, -5.4]}
+  },
+  "alpha_source": "forecasts/underreporting/2026-09-08_full.csv (permanent ascertainment). NOTE: no 2026-09-15 vintage exists in the repo, so alpha is SEVEN DAYS STALE against this note's DRC anchor (its DRC anchor is 2026-09-05, this note's is 2026-09-12). Uganda's anchor (2026-07-28) is identical.",
+  "alpha": {
+    "DRC_cases": {"median": 0.413, "lo90": 0.313, "hi90": 0.537},
+    "DRC_deaths": {"median": 0.624, "lo90": 0.516, "hi90": 0.737},
+    "Uganda_cases": {"median": 0.874, "lo90": 0.721, "hi90": 0.956},
+    "Uganda_deaths": {"median": 0.665, "lo90": 0.486, "hi90": 0.803}
+  },
+  "alpha_conc_divisor": 1.12,
+  "_alpha_conc_divisor_note": "1.06 standing allowance for applying a cumulative-outbreak ascertainment level to one recent week's cohort, widened to 1.12 because the imported vintage is a week stale (2026-09-08 vintage, DRC anchor 2026-09-05, against this note's 2026-09-12).",
+  "q_batch": {
+    "DRC_cases": [0.128, 33],
+    "DRC_deaths": [0.152, 31],
+    "Uganda_cases": [0.06, 32],
+    "Uganda_deaths": [0.06, 32]
+  },
+  "q_brackets": {
+    "DRC_cases": [0.094, 0.164],
+    "DRC_deaths": [0.115, 0.207]
+  },
+  "H_weekly_shares": {
+    "DRC_cases": [0.22, 0.27, 0.19, 0.12, 0.20],
+    "DRC_deaths": [0.23, 0.27, 0.18, 0.12, 0.20],
+    "Uganda_cases": [0.45, 0.3, 0.13, 0.07, 0.05],
+    "Uganda_deaths": [0.45, 0.3, 0.13, 0.07, 0.05],
+    "conc": 13
+  },
+  "growth_r_per_day": {
+    "DRC": [0.0, 0.015],
+    "Uganda": [0.0, 0.0]
+  },
+  "delay_params": {
+    "DRC_cases": {
+      "w_deceased_at_confirmation": {"mean": 0.331, "conc": 24, "source": "170 of 514 week-37 confirmations were community deaths confirmed by post-mortem swab (33.1%); 171/504 = 33.9% in week 36"},
+      "living": {"median_d": 7.0, "log_sd": 0.25, "clip": [4.0, 12.0], "s_range": [0.55, 1.0]},
+      "deceased": {"median_d": 10.8, "log_sd": 0.25, "clip": [6.5, 19.0], "s_range": [0.65, 1.25]}
+    },
+    "DRC_deaths": {
+      "w_fast": {"mean": 0.25, "conc": 18, "source": "intra-CTE share of announced deaths in week 37 = 79/249 = 31.7% (24.0% wk36, 36.7% wk35); set below the observed share because many intra-CTE deaths are of patients only just confirmed"},
+      "w_slow": {"mean": 0.19, "conc": 16},
+      "fast": {"median_d": 1.6, "log_sd": 0.25, "clip": [0.7, 4.0], "s_range": [0.45, 0.85]},
+      "medium": {"median_d": 4.0, "log_sd": 0.25, "clip": [2.0, 8.0], "s_range": [0.65, 1.1]},
+      "slow": {"median_d": 16.0, "log_sd": 0.25, "clip": [8.0, 32.0], "s_range": [0.8, 1.35]}
+    },
+    "Uganda_cases": {"median_d": 6.0, "log_sd": 0.25, "clip": [2.0, 16.0], "s_range": [0.55, 1.0]},
+    "Uganda_deaths": {"median_d": 7.5, "log_sd": 0.25, "clip": [2.5, 20.0], "s_range": [0.6, 1.05]}
+  },
+  "seed": 20260915,
+  "draws": 400000
+}
