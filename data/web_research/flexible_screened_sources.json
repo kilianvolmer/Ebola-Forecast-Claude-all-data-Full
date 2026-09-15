@@ -2046,5 +2046,349 @@
     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28Bundibugyo%20OR%20BDBV%29%20AND%20FIRST_PDATE%3A%5B2026-01-01%20TO%202026-12-31%5D&format=json&pageSize=500&resultType=lite",
     "date_published": null,
     "date_accessed": "2026-09-08"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "CDC MMWR",
+    "url": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7535e1.htm",
+    "date_published": "2026-09-10",
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "CDC MMWR",
+    "url": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7535a2.htm",
+    "date_published": "2026-09-10",
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "EClinicalMedicine",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13571551/",
+    "date_published": "2026-09-03",
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "Europe PMC REST API (literature discovery)",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28Bundibugyo%20OR%20BDBV%29%20AND%20FIRST_PDATE%3A%5B2026-09-03%20TO%202026-09-20%5D&format=json&pageSize=200&resultType=core",
+    "date_published": null,
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "Europe PMC REST API (literature discovery)",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28Ebola%20OR%20orthoebolavirus%20OR%20filovirus%29%20AND%20FIRST_PDATE%3A%5B2026-09-04%20TO%202026-09-20%5D&format=json&pageSize=200&resultType=lite",
+    "date_published": null,
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "medRxiv",
+    "url": "https://www.medrxiv.org/content/10.64898/2026.09.05.26362336v1.full",
+    "date_published": "2026-09-08",
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "Research Square (abstract via Europe PMC)",
+    "url": "https://doi.org/10.21203/rs.3.rs-10910292/v1",
+    "date_published": "2026-09-07",
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "medRxiv (abstract via Europe PMC)",
+    "url": "https://doi.org/10.64898/2026.09.06.26362361",
+    "date_published": "2026-09-08",
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "medRxiv (abstract via Europe PMC)",
+    "url": "https://doi.org/10.64898/2026.09.08.26362489",
+    "date_published": "2026-09-10",
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "Infection and Drug Resistance (abstract via Europe PMC)",
+    "url": "https://doi.org/10.2147/idr.s632723",
+    "date_published": "2026-09-03",
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "PLOS ONE (abstract via Europe PMC)",
+    "url": "https://doi.org/10.1371/journal.pone.0355778",
+    "date_published": "2026-09-08",
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "Wellcome Open Research (abstract via Europe PMC)",
+    "url": "https://doi.org/10.12688/wellcomeopenres.25498.2",
+    "date_published": "2026-09-12",
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "International Journal of Infectious Diseases (abstract via Europe PMC)",
+    "url": "https://doi.org/10.1016/j.ijid.2026.109109",
+    "date_published": "2026-09-08",
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "The Lancet Infectious Diseases (metadata via Europe PMC / Semantic Scholar)",
+    "url": "https://doi.org/10.1016/s1473-3099(26)00480-9",
+    "date_published": "2026-09-08",
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "The Lancet Infectious Diseases (metadata via Europe PMC / Semantic Scholar)",
+    "url": "https://doi.org/10.1016/s1473-3099(26)00475-5",
+    "date_published": "2026-09-04",
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "The Lancet (metadata via Europe PMC)",
+    "url": "https://doi.org/10.1016/s0140-6736(26)01738-1",
+    "date_published": "2026-09-04",
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "Infectious Medicine (via PubMed Central)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13351123/",
+    "date_published": "2026-06-25",
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "WHO Disease Outbreak News (DON617)",
+    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON617",
+    "date_published": "2026-09-10",
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "ECDC (Communicable Disease Threats Report, week 37)",
+    "url": "https://www.ecdc.europa.eu/sites/default/files/documents/Communicable-disease-threats-report-week-37-2026.pdf",
+    "date_published": "2026-09-11",
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "Africa CDC",
+    "url": "https://africacdc.org/news-item/south-sudan-and-uganda-sign-a-landmark-agreement-to-strengthen-cross-border-collaboration-on-health-security/",
+    "date_published": "2026-09-10",
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "dataset",
+    "source": "ACLED (via Humanitarian Data Exchange)",
+    "url": "https://data.humdata.org/api/3/action/package_show?id=democratic-republic-of-congo-acled-conflict-data",
+    "date_published": null,
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "dataset",
+    "source": "ACLED (via Humanitarian Data Exchange)",
+    "url": "https://data.humdata.org/dataset/7799c7cf-6228-47cf-977c-5feab6a5f04e/resource/65be5721-7670-4e37-b507-f08fb8a73d8d/download/democratic-republic-of-congo_hrp_political_violence_events_and_fatalities_by_month-year_as-of-1.xlsx",
+    "date_published": null,
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "dataset",
+    "source": "ACLED (via Humanitarian Data Exchange)",
+    "url": "https://data.humdata.org/dataset/7799c7cf-6228-47cf-977c-5feab6a5f04e/resource/5f10dad2-9d31-448b-8c63-fb201d2350eb/download/democratic-republic-of-congo_hrp_civilian_targeting_events_and_fatalities_by_month-year_as-of-1.xlsx",
+    "date_published": null,
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "International Medical Corps (via ReliefWeb)",
+    "url": "https://reliefweb.int/report/democratic-republic-congo/ebola-outbreak-drc-and-region-situation-report-13-september-10-2026",
+    "date_published": "2026-09-10",
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "IOM (via ReliefWeb)",
+    "url": "https://reliefweb.int/report/democratic-republic-congo/iom-multi-country-bundibugyo-ebola-virus-disease-outbreak-situation-report-no-17-31-august-6-september-2026",
+    "date_published": "2026-09-11",
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "Government of Japan (via ReliefWeb)",
+    "url": "https://reliefweb.int/report/democratic-republic-congo/emergency-grant-strengthen-epidemic-prevention-and-other-measures-response-ebola-virus-disease-outbreak-democratic-republic-congo",
+    "date_published": "2026-09-01",
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "IFRC (via ReliefWeb)",
+    "url": "https://reliefweb.int/report/burundi/burundi-bvd-ebola-preparedness-dref-operational-update-mdrbi026",
+    "date_published": "2026-09-02",
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "OCHA (via ReliefWeb)",
+    "url": "https://reliefweb.int/report/democratic-republic-congo/mr-tom-fletcher-under-secretary-general-humanitarian-affairs-and-emergency-relief-coordinator-virtual-briefing-member-states-ebola-outbreak-democratic-republic-congo-1-september-2026",
+    "date_published": "2026-09-01",
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "WHO Kenya (via ReliefWeb)",
+    "url": "https://reliefweb.int/report/kenya/kenya-strengthens-ebola-readiness-its-busiest-land-border",
+    "date_published": "2026-09-10",
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "Emergency Telecommunications Cluster / Logistics Cluster / WFP (via ReliefWeb)",
+    "url": "https://reliefweb.int/report/democratic-republic-congo/drc-ebola-bvd-outbreak-ltc-situation-report-telecoms-11-reporting-period-01-14-september-2026",
+    "date_published": "2026-09-14",
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "other",
+    "source": "ReliefWeb (RSS discovery feed)",
+    "url": "https://reliefweb.int/updates/rss.xml?search=Bundibugyo&sort=date",
+    "date_published": null,
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "dataset",
+    "source": "OCHA Financial Tracking Service (API)",
+    "url": "https://api.hpc.tools/v1/public/fts/flow?planId=1509&groupby=year",
+    "date_published": null,
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "dataset",
+    "source": "Pathoplexus (LAPIS API)",
+    "url": "https://lapis.pathoplexus.org/ebola-bdbv/sample/aggregated?fields=outbreak",
+    "date_published": null,
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "dataset",
+    "source": "Pathoplexus (LAPIS API)",
+    "url": "https://lapis.pathoplexus.org/ebola-bdbv/sample/details?outbreak=Bdbv-2026&fields=sampleCollectionDate&limit=2000",
+    "date_published": null,
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "WFP",
+    "url": "https://www.wfp.org/news/ebola-accelerates-eastern-drc-wfp-warns-food-assistance-and-logistics-are-critical-containing",
+    "date_published": "2026-07-29",
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "news_outlet",
+    "source": "UN News",
+    "url": "https://news.un.org/en/story/2026/09/1168295",
+    "date_published": "2026-09-08",
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "FEWS NET",
+    "url": "https://fews.net/fr/southern-africa/republique-democratique-du-congo/mise-jour-sur-la-securite-alimentaire/aout-2026",
+    "date_published": "2026-08-25",
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "FEWS NET (country index page)",
+    "url": "https://fews.net/southern-africa/democratic-republic-congo",
+    "date_published": null,
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "institutional",
+    "source": "STOP Spillover (USAID / Tufts University)",
+    "url": "https://stopspillover.org/sites/default/files/2023-06/Bat%20Sampling%20Plan%20for%20STOP%20Spillover%20in%20Bundibugyo%20District,%20Uganda.pdf",
+    "date_published": "2023-03-01",
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "other",
+    "source": "Virological.org (topic index)",
+    "url": "https://virological.org/latest.json?flexrun=20260915",
+    "date_published": null,
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "dataset",
+    "source": "ClinicalTrials.gov (registry API)",
+    "url": "https://clinicaltrials.gov/api/v2/studies?query.term=Ebola&filter.advanced=AREA%5BStudyFirstPostDate%5DRANGE%5B2026-08-20%2CMAX%5D&pageSize=50&countTotal=true",
+    "date_published": null,
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "bioRxiv API (preprint discovery)",
+    "url": "https://api.biorxiv.org/details/biorxiv/2026-09-05/2026-09-15/0",
+    "date_published": null,
+    "date_accessed": "2026-09-15"
+  },
+  {
+    "agent": "flexible",
+    "source_type": "literature",
+    "source": "medRxiv API (preprint discovery)",
+    "url": "https://api.biorxiv.org/details/medrxiv/2026-09-08/2026-09-15/0",
+    "date_published": null,
+    "date_accessed": "2026-09-15"
   }
 ]
