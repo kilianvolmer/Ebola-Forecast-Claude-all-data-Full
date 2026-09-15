@@ -1,0 +1,76 @@
+{
+ "forecast_date": "2026-09-15",
+ "anchor_date": "2026-09-12",
+ "current_week_ending": "2026-09-13",
+ "horizon_dates": [
+  "2026-09-20",
+  "2026-09-27",
+  "2026-10-04",
+  "2026-10-11"
+ ],
+ "days": [
+  8,
+  15,
+  22,
+  29
+ ],
+ "affected": [
+  "DRC",
+  "Uganda"
+ ],
+ "neighbours": [
+  "Republic of the Congo",
+  "Central African Republic",
+  "South Sudan",
+  "Rwanda",
+  "Burundi",
+  "Tanzania",
+  "Zambia",
+  "Angola",
+  "Kenya"
+ ],
+ "anchor": {
+  "DRC": {
+   "cases": 7200,
+   "deaths": 3475
+  },
+  "Uganda": {
+   "cases": 20,
+   "deaths": 2
+  }
+ },
+ "b_used": 0.0041785320694124285,
+ "g_week": 0.029681699104070036,
+ "Rt": 1.065227254409743,
+ "lambda29": 0.315,
+ "weights": {
+  "South Sudan": 0.355,
+  "Rwanda": 0.165,
+  "Republic of the Congo": 0.15,
+  "Central African Republic": 0.12,
+  "Kenya": 0.06,
+  "Burundi": 0.058,
+  "Tanzania": 0.047,
+  "Zambia": 0.025,
+  "Angola": 0.02
+ },
+ "Rc": {
+  "Central African Republic": 0.9,
+  "South Sudan": 0.8,
+  "Burundi": 0.65,
+  "Republic of the Congo": 0.6,
+  "Tanzania": 0.5,
+  "Angola": 0.45,
+  "Zambia": 0.4,
+  "Kenya": 0.3,
+  "Rwanda": 0.25
+ },
+ "uganda_reimport": [
+  0.07131163579169597,
+  0.12261162313529639,
+  0.16625483493683202,
+  0.2039734428408272
+ ],
+ "uganda_data_as_of": "2026-07-28",
+ "drc_data_as_of": "2026-09-12"
+}
