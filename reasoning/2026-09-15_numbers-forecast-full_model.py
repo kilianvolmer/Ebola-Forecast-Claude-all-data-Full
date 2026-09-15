@@ -79,19 +79,23 @@ assert abs(sum(LAM.values()) - ANCHOR_WEEK_C) < 0.51, (LAM, ANCHOR_WEEK_C)
 
 PAR = {
     # component: (level log-sd, central r/week, r sd, r_lo, r_hi, phi, phi sd, proc sd)
-    "Ituri": (0.085, -0.105, 0.105, -0.55, 0.30, 0.93, 0.10, 0.08),
-    "NK":    (0.140, +0.235, 0.235, -0.45, 0.75, 0.80, 0.14, 0.16),
-    "HU":    (0.240, -0.090, 0.280, -0.80, 0.70, 0.90, 0.16, 0.26),
-    "OTH":   (0.350, +0.040, 0.320, -0.90, 0.90, 0.90, 0.00, 0.32),
+    "Ituri": (0.070, -0.105, 0.118, -0.58, 0.28, 0.93, 0.10, 0.065),
+    "NK":    (0.110, +0.215, 0.200, -0.45, 0.62, 0.79, 0.12, 0.120),
+    "HU":    (0.220, -0.090, 0.270, -0.80, 0.70, 0.90, 0.16, 0.220),
+    "OTH":   (0.320, +0.040, 0.310, -0.90, 0.90, 0.90, 0.00, 0.280),
 }
-EPS_SD = 0.125        # common national rate shock, per week, added to every component
-NAT_PROC_SD = 0.090   # common national process noise, per block
+EPS_SD = 0.112        # common national rate shock, per week, added to every component
+NAT_PROC_SD = 0.080   # common national process noise, per block
 
 # --- province-weighted marginal deaths per notified case -------------------
-# relative provincial lethality weights (relative ascertainment weights, NOT a
-# claim about clinical severity - see reasoning note).  North Kivu ~68% vs Ituri
-# ~45% from the in-repo mid-September record.
-KREL = {"Ituri": 1.000, "NK": 68.0 / 45.0, "HU": 0.950, "OTH": 1.070}
+# Relative provincial lethality weights.  These are relative ASCERTAINMENT weights,
+# not a claim about clinical severity (context_summary.json records WHO's own caution
+# that the provincial gap may reflect health-care access, timeliness of detection,
+# insecurity and surveillance sensitivity rather than biology).
+# Source: context_summary.json, North Kivu health-system record - INSP confirmed-case
+# fatality 63.7% on 9 September 2026 and 63.1% on 10 September, against 45.4-45.6%
+# in Ituri and 48.2-48.4% nationally.  Ratio 63.4 / 45.5 = 1.393.
+KREL = {"Ituri": 1.000, "NK": 63.4 / 45.5, "HU": 0.950, "OTH": 1.070}
 _den = sum(LAM[p] * KREL[p] for p in LAM)
 KX = ANCHOR_WEEK_D / _den
 KAPPA = {p: KX * KREL[p] for p in LAM}
@@ -115,7 +119,7 @@ P_DLUMP = 0.16           # death-only harmonisation, per week
 DLUMP_MED, DLUMP_LSD = 12.0, 0.80
 P_SUPPRESS = 0.26        # pay strikes / suspended zones / reporting gaps
 SUPPRESS_MULT = (0.74, 0.95)
-SUPPRESS_RECOVER = 0.55
+SUPPRESS_RECOVER = (0.25, 0.75)   # fraction of a suppressed block recovered next block
 P_NK_RELEASE = 0.22      # North Kivu ascertainment-capacity release, upside only
 NK_RELEASE_MULT = (1.04, 1.18)
 
@@ -190,7 +194,7 @@ def simulate_drc(n=N, artefacts=True, override=None):
                     tot = sum(wmix.values())
                     for p in wmix:
                         wmix[p] += carry * (wmix[p] / tot if tot else 0.25)
-                carry = sup * SUPPRESS_RECOVER
+                carry = sup * random.uniform(*SUPPRESS_RECOVER)
                 rate = blockC / d
             # deaths: province-weighted kappa on (0.65*now + 0.35*prev) weekly rates
             dd = 0.0
@@ -256,6 +260,36 @@ for b, (c, dd, rate, comp) in enumerate(det):
 
 print(f"\nSimulating DRC, {N:,} draws, seed {SEED} ...")
 simC, simD = simulate_drc()
+
+
+def _median(vals):
+    s = sorted(vals)
+    n = len(s)
+    return 0.5 * (s[n // 2 - 1] + s[n // 2]) if n % 2 == 0 else s[n // 2]
+
+
+# --- median re-centring ---------------------------------------------------
+# Block incidence is a convex function of the growth rate, and the damping factor
+# phi enters convexly too, so the ENSEMBLE median of a mixture of components with
+# independent rate draws sits above the mixture evaluated at the median rates.
+# Left alone that would make the reported median express the convexity of the
+# parameterisation rather than the central epidemiological judgement (and would
+# produce an *accelerating* median under a damped structure).  The ensemble is
+# therefore re-centred by one multiplicative factor per block and per metric, so
+# that its median reproduces the deterministic central mixture exactly.  This is a
+# location shift only: relative band widths, and the implied kappa on the median
+# path, are unchanged.
+fC = [det[b][0] / _median([row[b] for row in simC]) for b in range(4)]
+fD = [det[b][1] / _median([row[b] for row in simD]) for b in range(4)]
+print("  median re-centring factors  cases: "
+      + " ".join(f"+{b+1} {fC[b]:.4f}" for b in range(4))
+      + " | deaths: " + " ".join(f"+{b+1} {fD[b]:.4f}" for b in range(4)))
+for row in simC:
+    for b in range(4):
+        row[b] *= fC[b]
+for row in simD:
+    for b in range(4):
+        row[b] *= fD[b]
 
 
 def pct(sorted_vals, q):
