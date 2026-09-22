@@ -1,0 +1,51 @@
+{
+ "six_day_cut0": {
+  "cases": 414.0,
+  "deaths": 189.0
+ },
+ "sunday_share": {
+  "cases": 0.1197512,
+  "deaths": 0.1445416
+ },
+ "alpha": {
+  "cases": 0.42,
+  "deaths": 0.631
+ },
+ "decline_deflator_sensitivity": 0.91,
+ "seven_day": {
+  "cases": 470.3,
+  "deaths": 220.9
+ },
+ "implied": {
+  "cases": {
+   "true_cohort_stationary": 1119.8,
+   "true_cohort_decline_adjusted": 1019.0,
+   "on_time_reported": 51.5,
+   "late_by_horizon": [
+    197.1,
+    107.5,
+    48.2,
+    24.6
+   ],
+   "recoverable_total_plus1_to_plus4": 377.4,
+   "still_missing_at_plus4": 690.9,
+   "permanent_undercount_component": 649.5,
+   "residual_delay_beyond_plus4": 41.4
+  },
+  "deaths": {
+   "true_cohort_stationary": 350.1,
+   "true_cohort_decline_adjusted": 318.6,
+   "on_time_reported": 60.2,
+   "late_by_horizon": [
+    88.6,
+    29.8,
+    15.1,
+    8.8
+   ],
+   "recoverable_total_plus1_to_plus4": 142.2,
+   "still_missing_at_plus4": 147.8,
+   "permanent_undercount_component": 129.2,
+   "residual_delay_beyond_plus4": 18.6
+  }
+ }
+}

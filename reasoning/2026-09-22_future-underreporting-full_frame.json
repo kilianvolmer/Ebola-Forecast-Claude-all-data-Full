@@ -1,0 +1,107 @@
+{
+  "forecast_date": "2026-09-22",
+  "current_week_ending": "2026-09-20",
+  "iso_week": "2026-W38 (Mon 2026-09-14 -> Sun 2026-09-20)",
+  "anchor_date": {
+    "DRC": "2026-09-19",
+    "Uganda": "2026-07-28"
+  },
+  "_anchor_note": "DRC 2026-09-19 = INSP SitRep N.128 (reporting day 19 Sep 2026), read from data/spread-summaries/spread_summary.json: 7,672 cumulative confirmed cases and 3,699 confirmed deaths. data/processed/DRC_numerical_data_daily.csv ends one day earlier at 2026-09-18 with 7,614 / 3,676, which reconciles EXACTLY with SitRep N.127 as quoted in the same summary, so the two in-repo sources agree on the matching date and the narrative source extends the series by one day. Uganda 2026-07-28 = frozen MoH dashboard as-of date (data/processed/uganda/numerical_data_uganda_metadata.json, 'Updated 56 days ago').",
+  "cut0_days_after_monday": {
+    "DRC": 5,
+    "Uganda": "mixture: 0.33 -> 6, 0.50 -> U{1..5}, 0.17 -> 0"
+  },
+  "cut_convention": "cut_k = 5 + 7k days after Monday 2026-09-14. cut_0 = 5 is the data day Saturday 2026-09-19, whose SitRep (N.128) is PUBLISHED on Sunday 2026-09-20 = current_week_ending; INSP publication is D+1 (confirmed in spread_summary.json: 'situation report N.082 for the reporting day of 4 August 2026 (published 5 August 2026)'). cut_1..cut_4 = 12/19/26/33 are the data days Sat 09-26, 10-03, 10-10, 10-17, published on the horizon week-endings 09-27, 10-04, 10-11, 10-18. p_k is therefore exactly 'everything published up to and including horizon_week_ending'. NOTE: unlike the 2026-09-15 vintage, the cut_0 data day is OBSERVED in this vintage.",
+  "horizon_week_endings": {
+    "0": "2026-09-20",
+    "+1": "2026-09-27",
+    "+2": "2026-10-04",
+    "+3": "2026-10-11",
+    "+4": "2026-10-18"
+  },
+  "countries": {
+    "DRC": "ACTIVE transmission. INSP SitRep N.128 (19 Sep 2026): 63 of 167 health zones (37.7%) in SEVEN provinces (Ituri 28/36, North Kivu 16/34, Haut-Uele 7/13, Tshopo 7/23, Bas-Uele 3/11, South Kivu 1/34, Sud Ubangi 1/16); Dungu (Haut-Uele) newly affected 18 Sep. spread_summary.json country record: status 'active', last confirmed case 2026-09-19.",
+    "Uganda": "NO active transmission. spread_summary.json country record: status 'ended', last confirmed case 2026-06-21; MoH declared the outbreak over 2026-07-28 and WHO declared the end on 2026-08-25 after 42 days (ECDC CDTR week 35). Rows are a CONDITIONAL re-introduction-detection profile; the expected true week-38 cohort is 0, so the fractions answer 'if a case occurred in Uganda in week 38, how completely would it be reported'.",
+    "excluded": "France (single imported case, status 'ended' 2026-06-24) and Germany (single medevac humanitarian worker, no onset/confirmation date, absent from WHO's country summary table) - imported/medevac only, no local transmission."
+  },
+  "week38_daily_reconstruction_DRC": {
+    "note": "INSP SitReps N.123-N.128, reporting (data) days 2026-09-14 .. 2026-09-19. Source: data/spread-summaries/spread_summary.json, cross-checked against data/processed/DRC_numerical_data_daily.csv for 09-14..09-18.",
+    "rows": [
+      {"day": "2026-09-13", "sitrep": 122, "cum_cases": 7258, "cum_deaths": 3510},
+      {"day": "2026-09-14", "sitrep": 123, "cum_cases": 7345, "cum_deaths": 3545, "new_cases": 87, "community_pm_deaths": 26, "cte_deaths": 9, "new_deaths": 35},
+      {"day": "2026-09-15", "sitrep": 124, "cum_cases": 7404, "cum_deaths": 3577, "new_cases": 59, "community_pm_deaths": 16, "cte_deaths": 16, "new_deaths": 32},
+      {"day": "2026-09-16", "sitrep": 125, "cum_cases": 7475, "cum_deaths": 3605, "new_cases": 71, "community_pm_deaths": 18, "cte_deaths": 10, "new_deaths": 28},
+      {"day": "2026-09-17", "sitrep": 126, "cum_cases": 7541, "cum_deaths": 3639, "new_cases": 66, "community_pm_deaths": 16, "cte_deaths": 18, "new_deaths": 34},
+      {"day": "2026-09-18", "sitrep": 127, "cum_cases": 7614, "cum_deaths": 3676, "new_cases": 73, "community_pm_deaths": 25, "cte_deaths": 12, "new_deaths": 37},
+      {"day": "2026-09-19", "sitrep": 128, "cum_cases": 7672, "cum_deaths": 3699, "new_cases": 58, "community_pm_deaths": 13, "cte_deaths": 10, "new_deaths": 23}
+    ],
+    "totals": {"cases": 414, "deaths": 189, "community_pm_deaths": 114, "cte_deaths": 75},
+    "reconciles": "414 = 7672-7258 and 189 = 3699-3510; 114+75 = 189. No single-day increment exceeded mean+2sd of the 1 Aug - 19 Sep daily distribution (cases mean 80.2, sd 15.2, max 117 on 11 Aug; deaths mean 41.5, sd 9.5, max 67 on 11 Aug), so NO backlog dump inside the cohort week - the EIGHTH consecutive clean week since the 2026-07-22 reconciliation (+369 cases in one day)."
+  },
+  "sunday_truncation": {
+    "_note": "cut_0 covers Mon-Sat; only Sunday 2026-09-20 is outside it. Shares computed over the five clean full weeks W33-W37 of data/processed/DRC_numerical_data_daily.csv.",
+    "sunday_share_of_week_cases": {"wk33": 0.11875, "wk34": 0.12433, "wk35": 0.11434, "wk36": 0.13993, "wk37": 0.10140, "mean": 0.11975},
+    "sunday_share_of_week_deaths": {"wk33": 0.14441, "wk34": 0.12583, "wk35": 0.14444, "wk36": 0.18478, "wk37": 0.12324, "mean": 0.14454},
+    "week38_6day": {"cases": 414, "deaths": 189},
+    "week38_7day_equivalent": {"cases": 470.3, "deaths": 220.9},
+    "ex_post_test_of_the_2026_09_15_vintage": {"predicted_wk37": [587.0, 292.9], "actual_wk37": [572, 284], "error_pct": [2.6, 3.1]}
+  },
+  "right_truncation_evidence_week38": {
+    "announced_volume": "W38 Mon-Sat 414 cases / 189 deaths against W37 Mon-Sat 514 / 249: -19.5% and -24.1%. 7-day equivalents 470.3 / 220.9 against W37 actual 572 / 284: -17.8% / -22.2%.",
+    "testing_contraction": "Ituri samples received and analysed fell from 211 on 13 Sep to 151 on 19 Sep (-28.4%) while positivity ROSE from 20.9% to 25.2%; North Kivu 164 -> 116 samples (-29.3%) with positivity 7.3% -> 12.1%. Falling throughput with rising positivity is the signature of a contracting ascertainment denominator, not of a proportional fall in incidence, so part of the -19.5% is reporting contraction that will be recovered late.",
+    "explicit_completeness_statement": "INSP for 19 Sep 2026 attributes the fall in national contact follow-up from 87.8% to 79.9% explicitly to 'a fall in reporting completeness in several health zones'; Ituri's RCCE pillar reporting covered 13 of 28 health zones (46.4%) and INSP lists 'weak upward reporting of data in several health zones' among Ituri's challenges on 17, 18 and 19 Sep; Sud Ubangi transmitted no alert data on 19 Sep and South Kivu none on 18 Sep.",
+    "no_lab_queue": "WHO for 13 Sep 2026: 26 active laboratories, combined capacity >4,700 samples/day against demand of roughly 400-500 specimens/day. There is no laboratory backlog, so catch-up is a 1-2 week lab/field reconciliation rather than a multi-week queue drain - the shape argument for front-loading H.",
+    "onset_curve_truncation": "WHO shades the most recent epidemiological week of its symptom-onset curve as incomplete because of reporting delays (repeatedly, e.g. reports of 5 July and 2 August 2026); INSP repeats that the epidemic curve 'must be interpreted with caution because of notification delays and the progressive consolidation of the data'."
+  },
+  "alpha_source": "forecasts/underreporting/2026-09-15_full.csv (permanent ascertainment; DRC anchor 2026-09-12, Uganda anchor 2026-09-06). Newest vintage in the repo; SEVEN days stale against this note's DRC anchor of 2026-09-19.",
+  "alpha": {
+    "DRC_cases": {"median": 0.420, "lo90": 0.316, "hi90": 0.550},
+    "DRC_deaths": {"median": 0.631, "lo90": 0.523, "hi90": 0.743},
+    "Uganda_cases": {"median": 0.877, "lo90": 0.727, "hi90": 0.957},
+    "Uganda_deaths": {"median": 0.657, "lo90": 0.467, "hi90": 0.798}
+  },
+  "alpha_conc_divisor": 1.12,
+  "_alpha_conc_divisor_note": "1.06 standing allowance for applying a cumulative-outbreak ascertainment level to one recent week's cohort, widened to 1.12 because the imported vintage's DRC anchor (2026-09-12) is exactly one week behind this note's (2026-09-19).",
+  "q_batch": {
+    "DRC_cases": [0.145, 33],
+    "DRC_deaths": [0.165, 31],
+    "Uganda_cases": [0.06, 32],
+    "Uganda_deaths": [0.06, 32]
+  },
+  "_q_batch_note": "Share of ever-reported occurrences that reach the national total only through DHIS2 cleaning / harmonisation / provincial reconciliation rather than the routine daily channel. Raised from the 2026-09-15 vintage (0.128 cases, 0.152 deaths) because INSP explicitly flags a fall in reporting completeness in several health zones inside the cohort week and two provinces transmitted no alert data; what is not transmitted now returns through harmonisation later.",
+  "H_weekly_shares": {
+    "DRC_cases": [0.24, 0.27, 0.18, 0.11, 0.20],
+    "DRC_deaths": [0.24, 0.27, 0.18, 0.11, 0.20],
+    "Uganda_cases": [0.45, 0.3, 0.13, 0.07, 0.05],
+    "Uganda_deaths": [0.45, 0.3, 0.13, 0.07, 0.05],
+    "conc": 13
+  },
+  "growth_r_per_day": {
+    "DRC": [-0.008, 0.018],
+    "Uganda": [0.0, 0.0]
+  },
+  "_growth_note": "Occurrence-day tilt inside the cohort week. Centred mildly negative: WHO for 13 Sep 2026 reports the most recent 21 days against the preceding 21 days at -6.1% cases and -14.7% deaths, but cautions that this is confounded by reporting delays and retrospective reconciliation; the announced -19.5% week-on-week is partly the reporting contraction above, so the true within-week decline is taken as about -5%/week with an sd that spans growth.",
+  "delay_params": {
+    "DRC_cases": {
+      "w_deceased_at_confirmation": {"mean": 0.275, "conc": 24, "source": "114 of the 414 week-38 confirmations (27.5%) were community deaths confirmed by post-mortem swab, down from 193/572 = 33.7% in week 37; corroborated by WHO for 7-13 Sep (community deaths 207 -> 193, treatment-facility deaths 69 -> 91, community share 75.0% -> 68.0%)"},
+      "living": {"median_d": 6.9, "log_sd": 0.25, "clip": [4.0, 12.0], "s_range": [0.55, 1.0]},
+      "deceased": {"median_d": 10.6, "log_sd": 0.25, "clip": [6.5, 20.0], "s_range": [0.65, 1.3]}
+    },
+    "DRC_deaths": {
+      "w_fast": {"mean": 0.30, "conc": 18, "source": "intra-CTE share of announced deaths in week 38 = 75/189 = 39.7% (32.0% in week 37, 24.0% in week 36); set BELOW the observed share because many intra-CTE deaths are of patients only just confirmed and so inherit the case-confirmation delay"},
+      "w_slow": {"mean": 0.20, "conc": 16, "source": "post-mortem swab coverage slipped inside the cohort week - Ituri swabbed 69/80 bodies (86.3%) on 18 Sep and 67/79 (84.8%, 12 bodies unswabbed) on 19 Sep against 61/66 (92.4%) on 15 Sep, and completed only 81/97 burials (82.0%) on 19 Sep"},
+      "fast": {"median_d": 1.6, "log_sd": 0.25, "clip": [0.7, 4.0], "s_range": [0.45, 0.85]},
+      "medium": {"median_d": 4.2, "log_sd": 0.25, "clip": [2.0, 8.5], "s_range": [0.65, 1.1]},
+      "slow": {"median_d": 16.0, "log_sd": 0.25, "clip": [8.0, 32.0], "s_range": [0.8, 1.35]}
+    },
+    "Uganda_cases": {"median_d": 6.0, "log_sd": 0.25, "clip": [2.0, 16.0], "s_range": [0.55, 1.0]},
+    "Uganda_deaths": {"median_d": 7.5, "log_sd": 0.25, "clip": [2.5, 20.0], "s_range": [0.6, 1.05]}
+  },
+  "literature_anchors": {
+    "Tariq2019": "Tariq A, Roosa K, Mizumoto K, Chowell G. Assessing reporting delays and the effective reproduction number: The Ebola epidemic in DRC, May 2018-January 2019. Epidemics 2019;26:128-133. doi:10.1016/j.epidem.2019.01.003. Mean onset->report delay fell 81.1%, from 17.4 weeks (95% CI 13-24.1) in May 2018 to 3.3 weeks (95% CI 2.7-4.2, i.e. ~23 days) in September 2018. Used as the UPPER anchor for the marginal mean delay: the present outbreak's network (26 laboratories, >4,700 tests/day capacity, daily national SitReps) is far denser than North Kivu 2018, so the central marginal mean is set well below 23 days while the lognormal tails are kept wide enough to cover it.",
+    "WHO_onset_to_death": "WHO (in data/context-summaries/context_summary.json, report of 2026-08-02): median interval of eight days from symptom onset to death, with almost half of deaths in the first week of illness. Anchors the deceased-at-confirmation component of the case-delay mixture.",
+    "Charniga2024": "Charniga K, Park SW, Akhmetzhanov AR, et al. Best practices for estimating and reporting epidemiological delay distributions. arXiv:2405.08841 / Park SW et al. Estimating epidemiological delay distributions for infectious diseases, doi:10.1101/2024.01.12.24301247. Source of the +0.5 day double-interval-censoring continuity correction and of the rule that a growth tilt is applied to the occurrence-day weights only, never jointly with the truncation correction."
+  },
+  "seed": 20260922,
+  "draws": 400000
+}
