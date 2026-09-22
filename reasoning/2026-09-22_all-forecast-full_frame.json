@@ -1,0 +1,64 @@
+{
+ "forecast_date": "2026-09-22",
+ "anchor_date": "2026-09-19",
+ "horizons": [
+  {
+   "horizon": "+1",
+   "horizon_date": "2026-09-27",
+   "days_from_anchor": 8
+  },
+  {
+   "horizon": "+2",
+   "horizon_date": "2026-10-04",
+   "days_from_anchor": 15
+  },
+  {
+   "horizon": "+3",
+   "horizon_date": "2026-10-11",
+   "days_from_anchor": 22
+  },
+  {
+   "horizon": "+4",
+   "horizon_date": "2026-10-18",
+   "days_from_anchor": 29
+  }
+ ],
+ "current_week_ending": "2026-09-20",
+ "horizon_week_endings": [
+  "2026-09-27",
+  "2026-10-04",
+  "2026-10-11",
+  "2026-10-18"
+ ],
+ "affected": [
+  "DRC",
+  "Uganda"
+ ],
+ "neighbours": [
+  "South Sudan",
+  "Rwanda",
+  "Republic of the Congo",
+  "Central African Republic",
+  "Kenya",
+  "Burundi",
+  "Tanzania",
+  "Zambia",
+  "Angola"
+ ],
+ "anchors": {
+  "DRC": {
+   "cases": 7672,
+   "deaths": 3699
+  },
+  "Uganda": {
+   "cases": 20,
+   "deaths": 2
+  }
+ },
+ "uganda_data_as_of": "2026-07-28",
+ "drc_csv_last_day": {
+  "date": "2026-09-18",
+  "cases": 7614,
+  "deaths": 3676
+ }
+}
