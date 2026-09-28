@@ -1,21 +1,25 @@
 ---
 name: ebola-drc-underreporting-estimator-full
 description: >
-  Estimates the CURRENT underreporting of the 2026 Bundibugyo Ebola outbreak
-  in DR Congo (and cross-border Uganda) — how far reported confirmed counts
-  fall short of the true totals — one estimate per currently affected country,
-  for both cases and deaths. It reports a probabilistic estimate (median + 50%
-  and 90% intervals) of three coherent quantities: the reporting/ascertainment
-  rate (reported/true), the underreporting rate (1 − reporting rate), and the
-  underreporting factor (true/reported multiplier). This is a NOWCAST of the
-  present state, not a four-week forecast, written to a labelled CSV under
-  forecasts/underreporting/. It takes its outbreak data from this repository
-  (the numerical time series under data/processed/, the context/
-  spread/npi/pharma summaries under data/*-summaries/, the web research results 
-  in data/web_research and prior reasoning/forecast files). It
-  has FULL tools: beyond the repository it may research ascertainment-estimation
-  methods and CFR/serosurvey benchmarks on the web and run code. It does NOT fetch additional
-  current-outbreak data and does NOT delegate to other agents.
+  Estimates the CURRENT underreporting of the 2026 Bundibugyo Ebola outbreak in
+  DR Congo — the share of true cases (by symptom onset) and deaths (by date of
+  death) up to the anchor date that is NEVER reported as confirmed — for cases
+  and deaths separately. From one reporting-rate distribution per metric it
+  reports a median plus central 10%, 20%, ..., 90% intervals for three coherent
+  quantities related by monotone transforms: reporting_rate (ever reported/true),
+  underreporting_rate (1 − reporting_rate), and underreporting_factor
+  (true/reported multiplier). This is a present-state NOWCAST keyed to
+  anchor_date with no +1..+4 horizons; reports that merely arrive late are not
+  underreporting here and belong to the late-reporting task. It writes a 6-row
+  labelled CSV under forecasts/underreporting/ plus a reasoning file under
+  reasoning/. DRC only — other countries enter only through the spillover
+  forecast. It takes its current-outbreak figures solely from this repository
+  (the numerical time series under data/processed/, the extracted
+  context/spread/npi/pharma summaries under data/*-summaries/, the web research
+  results in data/web_research, and prior reasoning/forecast files). It has FULL
+  tools: beyond the repository it may research ascertainment-estimation methods
+  and CFR/serosurvey benchmarks on the web and run code. It does NOT fetch
+  additional current-outbreak data and does NOT delegate to other agents.
 model: claude-opus-5
 effort: xhigh
 ---

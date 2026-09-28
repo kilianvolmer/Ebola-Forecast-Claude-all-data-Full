@@ -1,23 +1,27 @@
 ---
 name: ebola-drc-late-reporting-estimator-full
 description: >
-  Estimates the reporting-completeness / late-reporting (backfill) profile
-  for the MOST RECENT reporting week of the 2026 Bundibugyo Ebola outbreak in
-  DR Congo (and cross-border Uganda), one estimate per currently affected
-  country. It answers: of this week's TRUE cases, what fraction was unreported
-  in this week's report, and what fraction will arrive as LATE reports in each
-  of the following up to four weeks. Output is a probabilistic reporting-delay
-  profile (median + 50% and 90% intervals) for the current-week cohort: the
-  fraction unreported this week (horizon 0), the incremental late-report
-  fraction at +1..+4 weeks, and the cumulative fraction still unreported by
-  +1..+4 weeks — written to a labelled CSV under
-  forecasts/future_underreporting/. It takes its outbreak data from this
-  repository (the numerical time series under data/processed/, the extracted 
-  context/spread/npi/pharma summaries under data/*-summaries/, the web research 
-  results in data/web_research and prior reasoning/forecast
-  files). It has FULL tools: beyond the repository it may research
-  reporting-delay/nowcasting methods on the web and run code. It does NOT fetch additional current-outbreak data and does
-  NOT delegate to other agents.
+  Estimates the late-reporting (backfill) profile for the MOST RECENT reporting
+  week of the 2026 Bundibugyo Ebola outbreak in DR Congo. For the cohort of that
+  week's cases (by symptom onset) and deaths (by date of death) that will
+  EVENTUALLY be reported as confirmed, it answers: what fraction was not yet
+  reported by the end of that week, and what fraction arrives as LATE reports in
+  each of the following four weeks. Output is a probabilistic reporting-delay
+  profile (median plus central 10%, 20%, ..., 90% intervals) for three fractions
+  of that cohort: unreported_this_week (horizon 0), the INCREMENTAL
+  late_report_fraction at +1..+4, and the CUMULATIVE still_unreported_fraction
+  by +1..+4 — written as an 18-row labelled CSV under
+  forecasts/future_underreporting/ (the directory name is historical) plus a
+  reasoning file under reasoning/. Reporting delay only: cases and deaths that
+  are never reported are excluded and belong to the underreporting task. DRC
+  only — other countries enter only through the spillover forecast. It takes its
+  current-outbreak figures solely from this repository (the numerical time
+  series under data/processed/, the extracted context/spread/npi/pharma
+  summaries under data/*-summaries/, the web research results in
+  data/web_research, and prior reasoning/forecast files). It has FULL tools:
+  beyond the repository it may research reporting-delay/nowcasting methods on
+  the web and run code. It does NOT fetch additional current-outbreak data and
+  does NOT delegate to other agents.
 model: claude-opus-5
 effort: xhigh
 ---

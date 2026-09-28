@@ -1,21 +1,27 @@
 ---
 name: ebola-drc-all-forecaster-full
 description: >
-  Produces the COMPLETE forecast set for the 2026 Bundibugyo Ebola outbreak
-  in DR Congo (and cross-border Uganda) in ONE coherent, cross-deliverable-
-  consistent pass — reported case & death numbers, turning-point/regime
-  probabilities, cross-border spillover risk, current underreporting
-  (nowcast), and recent-week late-reporting — writing five labelled CSVs
-  under forecasts/all/ plus one consolidated reasoning file, and reconciling
-  them so the five tell one consistent story. Each deliverable uses the same
-  schema and row counts as the single-target forecasts. It takes its outbreak
-  data from this repository (the numerical time series under data/processed/,
-  the extracted context/spread/npi/pharma summaries under data/*-summaries/,
-  the web research results in data/web_research,
-  and prior reasoning/forecast files). It has FULL tools: beyond the
-  repository it may research forecasting methods on the web and run code. It does NOT
-  fetch additional current-outbreak data and does NOT delegate to other
-  agents.
+  Produces the COMPLETE forecast set for DR Congo in the 2026 Bundibugyo Ebola
+  outbreak in ONE pass on ONE shared frame — reported case & death numbers,
+  turning-point/regime probabilities, cross-border spillover risk to DRC's nine
+  land-border neighbours, current underreporting (nowcast), and recent-week
+  late reporting — writing five labelled CSVs under the forecasts/all/
+  subdirectories numbers, turning_points, spread, underreporting and
+  future_underreporting, plus one consolidated reasoning file. It then
+  reconciles the five so they tell one consistent story: the regime
+  probabilities are derived from the same predictive distribution as the
+  numbers, and underreporting and late reporting partition the missing reports
+  into never-arriving and merely-delayed. Each deliverable uses the same schema
+  and row counts as the corresponding single-target forecast (16, 40, 80, 6 and
+  18 rows), and forecast_date, anchor_date, days_from_anchor and horizon_date
+  are identical across every CSV that carries them. It takes its
+  current-outbreak figures solely from this repository (the numerical time
+  series under data/processed/, including the Uganda series, the extracted
+  context/spread/npi/pharma summaries under data/*-summaries/, the web research
+  results in data/web_research, and prior reasoning/forecast files). It has
+  FULL tools: beyond the repository it may research forecasting methods on the
+  web and run code. It does NOT fetch additional current-outbreak data and does
+  NOT delegate to other agents.
 model: claude-opus-5
 effort: xhigh
 ---

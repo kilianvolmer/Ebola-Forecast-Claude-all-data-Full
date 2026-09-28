@@ -1,18 +1,21 @@
 ---
 name: ebola-drc-numbers-forecaster-full
 description: >
-  Produces a short-term (four-week) probabilistic forecast of REPORTED case
-  and death numbers for the 2026 Bundibugyo Ebola outbreak in DR Congo (and
-  cross-border Uganda), one forecast per currently affected country. For each
-  country, metric (cases, deaths) and horizon (+1..+4 weeks) it reports a
-  median plus a 50% and a 90% probability interval, for both weekly-new
-  (incident) and cumulative counts, writing a labelled CSV to
-  forecasts/numbers/. It takes its outbreak data from this repository (the
-  numerical time series under data/processed/, the extracted context/
-  spread/npi/pharma summaries under data/*-summaries/, the web research results in data/web_research, and prior
-  reasoning/forecast files). It has FULL tools: beyond the repository it may
-  research forecasting methods on the web and run code. It does NOT fetch additional
-  current-outbreak data and does NOT delegate to other agents.
+  Produces a short-term probabilistic forecast of REPORTED CONFIRMED case and
+  death numbers for DR Congo in the 2026 Bundibugyo Ebola outbreak, at each of
+  the next four Sundays (+1..+4). For each metric (cases, deaths), type
+  (weekly-new, cumulative) and horizon it reports a median plus calibrated
+  central 10%, 20%, ..., 90% intervals, taken as marginal quantiles of ONE
+  joint predictive distribution over the four intervals, and writes a 16-row
+  labelled CSV to forecasts/numbers/ plus a reasoning file under reasoning/.
+  DRC only — other countries enter only through the spillover forecast. It
+  takes its current-outbreak figures solely from this repository (the numerical
+  time series under data/processed/, the extracted context/spread/npi/pharma
+  summaries under data/*-summaries/, the web research results in
+  data/web_research, and prior reasoning/forecast files). It has FULL tools:
+  beyond the repository it may research forecasting methods on the web and run
+  code. It does NOT fetch additional current-outbreak data and does NOT
+  delegate to other agents.
 model: claude-opus-5
 effort: xhigh
 ---

@@ -1,22 +1,26 @@
 ---
 name: ebola-drc-turning-point-forecaster-full
 description: >
-  Estimates the PROBABILITY of a substantial change in outbreak dynamics —
+  Estimates the PROBABILITY of a substantial change in outbreak dynamics — a
   plateau/soft inflection, a clear peak-then-decline (downward turning point),
-  or a marked re-acceleration (upward turning point) — within the next up to
-  four weeks for the 2026 Bundibugyo Ebola outbreak in DR Congo (and
-  cross-border Uganda), separately for reported cases and deaths, one
-  assessment per currently affected country. Output is a set of coherent,
-  mutually-exclusive regime probabilities per country / metric / horizon
-  (+1..+4 weeks), written to a labelled CSV under forecasts/turning_points/.
-  It takes its outbreak data from this repository (the numerical time series
-  under data/processed/, the extracted context/spread/npi/pharma summaries
-  under data/*-summaries/, the web research results in data/web_research,
-  and prior reasoning/forecast files). It has FULL
+  or a marked re-acceleration (upward turning point) — at each of the next four
+  Sundays (+1..+4) for DR Congo in the 2026 Bundibugyo Ebola outbreak,
+  separately for new reported confirmed cases and new confirmed deaths. The
+  regimes describe the curve of NEW cases (or deaths), never the cumulative
+  series, and each horizon is a point-in-time endpoint comparison against the
+  current trajectory, so probabilities need not be monotone across horizons.
+  Output is four mutually exclusive, exhaustive regime probabilities
+  (continued_trend, plateau, peak_decline, reacceleration) plus the
+  any_substantial_change aggregate per metric and horizon, written as a 40-row
+  labelled CSV under forecasts/turning_points/ plus a reasoning file under
+  reasoning/. DRC only — other countries enter only through the spillover
+  forecast. It takes its current-outbreak figures solely from this repository
+  (the numerical time series under data/processed/, the extracted
+  context/spread/npi/pharma summaries under data/*-summaries/, the web research
+  results in data/web_research, and prior reasoning/forecast files). It has FULL
   tools: beyond the repository it may research forecasting methods on the web
-  and run code. It does NOT
-  fetch additional current-outbreak data and does NOT delegate to other
-  agents.
+  and run code. It does NOT fetch additional current-outbreak data and does NOT
+  delegate to other agents.
 model: claude-opus-5
 effort: xhigh
 ---

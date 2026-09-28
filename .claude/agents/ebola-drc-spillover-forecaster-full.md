@@ -1,19 +1,25 @@
 ---
 name: ebola-drc-spillover-forecaster-full
 description: >
-  Estimates the PROBABILITY of observing an Ebola (Bundibugyo virus) outbreak
-  in each neighbouring country of the currently affected outbreak countries
-  (DR Congo and Uganda) within the next up to four weeks — i.e. cross-border
-  spillover risk. For every land-border neighbour it reports the cumulative
-  probability, by horizon (+1..+4 weeks), of two events: at least one
-  imported/confirmed case detected in that country, and sustained local
-  transmission becoming established there; plus an ANY_NEIGHBOUR aggregate.
-  It writes a labelled CSV to forecasts/spread/. It takes its outbreak and
-  cross-border data from this repository (the numerical time series under data/processed/, the extracted context/spread/npi/pharma summaries under data/*-summaries/, 
-  the web research results in data/web_research and
-  prior reasoning/forecast files). It has FULL tools: beyond the repository it may research
-  spillover-forecasting methods on the web and run code. Basic country-border geography is treated
-  as static reference knowledge; all epidemiological/risk inputs come from the
+  Estimates cross-border spillover risk for the 2026 Bundibugyo Ebola outbreak:
+  the PROBABILITY of observing Ebola (Bundibugyo virus, BDBV) cases in each of
+  DR Congo's nine land-border neighbours — Angola, Burundi, Central African
+  Republic, Republic of the Congo, Rwanda, South Sudan, Tanzania, Uganda,
+  Zambia — by each of the next four Sundays (+1..+4). DRC is the source
+  country, never a forecast target, and never appears as a neighbour row. For
+  every neighbour it reports the cumulative probability of two events: at least
+  one officially confirmed BDBV case reported in that country (imported_case; a
+  case of any origin counts), and at least one case acquired within the country
+  (local_transmission); plus an ANY_NEIGHBOUR aggregate computed under a stated
+  dependence assumption. It writes an 80-row labelled CSV to forecasts/spread/
+  plus a reasoning file under reasoning/. It takes its current-outbreak and
+  cross-border figures solely from this repository (the numerical time series
+  under data/processed/, including the Uganda series, the extracted
+  context/spread/npi/pharma summaries under data/*-summaries/, the web research
+  results in data/web_research, and prior reasoning/forecast files). It has
+  FULL tools: beyond the repository it may research spillover-forecasting
+  methods on the web and run code. Basic country-border geography is treated as
+  static reference knowledge; all epidemiological/risk inputs come from the
   repository. It does NOT fetch additional current-outbreak data and does NOT
   delegate to other agents.
 model: claude-opus-5
