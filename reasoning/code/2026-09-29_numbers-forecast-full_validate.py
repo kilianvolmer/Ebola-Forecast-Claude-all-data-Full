@@ -18,7 +18,8 @@ import os
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SERIES = os.path.join(ROOT, "data", "processed", "DRC_numerical_data_daily.csv")
 CSV = os.path.join(ROOT, "forecasts", "numbers", "2026-09-29_full.csv")
-PRIOR = os.path.join(ROOT, "forecasts", "numbers", "2026-09-22_full.csv")
+PRIORS = [os.path.join(ROOT, "forecasts", "numbers", f) for f in
+          ("2026-09-15_full.csv", "2026-09-22_full.csv")]
 
 FORECAST_DATE = dt.date(2026, 9, 29)
 QNAMES = ["lo90", "lo80", "lo70", "lo60", "lo50", "lo40", "lo30", "lo20", "lo10", "median",
@@ -153,8 +154,9 @@ def main():
         print(f"  {name:50s} " + "  ".join(out))
 
     # ---------------------------------------------------------------- score the prior run
-    print("\nprior run (2026-09-22) against what has since been reported")
-    if os.path.exists(PRIOR):
+    print("\nprior runs against what has since been reported")
+    for PRIOR in [q for q in PRIORS if os.path.exists(q)]:
+        print(" ", os.path.basename(PRIOR))
         for r in csv.DictReader(open(PRIOR)):
             if r.get("country") != "DRC":
                 continue

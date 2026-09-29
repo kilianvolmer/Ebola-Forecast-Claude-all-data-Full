@@ -419,6 +419,18 @@ def main():
                   f"x{r['hi90']/max(r['median'],1):.3f}   [50%: x{r['lo50']/max(r['median'],1):.3f}"
                   f" .. x{r['hi50']/max(r['median'],1):.3f}]")
 
+    print("\nexceedance probabilities on the cumulative path:")
+    for thr in (9000, 9500, 10000, 10500):
+        print(f"  P(cumulative cases > {thr}) = " +
+              "  ".join(f"+{i+1}:{100*np.mean(cum_cases_i[i] > thr):5.1f}%" for i in range(nb)))
+    for thr in (4500, 5000):
+        print(f"  P(cumulative deaths > {thr}) = " +
+              "  ".join(f"+{i+1}:{100*np.mean(cum_deaths_i[i] > thr):5.1f}%" for i in range(nb)))
+    print("  P(weekly new cases at +4 above the all-time weekly peak of 651) = "
+          f"{100*np.mean(new_cases_i[3] > 651):.1f}%")
+    print("  P(weekly new cases at +4 below half the anchor week, <198) = "
+          f"{100*np.mean(new_cases_i[3] < 198):.1f}%")
+
     # cross-horizon and cross-metric dependence actually realised in the ensemble
     lc = np.log(np.maximum(new_cases_i, 1.0))
     ld = np.log(np.maximum(new_deaths_i, 1.0))
