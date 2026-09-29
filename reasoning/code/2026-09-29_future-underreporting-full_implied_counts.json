@@ -1,0 +1,61 @@
+{
+ "note": "Counts are context only; the deliverable is fractions of the eventually-reported cohort.",
+ "cohort_week": "2026-W39",
+ "observed_mon_sat": {
+  "cases": 334,
+  "deaths": 169,
+  "days": 6
+ },
+ "previous_full_week_W38": {
+  "cases": 475,
+  "deaths": 222
+ },
+ "cases": {
+  "sunday_share_used": 0.1212,
+  "seven_day_equivalent_announced": 380.1,
+  "week_on_week_change_vs_W38_pct": -20.0,
+  "weekly_log_growth_rho": -0.223,
+  "deconvolution_denominator": 1.5298,
+  "implied_eventually_reported_cohort": 248.4,
+  "implied_counts": {
+   "reported_by_2026-09-27": 26.7,
+   "late_+1_2026-10-04": 109.4,
+   "late_+2_2026-10-11": 63.8,
+   "late_+3_2026-10-18": 26.0,
+   "late_+4_2026-10-25": 11.0,
+   "arriving_after_+4": 11.5
+  },
+  "recoverable_over_+1.._+4": 210.2,
+  "alt_mild_decline": {
+   "weekly_log_growth_rho": -0.07,
+   "deconvolution_denominator": 1.1311,
+   "implied_eventually_reported_cohort": 336.0,
+   "reported_by_2026-09-27": 36.1,
+   "recoverable_over_+1.._+4": 284.3
+  }
+ },
+ "deaths": {
+  "sunday_share_used": 0.14523,
+  "seven_day_equivalent_announced": 197.7,
+  "week_on_week_change_vs_W38_pct": -10.9,
+  "weekly_log_growth_rho": -0.1159,
+  "deconvolution_denominator": 1.1147,
+  "implied_eventually_reported_cohort": 177.4,
+  "implied_counts": {
+   "reported_by_2026-09-27": 85.1,
+   "late_+1_2026-10-04": 67.2,
+   "late_+2_2026-10-11": 10.9,
+   "late_+3_2026-10-18": 5.2,
+   "late_+4_2026-10-25": 3.1,
+   "arriving_after_+4": 5.9
+  },
+  "recoverable_over_+1.._+4": 86.3,
+  "alt_mild_decline": {
+   "weekly_log_growth_rho": -0.07,
+   "deconvolution_denominator": 1.0648,
+   "implied_eventually_reported_cohort": 185.7,
+   "reported_by_2026-09-27": 89.1,
+   "recoverable_over_+1.._+4": 90.4
+  }
+ }
+}

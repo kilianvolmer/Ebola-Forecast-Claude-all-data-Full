@@ -1,0 +1,251 @@
+{
+  "forecast_date": "2026-09-29",
+  "source": "/home/user/Ebola-Forecast-Claude-all-data-Full/data/processed/DRC_numerical_data_daily.csv",
+  "metrics": {
+    "cases": {
+      "weeks": [
+        {
+          "week_end": "2026-07-25",
+          "new": 856.0
+        },
+        {
+          "week_end": "2026-08-01",
+          "new": 548.0,
+          "wow": 0.64,
+          "r_per_day": -0.06371
+        },
+        {
+          "week_end": "2026-08-08",
+          "new": 546.0,
+          "wow": 0.996,
+          "r_per_day": -0.00052
+        },
+        {
+          "week_end": "2026-08-15",
+          "new": 651.0,
+          "wow": 1.192,
+          "r_per_day": 0.02513
+        },
+        {
+          "week_end": "2026-08-22",
+          "new": 569.0,
+          "wow": 0.874,
+          "r_per_day": -0.01923
+        },
+        {
+          "week_end": "2026-08-29",
+          "new": 527.0,
+          "wow": 0.926,
+          "r_per_day": -0.01095
+        },
+        {
+          "week_end": "2026-09-05",
+          "new": 563.0,
+          "wow": 1.068,
+          "r_per_day": 0.00944
+        },
+        {
+          "week_end": "2026-09-12",
+          "new": 596.0,
+          "wow": 1.059,
+          "r_per_day": 0.00814
+        },
+        {
+          "week_end": "2026-09-19",
+          "new": 472.0,
+          "wow": 0.792,
+          "r_per_day": -0.03332
+        },
+        {
+          "week_end": "2026-09-26",
+          "new": 395.0,
+          "wow": 0.837,
+          "r_per_day": -0.02544
+        }
+      ],
+      "r0_blend_per_day": -0.02286,
+      "r0_blend_sd": 0.00671,
+      "B0_blend_level": 404.5,
+      "Rt_proxy_r0_blend": 0.688,
+      "halving_days_r0_blend": -30.3,
+      "r0_ewma_per_day": -0.01151,
+      "B0_fitted_level": 424.0,
+      "B0_raw_last_week": 395.0,
+      "obs_log_sd": 0.1111,
+      "Rt_proxy_r0": 0.833,
+      "halving_days_r0": -60.2,
+      "trailing_fits": {
+        "2wk": {
+          "r_per_day": -0.02544,
+          "weekly_ratio": 0.837,
+          "halving_days": -27.2,
+          "Rt_proxy": 0.657
+        },
+        "3wk": {
+          "r_per_day": -0.02938,
+          "weekly_ratio": 0.814,
+          "halving_days": -23.6,
+          "Rt_proxy": 0.612
+        },
+        "4wk": {
+          "r_per_day": -0.01852,
+          "weekly_ratio": 0.878,
+          "halving_days": -37.4,
+          "Rt_proxy": 0.741
+        },
+        "6wk": {
+          "r_per_day": -0.00857,
+          "weekly_ratio": 0.942,
+          "halving_days": -80.9,
+          "Rt_proxy": 0.874
+        }
+      },
+      "changepoint": {
+        "break_index": 7,
+        "sse": 0.0295,
+        "r_before": 0.00052,
+        "r_after": -0.02938,
+        "break_week_end": "2026-09-12",
+        "sse_no_break": 0.1032
+      }
+    },
+    "deaths": {
+      "weeks": [
+        {
+          "week_end": "2026-07-25",
+          "new": 475.0
+        },
+        {
+          "week_end": "2026-08-01",
+          "new": 252.0,
+          "wow": 0.531,
+          "r_per_day": -0.09056
+        },
+        {
+          "week_end": "2026-08-08",
+          "new": 303.0,
+          "wow": 1.202,
+          "r_per_day": 0.02633
+        },
+        {
+          "week_end": "2026-08-15",
+          "new": 365.0,
+          "wow": 1.205,
+          "r_per_day": 0.02659
+        },
+        {
+          "week_end": "2026-08-22",
+          "new": 317.0,
+          "wow": 0.868,
+          "r_per_day": -0.02014
+        },
+        {
+          "week_end": "2026-08-29",
+          "new": 269.0,
+          "wow": 0.849,
+          "r_per_day": -0.02346
+        },
+        {
+          "week_end": "2026-09-05",
+          "new": 264.0,
+          "wow": 0.981,
+          "r_per_day": -0.00268
+        },
+        {
+          "week_end": "2026-09-12",
+          "new": 300.0,
+          "wow": 1.136,
+          "r_per_day": 0.01826
+        },
+        {
+          "week_end": "2026-09-19",
+          "new": 224.0,
+          "wow": 0.747,
+          "r_per_day": -0.04173
+        },
+        {
+          "week_end": "2026-09-26",
+          "new": 202.0,
+          "wow": 0.902,
+          "r_per_day": -0.01477
+        }
+      ],
+      "r0_blend_per_day": -0.01803,
+      "r0_blend_sd": 0.00632,
+      "B0_blend_level": 206.4,
+      "Rt_proxy_r0_blend": 0.748,
+      "halving_days_r0_blend": -38.4,
+      "r0_ewma_per_day": -0.01296,
+      "B0_fitted_level": 208.6,
+      "B0_raw_last_week": 202.0,
+      "obs_log_sd": 0.0984,
+      "Rt_proxy_r0": 0.814,
+      "halving_days_r0": -53.5,
+      "trailing_fits": {
+        "2wk": {
+          "r_per_day": -0.01477,
+          "weekly_ratio": 0.902,
+          "halving_days": -46.9,
+          "Rt_proxy": 0.79
+        },
+        "3wk": {
+          "r_per_day": -0.02825,
+          "weekly_ratio": 0.821,
+          "halving_days": -24.5,
+          "Rt_proxy": 0.624
+        },
+        "4wk": {
+          "r_per_day": -0.01565,
+          "weekly_ratio": 0.896,
+          "halving_days": -44.3,
+          "Rt_proxy": 0.778
+        },
+        "6wk": {
+          "r_per_day": -0.01092,
+          "weekly_ratio": 0.926,
+          "halving_days": -63.5,
+          "Rt_proxy": 0.842
+        }
+      },
+      "changepoint": {
+        "break_index": 3,
+        "sse": 0.0478,
+        "r_before": 0.02646,
+        "r_after": -0.01204,
+        "break_week_end": "2026-08-15",
+        "sse_no_break": 0.1707
+      }
+    }
+  },
+  "anchor_date": "2026-09-26",
+  "anchor": {
+    "cases": 8067,
+    "deaths": 3901
+  },
+  "anchor_report_dates": {
+    "cases": "2026-09-26",
+    "deaths": "2026-09-26"
+  },
+  "horizons": [
+    {
+      "horizon": "+1",
+      "horizon_date": "2026-10-04",
+      "days_from_anchor": 8
+    },
+    {
+      "horizon": "+2",
+      "horizon_date": "2026-10-11",
+      "days_from_anchor": 15
+    },
+    {
+      "horizon": "+3",
+      "horizon_date": "2026-10-18",
+      "days_from_anchor": 22
+    },
+    {
+      "horizon": "+4",
+      "horizon_date": "2026-10-25",
+      "days_from_anchor": 29
+    }
+  ]
+}
