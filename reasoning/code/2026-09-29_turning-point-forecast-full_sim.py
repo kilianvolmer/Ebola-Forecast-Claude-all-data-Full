@@ -314,9 +314,31 @@ def run(seed=SEED, n=N_PATHS, over=None):
     return {m: {h: {e: counts[m][h][e] / n for e in EVENTS} for h in counts[m]} for m in counts}
 
 
+def structural_projection():
+    """Deterministic two-bloc path at the central parameters (no noise, no drift):
+    the 'central structural projection' quoted in the reasoning file."""
+    sA, sB = P["S_A_MEAN"], 1 - P["S_A_MEAN"]
+    d = P["DELTA_MEAN"]
+    rA, rB = R0_C - sB * d, R0_C + sA * d
+    rows = []
+    for _n, hd, t in HORIZ:
+        a, b = sA * math.exp(rA * t), sB * math.exp(rB * t)
+        tot = a + b
+        rows.append({"horizon_date": hd, "days": t, "share_A": round(a / tot, 3),
+                     "level_vs_now": round(tot, 3),
+                     "r_national": round((a * rA + b * rB) / tot, 5),
+                     "weekly_cases": round(B0_C * tot),
+                     "continuation_weekly_cases": round(B0_C * math.exp(R0_C * t)),
+                     "excess_vs_continuation": round(math.log(tot) - R0_C * t, 3)})
+    cross = math.log(sA / sB) / d
+    return {"r_A": round(rA, 5), "r_B": round(rB, 5),
+            "bloc_crossover_days": round(cross, 1), "rows": rows}
+
+
 if __name__ == "__main__":
     base = run()
     out = {"seed": SEED, "n_paths": N_PATHS, "params": P, "base": base,
+           "structural_projection": structural_projection(),
            "anchor": fit["anchor"], "anchor_date": fit["anchor_date"],
            "r0": {"cases": R0_C, "deaths": R0_D}, "B0": {"cases": B0_C, "deaths": B0_D},
            "sensitivity": {}}

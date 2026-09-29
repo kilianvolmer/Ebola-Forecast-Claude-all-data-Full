@@ -97,6 +97,53 @@
       }
     }
   },
+  "structural_projection": {
+    "r_A": -0.03821,
+    "r_B": 0.00219,
+    "bloc_crossover_days": 12.1,
+    "rows": [
+      {
+        "horizon_date": "2026-10-04",
+        "days": 8,
+        "share_A": 0.541,
+        "level_vs_now": 0.843,
+        "r_national": -0.01969,
+        "weekly_cases": 341,
+        "continuation_weekly_cases": 337,
+        "excess_vs_continuation": 0.013
+      },
+      {
+        "horizon_date": "2026-10-11",
+        "days": 15,
+        "share_A": 0.471,
+        "level_vs_now": 0.742,
+        "r_national": -0.01684,
+        "weekly_cases": 300,
+        "continuation_weekly_cases": 287,
+        "excess_vs_continuation": 0.045
+      },
+      {
+        "horizon_date": "2026-10-18",
+        "days": 22,
+        "share_A": 0.401,
+        "level_vs_now": 0.666,
+        "r_national": -0.01403,
+        "weekly_cases": 269,
+        "continuation_weekly_cases": 245,
+        "excess_vs_continuation": 0.097
+      },
+      {
+        "horizon_date": "2026-10-25",
+        "days": 29,
+        "share_A": 0.336,
+        "level_vs_now": 0.61,
+        "r_national": -0.01138,
+        "weekly_cases": 247,
+        "continuation_weekly_cases": 208,
+        "excess_vs_continuation": 0.168
+      }
+    ]
+  },
   "anchor": {
     "cases": 8067,
     "deaths": 3901
