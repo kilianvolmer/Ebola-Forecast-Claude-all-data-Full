@@ -87,6 +87,15 @@ for metric, a in (("cases", AC), ("deaths", AD_)):
         if k:
             chk(wdt >= prevw, "cumulative 90%% width widens %s k%d" % (metric, k))
         prevw = wdt
+    # at +2..+4 `new` is the 7-day increment ending the horizon, so it must be
+    # (a) smaller than the from-anchor growth implied by the cumulative medians and
+    # (b) consistent with them in the median: cum_k - cum_{k-1} == median 7-day new
+    for k in range(1, 4):
+        d = NUM[(metric, "cumulative", k)][9] - NUM[(metric, "cumulative", k - 1)][9]
+        nw = NUM[(metric, "new", k)][9]
+        chk(abs(d - nw) <= max(6, 0.06 * nw),
+            "+%d median 7-day new %d vs cumulative median step %d (%s)"
+            % (k + 1, nw, d, metric))
 # incident death:case ratio and cumulative CFR plausible
 for k in range(4):
     nc = NUM[("cases", "new", k)][9]

@@ -24,7 +24,7 @@ Code (re-runnable, seed `20261006`, pure standard-library Python — no numpy in
   Writes `…_draws.json`. Every judgment call is a named parameter in its `P` block.
 * `reasoning/code/2026-10-06_all-forecast-full_write_csv.py` — CSV writer (rounding and
   coherence enforcement only; **no forecast value is typed in**).
-* `reasoning/code/2026-10-06_all-forecast-full_validate.py` — **1,197 automated checks, all pass.**
+* `reasoning/code/2026-10-06_all-forecast-full_validate.py` — **1,203 automated checks, all pass.**
 * `reasoning/code/2026-10-06_all-forecast-full_score_prior.py` — scores the 2026-09-29 round
   against what the series has since recorded (§11).
 
@@ -353,36 +353,44 @@ N(+0.0003, 0.0008)/day — **positive** this round, because North Kivu (cumulati
 
 | | +1 (9 d) | +2 (16 d) | +3 (23 d) | +4 (30 d) |
 |---|---|---|---|---|
-| new cases | **540** [412 – 697] | 940 [704 – 1,228] | 1,323 [964 – 1,769] | **1,692** [1,198 – 2,329] |
+| **new** cases | **540** [412 – 697] | 398 [279 – 549] | 380 [248 – 562] | **366** [219 – 581] |
 | cumulative cases | 8,982 [8,854 – 9,139] | 9,382 [9,146 – 9,670] | 9,765 [9,406 – 10,211] | **10,134** [9,640 – 10,771] |
-| new deaths | **279** [216 – 354] | 479 [365 – 623] | 673 [498 – 896] | **858** [617 – 1,175] |
+| **new** deaths | **279** [216 – 354] | 200 [139 – 280] | 192 [124 – 284] | **184** [110 – 294] |
 | cumulative deaths | 4,359 [4,296 – 4,434] | 4,559 [4,445 – 4,703] | 4,753 [4,578 – 4,976] | **4,938** [4,697 – 5,255] |
 
-Brackets are 90% intervals. The `+1` increment covers **nine** days (2026-10-03 … 10-11);
-`new` at +2/+3/+4 in the CSV is the increment over the 7 days ending the horizon, so the table's
-`new` column is cumulative-from-anchor only at +1 — the CSV's `+2..+4` `new` rows are
-`940 − 540 = 400`, `1,323 − 940 = 383`, `1,692 − 1,323 = 369` in median terms.
+Brackets are 90% intervals. Exactly as the brief defines them, `new` at **+1** is the increase from
+the anchor (exclusive) to the horizon (inclusive) — a **nine-day** bridging interval,
+2026-10-03 … 10-11 — while `new` at **+2/+3/+4** is the increase over the **7 days ending** the
+horizon. The two types are read off one joint distribution: on every path
+`cumulative = anchor + Σ new daily`, so the cumulative medians step 8,982 → 9,382 → 9,765 → 10,134,
+i.e. by 400 / 383 / 369, against 7-day `new` medians of 398 / 380 / 366 (medians do not add
+exactly, which is why they differ by 2–3 cases).
 
-On a weekly-equivalent basis the median path runs **453 (observed) → 420 → 400 → 383 → 369**,
-ratios 0.927 / 0.952 / 0.958 / 0.963 — a continued but **flattening** decline averaging about
+On a weekly basis the median 7-day window path runs **453 (observed) → 418 → 398 → 380 → 366**,
+ratios 0.923 / 0.952 / 0.955 / 0.963 — a continued but **flattening** decline averaging about
 −5%/week, deliberately far shallower than the −9 to −10%/week the two steepest windows would
-give. Deaths run **228 → 217 → 200 → 194 → 185**. Implied incident death:case ratios
-**0.517 / 0.500 / 0.507 / 0.501**, inside [0.36, 0.64] and straddling the observed 7-day 0.503
-(deaths lag cases, so in a decline the observed ratio sits above `cfr_inc` = 0.494; the model
-reproduces that uplift path by path). Cumulative CFR drifts 0.4833 → 0.4853 → 0.4859 → 0.4867 →
-**0.4873**: a +0.4-point rise over 30 days, which is the North Kivu case-mix effect and nothing else.
+give. Deaths run **228 → 213 → 200 → 192 → 184** (ratios 0.934 / 0.939 / 0.960 / 0.958). Implied
+incident death:case ratios on the written rows are **0.517 / 0.503 / 0.505 / 0.503**, inside
+[0.36, 0.64] and straddling the observed 7-day 0.503 (deaths lag cases, so in a decline the
+observed ratio sits above `cfr_inc` = 0.494; the model reproduces that uplift path by path).
+Cumulative CFR drifts 0.4833 → 0.4853 → 0.4859 → 0.4867 → **0.4873**: a +0.4-point rise over
+30 days, which is the North Kivu case-mix effect and nothing else.
 
-**Interval width across horizons.** The 90% width of `new` (measured from the anchor, as the CSV
-reports it at +1 and as the cumulative does throughout) runs **285 → 524 → 805 → 1,131** for cases
-and **138 → 258 → 398 → 558** for deaths, and the cumulative widths are identical because
-`cumulative = anchor + Σ new` pathwise. Width grows sub-linearly in the horizon rather than
-∝√t, because three of the five variance sources — the level draw (sd 0.090), the across-window
-spread of β, and the ascertainment drift — act like *fixed* multiplicative or slope errors that
-accumulate with elapsed days, while the random walk grows as σ√t and the negative-binomial
-observation noise as √(counts). At `+1` the cumulative 90% interval equals anchor + the `new`
-90% interval at **every** quantile, which the validator checks at all 19 levels; beyond +1 the
-quantiles of the cumulative are **not** the sums of the `new` quantiles, because quantiles do not
-add — both are read off the same joint distribution path by path.
+**Interval width across horizons.** The **cumulative** 90% width runs **285 → 524 → 805 → 1,131**
+for cases and **138 → 258 → 398 → 558** for deaths — roughly quadrupling from +1 to +4 — because
+cumulative uncertainty *accumulates*: the level draw (sd 0.090), the across-window spread of β and
+the ascertainment drift act like fixed multiplicative or slope errors that compound with elapsed
+days, while the random walk grows as σ√t. The **new** 90% width behaves quite differently:
+285 → 270 → 314 → 362 for cases and 138 → 141 → 160 → 184 for deaths. It *drops* from +1 to +2
+simply because +1 spans nine days and +2 only seven, and thereafter grows slowly — on a log scale
+the 7-day window's predictive sd widens 0.169 → 0.206 → 0.249 → 0.297 for cases (0.168 → 0.299 for
+deaths), because a weekly total's dominant error components (the level draw, the window spread and
+negative-binomial observation noise) are present at every horizon and do **not** accumulate; what
+accumulates is only the random walk and the regime step. At `+1` the cumulative 90% interval equals
+anchor + the `new` 90% interval at **every** quantile, which the validator checks at all 19 levels,
+because there `new` *is* the from-anchor increment. Beyond +1 the quantiles of the cumulative are
+**not** sums of the `new` quantiles — quantiles do not add — and the validator instead checks that
+the cumulative **median** step matches the 7-day `new` median to within 6%.
 
 ---
 
@@ -671,9 +679,10 @@ row by row at all 19 levels.
 
 **Right-truncation magnitude, delay shape and metric difference, all three weighed.** Truncation is
 large for cases (only ~15% of the onset cohort is in the stream when the week closes) and moderate
-for deaths (~45%). The shape is **fast-then-dragged** rather than uniformly slow: 86% of the
-recoverable case backlog and 88% of the recoverable death backlog arrive inside week +1, with a
-thin tail from the dragged channel. The metric difference is structural, not assumed: deaths are
+for deaths (~45%). The shape is **fast-then-dragged** rather than uniformly slow: of the recoverable backlog
+(`unreported_this_week − still_unreported_+4` = 0.831 for cases and 0.523 for deaths), **61%** of
+cases and **83%** of deaths arrive inside week +1, and **89%** and **93%** within two weeks, with
+a thin tail from the dragged channel. The metric difference is structural, not assumed: deaths are
 detected at the moment they occur, cases several days after onset and — for **35.3%** of them,
 more than last round — only at death.
 
@@ -692,10 +701,11 @@ term in §5, not here.
 1. **Numbers ↔ turning points.** Both come from the *same* 100,000 paths. Every path's simulated
    7-day reported window at each horizon is classified into one of four regimes and the path
    weights are summed; no median is classified and no regime is imposed. The link is visible in
-   the arithmetic: the median weekly-equivalent path **453 → 420 → 400 → 383 → 369** sits inside
-   the `continued_trend` band at every horizon (bands 374–474, 352–464 … 301–449), which is why
-   `continued_trend` is the largest regime throughout (0.52–0.54); the +4 `peak_decline` threshold
-   of 300 is about 0.7 predictive sd below the +4 median, which is why `peak_decline` is 0.25; and
+   the arithmetic: the median 7-day window path **453 → 418 → 398 → 380 → 366** sits inside
+   the `continued_trend` band at every horizon (bands 374–474, 345–464, 321–456, 301–449), which is
+   why `continued_trend` is the largest regime throughout (0.52–0.54); the +4 `peak_decline`
+   threshold of 300 is 0.67 predictive log-sd below the +4 median (ln(300/366) = −0.199 against a
+   +4 window sd of 0.297), which is why `peak_decline` is 0.25; and
    the `reacceleration` threshold of 513 is a **fixed absolute level** (453·e^U), which is why that
    probability stays near 0.10 even as the median path descends — the widening predictive spread
    exactly offsets the descending centre, and at +4 it slightly overtakes it (0.10 → 0.11).
@@ -735,7 +745,7 @@ term in §5, not here.
    Second, **the recent dip is read in the light of 3.5 and is confirmed as real, not an artefact**:
    because the published series is confirmation-dated, the fall 591 → 501 → 375 was never a
    truncation artefact of the newest week, and the subsequent rebound to 453 is not a backlog
-   arrival either — the last four published days (76, 76, 66 and 53) carry no single-day increment
+   arrival either — the last four published days (53, 76, 76 and 66) carry no single-day increment
    above 99, the threshold above which a reconciliation batch would be visible. What 3.5 does say
    is that the cases *with onset* in the current week are overwhelmingly still to appear (only
    ~15% of that cohort is in the stream), which is why the model's anchor level is not shrunk below
@@ -743,8 +753,9 @@ term in §5, not here.
 5. **Spillover ↔ the rest.** Same anchor, same paths, same hotspot read, same `r_C` draws. The DRC
    trajectory enters each neighbour's probability twice. Through the shared daily prevalence factor
    `μ_C(t)/(453/7)`: the whole spillover surface falls as the §5 median path declines — the
-   realised `ANY_NEIGHBOUR` imported at +4 is 0.296 against the ≈0.31 the same hazard would give at
-   a flat anchor prevalence. And through the geography weights, which are the §3.2 hotspot read
+   simulated `ANY_NEIGHBOUR` imported at +4 is **0.296** against **0.328** = 1 − exp(−(0.0470 +
+   0.0459)·30/7), which the same hazards would give at a flat anchor prevalence. And through the
+   geography weights, which are the §3.2 hotspot read
    verbatim: Rwanda rises from 0.115 to 0.165 because North Kivu's front has moved to within
    148.6 road-minutes of Goma while that province's detection is visibly weakest; South Sudan,
    the Republic of the Congo and CAR are trimmed because Dungu, Bulu and Viadana have all gone
@@ -783,9 +794,10 @@ was a 7-day window of **453** against `W_now` 395 (ratio 1.147), which lands in 
    fit 0.25 — giving L0 = 62.98/day, between all three.
 2. **The BMA weights are flattened** from 0.30 on the two steepest short windows to 0.10–0.14
    across all eight, because those windows now misfit their own endpoint by 18–23%.
-3. **The central decline is shallower**: −5.0%/week on the weekly-equivalent median path against
-   last round's −5.3%, but starting from a level 7% higher, so the +4 cumulative-case median rises
-   from an implied ≈9,900 to **10,134**. The direct comparison at the shared date 2026-10-11:
+3. **The central decline is shallower**: about −5%/week on the median 7-day window path
+   (453 → 418 → 398 → 380 → 366) against last round's −5.3%, but starting from a level ~7% higher,
+   so the +4 cumulative-case median is **10,134** against the ≈9,880 the prior round's path would
+   have reached on 2026-11-01. The direct comparison at the shared date 2026-10-11:
    prior +2 median 8,872 [8,633 – 9,124] vs this round's +1 median **8,982** [8,854 – 9,139].
 4. **Intervals widened**: `ε_level` sd 0.070 → **0.090**, random-walk σ 0.020 → **0.023**,
    step probability 0.28 → **0.32** with step sd 0.016 → **0.018** — also responding to the
@@ -811,7 +823,7 @@ longer-span rate (19.3/day over 09-20 … 10-02) is below its early-September pe
 
 ## 12. Self-check
 
-`reasoning/code/2026-10-06_all-forecast-full_validate.py` runs **1,197 checks, all pass**:
+`reasoning/code/2026-10-06_all-forecast-full_validate.py` runs **1,203 checks, all pass**:
 
 * exact header strings on all five files; row counts **16 / 40 / 80 / 6 / 18**;
 * `forecast_date`, `anchor_date`, `days_from_anchor` and `horizon_date` identical across every CSV
@@ -823,9 +835,10 @@ longer-span rate (19.3/day over 09-20 … 10-02) is below its early-September pe
 * ascending `lo90 ≤ … ≤ lo10 ≤ median ≤ hi10 ≤ … ≤ hi90` on every banded row of all three interval
   files;
 * **numbers**: non-negative integers, cumulative ≥ anchor and non-decreasing across horizons at
-  every quantile, `+1` cumulative = anchor + `+1` new at **all 19** quantiles, 90% widths widening
-  with horizon for both metrics, incident death:case in [0.30, 0.70] and cumulative CFR in
-  [0.44, 0.53] at every horizon;
+  every quantile, `+1` cumulative = anchor + `+1` new at **all 19** quantiles, cumulative 90% widths
+  widening with horizon for both metrics, the `+2..+4` 7-day `new` medians matching the cumulative
+  median steps to within 6%, incident death:case in [0.30, 0.70] and cumulative CFR in [0.44, 0.53]
+  at every horizon;
 * **turning points**: `continued_trend + any_substantial_change = 1` and
   `any_substantial_change = plateau + peak_decline + reacceleration` **exactly** at 2 dp (the
   writer fixes `continued_trend` and absorbs the rounding residue in the largest of the other

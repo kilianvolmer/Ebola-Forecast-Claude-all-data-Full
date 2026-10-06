@@ -575,15 +575,29 @@ def quantiles(xs, integer=False):
         out.append(int(round(x)) if integer else x)
     return out
 
-NUM = {"cases": {"new": newC_h, "cumulative": cumC_h},
-       "deaths": {"new": newD_h, "cumulative": cumD_h}}
+# `new` per the brief: at +1 the increase from the anchor (exclusive) to the
+# horizon (inclusive) -- a 9-day bridging interval -- and at +2..+4 the increase
+# over the 7 DAYS ENDING at the horizon.  `cumulative` is anchor + the increase
+# from the anchor on the same path, so the two are read off one joint distribution.
+NEWSERIES = {"cases": [newC_h[0]] + [winC_h[k] for k in (1, 2, 3)],
+             "deaths": [newD_h[0]] + [winD_h[k] for k in (1, 2, 3)]}
+NUM = {"cases": {"new": NEWSERIES["cases"], "cumulative": cumC_h},
+       "deaths": {"new": NEWSERIES["deaths"], "cumulative": cumD_h}}
 numbers = {}
 for metric in ("cases", "deaths"):
     numbers[metric] = {}
     for typ in ("new", "cumulative"):
         numbers[metric][typ] = [quantiles(NUM[metric][typ][k], integer=True) for k in range(4)]
+# also keep the cumulative-from-anchor increments and the 7-day windows for the
+# reasoning file's weekly-equivalent path and interval-width discussion
+numbers_aux = {
+    "cases": {"from_anchor": [quantiles(newC_h[k], integer=True) for k in range(4)],
+              "window7": [quantiles(winC_h[k], integer=True) for k in range(4)]},
+    "deaths": {"from_anchor": [quantiles(newD_h[k], integer=True) for k in range(4)],
+               "window7": [quantiles(winD_h[k], integer=True) for k in range(4)]}}
 
-# enforce the pathwise identity at +1 exactly (cum = anchor + new on every path)
+# enforce the pathwise identity at +1 exactly (cum = anchor + new on every path;
+# at +1 `new` IS the from-anchor increment, so this is an exact identity there)
 anchor_of = {"cases": A_C, "deaths": A_D}
 for metric in ("cases", "deaths"):
     numbers[metric]["cumulative"][0] = [anchor_of[metric] + x
@@ -787,7 +801,7 @@ diag = {
         "p_local_given_import": PLOC, "m_secondary": MSEC,
         "n_spill": n_spill,
     },
-    "numbers": numbers, "turning_points": TP, "underreporting": UR,
+    "numbers": numbers, "numbers_aux": numbers_aux, "turning_points": TP, "underreporting": UR,
     "late_reporting": LRQ, "spillover": SP,
     "qnames": QNAMES,
 }
