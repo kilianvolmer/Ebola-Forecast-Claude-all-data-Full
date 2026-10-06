@@ -279,7 +279,7 @@ def main():
 
     # -------------------- sensitivity variants --------------------
     variants = {
-        "W_PERSIST=0.05": dict(W_PERSIST=0.05),
+        "W_PERSIST=0.00": dict(W_PERSIST=0.0),
         "W_PERSIST=0.45": dict(W_PERSIST=0.45),
         "r0 shallower (+0.004)": dict(R0_SHIFT=+0.004),
         "r0 steeper (-0.004)": dict(R0_SHIFT=-0.004),
