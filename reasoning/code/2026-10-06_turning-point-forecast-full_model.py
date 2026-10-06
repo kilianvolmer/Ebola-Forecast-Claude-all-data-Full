@@ -28,6 +28,12 @@ P = dict(
     # current rate" is taken as sqrt(se_RE^2 + tau^2) -- estimation error plus genuine
     # window-to-window disagreement.
     R0_SD_MODE="se_plus_tau",
+    R0_SD_INFLATE=1.4,   # the five trailing-window fits (14/21/28/42/56 d) span 0.037/day
+                         # for cases (+0.0210 to -0.0159) -- far more than their individual
+                         # standard errors.  sqrt(se_RE^2 + tau^2) understates how unsure we
+                         # are about "the current rate", and over-confidence in a single
+                         # short-window r0 is exactly how the 2026-09-29 round went wrong,
+                         # so the drawn anchor-rate sd is inflated by this factor.
     # B0 (the smoothed "now"): equal-weighted geometric mean of the last three 7-day
     # totals carried forward to the anchor at r0.  The equal-weight 3-week variant
     # minimised the rolling-origin dispersion of (m - r0) at every horizon in
@@ -55,13 +61,17 @@ P = dict(
                          # drift of each bloc's rate, per day-rate per week.
 
     # ---- a new front opening ------------------------------------------------
-    P_FLARE=0.25, FLARE_R=+0.018, FLARE_WEEKS=3,
+    P_FLARE=0.28, FLARE_R=+0.020, FLARE_WEEKS=3,
                          # Alimbongo (new HZ, 2 Oct), Fluvial Corridor / Sud Ubangi /
                          # Dungu preparedness calls repeated daily by INSP.
 
     # ---- sticky reporting-artefact regime (bends the reported curve) --------
-    REG_UP=+0.15, REG_DOWN=-0.13,
-    P_ENTER_UP=0.08, P_ENTER_DOWN=0.07, P_REG_PERSIST=0.55,   # per week
+    REG_UP=+0.18, REG_DOWN=-0.13,
+    P_ENTER_UP=0.10, P_ENTER_DOWN=0.07, P_REG_PERSIST=0.55,   # per week.  Asymmetric: the
+                         # declared national capacity is >4,700 samples/day against 323-474
+                         # actually analysed, and 1,132 of the 2,688 alerts raised on
+                         # 30 Sep went unverified, so an upward backlog unwind is the more
+                         # available artefact.
 
     # ---- the anchor week's own catch-up component ---------------------------
     P_ANCHOR_CATCHUP=0.35, ANCHOR_CATCHUP=0.07, CATCHUP_UNWIND_DAYS=10,
@@ -88,12 +98,20 @@ P = dict(
 
     # ---- deaths -------------------------------------------------------------
     DEATH_LAG=9,         # onset-to-death ~9.3 d (Nash et al., Lancet Infect Dis 2024)
-    W_LAG=0.75,          # share of the death-rate change inherited from the lagged case rate.
+    W_LAG=1.00,          # deaths follow the lagged case LEVEL one-for-one; all independent
+                         # death movement is carried by the deaths/cases ratio terms below.
                          # High because the weekly deaths/cases ratio has sat in 0.46-0.56 for
                          # nine weeks (0.50 in the anchor week), so deaths track cases with a
                          # lag rather than moving independently.
     RHO_CD=0.75,         # correlation of the drawn case / death anchor rates
-    P_DEATH_BACKFILL=0.10, DEATH_BACKFILL=+0.15,
+    RATIO_RW_SD=0.050,   # random-walk log-sd per week of the weekly deaths/cases ratio.
+                         # Observed weekly ratio over the last 8 weeks: .561 .543 .526 .471
+                         # .513 .477 .469 .503 -> log-sd 0.066; roughly half of that is the
+                         # week-level noise already modelled, the rest is treated as drift.
+    RATIO_DRIFT_SD=0.0015,  # per-day drift in the log ratio: post-mortem swabbing coverage
+                         # is a policy variable (22 of 38 confirmed deaths on 2 Oct, 57.9%,
+                         # were community deaths found by post-mortem swab).
+    P_DEATH_BACKFILL=0.12, DEATH_BACKFILL=+0.15,
 
     # ---- classification archetypes (per-day growth rates) -------------------
     # nearest-archetype (midpoint) partition of the net rate m = ln(L(t)/B0)/t.
@@ -135,8 +153,8 @@ def simulate(p, fit, npath, seed, horizons):
     T = max(horizons)
     r0c = fit["fits"]["cases"]["r0_random_effects"]
     r0d = fit["fits"]["deaths"]["r0_random_effects"]
-    sdc = math.hypot(fit["fits"]["cases"]["se_r0"], fit["fits"]["cases"]["tau"])
-    sdd = math.hypot(fit["fits"]["deaths"]["se_r0"], fit["fits"]["deaths"]["tau"])
+    sdc = math.hypot(fit["fits"]["cases"]["se_r0"], fit["fits"]["cases"]["tau"]) * p["R0_SD_INFLATE"]
+    sdd = math.hypot(fit["fits"]["deaths"]["se_r0"], fit["fits"]["deaths"]["tau"]) * p["R0_SD_INFLATE"]
     B0c = b0_from_fit(fit, "cases", r0c, p["B0_WEIGHTS"])
     B0d = b0_from_fit(fit, "deaths", r0d, p["B0_WEIGHTS"])
 
@@ -161,9 +179,12 @@ def simulate(p, fit, npath, seed, horizons):
     b0pert = np.exp(p["B0_LOG_SD_CLASS"] * rng.standard_normal(N))
     LA = sA * B0c * b0pert
     LB = (1 - sA) * B0c * b0pert
-    # death "own" component
-    rDown = rd0.copy()
-    LD = np.full(N, B0d) * b0pert
+    # death "own" component: an independent log-level path at the death anchor rate
+    lnB0d = math.log(B0d) + np.log(b0pert)
+    dCFR = rd0 - rc0                      # calibrating drift so rD(0) == r0_deaths
+    ratio = np.zeros(N)                   # log deaths/cases ratio deviation, random walk
+    ratio_drift = rng.normal(0.0, p["RATIO_DRIFT_SD"], N)
+    ratio_rw = p["RATIO_RW_SD"] / math.sqrt(7.0)
 
     # sticky artefact regime, shared by cases and deaths
     reg = np.zeros(N)                       # current log shift
@@ -174,9 +195,14 @@ def simulate(p, fit, npath, seed, horizons):
     catch = np.where(rng.random(N) < p["P_ANCHOR_CATCHUP"], p["ANCHOR_CATCHUP"], 0.0)
     dbf = np.where(rng.random(N) < p["P_DEATH_BACKFILL"], p["DEATH_BACKFILL"], 0.0)
 
-    rc_hist = np.zeros((T + 1, N), dtype=np.float32)
-    rc_hist[0] = rc0
-    outC, outD, outRC, outRD = {}, {}, {}, {}
+    # latent case LOG-LEVEL history: deaths are modelled as a lagged multiple of the case
+    # LEVEL (D(t) ~ kappa * C(t - LAG)), not as a lagged mixture of case RATES -- the level
+    # form is what a ~9-day onset-to-death lag actually implies and it is far more
+    # responsive, which is why deaths can inherit a case turn one lag later.
+    lc_hist = np.zeros((T + 1, N), dtype=np.float32)
+    lc0 = np.log(sA * B0c * b0pert + (1 - sA) * B0c * b0pert)
+    lc_hist[0] = lc0
+    outC, outD, outRC = {}, {}, {}
 
     for t in range(1, T + 1):
         rA = rA + dA + rw * rng.standard_normal(N)
@@ -185,15 +211,18 @@ def simulate(p, fit, npath, seed, horizons):
         LA = LA * np.exp(rA)
         LB = LB * np.exp(rB + np.where(fl, p["FLARE_R"], 0.0))
         tot = LA + LB
-        rc_t = np.log(tot / np.maximum(LA / np.exp(rA) + LB / np.exp(rB + np.where(fl, p["FLARE_R"], 0.0)), 1e-12))
-        rc_hist[t] = rc_t
+        lc_hist[t] = np.log(tot)
+        rc_t = lc_hist[t] - lc_hist[t - 1]
 
-        # death rate: own drift + lagged inheritance of the case-rate CHANGE
-        rDown = rDown + rw * rng.standard_normal(N)
-        lag = max(0, t - p["DEATH_LAG"])
-        inherit = rc_hist[lag] - rc_hist[0]
-        rD = (1 - p["W_LAG"]) * rDown + p["W_LAG"] * (rd0 + inherit)
-        LD = LD * np.exp(rD)
+        # deaths: W_LAG on the lagged case LEVEL, (1-W_LAG) on an own path at r0_deaths.
+        lag_i = t - p["DEATH_LAG"]
+        if lag_i >= 0:
+            lcl = lc_hist[lag_i]
+        else:
+            lcl = lc0 + rc0 * lag_i                      # pre-anchor extrapolation at rc0
+        ln_lagged = lnB0d + (lcl - (lc0 - rc0 * p["DEATH_LAG"])) + dCFR * t
+        ratio = ratio + ratio_drift + ratio_rw * rng.standard_normal(N)
+        LD = np.exp(ln_lagged + ratio)
 
         # artefact regime transitions
         u = rng.random(N)
@@ -212,7 +241,6 @@ def simulate(p, fit, npath, seed, horizons):
             outC[t] = tot * np.exp(reg) * unw * nC
             outD[t] = LD * np.exp(reg) * unw * dbf_t * nD
             outRC[t] = rc_t
-            outRD[t] = rD
 
     res = {"B0_cases": B0c, "B0_deaths": B0d, "r0_cases": r0c, "r0_deaths": r0d,
            "sd_r0_cases": sdc, "sd_r0_deaths": sdd,
