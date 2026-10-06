@@ -1,0 +1,1225 @@
+{
+ "B0_cases": 414.98663447170594,
+ "B0_deaths": 198.15422939433597,
+ "r0_cases": -0.008318348175186662,
+ "r0_deaths": -0.009959818308371008,
+ "sd_r0_cases": 0.004498897831510598,
+ "sd_r0_deaths": 0.003704576953197546,
+ "rt_proxy_cases": 0.8777791057262868,
+ "rt_proxy_deaths": 0.8548381083027368,
+ "npath": 300000,
+ "seed": 20261006,
+ "classes": {
+  "cases": {
+   "9": {
+    "peak_decline": 0.17515666666666665,
+    "continued_trend": 0.4867533333333333,
+    "plateau": 0.26947,
+    "reacceleration": 0.06862,
+    "any_substantial_change": 0.5132466666666666,
+    "m_mean": -0.008544284653363902,
+    "m_sd": 0.011262503317240475
+   },
+   "16": {
+    "peak_decline": 0.09616666666666666,
+    "continued_trend": 0.54632,
+    "plateau": 0.31210666666666664,
+    "reacceleration": 0.045406666666666665,
+    "any_substantial_change": 0.45367999999999997,
+    "m_mean": -0.007270400322879473,
+    "m_sd": 0.008990179252386989
+   },
+   "23": {
+    "peak_decline": 0.07373666666666667,
+    "continued_trend": 0.5456766666666667,
+    "plateau": 0.33424,
+    "reacceleration": 0.04634666666666667,
+    "any_substantial_change": 0.4543233333333333,
+    "m_mean": -0.006584844900487232,
+    "m_sd": 0.008611059822536299
+   },
+   "30": {
+    "peak_decline": 0.07213333333333333,
+    "continued_trend": 0.5361366666666667,
+    "plateau": 0.34445,
+    "reacceleration": 0.04728,
+    "any_substantial_change": 0.4638633333333333,
+    "m_mean": -0.006388645316140787,
+    "m_sd": 0.008618143057627963
+   }
+  },
+  "deaths": {
+   "9": {
+    "peak_decline": 0.17920333333333333,
+    "continued_trend": 0.5534866666666667,
+    "plateau": 0.22686666666666666,
+    "reacceleration": 0.04044333333333333,
+    "any_substantial_change": 0.4465133333333333,
+    "m_mean": -0.011053201158425415,
+    "m_sd": 0.010640535405614085
+   },
+   "16": {
+    "peak_decline": 0.07222666666666666,
+    "continued_trend": 0.6747066666666667,
+    "plateau": 0.2398,
+    "reacceleration": 0.013266666666666666,
+    "any_substantial_change": 0.3252933333333333,
+    "m_mean": -0.009734405684169957,
+    "m_sd": 0.007579845694190768
+   },
+   "23": {
+    "peak_decline": 0.03732666666666667,
+    "continued_trend": 0.7106166666666667,
+    "plateau": 0.24660666666666667,
+    "reacceleration": 0.00545,
+    "any_substantial_change": 0.2893833333333333,
+    "m_mean": -0.009178061721159564,
+    "m_sd": 0.006468720486219455
+   },
+   "30": {
+    "peak_decline": 0.027533333333333333,
+    "continued_trend": 0.7034733333333333,
+    "plateau": 0.26433666666666666,
+    "reacceleration": 0.004656666666666667,
+    "any_substantial_change": 0.2965266666666667,
+    "m_mean": -0.008731967868430768,
+    "m_sd": 0.0062402031297055125
+   }
+  }
+ },
+ "bands": {
+  "cases": {
+   "peak_cont": -0.018818348175186662,
+   "cont_plat": -0.004159174087593331,
+   "plat_reacc": 0.00825,
+   "arch_peak": -0.029318348175186665
+  },
+  "deaths": {
+   "peak_cont": -0.020459818308371007,
+   "cont_plat": -0.004979909154185504,
+   "plat_reacc": 0.00825,
+   "arch_peak": -0.03095981830837101
+  }
+ },
+ "quantiles": {
+  "cases": {
+   "9": [
+    326.19280697441775,
+    359.3626766033989,
+    383.7434741515553,
+    410.0886969621531,
+    455.16688850052503
+   ],
+   "16": [
+    293.03726730566916,
+    334.9602213423312,
+    368.4828334516356,
+    405.99563006778914,
+    470.2501419850364
+   ],
+   "23": [
+    259.2899445530591,
+    311.60147676425646,
+    355.0664502799817,
+    406.4514591552898,
+    497.8368866440743
+   ],
+   "30": [
+    225.31439663174336,
+    287.45748400223613,
+    341.1741102972045,
+    406.44889006972954,
+    527.4574609862274
+   ]
+  },
+  "deaths": {
+   "9": [
+    153.82198034740568,
+    168.50644049722655,
+    178.9939859345388,
+    190.44517173585237,
+    210.95555252662058
+   ],
+   "16": [
+    139.77521062946315,
+    156.3716440823177,
+    168.9135609673276,
+    183.20355360478965,
+    208.54670749425566
+   ],
+   "23": [
+    126.21215873748018,
+    145.0987789399403,
+    159.97143271128982,
+    176.87752537880172,
+    205.87475818110408
+   ],
+   "30": [
+    112.75512465942332,
+    134.32737751486954,
+    151.94802189762487,
+    172.62000207458925,
+    208.57703916074203
+   ]
+  }
+ },
+ "params": {
+  "R0_SD_MODE": "se_plus_tau",
+  "B0_WEIGHTS": [
+   0.3333333333333333,
+   0.3333333333333333,
+   0.3333333333333333
+  ],
+  "S_A_MEAN": 0.664,
+  "S_A_SD": 0.05,
+  "DELTA_MEAN": 0.016,
+  "DELTA_SD": 0.011,
+  "RW_SD": 0.0055,
+  "P_A_IMPROVE": 0.55,
+  "A_DRIFT_DOWN": -0.0012,
+  "A_DRIFT_UP": 0.001,
+  "P_B_IMPROVE": 0.45,
+  "B_DRIFT_DOWN": -0.0035,
+  "B_DRIFT_UP": 0.002,
+  "P_FLARE": 0.25,
+  "FLARE_R": 0.018,
+  "FLARE_WEEKS": 3,
+  "REG_UP": 0.15,
+  "REG_DOWN": -0.13,
+  "P_ENTER_UP": 0.08,
+  "P_ENTER_DOWN": 0.07,
+  "P_REG_PERSIST": 0.55,
+  "P_ANCHOR_CATCHUP": 0.35,
+  "ANCHOR_CATCHUP": 0.07,
+  "CATCHUP_UNWIND_DAYS": 10,
+  "SIGMA_W": 0.22,
+  "W_PERSIST": 0.05,
+  "B0_LOG_SD_CLASS": 0.035,
+  "DEATH_LAG": 9,
+  "W_LAG": 0.75,
+  "RHO_CD": 0.75,
+  "P_DEATH_BACKFILL": 0.1,
+  "DEATH_BACKFILL": 0.15,
+  "ARCH_PLAT": 0.0,
+  "PEAK_DROP": 0.021,
+  "ARCH_REACC": 0.0165,
+  "GI_MEAN": 15.3,
+  "GI_SD": 9.3
+ },
+ "horizons": [
+  {
+   "horizon": "+1",
+   "horizon_date": "2026-10-11",
+   "days_from_anchor": 9
+  },
+  {
+   "horizon": "+2",
+   "horizon_date": "2026-10-18",
+   "days_from_anchor": 16
+  },
+  {
+   "horizon": "+3",
+   "horizon_date": "2026-10-25",
+   "days_from_anchor": 23
+  },
+  {
+   "horizon": "+4",
+   "horizon_date": "2026-11-01",
+   "days_from_anchor": 30
+  }
+ ],
+ "sensitivity": {
+  "W_PERSIST=0.05": {
+   "cases": {
+    "9": {
+     "continued_trend": 0.487,
+     "plateau": 0.269,
+     "peak_decline": 0.175,
+     "reacceleration": 0.069,
+     "any_substantial_change": 0.513
+    },
+    "16": {
+     "continued_trend": 0.546,
+     "plateau": 0.312,
+     "peak_decline": 0.097,
+     "reacceleration": 0.046,
+     "any_substantial_change": 0.454
+    },
+    "23": {
+     "continued_trend": 0.545,
+     "plateau": 0.334,
+     "peak_decline": 0.075,
+     "reacceleration": 0.047,
+     "any_substantial_change": 0.455
+    },
+    "30": {
+     "continued_trend": 0.537,
+     "plateau": 0.344,
+     "peak_decline": 0.072,
+     "reacceleration": 0.048,
+     "any_substantial_change": 0.463
+    }
+   },
+   "deaths": {
+    "9": {
+     "continued_trend": 0.553,
+     "plateau": 0.227,
+     "peak_decline": 0.18,
+     "reacceleration": 0.04,
+     "any_substantial_change": 0.447
+    },
+    "16": {
+     "continued_trend": 0.676,
+     "plateau": 0.238,
+     "peak_decline": 0.073,
+     "reacceleration": 0.013,
+     "any_substantial_change": 0.324
+    },
+    "23": {
+     "continued_trend": 0.713,
+     "plateau": 0.246,
+     "peak_decline": 0.037,
+     "reacceleration": 0.005,
+     "any_substantial_change": 0.287
+    },
+    "30": {
+     "continued_trend": 0.704,
+     "plateau": 0.264,
+     "peak_decline": 0.027,
+     "reacceleration": 0.005,
+     "any_substantial_change": 0.296
+    }
+   }
+  },
+  "W_PERSIST=0.45": {
+   "cases": {
+    "9": {
+     "continued_trend": 0.296,
+     "plateau": 0.219,
+     "peak_decline": 0.295,
+     "reacceleration": 0.19,
+     "any_substantial_change": 0.704
+    },
+    "16": {
+     "continued_trend": 0.421,
+     "plateau": 0.293,
+     "peak_decline": 0.179,
+     "reacceleration": 0.107,
+     "any_substantial_change": 0.579
+    },
+    "23": {
+     "continued_trend": 0.474,
+     "plateau": 0.323,
+     "peak_decline": 0.122,
+     "reacceleration": 0.081,
+     "any_substantial_change": 0.526
+    },
+    "30": {
+     "continued_trend": 0.494,
+     "plateau": 0.335,
+     "peak_decline": 0.102,
+     "reacceleration": 0.069,
+     "any_substantial_change": 0.506
+    }
+   },
+   "deaths": {
+    "9": {
+     "continued_trend": 0.319,
+     "plateau": 0.219,
+     "peak_decline": 0.31,
+     "reacceleration": 0.151,
+     "any_substantial_change": 0.681
+    },
+    "16": {
+     "continued_trend": 0.488,
+     "plateau": 0.274,
+     "peak_decline": 0.177,
+     "reacceleration": 0.061,
+     "any_substantial_change": 0.512
+    },
+    "23": {
+     "continued_trend": 0.59,
+     "plateau": 0.287,
+     "peak_decline": 0.098,
+     "reacceleration": 0.025,
+     "any_substantial_change": 0.41
+    },
+    "30": {
+     "continued_trend": 0.624,
+     "plateau": 0.296,
+     "peak_decline": 0.064,
+     "reacceleration": 0.016,
+     "any_substantial_change": 0.376
+    }
+   }
+  },
+  "r0 shallower (+0.004)": {
+   "cases": {
+    "9": {
+     "continued_trend": 0.417,
+     "plateau": 0.285,
+     "peak_decline": 0.175,
+     "reacceleration": 0.123,
+     "any_substantial_change": 0.583
+    },
+    "16": {
+     "continued_trend": 0.46,
+     "plateau": 0.341,
+     "peak_decline": 0.097,
+     "reacceleration": 0.102,
+     "any_substantial_change": 0.54
+    },
+    "23": {
+     "continued_trend": 0.455,
+     "plateau": 0.365,
+     "peak_decline": 0.075,
+     "reacceleration": 0.106,
+     "any_substantial_change": 0.545
+    },
+    "30": {
+     "continued_trend": 0.445,
+     "plateau": 0.374,
+     "peak_decline": 0.072,
+     "reacceleration": 0.108,
+     "any_substantial_change": 0.555
+    }
+   },
+   "deaths": {
+    "9": {
+     "continued_trend": 0.486,
+     "plateau": 0.258,
+     "peak_decline": 0.18,
+     "reacceleration": 0.075,
+     "any_substantial_change": 0.514
+    },
+    "16": {
+     "continued_trend": 0.585,
+     "plateau": 0.302,
+     "peak_decline": 0.073,
+     "reacceleration": 0.04,
+     "any_substantial_change": 0.415
+    },
+    "23": {
+     "continued_trend": 0.605,
+     "plateau": 0.336,
+     "peak_decline": 0.037,
+     "reacceleration": 0.022,
+     "any_substantial_change": 0.395
+    },
+    "30": {
+     "continued_trend": 0.591,
+     "plateau": 0.36,
+     "peak_decline": 0.027,
+     "reacceleration": 0.022,
+     "any_substantial_change": 0.409
+    }
+   }
+  },
+  "r0 steeper (-0.004)": {
+   "cases": {
+    "9": {
+     "continued_trend": 0.551,
+     "plateau": 0.238,
+     "peak_decline": 0.175,
+     "reacceleration": 0.036,
+     "any_substantial_change": 0.449
+    },
+    "16": {
+     "continued_trend": 0.624,
+     "plateau": 0.26,
+     "peak_decline": 0.097,
+     "reacceleration": 0.019,
+     "any_substantial_change": 0.376
+    },
+    "23": {
+     "continued_trend": 0.629,
+     "plateau": 0.279,
+     "peak_decline": 0.075,
+     "reacceleration": 0.018,
+     "any_substantial_change": 0.371
+    },
+    "30": {
+     "continued_trend": 0.621,
+     "plateau": 0.289,
+     "peak_decline": 0.072,
+     "reacceleration": 0.018,
+     "any_substantial_change": 0.379
+    }
+   },
+   "deaths": {
+    "9": {
+     "continued_trend": 0.61,
+     "plateau": 0.19,
+     "peak_decline": 0.18,
+     "reacceleration": 0.02,
+     "any_substantial_change": 0.39
+    },
+    "16": {
+     "continued_trend": 0.749,
+     "plateau": 0.175,
+     "peak_decline": 0.073,
+     "reacceleration": 0.003,
+     "any_substantial_change": 0.251
+    },
+    "23": {
+     "continued_trend": 0.796,
+     "plateau": 0.166,
+     "peak_decline": 0.037,
+     "reacceleration": 0.001,
+     "any_substantial_change": 0.204
+    },
+    "30": {
+     "continued_trend": 0.797,
+     "plateau": 0.175,
+     "peak_decline": 0.027,
+     "reacceleration": 0.001,
+     "any_substantial_change": 0.203
+    }
+   }
+  },
+  "DELTA=0.008": {
+   "cases": {
+    "9": {
+     "continued_trend": 0.491,
+     "plateau": 0.264,
+     "peak_decline": 0.18,
+     "reacceleration": 0.065,
+     "any_substantial_change": 0.509
+    },
+    "16": {
+     "continued_trend": 0.559,
+     "plateau": 0.297,
+     "peak_decline": 0.105,
+     "reacceleration": 0.039,
+     "any_substantial_change": 0.441
+    },
+    "23": {
+     "continued_trend": 0.568,
+     "plateau": 0.313,
+     "peak_decline": 0.083,
+     "reacceleration": 0.036,
+     "any_substantial_change": 0.432
+    },
+    "30": {
+     "continued_trend": 0.564,
+     "plateau": 0.319,
+     "peak_decline": 0.082,
+     "reacceleration": 0.034,
+     "any_substantial_change": 0.436
+    }
+   },
+   "deaths": {
+    "9": {
+     "continued_trend": 0.553,
+     "plateau": 0.227,
+     "peak_decline": 0.18,
+     "reacceleration": 0.04,
+     "any_substantial_change": 0.447
+    },
+    "16": {
+     "continued_trend": 0.677,
+     "plateau": 0.236,
+     "peak_decline": 0.074,
+     "reacceleration": 0.013,
+     "any_substantial_change": 0.323
+    },
+    "23": {
+     "continued_trend": 0.721,
+     "plateau": 0.236,
+     "peak_decline": 0.039,
+     "reacceleration": 0.004,
+     "any_substantial_change": 0.279
+    },
+    "30": {
+     "continued_trend": 0.719,
+     "plateau": 0.247,
+     "peak_decline": 0.03,
+     "reacceleration": 0.004,
+     "any_substantial_change": 0.281
+    }
+   }
+  },
+  "DELTA=0.030": {
+   "cases": {
+    "9": {
+     "continued_trend": 0.477,
+     "plateau": 0.286,
+     "peak_decline": 0.158,
+     "reacceleration": 0.079,
+     "any_substantial_change": 0.523
+    },
+    "16": {
+     "continued_trend": 0.507,
+     "plateau": 0.349,
+     "peak_decline": 0.076,
+     "reacceleration": 0.068,
+     "any_substantial_change": 0.493
+    },
+    "23": {
+     "continued_trend": 0.478,
+     "plateau": 0.387,
+     "peak_decline": 0.052,
+     "reacceleration": 0.083,
+     "any_substantial_change": 0.522
+    },
+    "30": {
+     "continued_trend": 0.449,
+     "plateau": 0.406,
+     "peak_decline": 0.048,
+     "reacceleration": 0.097,
+     "any_substantial_change": 0.551
+    }
+   },
+   "deaths": {
+    "9": {
+     "continued_trend": 0.553,
+     "plateau": 0.227,
+     "peak_decline": 0.18,
+     "reacceleration": 0.04,
+     "any_substantial_change": 0.447
+    },
+    "16": {
+     "continued_trend": 0.67,
+     "plateau": 0.246,
+     "peak_decline": 0.07,
+     "reacceleration": 0.014,
+     "any_substantial_change": 0.33
+    },
+    "23": {
+     "continued_trend": 0.689,
+     "plateau": 0.273,
+     "peak_decline": 0.031,
+     "reacceleration": 0.007,
+     "any_substantial_change": 0.311
+    },
+    "30": {
+     "continued_trend": 0.654,
+     "plateau": 0.317,
+     "peak_decline": 0.02,
+     "reacceleration": 0.009,
+     "any_substantial_change": 0.346
+    }
+   }
+  },
+  "RW_SD=0.0075": {
+   "cases": {
+    "9": {
+     "continued_trend": 0.475,
+     "plateau": 0.269,
+     "peak_decline": 0.181,
+     "reacceleration": 0.074,
+     "any_substantial_change": 0.525
+    },
+    "16": {
+     "continued_trend": 0.518,
+     "plateau": 0.313,
+     "peak_decline": 0.112,
+     "reacceleration": 0.056,
+     "any_substantial_change": 0.482
+    },
+    "23": {
+     "continued_trend": 0.507,
+     "plateau": 0.334,
+     "peak_decline": 0.094,
+     "reacceleration": 0.064,
+     "any_substantial_change": 0.493
+    },
+    "30": {
+     "continued_trend": 0.49,
+     "plateau": 0.344,
+     "peak_decline": 0.095,
+     "reacceleration": 0.071,
+     "any_substantial_change": 0.51
+    }
+   },
+   "deaths": {
+    "9": {
+     "continued_trend": 0.551,
+     "plateau": 0.228,
+     "peak_decline": 0.182,
+     "reacceleration": 0.04,
+     "any_substantial_change": 0.449
+    },
+    "16": {
+     "continued_trend": 0.667,
+     "plateau": 0.242,
+     "peak_decline": 0.077,
+     "reacceleration": 0.014,
+     "any_substantial_change": 0.333
+    },
+    "23": {
+     "continued_trend": 0.694,
+     "plateau": 0.256,
+     "peak_decline": 0.043,
+     "reacceleration": 0.007,
+     "any_substantial_change": 0.306
+    },
+    "30": {
+     "continued_trend": 0.674,
+     "plateau": 0.28,
+     "peak_decline": 0.038,
+     "reacceleration": 0.008,
+     "any_substantial_change": 0.326
+    }
+   }
+  },
+  "RW_SD=0.0025": {
+   "cases": {
+    "9": {
+     "continued_trend": 0.5,
+     "plateau": 0.268,
+     "peak_decline": 0.168,
+     "reacceleration": 0.064,
+     "any_substantial_change": 0.5
+    },
+    "16": {
+     "continued_trend": 0.576,
+     "plateau": 0.307,
+     "peak_decline": 0.081,
+     "reacceleration": 0.036,
+     "any_substantial_change": 0.424
+    },
+    "23": {
+     "continued_trend": 0.588,
+     "plateau": 0.327,
+     "peak_decline": 0.053,
+     "reacceleration": 0.031,
+     "any_substantial_change": 0.412
+    },
+    "30": {
+     "continued_trend": 0.594,
+     "plateau": 0.332,
+     "peak_decline": 0.047,
+     "reacceleration": 0.027,
+     "any_substantial_change": 0.406
+    }
+   },
+   "deaths": {
+    "9": {
+     "continued_trend": 0.556,
+     "plateau": 0.226,
+     "peak_decline": 0.179,
+     "reacceleration": 0.04,
+     "any_substantial_change": 0.444
+    },
+    "16": {
+     "continued_trend": 0.684,
+     "plateau": 0.235,
+     "peak_decline": 0.069,
+     "reacceleration": 0.012,
+     "any_substantial_change": 0.316
+    },
+    "23": {
+     "continued_trend": 0.731,
+     "plateau": 0.235,
+     "peak_decline": 0.03,
+     "reacceleration": 0.004,
+     "any_substantial_change": 0.269
+    },
+    "30": {
+     "continued_trend": 0.735,
+     "plateau": 0.245,
+     "peak_decline": 0.018,
+     "reacceleration": 0.002,
+     "any_substantial_change": 0.265
+    }
+   }
+  },
+  "artefact regime off": {
+   "cases": {
+    "9": {
+     "continued_trend": 0.529,
+     "plateau": 0.277,
+     "peak_decline": 0.154,
+     "reacceleration": 0.04,
+     "any_substantial_change": 0.471
+    },
+    "16": {
+     "continued_trend": 0.579,
+     "plateau": 0.31,
+     "peak_decline": 0.082,
+     "reacceleration": 0.029,
+     "any_substantial_change": 0.421
+    },
+    "23": {
+     "continued_trend": 0.567,
+     "plateau": 0.33,
+     "peak_decline": 0.067,
+     "reacceleration": 0.037,
+     "any_substantial_change": 0.433
+    },
+    "30": {
+     "continued_trend": 0.551,
+     "plateau": 0.341,
+     "peak_decline": 0.068,
+     "reacceleration": 0.041,
+     "any_substantial_change": 0.449
+    }
+   },
+   "deaths": {
+    "9": {
+     "continued_trend": 0.605,
+     "plateau": 0.22,
+     "peak_decline": 0.157,
+     "reacceleration": 0.017,
+     "any_substantial_change": 0.395
+    },
+    "16": {
+     "continued_trend": 0.734,
+     "plateau": 0.211,
+     "peak_decline": 0.051,
+     "reacceleration": 0.005,
+     "any_substantial_change": 0.266
+    },
+    "23": {
+     "continued_trend": 0.753,
+     "plateau": 0.219,
+     "peak_decline": 0.025,
+     "reacceleration": 0.002,
+     "any_substantial_change": 0.247
+    },
+    "30": {
+     "continued_trend": 0.731,
+     "plateau": 0.246,
+     "peak_decline": 0.021,
+     "reacceleration": 0.002,
+     "any_substantial_change": 0.269
+    }
+   }
+  },
+  "artefact regime x2": {
+   "cases": {
+    "9": {
+     "continued_trend": 0.449,
+     "plateau": 0.265,
+     "peak_decline": 0.192,
+     "reacceleration": 0.095,
+     "any_substantial_change": 0.551
+    },
+    "16": {
+     "continued_trend": 0.519,
+     "plateau": 0.315,
+     "peak_decline": 0.109,
+     "reacceleration": 0.058,
+     "any_substantial_change": 0.481
+    },
+    "23": {
+     "continued_trend": 0.53,
+     "plateau": 0.335,
+     "peak_decline": 0.081,
+     "reacceleration": 0.054,
+     "any_substantial_change": 0.47
+    },
+    "30": {
+     "continued_trend": 0.526,
+     "plateau": 0.346,
+     "peak_decline": 0.076,
+     "reacceleration": 0.053,
+     "any_substantial_change": 0.474
+    }
+   },
+   "deaths": {
+    "9": {
+     "continued_trend": 0.505,
+     "plateau": 0.234,
+     "peak_decline": 0.2,
+     "reacceleration": 0.061,
+     "any_substantial_change": 0.495
+    },
+    "16": {
+     "continued_trend": 0.631,
+     "plateau": 0.26,
+     "peak_decline": 0.089,
+     "reacceleration": 0.019,
+     "any_substantial_change": 0.369
+    },
+    "23": {
+     "continued_trend": 0.682,
+     "plateau": 0.265,
+     "peak_decline": 0.046,
+     "reacceleration": 0.007,
+     "any_substantial_change": 0.318
+    },
+    "30": {
+     "continued_trend": 0.686,
+     "plateau": 0.277,
+     "peak_decline": 0.031,
+     "reacceleration": 0.006,
+     "any_substantial_change": 0.314
+    }
+   }
+  },
+  "P_B_IMPROVE=0.25": {
+   "cases": {
+    "9": {
+     "continued_trend": 0.484,
+     "plateau": 0.277,
+     "peak_decline": 0.168,
+     "reacceleration": 0.071,
+     "any_substantial_change": 0.516
+    },
+    "16": {
+     "continued_trend": 0.535,
+     "plateau": 0.329,
+     "peak_decline": 0.085,
+     "reacceleration": 0.051,
+     "any_substantial_change": 0.465
+    },
+    "23": {
+     "continued_trend": 0.522,
+     "plateau": 0.361,
+     "peak_decline": 0.061,
+     "reacceleration": 0.056,
+     "any_substantial_change": 0.478
+    },
+    "30": {
+     "continued_trend": 0.504,
+     "plateau": 0.383,
+     "peak_decline": 0.054,
+     "reacceleration": 0.059,
+     "any_substantial_change": 0.496
+    }
+   },
+   "deaths": {
+    "9": {
+     "continued_trend": 0.553,
+     "plateau": 0.227,
+     "peak_decline": 0.18,
+     "reacceleration": 0.04,
+     "any_substantial_change": 0.447
+    },
+    "16": {
+     "continued_trend": 0.674,
+     "plateau": 0.241,
+     "peak_decline": 0.072,
+     "reacceleration": 0.013,
+     "any_substantial_change": 0.326
+    },
+    "23": {
+     "continued_trend": 0.705,
+     "plateau": 0.256,
+     "peak_decline": 0.034,
+     "reacceleration": 0.005,
+     "any_substantial_change": 0.295
+    },
+    "30": {
+     "continued_trend": 0.687,
+     "plateau": 0.284,
+     "peak_decline": 0.023,
+     "reacceleration": 0.005,
+     "any_substantial_change": 0.313
+    }
+   }
+  },
+  "P_B_IMPROVE=0.70": {
+   "cases": {
+    "9": {
+     "continued_trend": 0.491,
+     "plateau": 0.261,
+     "peak_decline": 0.183,
+     "reacceleration": 0.065,
+     "any_substantial_change": 0.509
+    },
+    "16": {
+     "continued_trend": 0.562,
+     "plateau": 0.29,
+     "peak_decline": 0.11,
+     "reacceleration": 0.039,
+     "any_substantial_change": 0.438
+    },
+    "23": {
+     "continued_trend": 0.574,
+     "plateau": 0.3,
+     "peak_decline": 0.091,
+     "reacceleration": 0.035,
+     "any_substantial_change": 0.426
+    },
+    "30": {
+     "continued_trend": 0.58,
+     "plateau": 0.294,
+     "peak_decline": 0.094,
+     "reacceleration": 0.033,
+     "any_substantial_change": 0.42
+    }
+   },
+   "deaths": {
+    "9": {
+     "continued_trend": 0.553,
+     "plateau": 0.227,
+     "peak_decline": 0.18,
+     "reacceleration": 0.04,
+     "any_substantial_change": 0.447
+    },
+    "16": {
+     "continued_trend": 0.678,
+     "plateau": 0.235,
+     "peak_decline": 0.075,
+     "reacceleration": 0.013,
+     "any_substantial_change": 0.322
+    },
+    "23": {
+     "continued_trend": 0.722,
+     "plateau": 0.233,
+     "peak_decline": 0.04,
+     "reacceleration": 0.004,
+     "any_substantial_change": 0.278
+    },
+    "30": {
+     "continued_trend": 0.725,
+     "plateau": 0.239,
+     "peak_decline": 0.032,
+     "reacceleration": 0.004,
+     "any_substantial_change": 0.275
+    }
+   }
+  },
+  "no anchor catch-up": {
+   "cases": {
+    "9": {
+     "continued_trend": 0.473,
+     "plateau": 0.327,
+     "peak_decline": 0.111,
+     "reacceleration": 0.09,
+     "any_substantial_change": 0.527
+    },
+    "16": {
+     "continued_trend": 0.52,
+     "plateau": 0.358,
+     "peak_decline": 0.063,
+     "reacceleration": 0.059,
+     "any_substantial_change": 0.48
+    },
+    "23": {
+     "continued_trend": 0.519,
+     "plateau": 0.37,
+     "peak_decline": 0.055,
+     "reacceleration": 0.057,
+     "any_substantial_change": 0.481
+    },
+    "30": {
+     "continued_trend": 0.515,
+     "plateau": 0.371,
+     "peak_decline": 0.058,
+     "reacceleration": 0.056,
+     "any_substantial_change": 0.485
+    }
+   },
+   "deaths": {
+    "9": {
+     "continued_trend": 0.554,
+     "plateau": 0.283,
+     "peak_decline": 0.11,
+     "reacceleration": 0.053,
+     "any_substantial_change": 0.446
+    },
+    "16": {
+     "continued_trend": 0.65,
+     "plateau": 0.291,
+     "peak_decline": 0.041,
+     "reacceleration": 0.018,
+     "any_substantial_change": 0.35
+    },
+    "23": {
+     "continued_trend": 0.68,
+     "plateau": 0.292,
+     "peak_decline": 0.021,
+     "reacceleration": 0.007,
+     "any_substantial_change": 0.32
+    },
+    "30": {
+     "continued_trend": 0.674,
+     "plateau": 0.303,
+     "peak_decline": 0.017,
+     "reacceleration": 0.006,
+     "any_substantial_change": 0.326
+    }
+   }
+  },
+  "catch-up 0.60/0.12": {
+   "cases": {
+    "9": {
+     "continued_trend": 0.444,
+     "plateau": 0.18,
+     "peak_decline": 0.333,
+     "reacceleration": 0.043,
+     "any_substantial_change": 0.556
+    },
+    "16": {
+     "continued_trend": 0.556,
+     "plateau": 0.229,
+     "peak_decline": 0.186,
+     "reacceleration": 0.029,
+     "any_substantial_change": 0.444
+    },
+    "23": {
+     "continued_trend": 0.574,
+     "plateau": 0.268,
+     "peak_decline": 0.125,
+     "reacceleration": 0.032,
+     "any_substantial_change": 0.426
+    },
+    "30": {
+     "continued_trend": 0.567,
+     "plateau": 0.291,
+     "peak_decline": 0.107,
+     "reacceleration": 0.035,
+     "any_substantial_change": 0.433
+    }
+   },
+   "deaths": {
+    "9": {
+     "continued_trend": 0.469,
+     "plateau": 0.149,
+     "peak_decline": 0.358,
+     "reacceleration": 0.024,
+     "any_substantial_change": 0.531
+    },
+    "16": {
+     "continued_trend": 0.661,
+     "plateau": 0.161,
+     "peak_decline": 0.17,
+     "reacceleration": 0.008,
+     "any_substantial_change": 0.339
+    },
+    "23": {
+     "continued_trend": 0.74,
+     "plateau": 0.173,
+     "peak_decline": 0.084,
+     "reacceleration": 0.003,
+     "any_substantial_change": 0.26
+    },
+    "30": {
+     "continued_trend": 0.744,
+     "plateau": 0.199,
+     "peak_decline": 0.055,
+     "reacceleration": 0.003,
+     "any_substantial_change": 0.256
+    }
+   }
+  },
+  "P_FLARE=0.45": {
+   "cases": {
+    "9": {
+     "continued_trend": 0.464,
+     "plateau": 0.301,
+     "peak_decline": 0.148,
+     "reacceleration": 0.087,
+     "any_substantial_change": 0.536
+    },
+    "16": {
+     "continued_trend": 0.494,
+     "plateau": 0.364,
+     "peak_decline": 0.076,
+     "reacceleration": 0.066,
+     "any_substantial_change": 0.506
+    },
+    "23": {
+     "continued_trend": 0.489,
+     "plateau": 0.384,
+     "peak_decline": 0.057,
+     "reacceleration": 0.069,
+     "any_substantial_change": 0.511
+    },
+    "30": {
+     "continued_trend": 0.491,
+     "plateau": 0.384,
+     "peak_decline": 0.058,
+     "reacceleration": 0.066,
+     "any_substantial_change": 0.509
+    }
+   },
+   "deaths": {
+    "9": {
+     "continued_trend": 0.553,
+     "plateau": 0.227,
+     "peak_decline": 0.18,
+     "reacceleration": 0.04,
+     "any_substantial_change": 0.447
+    },
+    "16": {
+     "continued_trend": 0.664,
+     "plateau": 0.256,
+     "peak_decline": 0.065,
+     "reacceleration": 0.015,
+     "any_substantial_change": 0.336
+    },
+    "23": {
+     "continued_trend": 0.683,
+     "plateau": 0.28,
+     "peak_decline": 0.03,
+     "reacceleration": 0.007,
+     "any_substantial_change": 0.317
+    },
+    "30": {
+     "continued_trend": 0.659,
+     "plateau": 0.314,
+     "peak_decline": 0.021,
+     "reacceleration": 0.007,
+     "any_substantial_change": 0.341
+    }
+   }
+  },
+  "substantial-band classifier": {
+   "cases": {
+    "9": {
+     "continued_trend": 0.565,
+     "plateau": 0.175,
+     "peak_decline": 0.226,
+     "reacceleration": 0.034,
+     "any_substantial_change": 0.435
+    },
+    "16": {
+     "continued_trend": 0.659,
+     "plateau": 0.181,
+     "peak_decline": 0.143,
+     "reacceleration": 0.017,
+     "any_substantial_change": 0.341
+    },
+    "23": {
+     "continued_trend": 0.671,
+     "plateau": 0.197,
+     "peak_decline": 0.115,
+     "reacceleration": 0.016,
+     "any_substantial_change": 0.329
+    },
+    "30": {
+     "continued_trend": 0.669,
+     "plateau": 0.203,
+     "peak_decline": 0.112,
+     "reacceleration": 0.017,
+     "any_substantial_change": 0.331
+    }
+   },
+   "deaths": {
+    "9": {
+     "continued_trend": 0.609,
+     "plateau": 0.135,
+     "peak_decline": 0.237,
+     "reacceleration": 0.019,
+     "any_substantial_change": 0.391
+    },
+    "16": {
+     "continued_trend": 0.765,
+     "plateau": 0.113,
+     "peak_decline": 0.119,
+     "reacceleration": 0.003,
+     "any_substantial_change": 0.235
+    },
+    "23": {
+     "continued_trend": 0.833,
+     "plateau": 0.095,
+     "peak_decline": 0.071,
+     "reacceleration": 0.001,
+     "any_substantial_change": 0.167
+    },
+    "30": {
+     "continued_trend": 0.844,
+     "plateau": 0.099,
+     "peak_decline": 0.057,
+     "reacceleration": 0.001,
+     "any_substantial_change": 0.156
+    }
+   }
+  }
+ }
+}

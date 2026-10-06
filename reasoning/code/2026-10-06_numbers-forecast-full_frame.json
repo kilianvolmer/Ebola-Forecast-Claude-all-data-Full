@@ -1,0 +1,835 @@
+{
+ "forecast_date": "2026-10-06",
+ "information_cutoff": "2026-10-06T00:00:00Z",
+ "country": "DRC",
+ "anchor_date": "2026-10-02",
+ "anchor_cases": 8442,
+ "anchor_deaths": 4080,
+ "anchor_cfr_pct": 48.33,
+ "horizons": [
+  {
+   "horizon": "+1",
+   "date": "2026-10-11",
+   "days_from_anchor": 9
+  },
+  {
+   "horizon": "+2",
+   "date": "2026-10-18",
+   "days_from_anchor": 16
+  },
+  {
+   "horizon": "+3",
+   "date": "2026-10-25",
+   "days_from_anchor": 23
+  },
+  {
+   "horizon": "+4",
+   "date": "2026-11-01",
+   "days_from_anchor": 30
+  }
+ ],
+ "blocks": [
+  {
+   "end": "2026-07-10",
+   "cases": 345,
+   "deaths": 180,
+   "kappa": 0.5217
+  },
+  {
+   "end": "2026-07-17",
+   "cases": 394,
+   "deaths": 221,
+   "kappa": 0.5609
+  },
+  {
+   "end": "2026-07-24",
+   "cases": 808,
+   "deaths": 461,
+   "kappa": 0.5705
+  },
+  {
+   "end": "2026-07-31",
+   "cases": 599,
+   "deaths": 267,
+   "kappa": 0.4457
+  },
+  {
+   "end": "2026-08-07",
+   "cases": 535,
+   "deaths": 295,
+   "kappa": 0.5514
+  },
+  {
+   "end": "2026-08-14",
+   "cases": 634,
+   "deaths": 356,
+   "kappa": 0.5615
+  },
+  {
+   "end": "2026-08-21",
+   "cases": 615,
+   "deaths": 334,
+   "kappa": 0.5431
+  },
+  {
+   "end": "2026-08-28",
+   "cases": 487,
+   "deaths": 256,
+   "kappa": 0.5257
+  },
+  {
+   "end": "2026-09-04",
+   "cases": 577,
+   "deaths": 272,
+   "kappa": 0.4714
+  },
+  {
+   "end": "2026-09-11",
+   "cases": 591,
+   "deaths": 303,
+   "kappa": 0.5127
+  },
+  {
+   "end": "2026-09-18",
+   "cases": 501,
+   "deaths": 239,
+   "kappa": 0.477
+  },
+  {
+   "end": "2026-09-25",
+   "cases": 375,
+   "deaths": 176,
+   "kappa": 0.4693
+  },
+  {
+   "end": "2026-10-02",
+   "cases": 453,
+   "deaths": 228,
+   "kappa": 0.5033
+  }
+ ],
+ "log_ratio_cases": [
+  0.1328,
+  0.7182,
+  -0.2993,
+  -0.113,
+  0.1698,
+  -0.0304,
+  -0.2334,
+  0.1696,
+  0.024,
+  -0.1652,
+  -0.2897,
+  0.189
+ ],
+ "log_ratio_deaths": [
+  0.2052,
+  0.7352,
+  -0.5461,
+  0.0997,
+  0.188,
+  -0.0638,
+  -0.266,
+  0.0606,
+  0.1079,
+  -0.2373,
+  -0.306,
+  0.2589
+ ],
+ "sd_log_ratio_cases_all": 0.2845,
+ "sd_log_ratio_cases_last8": 0.1916,
+ "sd_log_ratio_deaths_last8": 0.2185,
+ "mean_log_ratio_cases": {
+  "last1": 0.189,
+  "last2": -0.0504,
+  "last3": -0.0886,
+  "last4": -0.0605,
+  "last5": -0.0145,
+  "last8": -0.0208
+ },
+ "mean_log_ratio_deaths": {
+  "last1": 0.2589,
+  "last2": -0.0236,
+  "last3": -0.0948,
+  "last4": -0.0441,
+  "last5": -0.0232,
+  "last8": -0.0322
+ },
+ "loglinear_fits": {
+  "last3": {
+   "cases_r": -0.0504,
+   "cases_level": 418.3,
+   "cases_resid_sd": 0.1954,
+   "deaths_r": -0.0236,
+   "deaths_level": 207.5,
+   "deaths_resid_sd": 0.2306
+  },
+  "last4": {
+   "cases_r": -0.1087,
+   "cases_level": 402.3,
+   "cases_resid_sd": 0.1574,
+   "deaths_r": -0.1159,
+   "deaths_level": 195.1,
+   "deaths_resid_sd": 0.202
+  },
+  "last5": {
+   "cases_r": -0.0939,
+   "cases_level": 408.3,
+   "cases_resid_sd": 0.1313,
+   "deaths_r": -0.0896,
+   "deaths_level": 200.3,
+   "deaths_resid_sd": 0.1718
+  },
+  "last6": {
+   "cases_r": -0.052,
+   "cases_level": 431.8,
+   "cases_resid_sd": 0.1522,
+   "deaths_r": -0.0606,
+   "deaths_level": 208.2,
+   "deaths_resid_sd": 0.1644
+  },
+  "last8": {
+   "cases_r": -0.0562,
+   "cases_level": 428.8,
+   "cases_resid_sd": 0.1249,
+   "deaths_r": -0.0764,
+   "deaths_level": 202.5,
+   "deaths_resid_sd": 0.139
+  },
+  "last10": {
+   "cases_r": -0.0371,
+   "cases_level": 448.9,
+   "cases_resid_sd": 0.1271,
+   "deaths_r": -0.044,
+   "deaths_level": 219.7,
+   "deaths_resid_sd": 0.1628
+  }
+ },
+ "who21_comparison": {
+  "cases_recent21": 1329,
+  "cases_prev21": 1655,
+  "cases_change_pct": -19.7,
+  "cases_r_per_week": -0.0731,
+  "deaths_recent21": 643,
+  "deaths_prev21": 831,
+  "deaths_change_pct": -22.6,
+  "deaths_r_per_week": -0.0855
+ },
+ "kappa_trailing": {
+  "7d": 0.5033,
+  "14d": 0.4879,
+  "21d": 0.4838,
+  "28d": 0.4927
+ },
+ "provincial_cases_anchor_week": {
+  "Ituri": 272,
+  "North Kivu": 151,
+  "Haut-Uele": 24,
+  "Tshopo": 5,
+  "Bas-Uele": 1
+ },
+ "provincial_cases_prev_week": {
+  "Ituri": 223,
+  "North Kivu": 118,
+  "Haut-Uele": 26,
+  "Bas-Uele": 2,
+  "Tshopo": 5,
+  "Sud Ubangi": 1
+ },
+ "provincial_cases_prev2_week": {
+  "Ituri": 304,
+  "North Kivu": 156,
+  "Haut-Uele": 26,
+  "Tshopo": 13,
+  "Bas-Uele": 2
+ },
+ "provincial_split_days": {
+  "anchor": 7,
+  "prev": 7,
+  "prev2": 7
+ },
+ "provincial_split_sum_check": 453,
+ "lab_samples_anchor_week": {
+  "national": 2649,
+  "Ituri": 1395,
+  "North Kivu": 1040,
+  "Haut-Uele": 117,
+  "Tshopo": 54,
+  "Bas-Uele": 36
+ },
+ "lab_samples_prev_week": {
+  "national": 1701,
+  "Ituri": 1403,
+  "North Kivu": 1170,
+  "Haut-Uele": 109,
+  "Tshopo": 44,
+  "Bas-Uele": 45
+ },
+ "lab_days_anchor_week": 7,
+ "lab_days_prev_week": 7,
+ "denominator_test": {
+  "Haut-Uele": {
+   "cases_anchor_week": 24,
+   "cases_prev_week": 26,
+   "cases_prev2_week": 26,
+   "matched_days_anchor": 7,
+   "matched_days_prev": 7,
+   "matched_cases_anchor": 24,
+   "matched_samples_anchor": 117,
+   "matched_cases_prev": 26,
+   "matched_samples_prev": 109,
+   "positivity_anchor": 20.51,
+   "positivity_prev": 23.85,
+   "positivity_change_pp": -3.34,
+   "samples_per_day_anchor": 16.7,
+   "samples_per_day_prev": 15.6,
+   "volume_change_pct": 7.3,
+   "chiu_index_anchor": 0.8386,
+   "chiu_index_prev": 0.9413,
+   "chiu_change_pct": -10.9,
+   "reported_change_pct": -7.7
+  },
+  "Bas-Uele": {
+   "cases_anchor_week": 1,
+   "cases_prev_week": 2,
+   "cases_prev2_week": 2,
+   "matched_days_anchor": 5,
+   "matched_days_prev": 7,
+   "matched_cases_anchor": 1,
+   "matched_samples_anchor": 36,
+   "matched_cases_prev": 2,
+   "matched_samples_prev": 45,
+   "positivity_anchor": 2.78,
+   "positivity_prev": 4.44,
+   "positivity_change_pp": -1.67,
+   "samples_per_day_anchor": 7.2,
+   "samples_per_day_prev": 6.4,
+   "volume_change_pct": 12.0,
+   "chiu_index_anchor": 0.0745,
+   "chiu_index_prev": 0.1127,
+   "chiu_change_pct": -33.9,
+   "reported_change_pct": -50.0
+  },
+  "Tshopo": {
+   "cases_anchor_week": 5,
+   "cases_prev_week": 5,
+   "cases_prev2_week": 13,
+   "matched_days_anchor": 7,
+   "matched_days_prev": 7,
+   "matched_cases_anchor": 5,
+   "matched_samples_anchor": 54,
+   "matched_cases_prev": 5,
+   "matched_samples_prev": 44,
+   "positivity_anchor": 9.26,
+   "positivity_prev": 11.36,
+   "positivity_change_pp": -2.1,
+   "samples_per_day_anchor": 7.7,
+   "samples_per_day_prev": 6.3,
+   "volume_change_pct": 22.7,
+   "chiu_index_anchor": 0.2572,
+   "chiu_index_prev": 0.2849,
+   "chiu_change_pct": -9.7,
+   "reported_change_pct": 0.0
+  },
+  "Sud Ubangi": {
+   "cases_anchor_week": 0,
+   "cases_prev_week": 1,
+   "cases_prev2_week": 0,
+   "matched_days_anchor": 0,
+   "matched_days_prev": 0,
+   "matched_cases_anchor": 0,
+   "matched_samples_anchor": 0,
+   "matched_cases_prev": 0,
+   "matched_samples_prev": 0
+  },
+  "North Kivu": {
+   "cases_anchor_week": 151,
+   "cases_prev_week": 118,
+   "cases_prev2_week": 156,
+   "matched_days_anchor": 7,
+   "matched_days_prev": 7,
+   "matched_cases_anchor": 151,
+   "matched_samples_anchor": 1040,
+   "matched_cases_prev": 118,
+   "matched_samples_prev": 1170,
+   "positivity_anchor": 14.52,
+   "positivity_prev": 10.09,
+   "positivity_change_pp": 4.43,
+   "samples_per_day_anchor": 148.6,
+   "samples_per_day_prev": 167.1,
+   "volume_change_pct": -11.1,
+   "chiu_index_anchor": 1.7697,
+   "chiu_index_prev": 1.3039,
+   "chiu_change_pct": 35.7,
+   "reported_change_pct": 28.0
+  },
+  "Ituri": {
+   "cases_anchor_week": 272,
+   "cases_prev_week": 223,
+   "cases_prev2_week": 304,
+   "matched_days_anchor": 7,
+   "matched_days_prev": 7,
+   "matched_cases_anchor": 272,
+   "matched_samples_anchor": 1395,
+   "matched_cases_prev": 223,
+   "matched_samples_prev": 1403,
+   "positivity_anchor": 19.5,
+   "positivity_prev": 15.89,
+   "positivity_change_pp": 3.6,
+   "samples_per_day_anchor": 199.3,
+   "samples_per_day_prev": 200.4,
+   "volume_change_pct": -0.6,
+   "chiu_index_anchor": 2.7525,
+   "chiu_index_prev": 2.2502,
+   "chiu_change_pct": 22.3,
+   "reported_change_pct": 22.0
+  }
+ },
+ "national_matched_samples_anchor_week": 2642,
+ "national_matched_samples_prev_week": 2771,
+ "unparsed_sitrep_days": [
+  [
+   "2026-08-12",
+   100,
+   33
+  ],
+  [
+   "2026-08-13",
+   62,
+   21
+  ],
+  [
+   "2026-08-14",
+   116,
+   31
+  ],
+  [
+   "2026-08-15",
+   101,
+   12
+  ]
+ ],
+ "provincial_blocks": [
+  {
+   "end": "2026-08-14",
+   "days_parsed": 2,
+   "counts": {
+    "Ituri": 166,
+    "North Kivu": 28,
+    "Haut-Uele": 9,
+    "Tshopo": 0,
+    "Bas-Uele": 0,
+    "Sud Ubangi": 0
+   },
+   "total": 203,
+   "complete": false
+  },
+  {
+   "end": "2026-08-21",
+   "days_parsed": 6,
+   "counts": {
+    "Ituri": 378,
+    "North Kivu": 102,
+    "Haut-Uele": 30,
+    "Tshopo": 1,
+    "Bas-Uele": 1,
+    "Sud Ubangi": 0
+   },
+   "total": 512,
+   "complete": false
+  },
+  {
+   "end": "2026-08-28",
+   "days_parsed": 7,
+   "counts": {
+    "Ituri": 339,
+    "North Kivu": 102,
+    "Haut-Uele": 40,
+    "Tshopo": 4,
+    "Bas-Uele": 1,
+    "Sud Ubangi": 0
+   },
+   "total": 486,
+   "complete": true
+  },
+  {
+   "end": "2026-09-04",
+   "days_parsed": 7,
+   "counts": {
+    "Ituri": 366,
+    "North Kivu": 169,
+    "Haut-Uele": 38,
+    "Tshopo": 3,
+    "Bas-Uele": 1,
+    "Sud Ubangi": 0
+   },
+   "total": 577,
+   "complete": true
+  },
+  {
+   "end": "2026-09-11",
+   "days_parsed": 5,
+   "counts": {
+    "Ituri": 225,
+    "North Kivu": 181,
+    "Haut-Uele": 19,
+    "Tshopo": 3,
+    "Bas-Uele": 1,
+    "Sud Ubangi": 0
+   },
+   "total": 429,
+   "complete": false
+  },
+  {
+   "end": "2026-09-18",
+   "days_parsed": 7,
+   "counts": {
+    "Ituri": 304,
+    "North Kivu": 156,
+    "Haut-Uele": 26,
+    "Tshopo": 13,
+    "Bas-Uele": 2,
+    "Sud Ubangi": 0
+   },
+   "total": 501,
+   "complete": true
+  },
+  {
+   "end": "2026-09-25",
+   "days_parsed": 7,
+   "counts": {
+    "Ituri": 223,
+    "North Kivu": 118,
+    "Haut-Uele": 26,
+    "Tshopo": 5,
+    "Bas-Uele": 2,
+    "Sud Ubangi": 1
+   },
+   "total": 375,
+   "complete": true
+  },
+  {
+   "end": "2026-10-02",
+   "days_parsed": 7,
+   "counts": {
+    "Ituri": 272,
+    "North Kivu": 151,
+    "Haut-Uele": 24,
+    "Tshopo": 5,
+    "Bas-Uele": 1,
+    "Sud Ubangi": 0
+   },
+   "total": 453,
+   "complete": true
+  }
+ ],
+ "provincial_weekly_kappa": {
+  "Ituri": [
+   {
+    "end": "2026-08-06",
+    "cases": 387,
+    "deaths": 215,
+    "kappa": 0.5556
+   },
+   {
+    "end": "2026-08-12",
+    "cases": 458,
+    "deaths": 224,
+    "kappa": 0.4891
+   },
+   {
+    "end": "2026-08-13",
+    "cases": 457,
+    "deaths": 219,
+    "kappa": 0.4792
+   },
+   {
+    "end": "2026-09-05",
+    "cases": 354,
+    "deaths": 151,
+    "kappa": 0.4266
+   },
+   {
+    "end": "2026-09-07",
+    "cases": 341,
+    "deaths": 145,
+    "kappa": 0.4252
+   },
+   {
+    "end": "2026-09-08",
+    "cases": 357,
+    "deaths": 157,
+    "kappa": 0.4398
+   }
+  ],
+  "North Kivu": [
+   {
+    "end": "2026-09-07",
+    "cases": 198,
+    "deaths": 108,
+    "kappa": 0.5455
+   },
+   {
+    "end": "2026-09-08",
+    "cases": 205,
+    "deaths": 108,
+    "kappa": 0.5268
+   },
+   {
+    "end": "2026-09-27",
+    "cases": 116,
+    "deaths": 52,
+    "kappa": 0.4483
+   },
+   {
+    "end": "2026-09-28",
+    "cases": 115,
+    "deaths": 50,
+    "kappa": 0.4348
+   },
+   {
+    "end": "2026-09-29",
+    "cases": 121,
+    "deaths": 54,
+    "kappa": 0.4463
+   },
+   {
+    "end": "2026-09-30",
+    "cases": 121,
+    "deaths": 66,
+    "kappa": 0.5455
+   },
+   {
+    "end": "2026-10-01",
+    "cases": 127,
+    "deaths": 62,
+    "kappa": 0.4882
+   },
+   {
+    "end": "2026-10-02",
+    "cases": 151,
+    "deaths": 78,
+    "kappa": 0.5166
+   }
+  ],
+  "Haut-Uele": [
+   {
+    "end": "2026-09-05",
+    "cases": 33,
+    "deaths": 11,
+    "kappa": 0.3333
+   },
+   {
+    "end": "2026-09-07",
+    "cases": 29,
+    "deaths": 7,
+    "kappa": 0.2414
+   },
+   {
+    "end": "2026-09-08",
+    "cases": 27,
+    "deaths": 6,
+    "kappa": 0.2222
+   },
+   {
+    "end": "2026-09-27",
+    "cases": 24,
+    "deaths": 12,
+    "kappa": 0.5
+   },
+   {
+    "end": "2026-09-28",
+    "cases": 24,
+    "deaths": 13,
+    "kappa": 0.5417
+   },
+   {
+    "end": "2026-09-30",
+    "cases": 24,
+    "deaths": 14,
+    "kappa": 0.5833
+   },
+   {
+    "end": "2026-10-01",
+    "cases": 24,
+    "deaths": 13,
+    "kappa": 0.5417
+   },
+   {
+    "end": "2026-10-02",
+    "cases": 24,
+    "deaths": 11,
+    "kappa": 0.4583
+   }
+  ]
+ },
+ "anchor_week_provincial_deaths": {
+  "North Kivu": {
+   "cases": 151,
+   "deaths": 78
+  },
+  "Haut-Uele": {
+   "cases": 24,
+   "deaths": 11
+  },
+  "Ituri_residual": {
+   "cases": 272,
+   "deaths": 139,
+   "note": "national block deaths minus the provinces with own series",
+   "kappa": 0.511
+  }
+ },
+ "national_daily_recent": [
+  {
+   "new_cases": 58,
+   "community_pm_deaths": 13,
+   "date": "2026-09-19"
+  },
+  {
+   "new_cases": 61,
+   "community_pm_deaths": 22,
+   "deaths_of_day": 33,
+   "date": "2026-09-20"
+  },
+  {
+   "new_cases": 40,
+   "community_pm_deaths": 14,
+   "deaths_of_day": 27,
+   "date": "2026-09-21"
+  },
+  {
+   "new_cases": 47,
+   "community_pm_deaths": 13,
+   "deaths_of_day": 20,
+   "date": "2026-09-22"
+  },
+  {
+   "new_cases": 70,
+   "community_pm_deaths": 11,
+   "deaths_of_day": 20,
+   "date": "2026-09-23"
+  },
+  {
+   "new_cases": 56,
+   "community_pm_deaths": 23,
+   "deaths_of_day": 34,
+   "date": "2026-09-24"
+  },
+  {
+   "new_cases": 43,
+   "community_pm_deaths": 10,
+   "deaths_of_day": 19,
+   "date": "2026-09-25"
+  },
+  {
+   "new_cases": 78,
+   "community_pm_deaths": 34,
+   "date": "2026-09-26"
+  },
+  {
+   "new_cases": 49,
+   "community_pm_deaths": 18,
+   "deaths_of_day": 23,
+   "date": "2026-09-27"
+  },
+  {
+   "new_cases": 55,
+   "samples": 380,
+   "positivity_pct": 14.5,
+   "community_pm_deaths": 17,
+   "deaths_of_day": 30,
+   "date": "2026-09-28"
+  },
+  {
+   "new_cases": 53,
+   "samples": 328,
+   "positivity_pct": 16.2,
+   "community_pm_deaths": 22,
+   "deaths_of_day": 28,
+   "date": "2026-09-29"
+  },
+  {
+   "new_cases": 76,
+   "samples": 474,
+   "positivity_pct": 16.0,
+   "community_pm_deaths": 28,
+   "deaths_of_day": 36,
+   "date": "2026-09-30"
+  },
+  {
+   "new_cases": 76,
+   "samples": 452,
+   "positivity_pct": 16.8,
+   "community_pm_deaths": 19,
+   "deaths_of_day": 24,
+   "date": "2026-10-01"
+  },
+  {
+   "new_cases": 66,
+   "samples": 323,
+   "positivity_pct": 20.4,
+   "community_pm_deaths": 22,
+   "deaths_of_day": 38,
+   "date": "2026-10-02"
+  }
+ ],
+ "death_stream_split": {
+  "anchor_week": {
+   "matched_death_days": 6,
+   "community_pm_deaths": 126,
+   "deaths_of_day": 179,
+   "community_share_pct": 70.4,
+   "matched_sample_days": 5,
+   "samples": 1957,
+   "cases_on_sample_days": 326,
+   "positivity_pct": 16.66
+  },
+  "prev_week": {
+   "matched_death_days": 6,
+   "community_pm_deaths": 93,
+   "deaths_of_day": 153,
+   "community_share_pct": 60.8,
+   "matched_sample_days": 0,
+   "samples": 0,
+   "cases_on_sample_days": 0,
+   "positivity_pct": null
+  }
+ },
+ "previous_run_score": {
+  "available": true,
+  "prev_anchor_date": "2026-09-26",
+  "prev_anchor_cases": 8067,
+  "prev_anchor_deaths": 3901,
+  "series_runs_to": "2026-10-02",
+  "rows": [
+   {
+    "metric": "cases",
+    "horizon": "+1",
+    "horizon_date": "2026-10-04",
+    "forecast_block_days": 8,
+    "observed_days": 6,
+    "median_forecast": 412.0,
+    "observed_to_date": 375,
+    "observed_daily_pace": 62.5,
+    "forecast_daily_pace": 51.5,
+    "pace_extrapolated_block": 500.0,
+    "pit_pct_observed_to_date_vs_prorated_median": 121.4,
+    "pit_pct_of_forecast_dist_extrapolated": 82.6
+   },
+   {
+    "metric": "deaths",
+    "horizon": "+1",
+    "horizon_date": "2026-10-04",
+    "forecast_block_days": 8,
+    "observed_days": 6,
+    "median_forecast": 205.0,
+    "observed_to_date": 179,
+    "observed_daily_pace": 29.83,
+    "forecast_daily_pace": 25.62,
+    "pace_extrapolated_block": 238.7,
+    "pit_pct_observed_to_date_vs_prorated_median": 116.4,
+    "pit_pct_of_forecast_dist_extrapolated": 77.6
+   }
+  ]
+ }
+}

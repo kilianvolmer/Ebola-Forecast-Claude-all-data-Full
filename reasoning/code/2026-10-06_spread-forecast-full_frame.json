@@ -1,0 +1,12 @@
+{
+  "anchor_date": "2026-10-02",
+  "anchor_confirmed": 8442,
+  "anchor_deaths": 4080,
+  "cutoff": "2026-10-06",
+  "origin": "2026-06-08",
+  "T_weeks": 17.142857142857142,
+  "trend_window_start": "2026-09-18",
+  "recent_weekly": 414,
+  "mean_weekly": 473.34482758620686,
+  "trend": 0.8746266482115539
+}
