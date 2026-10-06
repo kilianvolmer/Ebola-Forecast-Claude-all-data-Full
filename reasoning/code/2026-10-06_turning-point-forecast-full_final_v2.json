@@ -1,0 +1,65 @@
+{
+ "csv": "/home/user/Ebola-Forecast-Claude-all-data-Full/forecasts/turning_points/2026-10-06_full.csv",
+ "final": {
+  "cases": {
+   "+1": {
+    "plateau": 0.0,
+    "peak_decline": 0.06,
+    "reacceleration": 0.08,
+    "any_substantial_change": 0.14,
+    "continued_trend": 0.86
+   },
+   "+2": {
+    "plateau": 0.08,
+    "peak_decline": 0.0,
+    "reacceleration": 0.12,
+    "any_substantial_change": 0.2,
+    "continued_trend": 0.8
+   },
+   "+3": {
+    "plateau": 0.03,
+    "peak_decline": 0.1,
+    "reacceleration": 0.11,
+    "any_substantial_change": 0.24,
+    "continued_trend": 0.76
+   },
+   "+4": {
+    "plateau": 0.04,
+    "peak_decline": 0.12,
+    "reacceleration": 0.16,
+    "any_substantial_change": 0.32,
+    "continued_trend": 0.68
+   }
+  },
+  "deaths": {
+   "+1": {
+    "plateau": 0.0,
+    "peak_decline": 0.01,
+    "reacceleration": 0.03,
+    "any_substantial_change": 0.04,
+    "continued_trend": 0.96
+   },
+   "+2": {
+    "plateau": 0.0,
+    "peak_decline": 0.02,
+    "reacceleration": 0.05,
+    "any_substantial_change": 0.07,
+    "continued_trend": 0.93
+   },
+   "+3": {
+    "plateau": 0.03,
+    "peak_decline": 0.01,
+    "reacceleration": 0.07,
+    "any_substantial_change": 0.11,
+    "continued_trend": 0.89
+   },
+   "+4": {
+    "plateau": 0.03,
+    "peak_decline": 0.05,
+    "reacceleration": 0.1,
+    "any_substantial_change": 0.18,
+    "continued_trend": 0.82
+   }
+  }
+ }
+}
