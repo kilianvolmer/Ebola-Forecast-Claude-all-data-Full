@@ -3630,5 +3630,493 @@
     "url": "https://www.afro.who.int/AIRA/reports",
     "date_published": null,
     "date_accessed": "2026-09-29"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/10/12/actualite/sante/lonu-appelle-ne-pas-sacrifier-laide-humanitaire-au-profit-de-la-riposte",
+    "date_published": "2026-10-12",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/10/10/actualite/sante/ituri-la-vaccination-des-personnels-de-premiere-ligne-contre-ebola-se",
+    "date_published": "2026-10-10",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/10/10/actualite/sante/ebola-plus-de-300-ecoles-du-nord-kivu-dotees-de-materiels-de-prevention",
+    "date_published": "2026-10-10",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/10/09/actualite/sante/ebola-au-nord-kivu-leglise-anglicane-appelle-les-fideles-respecter-les",
+    "date_published": "2026-10-09",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/10/09/actualite/sante/plusieurs-acteurs-demandent-des-explications-sur-les-fonds-destines-la",
+    "date_published": "2026-10-09",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/10/08/actualite/sante/aucun-centre-de-traitement-debola-na-ferme-ses-portes-beni",
+    "date_published": "2026-10-08",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/10/07/actualite/sante/indignation-des-leaders-dopinion-de-bunia-apres-le-retrait-force-des",
+    "date_published": "2026-10-07",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/10/06/actualite/sante/ebola-en-rdc-la-banque-mondiale-reaffirme-son-soutien-la-riposte-et",
+    "date_published": "2026-10-06",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/10/05/actualite/sante/ebola-en-ituri-18-nouveaux-deces-enregistres-en-deux-jours-biakato",
+    "date_published": "2026-10-05",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/10/03/actualite/sante/ebola-baisse-du-nombre-de-nouveaux-cas-assure-le-ministre-de-la-sante",
+    "date_published": "2026-10-03",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/10/02/actualite/sante/ebola-en-ituri-24-deces-mahagi-aucun-nouveau-cas-depuis-pres-de-deux-mois",
+    "date_published": "2026-10-02",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/10/02/actualite/sante/les-confessions-religieuses-sengagent-davantage-dans-la-lutte-contre",
+    "date_published": "2026-10-02",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/10/02/actualite/sante/le-gouverneur-de-tshopo-ordonne-la-police-de-faire-respecter-les-mesures",
+    "date_published": "2026-10-02",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/10/01/actualite/sante/sud-ubangi-deux-cas-debola-confirmes-sur-fond-de-greve-des-medecins",
+    "date_published": "2026-10-01",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/10/01/actualite/sante/canada-la-prolongation-des-restrictions-liees-ebola-maintient-des",
+    "date_published": "2026-10-01",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/10/01/actualite/sante/ebola-en-rdc-loms-appelle-renforcer-durablement-lacces-loxygene-medical",
+    "date_published": "2026-10-01",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Actualite.cd",
+    "url": "https://actualite.cd/index.php/2026/10/11/rutshuru-les-ecoles-de-kiwanja-intensifient-les-gestes-barrieres-contre-ebola-apres",
+    "date_published": "2026-10-11",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Actualite.cd",
+    "url": "https://actualite.cd/index.php/2026/10/09/ituri-12-jeunes-arretes-biakato-apres-des-incidents-visant-la-riposte-contre-ebola",
+    "date_published": "2026-10-09",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Actualite.cd",
+    "url": "https://actualite.cd/index.php/2026/10/09/ebola-beni-en-moins-de-24-heures-13-patients-dont-un-medecin-et-deux-infirmieres",
+    "date_published": "2026-10-09",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Actualite.cd",
+    "url": "https://actualite.cd/index.php/2026/10/08/ebola-7-millions-deuros-supplementaires-de-la-france-pour-appuyer-la-riposte",
+    "date_published": "2026-10-08",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Actualite.cd",
+    "url": "https://actualite.cd/index.php/2026/10/07/rdc-ebola-laisse-plus-de-1-900-enfants-orphelins-ou-separes-de-leurs-parents",
+    "date_published": "2026-10-07",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Moto",
+    "url": "https://www.radiomoto.net/2026/10/12/butembo-le-vaccin-contre-ebola-annonce-le-personnel-soignant-et-les-contacts-des-cas-confirmes-cibles/",
+    "date_published": "2026-10-12",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Moto",
+    "url": "https://www.radiomoto.net/2026/10/08/ebola-a-kayna-et-alimbongo-lafc-m23-ferme-4-axes-autour-de-kanyabayonga-le-trafic-paralyse/",
+    "date_published": "2026-10-08",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Moto",
+    "url": "https://www.radiomoto.net/2026/10/08/ebola-a-beni-le-service-des-urgences-de-lhopital-general-de-reference-delocalise-pour-decontamination-pas-ferme-mise-au-point/",
+    "date_published": "2026-10-08",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Moto",
+    "url": "https://www.radiomoto.net/2026/10/07/lubero-3-nouveaux-cas-debola-en-zone-de-sante-de-biena-le-compteur-remis-a-zero-apres-19-jours-sans-cas/",
+    "date_published": "2026-10-07",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Moto",
+    "url": "https://www.radiomoto.net/2026/10/06/epidemie-debola-des-medecins-ougandais-en-appui-aux-equipes-de-riposte-a-butembo-appellent-a-briser-les-rumeurs/",
+    "date_published": "2026-10-06",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Moto",
+    "url": "https://www.radiomoto.net/2026/10/06/nord-kivu-le-village-mataba-enregistre-son-premier-cas-debola-les-contacts-de-ce-cas-decede-appeles-a-se-signaler/",
+    "date_published": "2026-10-06",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/10/6/kenya-confirms-first-ebola-case-after-patient-from-dr-congo-dies-in-nairobi",
+    "date_published": "2026-10-06",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/10/11/ebola-spreads-in-eastern-drc-as-kenya-confirms-imported-case",
+    "date_published": "2026-10-11",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "ABC News (AP)",
+    "url": "https://abcnews.com/Business/wireStory/kenya-confirms-ebola-case-death-man-traveled-congo-137035954",
+    "date_published": "2026-10-06",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "NBC News",
+    "url": "https://www.nbcnews.com/health/health-news/know-kenyas-first-ebola-case-officials-are-responding-rcna602238",
+    "date_published": "2026-10-08",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "NY1 (AP)",
+    "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/10/07/ebola-creates-new-hot-spots-in-congo-as-responders-describe-chaotic-response",
+    "date_published": "2026-10-07",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Citizen Digital",
+    "url": "https://citizen.digital/article/health-cabinet-secretary-aden-duale-has-said-that-66-people-suspected-to-have-come-into-contact-with-n391689",
+    "date_published": "2026-10-08",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Tribune Online (NAN)",
+    "url": "https://tribuneonlineng.com/ebola-deaths-hit-4242-cases-rise-to-8787-in-dr-congo-who/",
+    "date_published": "2026-10-12",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Congo Quotidien",
+    "url": "https://www.congoquotidien.com/2026/10/12/ebola-nord-kivu-25-nouveaux-cas/",
+    "date_published": "2026-10-12",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Qatar Tribune (dpa)",
+    "url": "https://www.qatar-tribune.com/article/238827/world/congo-ebola-outbreak-worsens-as-hundreds-of-patient-contacts-untraced",
+    "date_published": null,
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Insecurity Insight (public social-media monitoring)",
+    "url": "https://www.insecurityinsight.org/wp-content/uploads/2026/05/4.-Ebola-Edition_-Tracking-Aid-Narratives-on-Social-Media_-Emerging-Trends-in-the-DRC-.pdf",
+    "date_published": "2026-05-19",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Insecurity Insight (public social-media monitoring)",
+    "url": "https://www.insecurityinsight.org/wp-content/uploads/2026/05/5EBOLA1.pdf",
+    "date_published": "2026-05-25",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Insecurity Insight (public social-media monitoring)",
+    "url": "https://www.insecurityinsight.org/wp-content/uploads/2026/06/6EBOLA1.pdf",
+    "date_published": "2026-06-08",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Insecurity Insight (public social-media monitoring)",
+    "url": "https://www.insecurityinsight.org/wp-content/uploads/2026/06/7EBOLA1.pdf",
+    "date_published": "2026-06-15",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Insecurity Insight (public social-media monitoring)",
+    "url": "https://www.insecurityinsight.org/wp-content/uploads/2026/06/8EBOLA1.pdf",
+    "date_published": "2026-06-19",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Insecurity Insight (public social-media monitoring)",
+    "url": "https://www.insecurityinsight.org/wp-content/uploads/2026/06/9EBOLA1.pdf",
+    "date_published": "2026-06-29",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Insecurity Insight (public social-media monitoring)",
+    "url": "https://www.insecurityinsight.org/wp-content/uploads/2026/08/10TRAC1.pdf",
+    "date_published": "2026-07-03",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Insecurity Insight (public social-media monitoring)",
+    "url": "https://www.insecurityinsight.org/wp-content/uploads/2026/07/11TRAC1.pdf",
+    "date_published": "2026-07-20",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Insecurity Insight (public social-media monitoring)",
+    "url": "https://www.insecurityinsight.org/wp-content/uploads/2026/09/12TRAC1.pdf",
+    "date_published": "2026-08-21",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Insecurity Insight (public social-media monitoring)",
+    "url": "https://insecurityinsight.org/projects/aid-in-danger/social-media-monitoring",
+    "date_published": null,
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "BMJ Global Health (analysis of social media and mistrust)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13629847/",
+    "date_published": "2026-09-28",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "WHO AFRO AIRA infodemic listening (public/social-media conversation analysis)",
+    "url": "https://afro.who.int/countries/democratic-republic-of-congo/publication/aira-infodemic-trends-report-16-31-may-2026",
+    "date_published": null,
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "OSF preprint (desk synthesis of social-listening and community-feedback reporting)",
+    "url": "https://osf.io/preprints/socarxiv/bg2d5",
+    "date_published": "2026-08-13",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "RSF / Congo Check (reporting on TikTok misinformation)",
+    "url": "https://rsf.org/fr/rdc-face-%C3%A0-ebola-rsf-et-son-partenaire-congo-check-renforcent-les-capacit%C3%A9s-de-plus-de-60",
+    "date_published": "2026-07-21",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "WION (report on a viral X video)",
+    "url": "https://www.wionews.com/world/injection-gives-you-ebola-viral-video-shows-vaccine-distrust-in-drc-amid-outbreak-1781161843088",
+    "date_published": "2026-06-11",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "IFRC (DRC Red Cross community feedback)",
+    "url": "https://www.ifrc.org/article/three-months-ebola-outbreak-overcoming-local-resistance-red-cross-volunteers-stand-their",
+    "date_published": null,
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "IFRC (DRC Red Cross community feedback)",
+    "url": "https://www.ifrc.org/press-release/building-trust-key-stopping-ebola-outbreak-democratic-republic-congo-ifrc-says",
+    "date_published": "2026-06-18",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Telegram",
+    "url": "https://t.me/congonet24/8853",
+    "date_published": "2026-10-07",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Telegram",
+    "url": "https://t.me/congonet24/8886",
+    "date_published": "2026-10-07",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Telegram",
+    "url": "https://t.me/congonet24/8925",
+    "date_published": "2026-10-08",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Telegram",
+    "url": "https://t.me/congonet24/8946",
+    "date_published": "2026-10-08",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Telegram",
+    "url": "https://t.me/congonet24/9036",
+    "date_published": "2026-10-09",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Telegram",
+    "url": "https://t.me/congonet24/9086",
+    "date_published": "2026-10-10",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/buniaactualite/status/2098708222852903315",
+    "date_published": "2026-09-12",
+    "date_accessed": "2026-10-13"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "X/Twitter",
+    "url": "https://x.com/CorruptionTue/status/2075233955201028215",
+    "date_published": "2026-07-09",
+    "date_accessed": "2026-10-13"
   }
 ]
