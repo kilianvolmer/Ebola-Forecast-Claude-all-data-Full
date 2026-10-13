@@ -1,0 +1,114 @@
+{
+ "tag": "2026-10-13_future-underreporting-full",
+ "note": "context only; the CSV deliverable is fractions",
+ "observed_cohort_week_mon_sat": {
+  "cases": 375,
+  "deaths": 188
+ },
+ "seven_day_equivalent_announced": {
+  "cases": 427.2,
+  "deaths": 220.0
+ },
+ "previous_full_week": {
+  "cases": 487,
+  "deaths": 224
+ },
+ "conditional_weekly_delay_pmf_median": {
+  "cases": {
+   "lag0": 0.1059,
+   "+1": 0.4291,
+   "+2": 0.2506,
+   "+3": 0.1079,
+   "+4": 0.0466,
+   ">+4": 0.0494
+  },
+  "deaths": {
+   "lag0": 0.4281,
+   "+1": 0.3811,
+   "+2": 0.0741,
+   "+3": 0.0363,
+   "+4": 0.0197,
+   ">+4": 0.0397
+  }
+ },
+ "scenarios": {
+  "model_tilt": {
+   "cases": {
+    "rho_per_week": -0.014,
+    "deflator_S": 1.0139,
+    "cohort": 421.3,
+    "on_time": 44.6,
+    "late_+1": 180.8,
+    "late_+2": 105.6,
+    "late_+3": 45.5,
+    "late_+4": 19.6,
+    "after_+4": 20.8,
+    "late_total_+1_to_+4": 351.5
+   },
+   "deaths": {
+    "rho_per_week": -0.014,
+    "deflator_S": 0.9923,
+    "cohort": 221.7,
+    "on_time": 94.9,
+    "late_+1": 84.5,
+    "late_+2": 16.4,
+    "late_+3": 8.0,
+    "late_+4": 4.4,
+    "after_+4": 8.8,
+    "late_total_+1_to_+4": 113.3
+   }
+  },
+  "report_date_growth": {
+   "cases": {
+    "rho_per_week": -0.131,
+    "deflator_S": 1.2608,
+    "cohort": 338.8,
+    "on_time": 35.9,
+    "late_+1": 145.4,
+    "late_+2": 84.9,
+    "late_+3": 36.6,
+    "late_+4": 15.8,
+    "after_+4": 16.7,
+    "late_total_+1_to_+4": 282.6
+   },
+   "deaths": {
+    "rho_per_week": -0.018,
+    "deflator_S": 0.9963,
+    "cohort": 220.8,
+    "on_time": 94.5,
+    "late_+1": 84.2,
+    "late_+2": 16.4,
+    "late_+3": 8.0,
+    "late_+4": 4.4,
+    "after_+4": 8.8,
+    "late_total_+1_to_+4": 112.9
+   }
+  },
+  "flat": {
+   "cases": {
+    "rho_per_week": 0.0,
+    "deflator_S": 0.9895,
+    "cohort": 431.7,
+    "on_time": 45.7,
+    "late_+1": 185.3,
+    "late_+2": 108.2,
+    "late_+3": 46.6,
+    "late_+4": 20.1,
+    "after_+4": 21.3,
+    "late_total_+1_to_+4": 360.2
+   },
+   "deaths": {
+    "rho_per_week": 0.0,
+    "deflator_S": 0.979,
+    "cohort": 224.7,
+    "on_time": 96.2,
+    "late_+1": 85.6,
+    "late_+2": 16.7,
+    "late_+3": 8.2,
+    "late_+4": 4.4,
+    "after_+4": 8.9,
+    "late_total_+1_to_+4": 114.9
+   }
+  }
+ }
+}
