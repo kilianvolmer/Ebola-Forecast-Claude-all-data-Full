@@ -1,0 +1,1722 @@
+{
+ "generated_by": "reasoning/code/2026-10-20_numbers-forecast-full_fit.py",
+ "forecast_date": "2026-10-20",
+ "cutoff": "2026-10-20",
+ "series_file": "data/processed/DRC_numerical_data_daily.csv",
+ "series_last_date": "2026-10-18",
+ "anchor": {
+  "date": "2026-10-18",
+  "weekday": "Sunday",
+  "cases": 9552,
+  "deaths": 4602,
+  "cfr": 0.48178391959798994
+ },
+ "horizons": [
+  {
+   "horizon": "+1",
+   "date": "2026-10-25",
+   "days_from_anchor": 7,
+   "block_days": 7
+  },
+  {
+   "horizon": "+2",
+   "date": "2026-11-01",
+   "days_from_anchor": 14,
+   "block_days": 7
+  },
+  {
+   "horizon": "+3",
+   "date": "2026-11-08",
+   "days_from_anchor": 21,
+   "block_days": 7
+  },
+  {
+   "horizon": "+4",
+   "date": "2026-11-15",
+   "days_from_anchor": 28,
+   "block_days": 7
+  }
+ ],
+ "case_blocks": [
+  {
+   "end": "2026-08-02",
+   "value": 540,
+   "imputed": false
+  },
+  {
+   "end": "2026-08-09",
+   "value": 579,
+   "imputed": false
+  },
+  {
+   "end": "2026-08-16",
+   "value": 640,
+   "imputed": false
+  },
+  {
+   "end": "2026-08-23",
+   "value": 563,
+   "imputed": false
+  },
+  {
+   "end": "2026-08-30",
+   "value": 516,
+   "imputed": false
+  },
+  {
+   "end": "2026-09-06",
+   "value": 586,
+   "imputed": false
+  },
+  {
+   "end": "2026-09-13",
+   "value": 572,
+   "imputed": false
+  },
+  {
+   "end": "2026-09-20",
+   "value": 475,
+   "imputed": false
+  },
+  {
+   "end": "2026-09-27",
+   "value": 383,
+   "imputed": false
+  },
+  {
+   "end": "2026-10-04",
+   "value": 487,
+   "imputed": false
+  },
+  {
+   "end": "2026-10-11",
+   "value": 463,
+   "imputed": false
+  },
+  {
+   "end": "2026-10-18",
+   "value": 486,
+   "imputed": false
+  }
+ ],
+ "death_blocks": [
+  {
+   "end": "2026-08-02",
+   "value": 270,
+   "imputed": false
+  },
+  {
+   "end": "2026-08-09",
+   "value": 304,
+   "imputed": false
+  },
+  {
+   "end": "2026-08-16",
+   "value": 367,
+   "imputed": false
+  },
+  {
+   "end": "2026-08-23",
+   "value": 302,
+   "imputed": false
+  },
+  {
+   "end": "2026-08-30",
+   "value": 270,
+   "imputed": false
+  },
+  {
+   "end": "2026-09-06",
+   "value": 276,
+   "imputed": false
+  },
+  {
+   "end": "2026-09-13",
+   "value": 284,
+   "imputed": false
+  },
+  {
+   "end": "2026-09-20",
+   "value": 222,
+   "imputed": false
+  },
+  {
+   "end": "2026-09-27",
+   "value": 192,
+   "imputed": false
+  },
+  {
+   "end": "2026-10-04",
+   "value": 224,
+   "imputed": false
+  },
+  {
+   "end": "2026-10-11",
+   "value": 233,
+   "imputed": false
+  },
+  {
+   "end": "2026-10-18",
+   "value": 221,
+   "imputed": false
+  }
+ ],
+ "paces": {
+  "cases": [
+   {
+    "days": 14,
+    "recent": 949,
+    "prior": 870,
+    "ratio": 1.0908045977011493,
+    "r_per_week": 0.043457793480649196
+   },
+   {
+    "days": 21,
+    "recent": 1436,
+    "prior": 1430,
+    "ratio": 1.0041958041958041,
+    "r_per_week": 0.0013956754514054843
+   },
+   {
+    "days": 28,
+    "recent": 1819,
+    "prior": 2149,
+    "ratio": 0.8464402047463937,
+    "r_per_week": -0.041678929531097045
+   }
+  ],
+  "deaths": [
+   {
+    "days": 14,
+    "recent": 454,
+    "prior": 416,
+    "ratio": 1.0913461538461537,
+    "r_per_week": 0.0437059688900423
+   },
+   {
+    "days": 21,
+    "recent": 678,
+    "prior": 698,
+    "ratio": 0.9713467048710601,
+    "r_per_week": -0.009690604940658987
+   },
+   {
+    "days": 28,
+    "recent": 870,
+    "prior": 1052,
+    "ratio": 0.8269961977186312,
+    "r_per_week": -0.04748879541225644
+   }
+  ]
+ },
+ "loglin_fits": {
+  "cases": {
+   "last4": {
+    "r": 0.06639838351631884,
+    "level_at_last": 500.02408778759184,
+    "resid_sd": 0.09161984835365206
+   },
+   "last5": {
+    "r": 0.023547970463729317,
+    "level_at_last": 479.05042333068263,
+    "resid_sd": 0.10824350975534716
+   },
+   "last6": {
+    "r": -0.01860531295256566,
+    "level_at_last": 452.8683575865056,
+    "resid_sd": 0.138393421035713
+   },
+   "last8": {
+    "r": -0.027323274860321357,
+    "level_at_last": 447.3686300933052,
+    "resid_sd": 0.12388347813509207
+   },
+   "last10": {
+    "r": -0.03392179267262019,
+    "level_at_last": 439.6760595619327,
+    "resid_sd": 0.11162272178867821
+   }
+  },
+  "deaths": {
+   "last4": {
+    "r": 0.04613943901805735,
+    "level_at_last": 232.4778154995478,
+    "resid_sd": 0.07328122596691014
+   },
+   "last5": {
+    "r": 0.018451372082886497,
+    "level_at_last": 226.12924952068053,
+    "resid_sd": 0.07832957437326774
+   },
+   "last6": {
+    "r": -0.027280679665992808,
+    "level_at_last": 212.75274446748944,
+    "resid_sd": 0.12962096634509238
+   },
+   "last8": {
+    "r": -0.03697373133195956,
+    "level_at_last": 209.38906329557983,
+    "resid_sd": 0.10972699614651045
+   },
+   "last10": {
+    "r": -0.052420637203450055,
+    "level_at_last": 201.2539858360251,
+    "resid_sd": 0.11222452372072769
+   }
+  }
+ },
+ "log_weekly_ratios": {
+  "cases": [
+   0.06973333801467514,
+   0.1001656987807223,
+   -0.1281885482140272,
+   -0.08717286265812764,
+   0.1272130240954499,
+   -0.02418079819721474,
+   -0.18582418734515668,
+   -0.21527981485399522,
+   0.2402291339019438,
+   -0.05053706899635567,
+   0.048481569814259655
+  ],
+  "deaths": [
+   0.118605742407847,
+   0.1883341466483485,
+   -0.19493483067970058,
+   -0.11200505837649487,
+   0.021978906718775167,
+   0.028573372444055948,
+   -0.24629685628892664,
+   -0.14518200984449783,
+   0.15415067982725836,
+   0.039392401710660684,
+   -0.05287575204794779
+  ]
+ },
+ "mean_logratio": {
+  "cases": {
+   "last2": -0.001027749591048007,
+   "last3": 0.07939121157328259,
+   "last4": 0.005723454966463143,
+   "last6": -0.03118519427941981,
+   "last8": -0.018383875529899573
+  },
+  "deaths": {
+   "last2": -0.006741675168643553,
+   "last3": 0.046889109829990415,
+   "last4": -0.0011286700886316454,
+   "last6": -0.03703969403323288,
+   "last8": -0.039033039482139625
+  }
+ },
+ "prov_daily_parsed": {
+  "2026-08-02": {
+   "national_narrative": 58,
+   "split": {},
+   "split_sum": 0,
+   "csv_increment": 54,
+   "matches_csv": false,
+   "split_complete": false
+  },
+  "2026-08-03": {
+   "national_narrative": 72,
+   "split": {},
+   "split_sum": 0,
+   "csv_increment": 72,
+   "matches_csv": true,
+   "split_complete": false
+  },
+  "2026-08-04": {
+   "national_narrative": 99,
+   "split": {},
+   "split_sum": 0,
+   "csv_increment": 99,
+   "matches_csv": true,
+   "split_complete": false
+  },
+  "2026-08-08": {
+   "national_narrative": 85,
+   "split": {},
+   "split_sum": 0,
+   "csv_increment": 85,
+   "matches_csv": true,
+   "split_complete": false
+  },
+  "2026-08-11": {
+   "national_narrative": 118,
+   "split": {
+    "Ituri": 98,
+    "North Kivu": 18,
+    "Haut-Uele": 2
+   },
+   "split_sum": 118,
+   "csv_increment": 117,
+   "matches_csv": true,
+   "split_complete": true
+  },
+  "2026-08-12": {
+   "national_narrative": 100,
+   "split": {},
+   "split_sum": 0,
+   "csv_increment": 99,
+   "matches_csv": true,
+   "split_complete": false
+  },
+  "2026-08-13": {
+   "national_narrative": 62,
+   "split": {},
+   "split_sum": 0,
+   "csv_increment": 62,
+   "matches_csv": true,
+   "split_complete": false
+  },
+  "2026-08-14": {
+   "national_narrative": 116,
+   "split": {},
+   "split_sum": 0,
+   "csv_increment": 116,
+   "matches_csv": true,
+   "split_complete": false
+  },
+  "2026-08-15": {
+   "national_narrative": 101,
+   "split": {
+    "North Kivu": 8,
+    "Haut-Uele": 3,
+    "Tshopo": 1
+   },
+   "split_sum": 12,
+   "csv_increment": 102,
+   "matches_csv": true,
+   "split_complete": false
+  },
+  "2026-08-16": {
+   "national_narrative": 76,
+   "split": {},
+   "split_sum": 0,
+   "csv_increment": 76,
+   "matches_csv": true,
+   "split_complete": false
+  },
+  "2026-08-17": {
+   "national_narrative": 84,
+   "split": {},
+   "split_sum": 0,
+   "csv_increment": 84,
+   "matches_csv": true,
+   "split_complete": false
+  },
+  "2026-08-18": {
+   "national_narrative": 103,
+   "split": {},
+   "split_sum": 0,
+   "csv_increment": 103,
+   "matches_csv": true,
+   "split_complete": false
+  },
+  "2026-08-19": {
+   "national_narrative": 81,
+   "split": {},
+   "split_sum": 0,
+   "csv_increment": 82,
+   "matches_csv": true,
+   "split_complete": false
+  },
+  "2026-08-20": {
+   "national_narrative": 85,
+   "split": {},
+   "split_sum": 0,
+   "csv_increment": 85,
+   "matches_csv": true,
+   "split_complete": false
+  },
+  "2026-08-21": {
+   "national_narrative": 83,
+   "split": {},
+   "split_sum": 0,
+   "csv_increment": 83,
+   "matches_csv": true,
+   "split_complete": false
+  },
+  "2026-08-22": {
+   "national_narrative": 55,
+   "split": {},
+   "split_sum": 0,
+   "csv_increment": 56,
+   "matches_csv": true,
+   "split_complete": false
+  },
+  "2026-08-23": {
+   "national_narrative": 70,
+   "split": {},
+   "split_sum": 0,
+   "csv_increment": 70,
+   "matches_csv": true,
+   "split_complete": false
+  },
+  "2026-08-24": {
+   "national_narrative": 72,
+   "split": {},
+   "split_sum": 0,
+   "csv_increment": 72,
+   "matches_csv": true,
+   "split_complete": false
+  },
+  "2026-08-25": {
+   "national_narrative": 57,
+   "split": {},
+   "split_sum": 0,
+   "csv_increment": 57,
+   "matches_csv": true,
+   "split_complete": false
+  },
+  "2026-08-26": {
+   "national_narrative": 81,
+   "split": {},
+   "split_sum": 0,
+   "csv_increment": 81,
+   "matches_csv": true,
+   "split_complete": false
+  },
+  "2026-08-27": {
+   "national_narrative": 69,
+   "split": {},
+   "split_sum": 0,
+   "csv_increment": 69,
+   "matches_csv": true,
+   "split_complete": false
+  },
+  "2026-08-28": {
+   "national_narrative": 82,
+   "split": {},
+   "split_sum": 0,
+   "csv_increment": 82,
+   "matches_csv": true,
+   "split_complete": false
+  },
+  "2026-08-29": {
+   "national_narrative": 96,
+   "split": {},
+   "split_sum": 0,
+   "csv_increment": 96,
+   "matches_csv": true,
+   "split_complete": false
+  },
+  "2026-08-30": {
+   "national_narrative": 59,
+   "split": {},
+   "split_sum": 0,
+   "csv_increment": 59,
+   "matches_csv": true,
+   "split_complete": false
+  },
+  "2026-08-31": {
+   "national_narrative": 86,
+   "split": {},
+   "split_sum": 0,
+   "csv_increment": 86,
+   "matches_csv": true,
+   "split_complete": false
+  },
+  "2026-09-01": {
+   "national_narrative": 64,
+   "split": {},
+   "split_sum": 0,
+   "csv_increment": 64,
+   "matches_csv": true,
+   "split_complete": false
+  },
+  "2026-09-02": {
+   "national_narrative": 92,
+   "split": {},
+   "split_sum": 0,
+   "csv_increment": 92,
+   "matches_csv": true,
+   "split_complete": false
+  },
+  "2026-09-03": {
+   "national_narrative": 94,
+   "split": {},
+   "split_sum": 0,
+   "csv_increment": 94,
+   "matches_csv": true,
+   "split_complete": false
+  },
+  "2026-09-04": {
+   "national_narrative": 86,
+   "split": {},
+   "split_sum": 0,
+   "csv_increment": 86,
+   "matches_csv": true,
+   "split_complete": false
+  },
+  "2026-09-05": {
+   "national_narrative": 82,
+   "split": {},
+   "split_sum": 0,
+   "csv_increment": 82,
+   "matches_csv": true,
+   "split_complete": false
+  },
+  "2026-09-07": {
+   "national_narrative": 71,
+   "split": {},
+   "split_sum": 0,
+   "csv_increment": 71,
+   "matches_csv": true,
+   "split_complete": false
+  },
+  "2026-09-08": {
+   "national_narrative": 86,
+   "split": {},
+   "split_sum": 0,
+   "csv_increment": 86,
+   "matches_csv": true,
+   "split_complete": false
+  },
+  "2026-09-09": {
+   "national_narrative": 99,
+   "split": {},
+   "split_sum": 0,
+   "csv_increment": 99,
+   "matches_csv": true,
+   "split_complete": false
+  },
+  "2026-09-11": {
+   "national_narrative": 91,
+   "split": {},
+   "split_sum": 0,
+   "csv_increment": 91,
+   "matches_csv": true,
+   "split_complete": false
+  },
+  "2026-09-12": {
+   "national_narrative": 87,
+   "split": {},
+   "split_sum": 0,
+   "csv_increment": 87,
+   "matches_csv": true,
+   "split_complete": false
+  },
+  "2026-09-13": {
+   "national_narrative": 58,
+   "split": {},
+   "split_sum": 0,
+   "csv_increment": 58,
+   "matches_csv": true,
+   "split_complete": false
+  },
+  "2026-09-14": {
+   "national_narrative": 87,
+   "split": {},
+   "split_sum": 0,
+   "csv_increment": 87,
+   "matches_csv": true,
+   "split_complete": false
+  },
+  "2026-09-15": {
+   "national_narrative": 59,
+   "split": {},
+   "split_sum": 0,
+   "csv_increment": 59,
+   "matches_csv": true,
+   "split_complete": false
+  },
+  "2026-09-16": {
+   "national_narrative": 71,
+   "split": {},
+   "split_sum": 0,
+   "csv_increment": 71,
+   "matches_csv": true,
+   "split_complete": false
+  },
+  "2026-09-17": {
+   "national_narrative": 66,
+   "split": {},
+   "split_sum": 0,
+   "csv_increment": 66,
+   "matches_csv": true,
+   "split_complete": false
+  },
+  "2026-09-18": {
+   "national_narrative": 73,
+   "split": {},
+   "split_sum": 0,
+   "csv_increment": 73,
+   "matches_csv": true,
+   "split_complete": false
+  },
+  "2026-09-19": {
+   "national_narrative": 58,
+   "split": {},
+   "split_sum": 0,
+   "csv_increment": 58,
+   "matches_csv": true,
+   "split_complete": false
+  },
+  "2026-09-20": {
+   "national_narrative": 61,
+   "split": {},
+   "split_sum": 0,
+   "csv_increment": 61,
+   "matches_csv": true,
+   "split_complete": false
+  },
+  "2026-09-21": {
+   "national_narrative": 40,
+   "split": {},
+   "split_sum": 0,
+   "csv_increment": 40,
+   "matches_csv": true,
+   "split_complete": false
+  },
+  "2026-09-22": {
+   "national_narrative": 47,
+   "split": {},
+   "split_sum": 0,
+   "csv_increment": 47,
+   "matches_csv": true,
+   "split_complete": false
+  },
+  "2026-09-23": {
+   "national_narrative": 70,
+   "split": {},
+   "split_sum": 0,
+   "csv_increment": 70,
+   "matches_csv": true,
+   "split_complete": false
+  },
+  "2026-09-24": {
+   "national_narrative": 56,
+   "split": {},
+   "split_sum": 0,
+   "csv_increment": 56,
+   "matches_csv": true,
+   "split_complete": false
+  },
+  "2026-09-25": {
+   "national_narrative": 43,
+   "split": {},
+   "split_sum": 0,
+   "csv_increment": 43,
+   "matches_csv": true,
+   "split_complete": false
+  },
+  "2026-09-26": {
+   "national_narrative": 78,
+   "split": {
+    "Ituri": 57,
+    "North Kivu": 17,
+    "Haut-Uele": 3,
+    "Other": 1
+   },
+   "split_sum": 78,
+   "csv_increment": 78,
+   "matches_csv": true,
+   "split_complete": true
+  },
+  "2026-09-27": {
+   "national_narrative": 49,
+   "split": {
+    "Ituri": 27,
+    "North Kivu": 18,
+    "Haut-Uele": 4
+   },
+   "split_sum": 49,
+   "csv_increment": 49,
+   "matches_csv": true,
+   "split_complete": true
+  },
+  "2026-09-28": {
+   "national_narrative": 55,
+   "split": {
+    "Ituri": 36,
+    "North Kivu": 12,
+    "Haut-Uele": 5,
+    "Tshopo": 2
+   },
+   "split_sum": 55,
+   "csv_increment": 55,
+   "matches_csv": true,
+   "split_complete": true
+  },
+  "2026-09-29": {
+   "national_narrative": 53,
+   "split": {
+    "Ituri": 32,
+    "North Kivu": 17,
+    "Haut-Uele": 4
+   },
+   "split_sum": 53,
+   "csv_increment": 53,
+   "matches_csv": true,
+   "split_complete": true
+  },
+  "2026-09-30": {
+   "national_narrative": 76,
+   "split": {
+    "Ituri": 43,
+    "North Kivu": 31,
+    "Haut-Uele": 2
+   },
+   "split_sum": 76,
+   "csv_increment": 76,
+   "matches_csv": true,
+   "split_complete": true
+  },
+  "2026-10-01": {
+   "national_narrative": 76,
+   "split": {
+    "Ituri": 49,
+    "North Kivu": 23,
+    "Haut-Uele": 3,
+    "Tshopo": 1
+   },
+   "split_sum": 76,
+   "csv_increment": 76,
+   "matches_csv": true,
+   "split_complete": true
+  },
+  "2026-10-02": {
+   "national_narrative": 66,
+   "split": {
+    "North Kivu": 33,
+    "Ituri": 28,
+    "Haut-Uele": 3,
+    "Tshopo": 2
+   },
+   "split_sum": 66,
+   "csv_increment": 66,
+   "matches_csv": true,
+   "split_complete": true
+  },
+  "2026-10-04": {
+   "national_narrative": 59,
+   "split": {
+    "North Kivu": 33,
+    "Ituri": 23,
+    "Haut-Uele": 2,
+    "Tshopo": 1
+   },
+   "split_sum": 59,
+   "csv_increment": 59,
+   "matches_csv": true,
+   "split_complete": true
+  },
+  "2026-10-05": {
+   "national_narrative": 62,
+   "split": {
+    "Ituri": 30,
+    "North Kivu": 26,
+    "Haut-Uele": 5,
+    "Tshopo": 1
+   },
+   "split_sum": 62,
+   "csv_increment": 62,
+   "matches_csv": true,
+   "split_complete": true
+  },
+  "2026-10-06": {
+   "national_narrative": 63,
+   "split": {
+    "Ituri": 33,
+    "North Kivu": 30
+   },
+   "split_sum": 63,
+   "csv_increment": 63,
+   "matches_csv": true,
+   "split_complete": true
+  },
+  "2026-10-07": {
+   "national_narrative": 59,
+   "split": {
+    "Ituri": 29,
+    "North Kivu": 26,
+    "Haut-Uele": 4
+   },
+   "split_sum": 59,
+   "csv_increment": null,
+   "matches_csv": true,
+   "split_complete": true
+  },
+  "2026-10-08": {
+   "national_narrative": 58,
+   "split": {
+    "North Kivu": 30,
+    "Ituri": 20,
+    "Tshopo": 4,
+    "Haut-Uele": 3,
+    "Other": 1
+   },
+   "split_sum": 58,
+   "csv_increment": null,
+   "matches_csv": true,
+   "split_complete": true
+  },
+  "2026-10-09": {
+   "national_narrative": 69,
+   "split": {
+    "Ituri": 47,
+    "North Kivu": 17,
+    "Tshopo": 2,
+    "Other": 2,
+    "Haut-Uele": 1
+   },
+   "split_sum": 69,
+   "csv_increment": null,
+   "matches_csv": true,
+   "split_complete": true
+  },
+  "2026-10-10": {
+   "national_narrative": 64,
+   "split": {
+    "Ituri": 30,
+    "North Kivu": 25,
+    "Haut-Uele": 7,
+    "Tshopo": 2
+   },
+   "split_sum": 64,
+   "csv_increment": 64,
+   "matches_csv": true,
+   "split_complete": true
+  },
+  "2026-10-11": {
+   "national_narrative": 88,
+   "split": {
+    "Ituri": 56,
+    "North Kivu": 28,
+    "Haut-Uele": 4
+   },
+   "split_sum": 88,
+   "csv_increment": 88,
+   "matches_csv": true,
+   "split_complete": true
+  },
+  "2026-10-12": {
+   "national_narrative": 79,
+   "split": {
+    "Ituri": 40,
+    "North Kivu": 27,
+    "Haut-Uele": 8,
+    "Tshopo": 4
+   },
+   "split_sum": 79,
+   "csv_increment": 78,
+   "matches_csv": true,
+   "split_complete": true
+  },
+  "2026-10-13": {
+   "national_narrative": 68,
+   "split": {
+    "Ituri": 41,
+    "North Kivu": 25,
+    "Haut-Uele": 2
+   },
+   "split_sum": 68,
+   "csv_increment": 68,
+   "matches_csv": true,
+   "split_complete": true
+  },
+  "2026-10-14": {
+   "national_narrative": 65,
+   "split": {
+    "Ituri": 31,
+    "North Kivu": 28,
+    "Haut-Uele": 5,
+    "Tshopo": 1
+   },
+   "split_sum": 65,
+   "csv_increment": 65,
+   "matches_csv": true,
+   "split_complete": true
+  },
+  "2026-10-15": {
+   "national_narrative": 71,
+   "split": {
+    "Ituri": 41,
+    "North Kivu": 22,
+    "Tshopo": 7,
+    "Haut-Uele": 1
+   },
+   "split_sum": 71,
+   "csv_increment": 71,
+   "matches_csv": true,
+   "split_complete": true
+  },
+  "2026-10-16": {
+   "national_narrative": 67,
+   "split": {
+    "Ituri": 44,
+    "North Kivu": 14,
+    "Haut-Uele": 7,
+    "Other": 2
+   },
+   "split_sum": 67,
+   "csv_increment": 67,
+   "matches_csv": true,
+   "split_complete": true
+  },
+  "2026-10-17": {
+   "national_narrative": 40,
+   "split": {
+    "Ituri": 27,
+    "North Kivu": 9,
+    "Haut-Uele": 2,
+    "Tshopo": 2
+   },
+   "split_sum": 40,
+   "csv_increment": 40,
+   "matches_csv": true,
+   "split_complete": true
+  },
+  "2026-10-18": {
+   "national_narrative": 97,
+   "split": {
+    "North Kivu": 48,
+    "Ituri": 42,
+    "Haut-Uele": 7
+   },
+   "split_sum": 97,
+   "csv_increment": 97,
+   "matches_csv": true,
+   "split_complete": true
+  }
+ },
+ "prov_blocks": [
+  {
+   "end": "2026-09-13",
+   "national_block": 572,
+   "parsed_days": 0,
+   "shares": null,
+   "components": null
+  },
+  {
+   "end": "2026-09-20",
+   "national_block": 475,
+   "parsed_days": 0,
+   "shares": null,
+   "components": null
+  },
+  {
+   "end": "2026-09-27",
+   "national_block": 383,
+   "parsed_days": 2,
+   "shares": null,
+   "components": null
+  },
+  {
+   "end": "2026-10-04",
+   "national_block": 487,
+   "parsed_days": 6,
+   "shares": {
+    "Ituri": 0.548051948051948,
+    "North Kivu": 0.38701298701298703,
+    "Haut-Uele": 0.04935064935064935,
+    "Tshopo": 0.015584415584415584,
+    "Other": 0.0
+   },
+   "components": {
+    "Ituri": 266.9012987012987,
+    "North Kivu": 188.47532467532469,
+    "Haut-Uele": 24.033766233766237,
+    "Tshopo": 7.58961038961039,
+    "Other": 0.0
+   }
+  },
+  {
+   "end": "2026-10-11",
+   "national_block": 463,
+   "parsed_days": 7,
+   "shares": {
+    "Ituri": 0.5291576673866091,
+    "North Kivu": 0.3930885529157667,
+    "Haut-Uele": 0.05183585313174946,
+    "Tshopo": 0.019438444924406047,
+    "Other": 0.0064794816414686825
+   },
+   "components": {
+    "Ituri": 245.0,
+    "North Kivu": 182.0,
+    "Haut-Uele": 24.0,
+    "Tshopo": 9.0,
+    "Other": 3.0
+   }
+  },
+  {
+   "end": "2026-10-18",
+   "national_block": 486,
+   "parsed_days": 7,
+   "shares": {
+    "Ituri": 0.5462012320328542,
+    "North Kivu": 0.35523613963039014,
+    "Haut-Uele": 0.06570841889117043,
+    "Tshopo": 0.028747433264887063,
+    "Other": 0.004106776180698152
+   },
+   "components": {
+    "Ituri": 265.45379876796716,
+    "North Kivu": 172.6447638603696,
+    "Haut-Uele": 31.93429158110883,
+    "Tshopo": 13.971252566735112,
+    "Other": 1.995893223819302
+   }
+  }
+ ],
+ "lab_national_daily": {
+  "2026-07-12": {
+   "pos": 27,
+   "n": 203
+  },
+  "2026-07-13": {
+   "pos": 42,
+   "n": 229
+  },
+  "2026-07-14": {
+   "pos": 55,
+   "n": 152
+  },
+  "2026-07-15": {
+   "pos": 41,
+   "n": 186
+  },
+  "2026-07-17": {
+   "pos": 75,
+   "n": 211
+  },
+  "2026-07-18": {
+   "pos": 67,
+   "n": 167
+  },
+  "2026-07-19": {
+   "pos": 70,
+   "n": 167
+  },
+  "2026-07-25": {
+   "pos": 115,
+   "n": 224
+  },
+  "2026-09-26": {
+   "pos": 78,
+   "n": 422
+  },
+  "2026-09-27": {
+   "pos": 49,
+   "n": 270
+  },
+  "2026-09-28": {
+   "pos": 55,
+   "n": 380
+  },
+  "2026-09-29": {
+   "pos": 53,
+   "n": 328
+  },
+  "2026-09-30": {
+   "pos": 76,
+   "n": 474
+  },
+  "2026-10-01": {
+   "pos": 76,
+   "n": 452
+  },
+  "2026-10-02": {
+   "pos": 66,
+   "n": 323
+  },
+  "2026-10-04": {
+   "pos": 59,
+   "n": 331
+  },
+  "2026-10-05": {
+   "pos": 62,
+   "n": 311
+  },
+  "2026-10-06": {
+   "pos": 63,
+   "n": 523
+  },
+  "2026-10-07": {
+   "pos": 59,
+   "n": 393
+  },
+  "2026-10-08": {
+   "pos": 58,
+   "n": 390
+  },
+  "2026-10-09": {
+   "pos": 69,
+   "n": 431
+  },
+  "2026-10-10": {
+   "pos": 64,
+   "n": 445
+  },
+  "2026-10-11": {
+   "pos": 88,
+   "n": 423
+  },
+  "2026-10-12": {
+   "pos": 79,
+   "n": 419
+  },
+  "2026-10-13": {
+   "pos": 68,
+   "n": 394
+  },
+  "2026-10-14": {
+   "pos": 65,
+   "n": 506
+  },
+  "2026-10-15": {
+   "pos": 71,
+   "n": 462
+  },
+  "2026-10-16": {
+   "pos": 65,
+   "n": 455
+  },
+  "2026-10-17": {
+   "pos": 40,
+   "n": 411
+  },
+  "2026-10-18": {
+   "pos": 97,
+   "n": 500
+  }
+ },
+ "lab_provincial_daily": {
+  "2026-09-26": {
+   "Ituri": {
+    "pos": 57,
+    "n": 212
+   },
+   "North Kivu": {
+    "pos": 17,
+    "n": 179
+   },
+   "Bas-Uele": {
+    "pos": 1,
+    "n": 15
+   }
+  },
+  "2026-09-27": {
+   "Ituri": {
+    "pos": 27,
+    "n": 137
+   },
+   "Haut-Uele": {
+    "pos": 4,
+    "n": 21
+   },
+   "North Kivu": {
+    "pos": 18,
+    "n": 109
+   }
+  },
+  "2026-09-28": {
+   "Tshopo": {
+    "pos": 2,
+    "n": 10
+   },
+   "Haut-Uele": {
+    "pos": 4,
+    "n": 20
+   },
+   "Ituri": {
+    "pos": 36,
+    "n": 200
+   },
+   "North Kivu": {
+    "pos": 12,
+    "n": 140
+   }
+  },
+  "2026-09-29": {
+   "Ituri": {
+    "pos": 32,
+    "n": 175
+   },
+   "Haut-Uele": {
+    "pos": 4,
+    "n": 21
+   },
+   "North Kivu": {
+    "pos": 17,
+    "n": 124
+   }
+  },
+  "2026-09-30": {
+   "Ituri": {
+    "pos": 43,
+    "n": 209
+   },
+   "North Kivu": {
+    "pos": 31,
+    "n": 230
+   },
+   "Haut-Uele": {
+    "pos": 2,
+    "n": 18
+   }
+  },
+  "2026-10-01": {
+   "Haut-Uele": {
+    "pos": 3,
+    "n": 8
+   },
+   "Ituri": {
+    "pos": 49,
+    "n": 291
+   },
+   "North Kivu": {
+    "pos": 23,
+    "n": 142
+   },
+   "Tshopo": {
+    "pos": 1,
+    "n": 11
+   }
+  },
+  "2026-10-02": {
+   "North Kivu": {
+    "pos": 33,
+    "n": 116
+   },
+   "Tshopo": {
+    "pos": 2,
+    "n": 9
+   },
+   "Ituri": {
+    "pos": 28,
+    "n": 171
+   },
+   "Haut-Uele": {
+    "pos": 3,
+    "n": 20
+   }
+  },
+  "2026-10-05": {
+   "North Kivu": {
+    "pos": 26,
+    "n": 116
+   },
+   "Ituri": {
+    "pos": 30,
+    "n": 146
+   },
+   "Haut-Uele": {
+    "pos": 5,
+    "n": 25
+   },
+   "Tshopo": {
+    "pos": 1,
+    "n": 14
+   }
+  },
+  "2026-10-06": {
+   "Ituri": {
+    "pos": 33,
+    "n": 221
+   },
+   "North Kivu": {
+    "pos": 30,
+    "n": 265
+   }
+  },
+  "2026-10-13": {
+   "Ituri": {
+    "pos": 41,
+    "n": 196
+   },
+   "North Kivu": {
+    "pos": 25,
+    "n": 157
+   },
+   "Haut-Uele": {
+    "pos": 2,
+    "n": 23
+   }
+  },
+  "2026-10-14": {
+   "Haut-Uele": {
+    "pos": 5,
+    "n": 23
+   },
+   "North Kivu": {
+    "pos": 28,
+    "n": 216
+   },
+   "Ituri": {
+    "pos": 31,
+    "n": 244
+   },
+   "Tshopo": {
+    "pos": 1,
+    "n": 8
+   }
+  },
+  "2026-10-15": {
+   "Tshopo": {
+    "pos": 7,
+    "n": 16
+   },
+   "North Kivu": {
+    "pos": 22,
+    "n": 128
+   },
+   "Ituri": {
+    "pos": 41,
+    "n": 270
+   },
+   "Haut-Uele": {
+    "pos": 1,
+    "n": 21
+   }
+  },
+  "2026-10-16": {
+   "Ituri": {
+    "pos": 44,
+    "n": 155
+   },
+   "Haut-Uele": {
+    "pos": 7,
+    "n": 28
+   },
+   "North Kivu": {
+    "pos": 14,
+    "n": 239
+   }
+  }
+ },
+ "lab_provincial_derived": {
+  "2026-10-10": {
+   "Ituri": {
+    "pos": 30,
+    "n": 139,
+    "derived": true
+   },
+   "Haut-Uele": {
+    "pos": 7,
+    "n": 13,
+    "derived": true
+   }
+  },
+  "2026-10-09": {
+   "Tshopo": {
+    "pos": 2,
+    "n": 7,
+    "derived": true
+   }
+  },
+  "2026-10-11": {
+   "Ituri": {
+    "pos": 56,
+    "n": 239,
+    "derived": true
+   },
+   "North Kivu": {
+    "pos": 28,
+    "n": 132,
+    "derived": true
+   },
+   "Haut-Uele": {
+    "pos": 4,
+    "n": 36,
+    "derived": true
+   }
+  },
+  "2026-10-12": {
+   "Tshopo": {
+    "pos": 4,
+    "n": 12,
+    "derived": true
+   },
+   "Haut-Uele": {
+    "pos": 8,
+    "n": 36,
+    "derived": true
+   },
+   "North Kivu": {
+    "pos": 27,
+    "n": 141,
+    "derived": true
+   },
+   "Ituri": {
+    "pos": 40,
+    "n": 227,
+    "derived": true
+   }
+  }
+ },
+ "lab_weeks": {
+  "national": {
+   "2026-09-27": {
+    "days": 2,
+    "pos": 127,
+    "n": 692,
+    "positivity": 0.18352601156069365,
+    "cases_per_day": 63.5,
+    "samples_per_day": 346.0,
+    "chiu": 3.413781149122487
+   },
+   "2026-10-04": {
+    "days": 6,
+    "pos": 385,
+    "n": 2288,
+    "positivity": 0.16826923076923078,
+    "cases_per_day": 64.16666666666667,
+    "samples_per_day": 381.3333333333333,
+    "chiu": 3.2859208208697974
+   },
+   "2026-10-11": {
+    "days": 7,
+    "pos": 463,
+    "n": 2916,
+    "positivity": 0.15877914951989025,
+    "cases_per_day": 66.14285714285714,
+    "samples_per_day": 416.57142857142856,
+    "chiu": 3.240695388949485
+   },
+   "2026-10-18": {
+    "days": 7,
+    "pos": 485,
+    "n": 3147,
+    "positivity": 0.15411503018748013,
+    "cases_per_day": 69.28571428571429,
+    "samples_per_day": 449.57142857142856,
+    "chiu": 3.2677163201085833
+   }
+  },
+  "Ituri": {
+   "2026-09-27": {
+    "days": 2,
+    "pos": 84,
+    "n": 349,
+    "positivity": 0.24068767908309455,
+    "cases_per_day": 42.0,
+    "samples_per_day": 174.5,
+    "chiu": 3.179446889238751
+   },
+   "2026-10-04": {
+    "days": 5,
+    "pos": 188,
+    "n": 1046,
+    "positivity": 0.17973231357552583,
+    "cases_per_day": 37.6,
+    "samples_per_day": 209.2,
+    "chiu": 2.5996028524449213
+   },
+   "2026-10-11": {
+    "days": 4,
+    "pos": 149,
+    "n": 745,
+    "positivity": 0.2,
+    "cases_per_day": 37.25,
+    "samples_per_day": 186.25,
+    "chiu": 2.7294688127912363
+   },
+   "2026-10-18": {
+    "days": 5,
+    "pos": 197,
+    "n": 1092,
+    "positivity": 0.1804029304029304,
+    "cases_per_day": 39.4,
+    "samples_per_day": 218.4,
+    "chiu": 2.666059912656776
+   }
+  },
+  "North Kivu": {
+   "2026-09-27": {
+    "days": 2,
+    "pos": 35,
+    "n": 288,
+    "positivity": 0.12152777777777778,
+    "cases_per_day": 17.5,
+    "samples_per_day": 144.0,
+    "chiu": 1.4583333333333333
+   },
+   "2026-10-04": {
+    "days": 5,
+    "pos": 116,
+    "n": 752,
+    "positivity": 0.15425531914893617,
+    "cases_per_day": 23.2,
+    "samples_per_day": 150.4,
+    "chiu": 1.8917514118549823
+   },
+   "2026-10-11": {
+    "days": 3,
+    "pos": 84,
+    "n": 513,
+    "positivity": 0.16374269005847952,
+    "cases_per_day": 28.0,
+    "samples_per_day": 171.0,
+    "chiu": 2.141213516125243
+   },
+   "2026-10-18": {
+    "days": 5,
+    "pos": 116,
+    "n": 881,
+    "positivity": 0.13166855845629966,
+    "cases_per_day": 23.2,
+    "samples_per_day": 176.2,
+    "chiu": 1.7477730276515173
+   }
+  }
+ },
+ "kappa_blocks": [
+  {
+   "end": "2026-08-02",
+   "cases": 540,
+   "deaths": 270,
+   "kappa": 0.5
+  },
+  {
+   "end": "2026-08-09",
+   "cases": 579,
+   "deaths": 304,
+   "kappa": 0.5250431778929189
+  },
+  {
+   "end": "2026-08-16",
+   "cases": 640,
+   "deaths": 367,
+   "kappa": 0.5734375
+  },
+  {
+   "end": "2026-08-23",
+   "cases": 563,
+   "deaths": 302,
+   "kappa": 0.5364120781527532
+  },
+  {
+   "end": "2026-08-30",
+   "cases": 516,
+   "deaths": 270,
+   "kappa": 0.5232558139534884
+  },
+  {
+   "end": "2026-09-06",
+   "cases": 586,
+   "deaths": 276,
+   "kappa": 0.4709897610921502
+  },
+  {
+   "end": "2026-09-13",
+   "cases": 572,
+   "deaths": 284,
+   "kappa": 0.4965034965034965
+  },
+  {
+   "end": "2026-09-20",
+   "cases": 475,
+   "deaths": 222,
+   "kappa": 0.4673684210526316
+  },
+  {
+   "end": "2026-09-27",
+   "cases": 383,
+   "deaths": 192,
+   "kappa": 0.5013054830287206
+  },
+  {
+   "end": "2026-10-04",
+   "cases": 487,
+   "deaths": 224,
+   "kappa": 0.459958932238193
+  },
+  {
+   "end": "2026-10-11",
+   "cases": 463,
+   "deaths": 233,
+   "kappa": 0.5032397408207343
+  },
+  {
+   "end": "2026-10-18",
+   "cases": 486,
+   "deaths": 221,
+   "kappa": 0.4547325102880658
+  }
+ ],
+ "prior_round_scores": [
+  {
+   "file": "2026-10-13_full.csv",
+   "forecast_date": "2026-10-13",
+   "metric": "cases",
+   "horizon": "+1",
+   "horizon_date": "2026-10-18",
+   "median": 498.0,
+   "observed": 574,
+   "log_ratio": 0.14202931929491341,
+   "pit": 0.7675,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-10-13_full.csv",
+   "forecast_date": "2026-10-13",
+   "metric": "deaths",
+   "horizon": "+1",
+   "horizon_date": "2026-10-18",
+   "median": 245.0,
+   "observed": 266,
+   "log_ratio": 0.08223809823697201,
+   "pit": 0.6714285714285714,
+   "in50": true,
+   "in90": true
+  }
+ ],
+ "score_summary": {
+  "by_horizon": {
+   "+1": {
+    "n": 26,
+    "mean_log_ratio": 0.0033202823799545586,
+    "rms_log_ratio": 0.20618645754929882,
+    "sd_log_ratio": 0.21024248914458754,
+    "cov50": 0.46153846153846156,
+    "cov90": 0.9615384615384616
+   },
+   "+2": {
+    "n": 24,
+    "mean_log_ratio": -0.03287565979737397,
+    "rms_log_ratio": 0.30195558662263877,
+    "sd_log_ratio": 0.3066163737404589,
+    "cov50": 0.5,
+    "cov90": 0.875
+   },
+   "+3": {
+    "n": 20,
+    "mean_log_ratio": -0.10005727365543379,
+    "rms_log_ratio": 0.30619413441960375,
+    "sd_log_ratio": 0.2969022343813603,
+    "cov50": 0.5,
+    "cov90": 1.0
+   },
+   "+4": {
+    "n": 18,
+    "mean_log_ratio": -0.20992943036183379,
+    "rms_log_ratio": 0.3399478964510846,
+    "sd_log_ratio": 0.27513587212935997,
+    "cov50": 0.6666666666666666,
+    "cov90": 0.8888888888888888
+   }
+  },
+  "recent": {
+   "n": 48,
+   "mean_log_ratio": -0.026178305528606255,
+   "rms_log_ratio": 0.2566060244837638,
+   "sd_log_ratio": 0.25796852479161514,
+   "cov50": 0.5208333333333334,
+   "cov90": 0.9583333333333334
+  },
+  "all": {
+   "n": 88,
+   "mean_log_ratio": -0.07366549673727091,
+   "rms_log_ratio": 0.2870073987149071,
+   "sd_log_ratio": 0.2789822318048373,
+   "cov50": 0.5227272727272727,
+   "cov90": 0.9318181818181818
+  }
+ },
+ "all_scores_n": 88
+}
