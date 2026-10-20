@@ -1,0 +1,136 @@
+{
+ "announced_cohort_week": {
+  "cases": 486,
+  "deaths": 221
+ },
+ "announced_needs_no_scaling": true,
+ "weekly_report_date_totals": {
+  "2026-08-30": {
+   "cases": 516,
+   "deaths": 270
+  },
+  "2026-09-06": {
+   "cases": 586,
+   "deaths": 276
+  },
+  "2026-09-13": {
+   "cases": 572,
+   "deaths": 284
+  },
+  "2026-09-20": {
+   "cases": 475,
+   "deaths": 222
+  },
+  "2026-09-27": {
+   "cases": 383,
+   "deaths": 192
+  },
+  "2026-10-04": {
+   "cases": 487,
+   "deaths": 224
+  },
+  "2026-10-11": {
+   "cases": 463,
+   "deaths": 233
+  },
+  "2026-10-18": {
+   "cases": 486,
+   "deaths": 221
+  }
+ },
+ "rho_candidates": {
+  "model_tilt_per_week": 0.007,
+  "report_date_week_on_week": {
+   "cases": 0.0485,
+   "deaths": -0.0529
+  },
+  "flat": 0.0
+ },
+ "scenarios": {
+  "model_tilt": {
+   "cases": {
+    "rho_per_week": 0.007,
+    "deflator_S": 0.9889,
+    "implied_cohort": 491.5,
+    "on_time": 78.7,
+    "late_+1": 209.5,
+    "late_+2": 111.2,
+    "late_+3": 47.3,
+    "late_+4": 20.8,
+    "after_+4": 23.9,
+    "late_total_+1_to_+4": 388.9
+   },
+   "deaths": {
+    "rho_per_week": 0.007,
+    "deflator_S": 0.9943,
+    "implied_cohort": 222.3,
+    "on_time": 122.4,
+    "late_+1": 63.9,
+    "late_+2": 14.9,
+    "late_+3": 7.8,
+    "late_+4": 4.3,
+    "after_+4": 8.9,
+    "late_total_+1_to_+4": 91.0
+   }
+  },
+  "report_date_growth": {
+   "cases": {
+    "rho_per_week": 0.0485,
+    "deflator_S": 0.927,
+    "implied_cohort": 524.3,
+    "on_time": 84.0,
+    "late_+1": 223.5,
+    "late_+2": 118.6,
+    "late_+3": 50.5,
+    "late_+4": 22.2,
+    "after_+4": 25.5,
+    "late_total_+1_to_+4": 414.8
+   },
+   "deaths": {
+    "rho_per_week": -0.0529,
+    "deflator_S": 1.0473,
+    "implied_cohort": 211.0,
+    "on_time": 116.2,
+    "late_+1": 60.7,
+    "late_+2": 14.2,
+    "late_+3": 7.4,
+    "late_+4": 4.1,
+    "after_+4": 8.5,
+    "late_total_+1_to_+4": 86.4
+   }
+  },
+  "flat": {
+   "cases": {
+    "rho_per_week": 0.0,
+    "deflator_S": 1.0,
+    "implied_cohort": 486.0,
+    "on_time": 77.8,
+    "late_+1": 207.2,
+    "late_+2": 110.0,
+    "late_+3": 46.8,
+    "late_+4": 20.6,
+    "after_+4": 23.6,
+    "late_total_+1_to_+4": 384.5
+   },
+   "deaths": {
+    "rho_per_week": 0.0,
+    "deflator_S": 1.0,
+    "implied_cohort": 221.0,
+    "on_time": 121.7,
+    "late_+1": 63.6,
+    "late_+2": 14.8,
+    "late_+3": 7.7,
+    "late_+4": 4.3,
+    "after_+4": 8.9,
+    "late_total_+1_to_+4": 90.5
+   }
+  }
+ },
+ "cross_checks": {
+  "burial_queue_at_cut_expected_confirmed_deaths": 8.28,
+  "share_of_model_late_deaths_plus1_to_plus4": 0.091,
+  "uninvestigated_suspect_deferral_expected_confirmations": 10.8,
+  "share_of_model_late_cases_plus1_to_plus4": 0.028,
+  "model_on_time_deaths_vs_announced": 0.554
+ }
+}

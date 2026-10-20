@@ -1,0 +1,336 @@
+{
+ "base": {
+  "cases": {
+   "unreported_this_week": 0.8415,
+   "still_plus4": 0.0481,
+   "late": [
+    0.4209,
+    0.223,
+    0.0949,
+    0.0418
+   ]
+  },
+  "deaths": {
+   "unreported_this_week": 0.4613,
+   "still_plus4": 0.0393,
+   "late": [
+    0.281,
+    0.0656,
+    0.0341,
+    0.0191
+   ]
+  }
+ },
+ "cut0_5_publication_convention": {
+  "cases": {
+   "unreported_this_week": 0.8923,
+   "still_plus4": 0.0509,
+   "late": [
+    0.4299,
+    0.2487,
+    0.1059,
+    0.0459
+   ]
+  },
+  "deaths": {
+   "unreported_this_week": 0.5674,
+   "still_plus4": 0.0396,
+   "late": [
+    0.3771,
+    0.0744,
+    0.0358,
+    0.0196
+   ]
+  }
+ },
+ "cut0_7_notional_extra_day": {
+  "cases": {
+   "unreported_this_week": 0.7832,
+   "still_plus4": 0.0455,
+   "late": [
+    0.3991,
+    0.2001,
+    0.0854,
+    0.0382
+   ]
+  },
+  "deaths": {
+   "unreported_this_week": 0.37,
+   "still_plus4": 0.039,
+   "late": [
+    0.1988,
+    0.0589,
+    0.0327,
+    0.0188
+   ]
+  }
+ },
+ "fast_cases": {
+  "cases": {
+   "unreported_this_week": 0.8054,
+   "still_plus4": 0.0414,
+   "late": [
+    0.4288,
+    0.2017,
+    0.0837,
+    0.0363
+   ]
+  },
+  "deaths": {
+   "unreported_this_week": 0.4617,
+   "still_plus4": 0.0394,
+   "late": [
+    0.2813,
+    0.0657,
+    0.0343,
+    0.0191
+   ]
+  }
+ },
+ "slow_cases": {
+  "cases": {
+   "unreported_this_week": 0.8714,
+   "still_plus4": 0.0569,
+   "late": [
+    0.4068,
+    0.2409,
+    0.1066,
+    0.0481
+   ]
+  },
+  "deaths": {
+   "unreported_this_week": 0.4615,
+   "still_plus4": 0.0393,
+   "late": [
+    0.2812,
+    0.0658,
+    0.0341,
+    0.0191
+   ]
+  }
+ },
+ "no_batch": {
+  "cases": {
+   "unreported_this_week": 0.8155,
+   "still_plus4": 0.0265,
+   "late": [
+    0.4449,
+    0.2183,
+    0.0842,
+    0.0326
+   ]
+  },
+  "deaths": {
+   "unreported_this_week": 0.3531,
+   "still_plus4": 0.0021,
+   "late": [
+    0.3002,
+    0.0359,
+    0.0085,
+    0.0027
+   ]
+  }
+ },
+ "big_batch": {
+  "cases": {
+   "unreported_this_week": 0.868,
+   "still_plus4": 0.068,
+   "late": [
+    0.3967,
+    0.227,
+    0.1041,
+    0.0495
+   ]
+  },
+  "deaths": {
+   "unreported_this_week": 0.5696,
+   "still_plus4": 0.0795,
+   "late": [
+    0.2615,
+    0.0939,
+    0.0608,
+    0.0366
+   ]
+  }
+ },
+ "flat_growth": {
+  "cases": {
+   "unreported_this_week": 0.8412,
+   "still_plus4": 0.048,
+   "late": [
+    0.4208,
+    0.223,
+    0.095,
+    0.0418
+   ]
+  },
+  "deaths": {
+   "unreported_this_week": 0.4611,
+   "still_plus4": 0.0394,
+   "late": [
+    0.2809,
+    0.0656,
+    0.0341,
+    0.0191
+   ]
+  }
+ },
+ "w_pm_as_prev": {
+  "cases": {
+   "unreported_this_week": 0.8461,
+   "still_plus4": 0.0486,
+   "late": [
+    0.4183,
+    0.2268,
+    0.097,
+    0.0426
+   ]
+  },
+  "deaths": {
+   "unreported_this_week": 0.4609,
+   "still_plus4": 0.0391,
+   "late": [
+    0.2814,
+    0.0655,
+    0.0341,
+    0.0191
+   ]
+  }
+ },
+ "w_cte_as_prev": {
+  "cases": {
+   "unreported_this_week": 0.8421,
+   "still_plus4": 0.0481,
+   "late": [
+    0.4206,
+    0.2233,
+    0.0951,
+    0.0419
+   ]
+  },
+  "deaths": {
+   "unreported_this_week": 0.4677,
+   "still_plus4": 0.0393,
+   "late": [
+    0.2856,
+    0.0667,
+    0.0344,
+    0.0192
+   ]
+  }
+ },
+ "q_as_prev": {
+  "cases": {
+   "unreported_this_week": 0.8413,
+   "still_plus4": 0.0471,
+   "late": [
+    0.4218,
+    0.2232,
+    0.0948,
+    0.0415
+   ]
+  },
+  "deaths": {
+   "unreported_this_week": 0.4614,
+   "still_plus4": 0.0392,
+   "late": [
+    0.2814,
+    0.0655,
+    0.0342,
+    0.0191
+   ]
+  }
+ },
+ "H_as_prev": {
+  "cases": {
+   "unreported_this_week": 0.8418,
+   "still_plus4": 0.0467,
+   "late": [
+    0.4236,
+    0.2219,
+    0.0951,
+    0.0419
+   ]
+  },
+  "deaths": {
+   "unreported_this_week": 0.4616,
+   "still_plus4": 0.0394,
+   "late": [
+    0.2827,
+    0.0641,
+    0.0343,
+    0.0192
+   ]
+  }
+ },
+ "tilt_as_prev": {
+  "cases": {
+   "unreported_this_week": 0.8412,
+   "still_plus4": 0.048,
+   "late": [
+    0.4207,
+    0.2231,
+    0.0949,
+    0.0418
+   ]
+  },
+  "deaths": {
+   "unreported_this_week": 0.4603,
+   "still_plus4": 0.0392,
+   "late": [
+    0.2803,
+    0.0655,
+    0.0341,
+    0.0191
+   ]
+  }
+ },
+ "ALL_as_prev": {
+  "cases": {
+   "unreported_this_week": 0.8941,
+   "still_plus4": 0.0495,
+   "late": [
+    0.429,
+    0.2505,
+    0.1078,
+    0.0466
+   ]
+  },
+  "deaths": {
+   "unreported_this_week": 0.5714,
+   "still_plus4": 0.0397,
+   "late": [
+    0.381,
+    0.074,
+    0.0361,
+    0.0198
+   ]
+  }
+ },
+ "ebengo_shape_cases_only": {
+  "cases": {
+   "unreported_this_week": 0.9129,
+   "still_plus4": 0.0213,
+   "late": [
+    0.5597,
+    0.266,
+    0.0435,
+    0.0123
+   ]
+  }
+ },
+ "_notes": {
+  "n_draws_per_scenario": 120000,
+  "ALL_as_prev_target_2026_10_13_published": {
+   "cases": [
+    0.894,
+    0.049
+   ],
+   "deaths": [
+    0.572,
+    0.04
+   ]
+  },
+  "cut0_5_is_the_vintage_comparable_number": true
+ }
+}
