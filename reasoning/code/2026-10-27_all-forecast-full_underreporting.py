@@ -63,12 +63,24 @@ S_COMM_OBS, S_COMM_SD = 0.630, 0.055
 QC_MEAN, QC_SD       = 0.430, 0.150     # truncated to [0.10, 0.90]
 
 # --- cases ----------------------------------------------------------------
-# True population case fatality for BDBV in this setting.  Historical benchmark
-# 25-51% (BMC Infect Dis scoping review, 9 Jul 2026) and 25-50% (CDC MMWR,
-# 11 Jun 2026).  This outbreak presents severely in the ascertained population
-# (North Kivu reported 57-58%; >80% in displacement settings per IOM), but the
-# TRUE denominator includes the milder infections that never reach surveillance.
-CFR_TRUE_MEAN, CFR_TRUE_SD = 0.390, 0.055   # truncated to [0.25, 0.55]
+# True population case fatality for BDBV in this setting.  WIDENED this round to
+# span the two literature anchors held in data/web_research/flexible_summary.json,
+# which pull in opposite directions:
+#  LOW  -- EClinicalMedicine, 'Bundibugyo virus disease evidence map', published
+#          3 Sep 2026 (PMC13571551): meta-analysed CFR 32.8% (95% CI 25.8-40.2)
+#          over 29 primary studies and 1 593 probable or confirmed BVD cases.
+#          That is an ASCERTAINED CFR, so it is an upper bound on a TRUE
+#          population CFR whose denominator also holds the milder infections
+#          that never reach surveillance.
+#  HIGH -- medRxiv 2026.09.29.26364338 (Institute for Disease Modeling, posted
+#          5 Oct 2026): posterior median infection fatality ratio 0.46 from a
+#          spatial branching process calibrated to the INSP series.
+#  Plus this outbreak's own severe presentation in the ascertained population
+#  (North Kivu reported 57-58%; >80% in displacement settings per IOM).
+# Centre kept near the previous round's 0.390; the sd is raised from 0.055 to
+# 0.070 and the upper truncation from 0.55 to 0.58 so the posterior is not
+# falsely sharp between anchors that disagree by 13 percentage points.
+CFR_TRUE_MEAN, CFR_TRUE_SD = 0.395, 0.070   # truncated to [0.25, 0.58]
 # Lag (days) converting the crude ratio into an "eventual reported CFR among
 # reported cases": deaths(anchor) / cases(anchor - L).  The crude same-day ratio
 # 4 841/9 964 = 0.486 understates it (deaths still pending among recent cases);
@@ -174,7 +186,7 @@ def main():
     cfr_rep_grid = A_D / denom
     lag = RNG.integers(CFR_LAG_LO, CFR_LAG_HI + 1, size=N)
     cfr_rep = cfr_rep_grid[lag - CFR_LAG_LO]
-    cfr_true = trunc_normal(CFR_TRUE_MEAN, CFR_TRUE_SD, 0.25, 0.55, N)
+    cfr_true = trunc_normal(CFR_TRUE_MEAN, CFR_TRUE_SD, 0.25, 0.58, N)
     rC = np.clip(rD * cfr_true / cfr_rep, 0.02, 1.0)
 
     w_state = np.exp(-0.5 * ((rC - RC_STATEMENT_MEAN) / RC_STATEMENT_SD) ** 2) ** RC_STATEMENT_WEIGHT
