@@ -1,0 +1,237 @@
+{
+ "base": {
+  "cases": {
+   "unreported_this_week": 0.901,
+   "still_plus4": 0.058,
+   "late_plus1": 0.416
+  },
+  "deaths": {
+   "unreported_this_week": 0.585,
+   "still_plus4": 0.048,
+   "late_plus1": 0.372
+  }
+ },
+ "cut0_6": {
+  "cases": {
+   "unreported_this_week": 0.853,
+   "still_plus4": 0.055,
+   "late_plus1": 0.41
+  },
+  "deaths": {
+   "unreported_this_week": 0.482,
+   "still_plus4": 0.048,
+   "late_plus1": 0.28
+  }
+ },
+ "cut0_4": {
+  "cases": {
+   "unreported_this_week": 0.939,
+   "still_plus4": 0.061,
+   "late_plus1": 0.408
+  },
+  "deaths": {
+   "unreported_this_week": 0.684,
+   "still_plus4": 0.049,
+   "late_plus1": 0.456
+  }
+ },
+ "fast_cases": {
+  "cases": {
+   "unreported_this_week": 0.875,
+   "still_plus4": 0.051,
+   "late_plus1": 0.436
+  },
+  "deaths": {
+   "unreported_this_week": 0.585,
+   "still_plus4": 0.048,
+   "late_plus1": 0.372
+  }
+ },
+ "slow_cases": {
+  "cases": {
+   "unreported_this_week": 0.921,
+   "still_plus4": 0.067,
+   "late_plus1": 0.392
+  },
+  "deaths": {
+   "unreported_this_week": 0.585,
+   "still_plus4": 0.048,
+   "late_plus1": 0.372
+  }
+ },
+ "lab_lag": {
+  "cases": {
+   "unreported_this_week": 0.914,
+   "still_plus4": 0.059,
+   "late_plus1": 0.412
+  },
+  "deaths": {
+   "unreported_this_week": 0.585,
+   "still_plus4": 0.048,
+   "late_plus1": 0.372
+  }
+ },
+ "no_batch": {
+  "cases": {
+   "unreported_this_week": 0.883,
+   "still_plus4": 0.034,
+   "late_plus1": 0.446
+  },
+  "deaths": {
+   "unreported_this_week": 0.492,
+   "still_plus4": 0.004,
+   "late_plus1": 0.414
+  }
+ },
+ "big_batch": {
+  "cases": {
+   "unreported_this_week": 0.919,
+   "still_plus4": 0.08,
+   "late_plus1": 0.386
+  },
+  "deaths": {
+   "unreported_this_week": 0.678,
+   "still_plus4": 0.095,
+   "late_plus1": 0.329
+  }
+ },
+ "flat_growth": {
+  "cases": {
+   "unreported_this_week": 0.899,
+   "still_plus4": 0.058,
+   "late_plus1": 0.416
+  },
+  "deaths": {
+   "unreported_this_week": 0.581,
+   "still_plus4": 0.048,
+   "late_plus1": 0.367
+  }
+ },
+ "regime_as_prev": {
+  "cases": {
+   "unreported_this_week": 0.898,
+   "still_plus4": 0.057,
+   "late_plus1": 0.419
+  },
+  "deaths": {
+   "unreported_this_week": 0.582,
+   "still_plus4": 0.048,
+   "late_plus1": 0.37
+  }
+ },
+ "w_pm_as_prev": {
+  "cases": {
+   "unreported_this_week": 0.898,
+   "still_plus4": 0.057,
+   "late_plus1": 0.42
+  },
+  "deaths": {
+   "unreported_this_week": 0.586,
+   "still_plus4": 0.048,
+   "late_plus1": 0.372
+  }
+ },
+ "w_cte_as_prev": {
+  "cases": {
+   "unreported_this_week": 0.901,
+   "still_plus4": 0.058,
+   "late_plus1": 0.416
+  },
+  "deaths": {
+   "unreported_this_week": 0.592,
+   "still_plus4": 0.049,
+   "late_plus1": 0.376
+  }
+ },
+ "q_as_prev": {
+  "cases": {
+   "unreported_this_week": 0.9,
+   "still_plus4": 0.056,
+   "late_plus1": 0.418
+  },
+  "deaths": {
+   "unreported_this_week": 0.578,
+   "still_plus4": 0.044,
+   "late_plus1": 0.375
+  }
+ },
+ "H_as_prev": {
+  "cases": {
+   "unreported_this_week": 0.901,
+   "still_plus4": 0.056,
+   "late_plus1": 0.419
+  },
+  "deaths": {
+   "unreported_this_week": 0.586,
+   "still_plus4": 0.045,
+   "late_plus1": 0.374
+  }
+ },
+ "death_pm_as_prev": {
+  "cases": {
+   "unreported_this_week": 0.901,
+   "still_plus4": 0.055,
+   "late_plus1": 0.418
+  },
+  "deaths": {
+   "unreported_this_week": 0.578,
+   "still_plus4": 0.047,
+   "late_plus1": 0.374
+  }
+ },
+ "tilt_as_prev": {
+  "cases": {
+   "unreported_this_week": 0.899,
+   "still_plus4": 0.058,
+   "late_plus1": 0.416
+  },
+  "deaths": {
+   "unreported_this_week": 0.581,
+   "still_plus4": 0.048,
+   "late_plus1": 0.368
+  }
+ },
+ "ALL_as_prev": {
+  "cases": {
+   "unreported_this_week": 0.842,
+   "still_plus4": 0.048,
+   "late_plus1": 0.421
+  },
+  "deaths": {
+   "unreported_this_week": 0.461,
+   "still_plus4": 0.039,
+   "late_plus1": 0.281
+  }
+ },
+ "ebengo_shape": {
+  "cases": {
+   "unreported_this_week": 0.957,
+   "still_plus4": 0.025,
+   "late_plus1": 0.502
+  },
+  "deaths": null
+ },
+ "_note": {
+  "n_draws_per_scenario": 120000,
+  "ALL_as_prev_target_2026_10_20_published": {
+   "cases": [
+    0.842,
+    0.048
+   ],
+   "deaths": [
+    0.462,
+    0.039
+   ]
+  },
+  "prev_vintage_cut0_5_counterfactual": {
+   "cases": [
+    0.892,
+    0.051
+   ],
+   "deaths": [
+    0.567,
+    0.04
+   ]
+  }
+ }
+}

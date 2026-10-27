@@ -1,0 +1,293 @@
+{
+ "published": {
+  "rho_C_median": 0.45322147383624145,
+  "rho_D_median": 0.6493312725641133
+ },
+ "scenarios": [
+  {
+   "scenario": "none (structural model only)",
+   "rho_C": [
+    0.3244,
+    0.4755,
+    0.6802
+   ],
+   "rho_D": [
+    0.532,
+    0.6611,
+    0.7753
+   ],
+   "case_factor_median": 2.1,
+   "death_factor_median": 1.51
+  },
+  {
+   "scenario": "case likelihood only",
+   "rho_C": [
+    0.3365,
+    0.4556,
+    0.6125
+   ],
+   "rho_D": [
+    0.5317,
+    0.6543,
+    0.767
+   ],
+   "case_factor_median": 2.2,
+   "death_factor_median": 1.53
+  },
+  {
+   "scenario": "case + death, temper 0.15",
+   "rho_C": [
+    0.3358,
+    0.4547,
+    0.6114
+   ],
+   "rho_D": [
+    0.5304,
+    0.6524,
+    0.7652
+   ],
+   "case_factor_median": 2.2,
+   "death_factor_median": 1.53
+  },
+  {
+   "scenario": "case + death, temper 0.25",
+   "rho_C": [
+    0.3353,
+    0.4541,
+    0.6107
+   ],
+   "rho_D": [
+    0.5296,
+    0.6512,
+    0.764
+   ],
+   "case_factor_median": 2.2,
+   "death_factor_median": 1.54
+  },
+  {
+   "scenario": "case + death, temper 0.40  <-- PUBLISHED",
+   "rho_C": [
+    0.3347,
+    0.4532,
+    0.6095
+   ],
+   "rho_D": [
+    0.5285,
+    0.6493,
+    0.7621
+   ],
+   "case_factor_median": 2.21,
+   "death_factor_median": 1.54
+  },
+  {
+   "scenario": "case + death, temper 0.60",
+   "rho_C": [
+    0.334,
+    0.4521,
+    0.6081
+   ],
+   "rho_D": [
+    0.527,
+    0.6469,
+    0.7595
+   ],
+   "case_factor_median": 2.21,
+   "death_factor_median": 1.55
+  },
+  {
+   "scenario": "case + death, temper 1.00",
+   "rho_C": [
+    0.3325,
+    0.45,
+    0.6051
+   ],
+   "rho_D": [
+    0.5241,
+    0.6422,
+    0.7544
+   ],
+   "case_factor_median": 2.22,
+   "death_factor_median": 1.56
+  },
+  {
+   "scenario": "last round's case likelihood 2.70 [1.65, 4.70]",
+   "rho_C": [
+    0.3323,
+    0.4486,
+    0.6023
+   ],
+   "rho_D": [
+    0.5267,
+    0.6476,
+    0.7606
+   ],
+   "case_factor_median": 2.23,
+   "death_factor_median": 1.54
+  },
+  {
+   "scenario": "WHO IHR EC 3-4x alone (3.50 [2.80, 4.30])",
+   "rho_C": [
+    0.2696,
+    0.3287,
+    0.3997
+   ],
+   "rho_D": [
+    0.4749,
+    0.5914,
+    0.7103
+   ],
+   "case_factor_median": 3.04,
+   "death_factor_median": 1.69
+  },
+  {
+   "scenario": "Africa CDC 3x alone (3.00 [2.50, 3.60])",
+   "rho_C": [
+    0.3048,
+    0.3597,
+    0.4243
+   ],
+   "rho_D": [
+    0.494,
+    0.6077,
+    0.7229
+   ],
+   "case_factor_median": 2.78,
+   "death_factor_median": 1.65
+  },
+  {
+   "scenario": "epiforecasts 23 Oct infections alone (2.25 [1.55, 3.40])",
+   "rho_C": [
+    0.3593,
+    0.4728,
+    0.613
+   ],
+   "rho_D": [
+    0.5384,
+    0.6561,
+    0.7658
+   ],
+   "case_factor_median": 2.12,
+   "death_factor_median": 1.52
+  },
+  {
+   "scenario": "much wider (2.65 [1.40, 5.50])",
+   "rho_C": [
+    0.3374,
+    0.4658,
+    0.6378
+   ],
+   "rho_D": [
+    0.5318,
+    0.6539,
+    0.7663
+   ],
+   "case_factor_median": 2.15,
+   "death_factor_median": 1.53
+  },
+  {
+   "scenario": "last round's stale epiforecasts 2.20 [1.25, 3.85]",
+   "rho_C": [
+    0.3344,
+    0.4527,
+    0.6089
+   ],
+   "rho_D": [
+    0.5279,
+    0.6482,
+    0.7608
+   ],
+   "case_factor_median": 2.21,
+   "death_factor_median": 1.54
+  },
+  {
+   "scenario": "refreshed, narrow 60%% CrI envelope (2.28 [1.45, 3.35])",
+   "rho_C": [
+    0.3319,
+    0.4497,
+    0.605
+   ],
+   "rho_D": [
+    0.5221,
+    0.6416,
+    0.7547
+   ],
+   "case_factor_median": 2.22,
+   "death_factor_median": 1.56
+  },
+  {
+   "scenario": "rho_out held at last round's 0.645 [0.455, 0.795]",
+   "rho_C": [
+    0.3363,
+    0.4553,
+    0.6122
+   ],
+   "rho_D": [
+    0.5312,
+    0.654,
+    0.7657
+   ],
+   "case_factor_median": 2.2,
+   "death_factor_median": 1.53
+  },
+  {
+   "scenario": "resid held at last round's 0.910 [0.815, 0.977]",
+   "rho_C": [
+    0.3337,
+    0.452,
+    0.6079
+   ],
+   "rho_D": [
+    0.5261,
+    0.6466,
+    0.7598
+   ],
+   "case_factor_median": 2.21,
+   "death_factor_median": 1.55
+  },
+  {
+   "scenario": "f held at last round's 0.662 [0.575, 0.748]",
+   "rho_C": [
+    0.3345,
+    0.4529,
+    0.6092
+   ],
+   "rho_D": [
+    0.528,
+    0.6487,
+    0.7616
+   ],
+   "case_factor_median": 2.21,
+   "death_factor_median": 1.54
+  },
+  {
+   "scenario": "rho_etc held at last round's 0.953 [0.895, 0.989]",
+   "rho_C": [
+    0.335,
+    0.4536,
+    0.6101
+   ],
+   "rho_D": [
+    0.5292,
+    0.6501,
+    0.7629
+   ],
+   "case_factor_median": 2.2,
+   "death_factor_median": 1.54
+  },
+  {
+   "scenario": "ALL of last round's priors, this round's CFR_adj and likelihoods",
+   "rho_C": [
+    0.3351,
+    0.4538,
+    0.6104
+   ],
+   "rho_D": [
+    0.5283,
+    0.6507,
+    0.7629
+   ],
+   "case_factor_median": 2.2,
+   "death_factor_median": 1.54
+  }
+ ]
+}
