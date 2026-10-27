@@ -17,6 +17,12 @@ produces -- i.e. the ratio is a constant ~0.505 plus noise, with no persistence.
 Extrapolating the deaths series' own +8 to +11 %/week short-window slope would
 be extrapolating that noise.
 
+CALIBRATION.  The corrected rolling-origin score of the four previous published
+rounds (_score_prior.py, _calibration.py) shows a persistent WITHIN-ROUND growth
+bias: their medians fell short of what was observed by +5.0 %/week for cases and
++13.9 %/week for deaths (round fixed effects, R2 0.95 / 0.87).  The case growth
+and the death:case drift carry the shrunk, capped corrections computed there.
+
 Outputs reasoning/code/2026-10-27_all-forecast-full_draws.json
 """
 import json, math, datetime as dt
@@ -24,6 +30,7 @@ import numpy as np
 
 ROOT = "/home/user/Ebola-Forecast-Claude-all-data-Full"
 FIT  = f"{ROOT}/reasoning/code/2026-10-27_all-forecast-full_fit.json"
+CAL  = f"{ROOT}/reasoning/code/2026-10-27_all-forecast-full_calibration.json"
 OUT  = f"{ROOT}/reasoning/code/2026-10-27_all-forecast-full_draws.json"
 
 RNG = np.random.default_rng(20261027)
@@ -46,7 +53,9 @@ GROWTH_PRIOR_SD_WK = 0.060
 # 30 Jul 2026) found published 80% intervals covering only 41-67%.
 GROWTH_SE_INFLATE  = 1.45
 # Day-to-day random walk on the growth rate (per day, log scale).
-GROWTH_RW_SD_DAY   = 0.0065
+# Widened from 0.0065: the +4 horizon of the previous rounds covered only
+# 1 of 2 scored observations inside its 90% band.
+GROWTH_RW_SD_DAY   = 0.0075
 # One-off regime step somewhere in the window (probability, size sd per week).
 P_REGIME_STEP      = 0.33
 REGIME_STEP_SD_WK  = 0.075
@@ -66,26 +75,30 @@ LEVEL_LOG_SD       = 0.055
 RHO0_W_BMA, RHO0_W_7D, RHO0_W_14D = 0.40, 0.35, 0.25
 # Uncertainty on rho_0 itself (log sd).  Smaller than the single-week log sd of
 # 0.079 because rho_0 pools three windows.
-RHO0_LOG_SD        = 0.040
+RHO0_LOG_SD        = 0.045
 # rho_bar: the long-run mean, drawn around the 13-week anchor-aligned geometric
 # mean (0.5048).  Its standard error is 0.079/sqrt(13) = 0.022; inflated to
 # 0.030 to allow the mean itself to move with the provincial mix (North Kivu,
 # whose reported case fatality is the highest in the country, is now ~43% of
 # weekly notifications against 24% at end-August -- MSF via Al Jazeera,
 # 11 Oct 2026).
-RHOBAR_LOG_SD      = 0.030
+RHOBAR_LOG_SD      = 0.035
 # Reversion rate of log rho toward log rho_bar, per week.  The empirical AR(1)
 # of the weekly log ratio over the 13 clean anchor-aligned weeks is 0.022,
 # i.e. essentially complete reversion inside one week (phi = -ln(0.022) ~ 3.8);
 # with only 13 points that estimate is very noisy, so the draw is deliberately
 # much slower and spread over half a week to two weeks of memory.
-PHI_LO, PHI_HI     = 0.50, 2.00
+# Slowed from (0.50, 2.00): a faster snap back to rho_bar is what produced
+# the deaths miss of the 2026-10-20 round in the opposite direction.
+PHI_LO, PHI_HI     = 0.35, 1.60
 # A genuine drift in the ratio is still allowed, in either direction: upward if
 # North Kivu's severity share keeps rising and if post-mortem confirmation
 # improves faster than case finding, downward if treatment access improves.
 # Centred at zero because the 13-week series shows no trend (first 7 weeks mean
 # 0.524, last 7 weeks 0.496).
-DC_DRIFT_MEAN_WK, DC_DRIFT_SD_WK = 0.0, 0.012
+# The MEAN is no longer zero: it carries the capped, halved calibration
+# correction computed in _calibration.py (dc_ratio_drift_per_week).
+DC_DRIFT_SD_WK = 0.015
 
 # --- shared reporting activity --------------------------------------------
 # A shared daily multiplier applied to BOTH metrics; it is what reproduces the
@@ -112,9 +125,24 @@ NPI_EFFECT_START_D = 14
 #     (18 Oct), the Beni-Butembo-Lubero health-worker strike notice of 15 Oct
 #     whose 14 days expire ~29 Oct (inside week +1), and the Bafwasende machete
 #     attack of 24 Oct that killed a nurse and put responders under police guard.
-P_STRIKE           = 0.40
-STRIKE_LOSS_MEAN   = 0.10       # fractional loss of notifications while on
-STRIKE_LOSS_SD     = 0.05
+#     NEW inside this cutoff: field providers at Nia-Nia (Mambasa territory,
+#     Ituri) began an open-ended "greve seche" on Friday 23 Oct that suspends
+#     epidemiological surveillance, RCCE and IPC in the zone outright (Radio
+#     Okapi 24 Oct, Actualite.cd 25 Oct), with a parallel 48-hour ultimatum at
+#     Rwampara.  Nia-Nia/Mandima/Mambasa is the fastest-growing axis in WHO's
+#     19 Oct trend analysis, so a strike already RUNNING at the anchor is the
+#     central case for week +1, not a possible future event.
+#     The loss is scaled to what is actually struck: Nia-Nia is one health zone
+#     of Mambasa territory and the Bunia stoppage is of the community-engagement
+#     pillar only, not of the laboratory, whose national throughput rose to
+#     484.5 samples/day over 19-24 Oct at 15.4% positivity.  The previous round
+#     priced a week-+1 reporting dip that did NOT occur (the anchor week
+#     reported 509 confirmed cases against 477), so the central loss is kept
+#     small and is not allowed to dominate the horizon.
+P_STRIKE_RUNNING   = 0.60       # a strike is already suppressing week +1
+P_STRIKE_NEW_LATER = 0.25       # an additional, later stoppage somewhere
+STRIKE_LOSS_MEAN   = 0.060      # fractional loss of notifications while on
+STRIKE_LOSS_SD     = 0.035
 STRIKE_CATCHUP     = 0.50
 # (3) Backlog / reconciliation release (precedent: +369 cases and +236 deaths
 #     entered the series on a single day, 2026-07-22; Africa CDC backlog
@@ -178,6 +206,10 @@ def shrunk_growth(fits, tau):
 
 def main():
     fit = json.load(open(FIT))
+    cal = json.load(open(CAL))["applied"]
+    CALIB_GROWTH_WK  = cal["cases_growth_shift_per_week"]   # +0.0226 this round
+    CALIB_LEVEL_LOG  = cal["cases_level_log_shift"]         # 0.0 this round
+    DC_DRIFT_MEAN_WK = cal["dc_ratio_drift_per_week"]       # +0.0100 this round
     anchor = dt.date.fromisoformat(fit["anchor_date"])
     horizons = [dt.date.fromisoformat(s) for s in fit["horizon_dates"]]
     NDAYS = (horizons[-1] - anchor).days                     # 29 simulated days
@@ -186,12 +218,13 @@ def main():
     gc = shrunk_growth(fit["fits_cases"], GROWTH_PRIOR_SD_WK)
     gd_doc = shrunk_growth(fit["fits_deaths"], GROWTH_PRIOR_SD_WK)   # documentation only
     w = np.array([x["weight"] for x in gc]); w = w / w.sum()
-    gC_bma = float(sum(x["weight"] * x["g_post"] for x in gc))
+    gC_bma = float(sum(x["weight"] * x["g_post"] for x in gc)) + CALIB_GROWTH_WK
     gD_own_bma = float(sum(x["weight"] * x["g_post"] for x in gd_doc))
 
     # ---- levels ----------------------------------------------------------
     L0c = (LEVEL_W_BMA * fit["bma_level_per_day_cases"]
            + LEVEL_W_7D * fit["rate_7d_cases"] + LEVEL_W_14D * fit["rate_14d_cases"])
+    L0c *= math.exp(CALIB_LEVEL_LOG)
     rho_bma = fit["bma_level_per_day_deaths"] / fit["bma_level_per_day_cases"]
     log_rho0 = (RHO0_W_BMA * math.log(rho_bma)
                 + RHO0_W_7D * math.log(fit["dc_ratio_7d"])
@@ -204,7 +237,9 @@ def main():
     # ---- per-path parameters --------------------------------------------
     j = RNG.choice(len(gc), size=N, p=w)
     gpost = np.array([x["g_post"] for x in gc]); sdpost = np.array([x["sd_post"] for x in gc])
-    gC = RNG.normal(gpost[j], sdpost[j]) / 7.0                 # per day
+    # The calibration correction is a shift of the TREND ITSELF, so it is added
+    # to every simulated path, not only to the documented BMA centre.
+    gC = (RNG.normal(gpost[j], sdpost[j]) + CALIB_GROWTH_WK) / 7.0          # per day
 
     epsC = RNG.normal(0.0, LEVEL_LOG_SD, size=N)               # case level error
     eps_rho = RNG.normal(0.0, RHO0_LOG_SD, size=N)             # ratio level error
@@ -223,16 +258,18 @@ def main():
 
     # ---- weekly reporting-layer multipliers ------------------------------
     wkmult = np.ones((N, 4))
-    strike_on = RNG.random(N) < P_STRIKE
-    strike_wk = RNG.integers(0, 4, size=N)          # week index 0..3 (+1..+4)
-    strike_len = RNG.integers(1, 3, size=N)         # 1 or 2 weeks
-    sl = np.clip(RNG.normal(STRIKE_LOSS_MEAN, STRIKE_LOSS_SD, size=N), 0.0, 0.30)
-    for k in range(4):
-        on = strike_on & (k >= strike_wk) & (k < strike_wk + strike_len)
-        wkmult[:, k] = np.where(on, wkmult[:, k] * (1.0 - sl), wkmult[:, k])
-        after = strike_on & (k == strike_wk + strike_len)
-        wkmult[:, k] = np.where(after, wkmult[:, k] * (1.0 + STRIKE_CATCHUP * sl * strike_len),
-                                wkmult[:, k])
+    for which, (pstrike, wk_lo, wk_hi) in enumerate(
+            ((P_STRIKE_RUNNING, 0, 1), (P_STRIKE_NEW_LATER, 1, 3))):
+        strike_on = RNG.random(N) < pstrike
+        strike_wk = RNG.integers(wk_lo, wk_hi, size=N)   # first affected week index
+        strike_len = RNG.integers(1, 3, size=N)          # 1 or 2 weeks
+        sl = np.clip(RNG.normal(STRIKE_LOSS_MEAN, STRIKE_LOSS_SD, size=N), 0.0, 0.30)
+        for k in range(4):
+            on = strike_on & (k >= strike_wk) & (k < strike_wk + strike_len)
+            wkmult[:, k] = np.where(on, wkmult[:, k] * (1.0 - sl), wkmult[:, k])
+            after = strike_on & (k == strike_wk + strike_len)
+            wkmult[:, k] = np.where(after, wkmult[:, k] * (1.0 + STRIKE_CATCHUP * sl * strike_len),
+                                    wkmult[:, k])
     back_on = RNG.random(N) < P_BACKLOG
     back_wk = RNG.integers(0, 4, size=N)
     bs = np.clip(RNG.normal(BACKLOG_MEAN, BACKLOG_SD, size=N), 0.0, 0.40)
@@ -267,6 +304,9 @@ def main():
     log_rho = (log_rhobar[:, None] + (log_rho0_d - log_rhobar)[:, None] * decay
                + ddrift[:, None] * days[None, :])
     lamD = lamC * np.exp(log_rho) * (dowd / dowc)[None, :]
+
+    # the paths' mean weekly growth must equal the documented regime centre
+    assert abs(float(np.mean(gC)) * 7.0 - gC_bma) < 2e-3, (float(np.mean(gC)) * 7.0, gC_bma)
 
     kC = fit["nb_k_cases"]; kD = fit["nb_k_deaths"]
     newC = np.zeros((N, 4), dtype=np.int64); newD = np.zeros((N, 4), dtype=np.int64)
@@ -322,6 +362,7 @@ def main():
                   "anchor_cases": fit["anchor_cases"], "anchor_deaths": fit["anchor_deaths"]},
         "params": {k: v for k, v in globals().items()
                    if k.isupper() and isinstance(v, (int, float)) and k != "NDRAW"},
+        "calibration_applied": cal,
         "ndraw": N,
         "growth": {"gC_bma_per_week": gC_bma, "gD_own_bma_per_week_documentation": gD_own_bma,
                    "shrunk_cases": gc, "shrunk_deaths_documentation": gd_doc},
@@ -354,8 +395,10 @@ def main():
     json.dump(out, open(OUT, "w"), indent=1)
 
     print("anchor", fit["anchor_date"], fit["anchor_cases"], fit["anchor_deaths"])
-    print("gC_bma %.3f %%/wk  (deaths' own BMA, not used for the trend: %.3f %%/wk)"
-          % (100 * gC_bma, 100 * gD_own_bma))
+    print("gC_bma %.3f %%/wk  (of which calibration %+.3f %%/wk; deaths' own BMA, "
+          "not used for the trend: %.3f %%/wk)"
+          % (100 * gC_bma, 100 * CALIB_GROWTH_WK, 100 * gD_own_bma))
+    print("dc ratio drift applied %+.4f /wk" % DC_DRIFT_MEAN_WK)
     print("L0 cases/day %.2f (=%.0f/wk)   rho0 %.4f  rho_bar %.4f   L0 deaths/day %.2f (=%.0f/wk)"
           % (L0c, L0c * 7, rho0, fit["dc_ratio_longrun_geomean"], L0d, L0d * 7))
     print("window day-counts", np.bincount(wk_of_day).tolist(),

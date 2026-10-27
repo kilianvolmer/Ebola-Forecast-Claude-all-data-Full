@@ -60,8 +60,14 @@ NEIGHBOURS = ["Angola", "Burundi", "Central African Republic", "Republic of the 
 #     infected in Uganda in September, Uganda disputes this and WHO says the
 #     source is unknown (AP/PBS 20 Oct, AP/News4JAX 23 Oct, Al Jazeera and
 #     Daily Monitor 25 Oct 2026).  The dispute is why it carries 0.25, not 0.5.
+#   The two half-events are CUT 0.75 -> 0.60 this round: Uganda closed out all
+#   60 contacts it traced around the Kenyan transit case on 25 Oct 2026 with
+#   no secondary infection and no case in the border district of Kasese
+#   (Daily Monitor and Al Jazeera/AFP-Reuters, 25 Oct 2026), and all eight
+#   Kenyan secondary cases arose inside quarantine, so neither near-miss
+#   produced a confirmed case in a land-border neighbour.
 PRIOR_A0, PRIOR_B0 = 1.2, 9.0        # Gamma prior on the weekly ANY hazard
-OBS_EVENTS, OBS_WEEKS = 0.75, 17.857
+OBS_EVENTS, OBS_WEEKS = 0.60, 17.857
 # Uplift for what changed after that base period.  UP: Mahagi health zone
 # (Ituri, on the Ugandan border at Goli) reported its first case since 27 July
 # on 21 Oct 2026; WHO's 19 Oct trend analysis reports renewed intensification

@@ -1,0 +1,287 @@
+{
+ "inputs": {
+  "cut0_days_after_cohort_monday": 5,
+  "occurrence_tilt_r_per_day": 0.01,
+  "occurrence_day_weights_Mon_to_Sun": [
+   0.13861,
+   0.14,
+   0.14141,
+   0.14283,
+   0.14426,
+   0.14571,
+   0.14718
+  ],
+  "q_mean": {
+   "cases": 0.15,
+   "deaths": 0.18
+  },
+  "H_mean": {
+   "cases": [
+    0.25,
+    0.27,
+    0.17,
+    0.11,
+    0.2
+   ],
+   "deaths": [
+    0.18,
+    0.22,
+    0.19,
+    0.13,
+    0.28
+   ]
+  },
+  "note": "F is the posterior-MEAN marginal routine delay CDF from _diagnostics.json; the model publishes the MEDIAN of p_k over the joint draw, so a Jensen gap of a few thousandths is expected."
+ },
+ "metrics": {
+  "cases": {
+   "p_k": [
+    {
+     "k": 0,
+     "cut_days_after_cohort_monday": 5,
+     "routine_weighted_F": 0.12211,
+     "times_1_minus_q": 0.10379,
+     "batch_term": 0.0,
+     "p_hand": 0.1038,
+     "p_model_median": 0.099,
+     "difference": 0.0048,
+     "within_tolerance": true,
+     "terms": [
+      {
+       "occurrence_day_u": 0,
+       "delay_available_days": 5.5,
+       "F": 0.326,
+       "weight": 0.13861,
+       "contribution": 0.04518
+      },
+      {
+       "occurrence_day_u": 1,
+       "delay_available_days": 4.5,
+       "F": 0.2561,
+       "weight": 0.14,
+       "contribution": 0.03585
+      },
+      {
+       "occurrence_day_u": 2,
+       "delay_available_days": 3.5,
+       "F": 0.1686,
+       "weight": 0.14141,
+       "contribution": 0.02384
+      },
+      {
+       "occurrence_day_u": 3,
+       "delay_available_days": 2.5,
+       "F": 0.0909,
+       "weight": 0.14283,
+       "contribution": 0.01298
+      },
+      {
+       "occurrence_day_u": 4,
+       "delay_available_days": 1.5,
+       "F": 0.0285,
+       "weight": 0.14426,
+       "contribution": 0.00411
+      },
+      {
+       "occurrence_day_u": 5,
+       "delay_available_days": 0.5,
+       "F": 0.001,
+       "weight": 0.14571,
+       "contribution": 0.00015
+      },
+      {
+       "occurrence_day_u": 6,
+       "delay_available_days": -0.5,
+       "F": 0.0,
+       "weight": 0.14718,
+       "contribution": 0.0
+      }
+     ]
+    },
+    {
+     "k": 1,
+     "cut_days_after_cohort_monday": 12,
+     "routine_weighted_F": 0.56562,
+     "times_1_minus_q": 0.48078,
+     "batch_term": 0.0375,
+     "p_hand": 0.5183,
+     "p_model_median": 0.5179,
+     "difference": 0.0004,
+     "within_tolerance": true,
+     "terms": null
+    },
+    {
+     "k": 2,
+     "cut_days_after_cohort_monday": 19,
+     "routine_weighted_F": 0.81215,
+     "times_1_minus_q": 0.69033,
+     "batch_term": 0.078,
+     "p_hand": 0.7683,
+     "p_model_median": 0.7759,
+     "difference": -0.0076,
+     "within_tolerance": true,
+     "terms": null
+    },
+    {
+     "k": 3,
+     "cut_days_after_cohort_monday": 26,
+     "routine_weighted_F": 0.9177,
+     "times_1_minus_q": 0.78004,
+     "batch_term": 0.1035,
+     "p_hand": 0.8835,
+     "p_model_median": 0.89,
+     "difference": -0.0065,
+     "within_tolerance": true,
+     "terms": null
+    },
+    {
+     "k": 4,
+     "cut_days_after_cohort_monday": 33,
+     "routine_weighted_F": 0.95419,
+     "times_1_minus_q": 0.81106,
+     "batch_term": 0.12,
+     "p_hand": 0.9311,
+     "p_model_median": 0.9421,
+     "difference": -0.011,
+     "within_tolerance": true,
+     "terms": null
+    }
+   ],
+   "unreported_this_week_hand": 0.896,
+   "unreported_this_week_model": 0.901,
+   "still_plus4_hand": 0.069,
+   "still_plus4_model": 0.058,
+   "late_plus1_hand": 0.414,
+   "late_plus1_model": 0.419
+  },
+  "deaths": {
+   "p_k": [
+    {
+     "k": 0,
+     "cut_days_after_cohort_monday": 5,
+     "routine_weighted_F": 0.50569,
+     "times_1_minus_q": 0.41467,
+     "batch_term": 0.0,
+     "p_hand": 0.4147,
+     "p_model_median": 0.4145,
+     "difference": 0.0002,
+     "within_tolerance": true,
+     "terms": [
+      {
+       "occurrence_day_u": 0,
+       "delay_available_days": 5.5,
+       "F": 0.8323,
+       "weight": 0.13861,
+       "contribution": 0.11537
+      },
+      {
+       "occurrence_day_u": 1,
+       "delay_available_days": 4.5,
+       "F": 0.7818,
+       "weight": 0.14,
+       "contribution": 0.10946
+      },
+      {
+       "occurrence_day_u": 2,
+       "delay_available_days": 3.5,
+       "F": 0.7186,
+       "weight": 0.14141,
+       "contribution": 0.10162
+      },
+      {
+       "occurrence_day_u": 3,
+       "delay_available_days": 2.5,
+       "F": 0.6212,
+       "weight": 0.14283,
+       "contribution": 0.08873
+      },
+      {
+       "occurrence_day_u": 4,
+       "delay_available_days": 1.5,
+       "F": 0.4669,
+       "weight": 0.14426,
+       "contribution": 0.06736
+      },
+      {
+       "occurrence_day_u": 5,
+       "delay_available_days": 0.5,
+       "F": 0.1589,
+       "weight": 0.14571,
+       "contribution": 0.02315
+      },
+      {
+       "occurrence_day_u": 6,
+       "delay_available_days": -0.5,
+       "F": 0.0,
+       "weight": 0.14718,
+       "contribution": 0.0
+      }
+     ]
+    },
+    {
+     "k": 1,
+     "cut_days_after_cohort_monday": 12,
+     "routine_weighted_F": 0.91822,
+     "times_1_minus_q": 0.75294,
+     "batch_term": 0.0324,
+     "p_hand": 0.7853,
+     "p_model_median": 0.7923,
+     "difference": -0.007,
+     "within_tolerance": true,
+     "terms": null
+    },
+    {
+     "k": 2,
+     "cut_days_after_cohort_monday": 19,
+     "routine_weighted_F": 0.97255,
+     "times_1_minus_q": 0.79749,
+     "batch_term": 0.072,
+     "p_hand": 0.8695,
+     "p_model_median": 0.8781,
+     "difference": -0.0086,
+     "within_tolerance": true,
+     "terms": null
+    },
+    {
+     "k": 3,
+     "cut_days_after_cohort_monday": 26,
+     "routine_weighted_F": 0.98805,
+     "times_1_minus_q": 0.8102,
+     "batch_term": 0.1062,
+     "p_hand": 0.9164,
+     "p_model_median": 0.9242,
+     "difference": -0.0078,
+     "within_tolerance": true,
+     "terms": null
+    },
+    {
+     "k": 4,
+     "cut_days_after_cohort_monday": 33,
+     "routine_weighted_F": 0.99289,
+     "times_1_minus_q": 0.81417,
+     "batch_term": 0.1296,
+     "p_hand": 0.9438,
+     "p_model_median": 0.9517,
+     "difference": -0.0079,
+     "within_tolerance": true,
+     "terms": null
+    }
+   ],
+   "unreported_this_week_hand": 0.585,
+   "unreported_this_week_model": 0.586,
+   "still_plus4_hand": 0.056,
+   "still_plus4_model": 0.048,
+   "late_plus1_hand": 0.371,
+   "late_plus1_model": 0.378
+  }
+ },
+ "tolerance": 0.02,
+ "all_within_tolerance": true,
+ "structural_ceiling_on_p0": {
+  "cohort_days_with_zero_delay_available": [
+   6
+  ],
+  "max_possible_p0_even_with_instant_reporting": 0.8528,
+  "comment": "Sunday 2026-10-25 occurrences have -0.5 days of delay available at cut_0 (its SitRep is published 2026-10-26, after current_week_ending), so unreported_this_week cannot fall below that day's occurrence weight whatever the delay distribution."
+ }
+}

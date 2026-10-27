@@ -190,6 +190,22 @@ for k, v in diag["params"].items():
     ck(bool(v.get("why")), f"parameter {k} has no justification string")
     ck("prev_vintage" in v, f"parameter {k} does not record its 2026-10-20 value")
 
+# the independent hand-check must reproduce every p_k from the tabulated delay
+# CDF, the cut and q, by log-linear interpolation rather than the model's own
+# lognormal evaluation
+hc = json.load(open(os.path.join(CODE, f"{TAG}_handcheck.json")))
+ck(hc["all_within_tolerance"], "hand-check outside its 0.02 tolerance")
+for m in ("cases", "deaths"):
+    for row in hc["metrics"][m]["p_k"]:
+        ck(abs(row["difference"]) <= hc["tolerance"],
+           f"hand-check {m} k={row['k']} differs by {row['difference']:+.4f}")
+    ck(abs(hc["metrics"][m]["unreported_this_week_hand"]
+           - tab[(m, "unreported_this_week", "0")][QCOLS.index("median")]) <= hc["tolerance"],
+       f"hand-check {m} headline vs CSV")
+ck(hc["structural_ceiling_on_p0"]["cohort_days_with_zero_delay_available"] == [6],
+   "only the cohort Sunday has no delay available at cut_0")
+ck(hc["inputs"]["cut0_days_after_cohort_monday"] == 5, "hand-check cut_0")
+
 sens = json.load(open(os.path.join(CODE, f"{TAG}_sensitivity.json")))
 for m, (u, s) in sens["_note"]["ALL_as_prev_target_2026_10_20_published"].items():
     ck(abs(sens["ALL_as_prev"][m]["unreported_this_week"] - u) <= 0.005,

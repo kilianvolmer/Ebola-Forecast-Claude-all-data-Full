@@ -1,0 +1,378 @@
+{
+ "generated_by": "reasoning/code/2026-10-27_numbers-forecast-full_kappacheck.py",
+ "kappa_series": [
+  0.5454545454545454,
+  0.5549065420560748,
+  0.45985401459854014,
+  0.554945054945055,
+  0.5606758832565284,
+  0.5571177504393673,
+  0.5104364326375711,
+  0.4689165186500888,
+  0.5033557046979866,
+  0.4745762711864407,
+  0.5113924050632911,
+  0.44654088050314467,
+  0.511520737327189,
+  0.4716981132075472,
+  0.550098231827112
+ ],
+ "lag1_autocorrelation": 0.0230997281594274,
+ "kappa_mean": 0.5120992723900322,
+ "kappa_sd": 0.03883603795069079,
+ "walk_forward": [
+  {
+   "predict_block_end": "2026-08-29",
+   "actual_deaths": 269,
+   "anchor block": {
+    "kappa": 0.5571,
+    "pred": 298.3,
+    "log_err": -0.1033
+   },
+   "lagged anchor": {
+    "kappa": 0.5415,
+    "pred": 289.9,
+    "log_err": -0.0749
+   },
+   "last-5 mean": {
+    "kappa": 0.5375,
+    "pred": 287.8,
+    "log_err": -0.0675
+   },
+   "28-day trailing": {
+    "kappa": 0.5346,
+    "pred": 286.2,
+    "log_err": -0.062
+   },
+   "published blend": {
+    "kappa": 0.5377,
+    "pred": 287.9,
+    "log_err": -0.0678
+   },
+   "expanding mean": {
+    "kappa": 0.5388,
+    "pred": 288.5,
+    "log_err": -0.0699
+   }
+  },
+  {
+   "predict_block_end": "2026-09-05",
+   "actual_deaths": 264,
+   "anchor block": {
+    "kappa": 0.5104,
+    "pred": 283.7,
+    "log_err": -0.072
+   },
+   "lagged anchor": {
+    "kappa": 0.5024,
+    "pred": 279.2,
+    "log_err": -0.0562
+   },
+   "last-5 mean": {
+    "kappa": 0.5286,
+    "pred": 293.8,
+    "log_err": -0.1069
+   },
+   "28-day trailing": {
+    "kappa": 0.5469,
+    "pred": 304.0,
+    "log_err": -0.1409
+   },
+   "published blend": {
+    "kappa": 0.5271,
+    "pred": 293.0,
+    "log_err": -0.1042
+   },
+   "expanding mean": {
+    "kappa": 0.5348,
+    "pred": 297.2,
+    "log_err": -0.1185
+   }
+  },
+  {
+   "predict_block_end": "2026-09-12",
+   "actual_deaths": 300,
+   "anchor block": {
+    "kappa": 0.4689,
+    "pred": 276.4,
+    "log_err": 0.082
+   },
+   "lagged anchor": {
+    "kappa": 0.475,
+    "pred": 280.0,
+    "log_err": 0.0691
+   },
+   "last-5 mean": {
+    "kappa": 0.5304,
+    "pred": 312.6,
+    "log_err": -0.0412
+   },
+   "28-day trailing": {
+    "kappa": 0.526,
+    "pred": 310.0,
+    "log_err": -0.0328
+   },
+   "published blend": {
+    "kappa": 0.5122,
+    "pred": 301.9,
+    "log_err": -0.0064
+   },
+   "expanding mean": {
+    "kappa": 0.5265,
+    "pred": 310.3,
+    "log_err": -0.0339
+   }
+  },
+  {
+   "predict_block_end": "2026-09-19",
+   "actual_deaths": 224,
+   "anchor block": {
+    "kappa": 0.5034,
+    "pred": 250.1,
+    "log_err": -0.1101
+   },
+   "lagged anchor": {
+    "kappa": 0.509,
+    "pred": 252.9,
+    "log_err": -0.1212
+   },
+   "last-5 mean": {
+    "kappa": 0.5201,
+    "pred": 258.4,
+    "log_err": -0.1428
+   },
+   "28-day trailing": {
+    "kappa": 0.51,
+    "pred": 253.4,
+    "log_err": -0.1232
+   },
+   "published blend": {
+    "kappa": 0.5132,
+    "pred": 255.0,
+    "log_err": -0.1295
+   },
+   "expanding mean": {
+    "kappa": 0.524,
+    "pred": 260.3,
+    "log_err": -0.1502
+   }
+  },
+  {
+   "predict_block_end": "2026-09-26",
+   "actual_deaths": 202,
+   "anchor block": {
+    "kappa": 0.4746,
+    "pred": 194.8,
+    "log_err": 0.0365
+   },
+   "lagged anchor": {
+    "kappa": 0.4509,
+    "pred": 185.0,
+    "log_err": 0.0877
+   },
+   "last-5 mean": {
+    "kappa": 0.5029,
+    "pred": 206.4,
+    "log_err": -0.0215
+   },
+   "28-day trailing": {
+    "kappa": 0.4898,
+    "pred": 201.0,
+    "log_err": 0.0049
+   },
+   "published blend": {
+    "kappa": 0.4827,
+    "pred": 198.1,
+    "log_err": 0.0195
+   },
+   "expanding mean": {
+    "kappa": 0.519,
+    "pred": 213.0,
+    "log_err": -0.0531
+   }
+  },
+  {
+   "predict_block_end": "2026-10-03",
+   "actual_deaths": 213,
+   "anchor block": {
+    "kappa": 0.5114,
+    "pred": 235.5,
+    "log_err": -0.1006
+   },
+   "lagged anchor": {
+    "kappa": 0.4922,
+    "pred": 226.7,
+    "log_err": -0.0624
+   },
+   "last-5 mean": {
+    "kappa": 0.4937,
+    "pred": 227.4,
+    "log_err": -0.0655
+   },
+   "28-day trailing": {
+    "kappa": 0.4886,
+    "pred": 225.1,
+    "log_err": -0.0551
+   },
+   "published blend": {
+    "kappa": 0.4915,
+    "pred": 226.4,
+    "log_err": -0.0609
+   },
+   "expanding mean": {
+    "kappa": 0.5183,
+    "pred": 238.7,
+    "log_err": -0.1141
+   }
+  },
+  {
+   "predict_block_end": "2026-10-10",
+   "actual_deaths": 222,
+   "anchor block": {
+    "kappa": 0.4465,
+    "pred": 197.6,
+    "log_err": 0.1162
+   },
+   "lagged anchor": {
+    "kappa": 0.4624,
+    "pred": 204.7,
+    "log_err": 0.0812
+   },
+   "last-5 mean": {
+    "kappa": 0.481,
+    "pred": 212.9,
+    "log_err": 0.042
+   },
+   "28-day trailing": {
+    "kappa": 0.484,
+    "pred": 214.2,
+    "log_err": 0.0356
+   },
+   "published blend": {
+    "kappa": 0.4765,
+    "pred": 210.9,
+    "log_err": 0.0514
+   },
+   "expanding mean": {
+    "kappa": 0.5123,
+    "pred": 226.8,
+    "log_err": -0.0212
+   }
+  },
+  {
+   "predict_block_end": "2026-10-17",
+   "actual_deaths": 225,
+   "anchor block": {
+    "kappa": 0.5115,
+    "pred": 239.6,
+    "log_err": -0.0629
+   },
+   "lagged anchor": {
+    "kappa": 0.5016,
+    "pred": 234.9,
+    "log_err": -0.0432
+   },
+   "last-5 mean": {
+    "kappa": 0.4895,
+    "pred": 229.3,
+    "log_err": -0.0188
+   },
+   "28-day trailing": {
+    "kappa": 0.4843,
+    "pred": 226.8,
+    "log_err": -0.0081
+   },
+   "published blend": {
+    "kappa": 0.4913,
+    "pred": 230.1,
+    "log_err": -0.0225
+   },
+   "expanding mean": {
+    "kappa": 0.5123,
+    "pred": 240.0,
+    "log_err": -0.0643
+   }
+  },
+  {
+   "predict_block_end": "2026-10-24",
+   "actual_deaths": 280,
+   "anchor block": {
+    "kappa": 0.4717,
+    "pred": 237.1,
+    "log_err": 0.1664
+   },
+   "lagged anchor": {
+    "kappa": 0.4804,
+    "pred": 241.4,
+    "log_err": 0.1482
+   },
+   "last-5 mean": {
+    "kappa": 0.4831,
+    "pred": 242.8,
+    "log_err": 0.1424
+   },
+   "28-day trailing": {
+    "kappa": 0.4835,
+    "pred": 243.0,
+    "log_err": 0.1418
+   },
+   "published blend": {
+    "kappa": 0.4824,
+    "pred": 242.5,
+    "log_err": 0.1439
+   },
+   "expanding mean": {
+    "kappa": 0.5094,
+    "pred": 256.0,
+    "log_err": 0.0895
+   }
+  }
+ ],
+ "summary": {
+  "anchor block": {
+   "n": 9,
+   "mean_log_err": -0.0053033157202444815,
+   "rms_log_err": 0.10072378790691204,
+   "mean_abs_log_err": 0.09444167412003704
+  },
+  "lagged anchor": {
+   "n": 9,
+   "mean_log_err": 0.0031542864933625275,
+   "rms_log_err": 0.0883524107002402,
+   "mean_abs_log_err": 0.08268564335885041
+  },
+  "last-5 mean": {
+   "n": 9,
+   "mean_log_err": -0.031088009033322338,
+   "rms_log_err": 0.08513862251733795,
+   "mean_abs_log_err": 0.07207061661456805
+  },
+  "28-day trailing": {
+   "n": 9,
+   "mean_log_err": -0.026645160747259252,
+   "rms_log_err": 0.08462707471404846,
+   "mean_abs_log_err": 0.06715929760417781
+  },
+  "published blend": {
+   "n": 9,
+   "mean_log_err": -0.019609393821283377,
+   "rms_log_err": 0.08179745067905375,
+   "mean_abs_log_err": 0.06733742547644277
+  },
+  "expanding mean": {
+   "n": 9,
+   "mean_log_err": -0.05952996052729288,
+   "rms_log_err": 0.08888001247169562,
+   "mean_abs_log_err": 0.07942907643442851
+  }
+ },
+ "lowest_rms": "published blend",
+ "kappa_for_next_block": {
+  "anchor block": 0.550098231827112,
+  "lagged anchor": 0.5571030640668524,
+  "last-5 mean": 0.49825007358565676,
+  "28-day trailing": 0.4955192409066948,
+  "published blend": 0.5149501792923787,
+  "expanding mean": 0.5120992723900322
+ }
+}

@@ -65,17 +65,31 @@ HALFWEEK_CALIBRATION = True                 # an observed weekly TOTAL is the in
 # not move with the boundary.  SHRINK_p then pulls each estimate toward zero.
 RATE_BLEND_W      = (0.5, 0.5)              # (2-block slope, alignment-free slope)
 SHRINK = {"Ituri":      0.30,   # Ituri's middle block (11-17 Oct, 279) is the outlier
-                                # high of the three; an open-ended responder-pay strike
-                                # suspended surveillance at Nia-Nia from 22-23 Oct and
-                                # Bunia's community-engagement actors struck from 20 Oct,
-                                # both of which argue against extrapolating its rise.
-          "North Kivu": 0.55,   # least shrunk of the large components: NK's share of new
-                                # confirmations rose to 43.4% in the anchor week, INSP put
-                                # its provincial case fatality at 56.1% on 24 Oct, and the
-                                # qualitative record (Katwa, Alimbongo, Beni-Butembo)
-                                # corroborates intensification.
-          "Haut-Uele":  0.50,   # a ~28-a-week series mean-reverts; part of the rise is
-                                # new capacity (Isiro CTE, Bolebole CTE under construction)
+                                # high of the three, so its 2-block slope overstates trend.
+                                # In-repo basis for shrinking it hard: a responder-pay
+                                # strike has repeatedly interrupted work in Bunia, the
+                                # province's largest health zone (ring-opening cut on
+                                # 2 Oct, IPC challenge on 14 Oct, community-engagement
+                                # actors striking on 20 Oct), and contact follow-up was
+                                # "critical" at Nia-Nia (66.0% on 23 Oct, 70.0% on 24 Oct)
+                                # and Komanda (67.1% on 24 Oct).  Case-finding that is
+                                # itself degraded should not be extrapolated upward.
+          "North Kivu": 0.55,   # least shrunk of the large components.  In-repo basis:
+                                # NK took 43.4% of the anchor week's parsed confirmations
+                                # (up from 32.0%); INSP called its 27 cases of 21 Oct the
+                                # province's highest recent daily level; provincial case
+                                # fatality stood at 55.9% (20-22 Oct) with Katwa at 61.0%
+                                # and Butembo at 58-60%.  NK is also the one province
+                                # where the pay dispute is EASING -- payment of 10
+                                # decontamination teams and 73 proximity supervisors began
+                                # on 5 Oct with UNICEF support -- so its notification is
+                                # more likely to improve than to fail in the window.
+          "Haut-Uele":  0.50,   # a ~28-a-week series mean-reverts.  Part of the rise is
+                                # active case-finding rather than incidence: village
+                                # committees identified five hidden patients at Wamba on
+                                # 23 Oct, and Bolebole CTE construction continued (22 Oct)
+                                # while the Bolebole transit centre was suspended (24 Oct)
+                                # -- capacity moving in both directions at once.
           "Tshopo":     0.15,   # 4 cases in the anchor week: the raw -0.47/week slope is
                                 # noise, not a trend
           "Other":      0.00}   # 1 case in the anchor week: no usable slope at all
@@ -118,33 +132,36 @@ DOW_ADJUST_SHRINK = 0.50
 # --- named reporting artefacts (NONE is applied to the central path) ---------------
 A1_P, A1_LO, A1_HI = 0.26, 0.82, 0.96    # transient reporting suppression, not given back
 A2_P, A2_LO, A2_HI = 0.05, 60.0, 320.0   # additive backlog / harmonisation lump (cases)
-A2_DEATH_RATIO     = 0.55                # the single observed lump (22 Jul) ran 236/369
+A2_DEATH_RATIO     = 236.0 / 369.0       # the single observed single-day lump in the
+                                         # series, 22 Jul 2026, ran dC=369 / dD=236 against
+                                         # a surrounding level of ~60-80 cases a day
 A3_P, A3_LO, A3_HI = 0.16, 1.03, 1.15    # persistent national detection catch-up
 A4_P, A4_LO, A4_HI = 0.07, 1.03, 1.15    # persistent ascertainment catch-up
 A5_P               = 0.10                # reporting-calendar slippage at a block boundary
-# A6: the North Kivu military governor's package of 13 anti-Ebola measures announced
-# 19 Oct 2026 (ban on concerts, public gatherings, sports and political demonstrations;
-# four passengers per vehicle).  An NPI announced on 19 Oct cannot move *reported*
-# confirmed counts before roughly one serial interval plus a detection delay, i.e. from
-# the +3 block (9-15 Nov) at the earliest.
-A6_P               = 0.35
-A6_MULT_LO, A6_MULT_HI = 0.82, 0.97      # multiplier on North Kivu, from +3, persistent
-# A7: Beni-Butembo-Lubero health-worker strike.  The joint union body's letter to the
-# North Kivu governor of 15 Oct gave 14 days -> about 29 October, inside the +1 block.
-# P is cut from 0.30 to 0.22 because the Katwa surveillance lead said on 21 Oct that some
-# partners had begun paying and that he did not expect a local strike.
-A7_P               = 0.22
-A7_MULT_LO, A7_MULT_HI = 0.72, 0.93      # multiplier on North Kivu
-A7_CONT_P          = 0.50                # probability it carries into the next block
-A7_CONT_SHRINK     = 0.5                 # at half depth
-# A8: the Ituri responder-pay dispute, which is ALREADY running at the anchor -- an
-# open-ended 'greve seche' at Nia-Nia (Mambasa) from 22-23 Oct suspending surveillance,
-# community engagement and infection prevention, a 48-hour ultimatum at Rwampara (Bunia)
-# from 20 Oct, and a strike of Bunia's community-engagement actors from 20 Oct.
-A8_P               = 0.55                # that it still depresses Ituri notification in +1
-A8_MULT_LO, A8_MULT_HI = 0.88, 1.00
-A8_CONT_P          = 0.45                # carries into +2
-A8_CONT_SHRINK     = 0.5
+# A6: the responder-pay dispute in Ituri, which is ALREADY running at the anchor.
+# In-repo record (INSP, via data/npi-summaries + data/context-summaries): a strike of the
+# teams at Bunia cut ring-opening to 53.8% on 2 Oct; a strike of the providers over
+# non-payment was listed among Ituri's IPC challenges on 14 Oct; a strike of the
+# community-engagement actors in Bunia on 20 Oct held Ituri's community-engagement
+# reporting completeness to 13 of 28 health zones (46.4%) and "degrades the provincial
+# reporting".  The same dispute is live elsewhere -- the PK12 Isiro providers (Bas-Uele)
+# resigned over two months of unpaid wages on 12 Oct and were on strike on 18 Oct.
+# This is a NOTIFICATION artefact: it depresses reported confirmations without changing
+# transmission, so it is modelled as a multiplier on Ituri, not as a change in rate.
+A6_P               = 0.55                # that it still depresses Ituri notification in +1
+A6_MULT_LO, A6_MULT_HI = 0.88, 1.00
+A6_CONT_P          = 0.45                # carries into +2
+A6_CONT_SHRINK     = 0.5
+# NOTE on two artefacts carried in earlier drafts of this round and DROPPED here:
+#  * a North Kivu provincial NPI package dated 19 Oct 2026, and
+#  * a Beni-Butembo-Lubero health-worker strike notice dated 15 Oct 2026.
+# Neither can be traced to any file in this repository.  A search of the npi, context and
+# spread summaries returns no North Kivu gathering ban, transport restriction or union
+# notice in October 2026 at all, and the only October entry on North Kivu responder pay
+# records payment BEGINNING on 5 Oct (10 decontamination teams, 73 proximity supervisors,
+# UNICEF support).  Both were removed rather than retained on recollection.  Their net
+# effect had been to damp North Kivu, so dropping them raises the central path slightly --
+# which is also the direction the backtest asks for (see the calibration note above).
 
 # --- deaths -----------------------------------------------------------------------
 LAG_W_CURRENT, LAG_W_PREV = 0.80, 0.20   # ~60% of confirmed deaths in the anchor week were
@@ -265,10 +282,7 @@ for p in PROVS:
         lam_p[p] = lvl
 
 a3_live = np.ones(N); a4_live = np.ones(N)
-a7_start = rng.random(N) < A7_P;  a7_cont = rng.random(N) < A7_CONT_P;  a7_mult = np.ones(N)
-a8_start = rng.random(N) < A8_P;  a8_cont = rng.random(N) < A8_CONT_P;  a8_mult = np.ones(N)
-a6_fire  = rng.random(N) < A6_P
-a6_mult  = np.where(a6_fire, rng.uniform(A6_MULT_LO, A6_MULT_HI, N), 1.0)
+a6_start = rng.random(N) < A6_P;  a6_cont = rng.random(N) < A6_CONT_P;  a6_mult = np.ones(N)
 
 new_cases = np.zeros((N, H))
 for h in range(H):
@@ -281,27 +295,14 @@ for h in range(H):
         lam_p[p] = lam_p[p] * np.exp(r * dw)
         r_p[p]   = r * (phi_p[p] ** dw)
 
-    # --- A7: Beni-Butembo-Lubero strike, North Kivu, from +1 ----------------------
+    # --- A6: Ituri responder-pay strike, running at the anchor, +1 and +2 ---------
     if h == 0:
-        a7_mult = np.where(a7_start, rng.uniform(A7_MULT_LO, A7_MULT_HI, N), 1.0)
+        a6_mult = np.where(a6_start, rng.uniform(A6_MULT_LO, A6_MULT_HI, N), 1.0)
     elif h == 1:
-        a7_mult = np.where(a7_start & a7_cont, 1.0 - (1.0 - a7_mult) * A7_CONT_SHRINK, 1.0)
+        a6_mult = np.where(a6_start & a6_cont, 1.0 - (1.0 - a6_mult) * A6_CONT_SHRINK, 1.0)
     else:
-        a7_mult = np.ones(N)
-    comp_blk["North Kivu"] = comp_blk["North Kivu"] * a7_mult
-
-    # --- A6: North Kivu provincial measures of 19 Oct, biting from +3 -------------
-    if h >= 2:
-        comp_blk["North Kivu"] = comp_blk["North Kivu"] * a6_mult
-
-    # --- A8: Ituri responder-pay strike, running at the anchor, +1 and +2 ---------
-    if h == 0:
-        a8_mult = np.where(a8_start, rng.uniform(A8_MULT_LO, A8_MULT_HI, N), 1.0)
-    elif h == 1:
-        a8_mult = np.where(a8_start & a8_cont, 1.0 - (1.0 - a8_mult) * A8_CONT_SHRINK, 1.0)
-    else:
-        a8_mult = np.ones(N)
-    comp_blk["Ituri"] = comp_blk["Ituri"] * a8_mult
+        a6_mult = np.ones(N)
+    comp_blk["Ituri"] = comp_blk["Ituri"] * a6_mult
 
     # --- per-block process noise (independent across blocks) ----------------------
     sc = math.sqrt(BLOCK_DAYS[h] / 7.0)
@@ -427,9 +428,7 @@ json.dump({
         "DOW_ADJUST": [DOW_ADJUST_ON, DOW_ADJUST_SHRINK],
         "A1": [A1_P, A1_LO, A1_HI], "A2": [A2_P, A2_LO, A2_HI, A2_DEATH_RATIO],
         "A3": [A3_P, A3_LO, A3_HI], "A4": [A4_P, A4_LO, A4_HI], "A5": A5_P,
-        "A6": [A6_P, A6_MULT_LO, A6_MULT_HI],
-        "A7": [A7_P, A7_MULT_LO, A7_MULT_HI, A7_CONT_P, A7_CONT_SHRINK],
-        "A8": [A8_P, A8_MULT_LO, A8_MULT_HI, A8_CONT_P, A8_CONT_SHRINK],
+        "A6": [A6_P, A6_MULT_LO, A6_MULT_HI, A6_CONT_P, A6_CONT_SHRINK],
         "LAG_W": [LAG_W_CURRENT, LAG_W_PREV], "KAPPA_BASE_WEIGHTS": KAPPA_BASE_WEIGHTS,
         "KAPPA_COMMON_SD": KAPPA_COMMON_SD, "KAPPA_RW_SD": KAPPA_RW_SD,
         "KAPPA_TRUNC": KAPPA_TRUNC},
