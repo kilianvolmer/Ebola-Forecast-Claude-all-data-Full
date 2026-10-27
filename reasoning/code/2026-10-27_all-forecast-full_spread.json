@@ -1,0 +1,217 @@
+{
+ "kappa_weekly_any": 0.07908552705067579,
+ "weekly_cases_anchor": 509,
+ "anchor_date": "2026-10-24",
+ "neighbours": [
+  "Angola",
+  "Burundi",
+  "Central African Republic",
+  "Republic of the Congo",
+  "Rwanda",
+  "South Sudan",
+  "Tanzania",
+  "Uganda",
+  "Zambia"
+ ],
+ "lambda_weekly_mean": [
+  0.0004961606731864033,
+  0.001425312290609677,
+  0.00287391314578984,
+  0.0013211466456372223,
+  0.006932907959220491,
+  0.0036811835102571063,
+  0.0007168941287802116,
+  0.06103159009663278,
+  0.000606418600561155
+ ],
+ "pressure_mean": [
+  4.071999999984736,
+  4.071999999984736,
+  17.857677447396533,
+  5.308168353474604,
+  19.26321250567891,
+  36.65614626435832,
+  4.071999999984736,
+  208.97765157708355,
+  4.071999999984736
+ ],
+ "probs": {
+  "Angola": {
+   "imported_case": [
+    0.0,
+    0.001,
+    0.001,
+    0.002
+   ],
+   "local_transmission": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "Burundi": {
+   "imported_case": [
+    0.001,
+    0.003,
+    0.004,
+    0.006
+   ],
+   "local_transmission": [
+    0.0,
+    0.0,
+    0.0,
+    0.001
+   ]
+  },
+  "Central African Republic": {
+   "imported_case": [
+    0.003,
+    0.006,
+    0.009,
+    0.011
+   ],
+   "local_transmission": [
+    0.0,
+    0.0,
+    0.001,
+    0.002
+   ]
+  },
+  "Republic of the Congo": {
+   "imported_case": [
+    0.001,
+    0.003,
+    0.004,
+    0.005
+   ],
+   "local_transmission": [
+    0.0,
+    0.0,
+    0.0,
+    0.001
+   ]
+  },
+  "Rwanda": {
+   "imported_case": [
+    0.007,
+    0.014,
+    0.021,
+    0.027
+   ],
+   "local_transmission": [
+    0.0,
+    0.0,
+    0.001,
+    0.003
+   ]
+  },
+  "South Sudan": {
+   "imported_case": [
+    0.004,
+    0.007,
+    0.011,
+    0.015
+   ],
+   "local_transmission": [
+    0.0,
+    0.0,
+    0.001,
+    0.002
+   ]
+  },
+  "Tanzania": {
+   "imported_case": [
+    0.001,
+    0.001,
+    0.002,
+    0.003
+   ],
+   "local_transmission": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "Uganda": {
+   "imported_case": [
+    0.059,
+    0.113,
+    0.164,
+    0.212
+   ],
+   "local_transmission": [
+    0.001,
+    0.005,
+    0.014,
+    0.028
+   ]
+  },
+  "Zambia": {
+   "imported_case": [
+    0.001,
+    0.001,
+    0.002,
+    0.002
+   ],
+   "local_transmission": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "any": {
+  "imported_case": [
+   0.075,
+   0.144,
+   0.206,
+   0.264
+  ],
+  "local_transmission": [
+   0.001,
+   0.006,
+   0.018,
+   0.035
+  ]
+ },
+ "bound_max_imported_case": [
+  0.059,
+  0.113,
+  0.164,
+  0.212
+ ],
+ "bound_sum_imported_case": [
+  0.077,
+  0.149,
+  0.218,
+  0.283
+ ],
+ "bound_max_local_transmission": [
+  0.001,
+  0.005,
+  0.014,
+  0.028
+ ],
+ "bound_sum_local_transmission": [
+  0.001,
+  0.005,
+  0.017,
+  0.037
+ ],
+ "params": {
+  "NZ": 400000,
+  "PRIOR_A0": 1.2,
+  "PRIOR_B0": 9.0,
+  "OBS_EVENTS": 0.6,
+  "OBS_WEEKS": 17.857,
+  "KAPPA_UPLIFT": 1.18,
+  "DIRICHLET_CONC": 120.0,
+  "PRESSURE_FLOOR_FRAC": 0.008,
+  "SHARED_FACTOR_LOG_SD": 0.45,
+  "ALPHA_PRESSURE": 0.65,
+  "BETA_MOVEMENT": 0.75
+ }
+}
