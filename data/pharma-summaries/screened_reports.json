@@ -1578,5 +1578,55 @@
     "source": "INSP",
     "date_of_screening": "2026-10-27",
     "file_name": "2026-10-24_INSP_report.pdf"
+  },
+  {
+    "source": "INSP",
+    "date_of_screening": "2026-10-28",
+    "file_name": "2026-10-25_INSP_report.pdf"
+  },
+  {
+    "source": "INSP",
+    "date_of_screening": "2026-10-29",
+    "file_name": "2026-10-26_INSP_report.pdf"
+  },
+  {
+    "source": "INSP",
+    "date_of_screening": "2026-10-29",
+    "file_name": "2026-10-27_INSP_report.pdf"
+  },
+  {
+    "source": "INSP",
+    "date_of_screening": "2026-10-31",
+    "file_name": "2026-10-28_INSP_report.pdf"
+  },
+  {
+    "source": "INSP",
+    "date_of_screening": "2026-10-31",
+    "file_name": "2026-10-29_INSP_report.pdf"
+  },
+  {
+    "source": "INSP",
+    "date_of_screening": "2026-11-01",
+    "file_name": "2026-10-30_INSP_report.pdf"
+  },
+  {
+    "source": "AfricaCDC",
+    "date_of_screening": "2026-11-03",
+    "file_name": "2026-10-26_bundibugyo_sitrep.pdf"
+  },
+  {
+    "source": "AfricaCDC",
+    "date_of_screening": "2026-11-03",
+    "file_name": "2026-10-27_bundibugyo_sitrep.pdf"
+  },
+  {
+    "source": "INSP",
+    "date_of_screening": "2026-11-03",
+    "file_name": "2026-10-31_INSP_report.pdf"
+  },
+  {
+    "source": "AfricaCDC",
+    "date_of_screening": "2026-11-03",
+    "file_name": "2026-11-01_bundibugyo_sitrep.pdf"
   }
 ]
