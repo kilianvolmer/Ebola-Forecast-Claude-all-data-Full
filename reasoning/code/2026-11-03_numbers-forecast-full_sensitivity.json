@@ -1,0 +1,543 @@
+{
+ "generated_by": "reasoning/code/2026-11-03_numbers-forecast-full_sensitivity.py",
+ "base": {
+  "new_cases": [
+   580.466953215758,
+   507.27451920031035,
+   513.020509966303,
+   518.3712139726746
+  ],
+  "cum_cases": 12586.133196355046,
+  "new_deaths": [
+   303.14809841218954,
+   265.5028546571429,
+   267.84181649948357,
+   270.6829937872149
+  ],
+  "cum_deaths": 6210.175763356031,
+  "L_total": 494.73858704375965,
+  "r": {
+   "Ituri": -0.033696074079876424,
+   "North Kivu": 0.06195265670871462,
+   "Haut-Uele": -0.027443470634824055,
+   "Tshopo": -0.004738745376271892,
+   "Other": 0.02
+  }
+ },
+ "published_medians_cum_+4": {
+  "cases": 12640,
+  "deaths": 6262
+ },
+ "national_only_cross_check": {
+  "3": {
+   "slope_per_week": 0.02653683960569886,
+   "level": 509.4788796871525,
+   "new_cases": [
+    607.654259158787,
+    538.3140444697065,
+    550.0401156278323,
+    560.570458267016
+   ],
+   "cum_cases_+4": 12723.578877523341,
+   "ratio_to_mixture": [
+    1.0468369573709797,
+    1.0611888121609738,
+    1.0721600890068914,
+    1.081407383660324
+   ]
+  },
+  "4": {
+   "slope_per_week": 0.05075684336601834,
+   "level": 517.7720398870081,
+   "new_cases": [
+    633.7956712835515,
+    575.260500504063,
+    599.4611545874699,
+    621.5996869666984
+   ],
+   "cum_cases_+4": 12897.117013341784,
+   "ratio_to_mixture": [
+    1.0918721001641094,
+    1.134022070359317,
+    1.1684935454663294,
+    1.1991400568000394
+   ]
+  },
+  "6": {
+   "slope_per_week": 0.04279395885050187,
+   "level": 516.4534412443576,
+   "new_cases": [
+    626.8050255892316,
+    564.3974897649069,
+    584.3525564827852,
+    602.4966377714594
+   ],
+   "cum_cases_+4": 12845.051709608382,
+   "ratio_to_mixture": [
+    1.0798289585940473,
+    1.1126076087059285,
+    1.1390432646078175,
+    1.162287992718707
+   ]
+  },
+  "8": {
+   "slope_per_week": -0.004033191699532328,
+   "level": 473.09038974501976,
+   "new_cases": [
+    546.0670433586445,
+    469.1477959386191,
+    467.6133839631931,
+    466.2672588961374
+   ],
+   "cum_cases_+4": 12416.095482156594,
+   "ratio_to_mixture": [
+    0.9407375223231231,
+    0.9248400583538162,
+    0.9114906224585593,
+    0.8994852459548731
+   ]
+  },
+  "10": {
+   "slope_per_week": -0.013952170887588228,
+   "level": 462.19429780056913,
+   "new_cases": [
+    527.8517393634611,
+    449.00499768425476,
+    443.94481697274864,
+    439.5391154641874
+   ],
+   "cum_cases_+4": 12327.340669484653,
+   "ratio_to_mixture": [
+    0.9093570899069942,
+    0.8851321733882589,
+    0.865354909498469,
+    0.8479234641438967
+   ]
+  }
+ },
+ "cases": [
+  {
+   "judgement": "Ituri rate",
+   "alternative": "raw 2-block slope, unshrunk",
+   "new_cases_+4": 472.92754931909343,
+   "cum_cases_+4": 12443.19236550615,
+   "d_cum_cases_pct": -1.13570092274482,
+   "cum_deaths_+4": 6140.473226952581,
+   "d_cum_deaths_pct": -1.1223923292918547
+  },
+  {
+   "judgement": "Ituri rate",
+   "alternative": "raw 4-block OLS slope, unshrunk",
+   "new_cases_+4": 574.9228512057222,
+   "cum_cases_+4": 12754.616987770243,
+   "d_cum_cases_pct": 1.3386461813703843,
+   "cum_deaths_+4": 6292.053452886496,
+   "d_cum_deaths_pct": 1.318443996603058
+  },
+  {
+   "judgement": "Ituri rate",
+   "alternative": "alignment-free, unshrunk",
+   "new_cases_+4": 453.80659007719515,
+   "cum_cases_+4": 12380.358952473585,
+   "d_cum_cases_pct": -1.6349282235552098,
+   "cum_deaths_+4": 6109.753897896552,
+   "d_cum_deaths_pct": -1.6170535148462561
+  },
+  {
+   "judgement": "Ituri rate",
+   "alternative": "flat 0.000",
+   "new_cases_+4": 552.7658595698858,
+   "cum_cases_+4": 12689.643584264135,
+   "d_cum_cases_pct": 0.8224161169616995,
+   "cum_deaths_+4": 6260.51132945833,
+   "d_cum_deaths_pct": 0.8105336792447959
+  },
+  {
+   "judgement": "North Kivu rate",
+   "alternative": "raw 2-block slope, unshrunk",
+   "new_cases_+4": 750.2921964851671,
+   "cum_cases_+4": 13206.025465183086,
+   "d_cum_cases_pct": 4.925200291123266,
+   "cum_deaths_+4": 6509.174494267933,
+   "d_cum_deaths_pct": 4.8146581080069195
+  },
+  {
+   "judgement": "North Kivu rate",
+   "alternative": "raw 4-block OLS slope, unshrunk",
+   "new_cases_+4": 562.0009629164725,
+   "cum_cases_+4": 12708.64659198406,
+   "d_cum_cases_pct": 0.9733998021290047,
+   "cum_deaths_+4": 6269.4788671367405,
+   "d_cum_deaths_pct": 0.9549343857646608
+  },
+  {
+   "judgement": "North Kivu rate",
+   "alternative": "alignment-free, unshrunk",
+   "new_cases_+4": 587.0302735468246,
+   "cum_cases_+4": 12777.428295023452,
+   "d_cum_cases_pct": 1.5198877660360877,
+   "cum_deaths_+4": 6302.7222239606745,
+   "d_cum_deaths_pct": 1.4902389905085522
+  },
+  {
+   "judgement": "North Kivu rate",
+   "alternative": "flat 0.000",
+   "new_cases_+4": 453.730744543513,
+   "cum_cases_+4": 12396.986860549077,
+   "d_cum_cases_pct": -1.502815303597338,
+   "cum_deaths_+4": 6118.362036737911,
+   "d_cum_deaths_pct": -1.4784400654145657
+  },
+  {
+   "judgement": "Haut-Uele rate",
+   "alternative": "raw 2-block slope, unshrunk",
+   "new_cases_+4": 512.9877273360071,
+   "cum_cases_+4": 12568.959811124034,
+   "d_cum_cases_pct": -0.13644687342085904,
+   "cum_deaths_+4": 6201.7941291671705,
+   "d_cum_deaths_pct": -0.13496613474802688
+  },
+  {
+   "judgement": "Haut-Uele rate",
+   "alternative": "raw 4-block OLS slope, unshrunk",
+   "new_cases_+4": 523.5575069027637,
+   "cum_cases_+4": 12601.860514956104,
+   "d_cum_cases_pct": 0.12495750963141816,
+   "cum_deaths_+4": 6217.827752276022,
+   "d_cum_deaths_pct": 0.12321694605075262
+  },
+  {
+   "judgement": "Haut-Uele rate",
+   "alternative": "alignment-free, unshrunk",
+   "new_cases_+4": 511.4041181813555,
+   "cum_cases_+4": 12563.692241177945,
+   "d_cum_cases_pct": -0.17829904409083497,
+   "cum_deaths_+4": 6199.216972600514,
+   "d_cum_deaths_pct": -0.17646506593550493
+  },
+  {
+   "judgement": "Haut-Uele rate",
+   "alternative": "flat 0.000",
+   "new_cases_+4": 521.2045453212011,
+   "cum_cases_+4": 12594.808805654233,
+   "d_cum_cases_pct": 0.06892990216962325,
+   "cum_deaths_+4": 6214.399385321043,
+   "d_cum_deaths_pct": 0.06801131120852677
+  },
+  {
+   "judgement": "Tshopo rate",
+   "alternative": "raw 2-block slope, unshrunk",
+   "new_cases_+4": 520.376836159466,
+   "cum_cases_+4": 12592.106636520533,
+   "d_cum_cases_pct": 0.047460487445172284,
+   "cum_deaths_+4": 6213.0787334087945,
+   "d_cum_deaths_pct": 0.0467453766750614
+  },
+  {
+   "judgement": "Tshopo rate",
+   "alternative": "raw 4-block OLS slope, unshrunk",
+   "new_cases_+4": 518.332453241907,
+   "cum_cases_+4": 12586.015399250024,
+   "d_cum_cases_pct": -0.0009359276847309417,
+   "cum_deaths_+4": 6210.11844226481,
+   "d_cum_deaths_pct": -0.0009230188227404845
+  },
+  {
+   "judgement": "Tshopo rate",
+   "alternative": "alignment-free, unshrunk",
+   "new_cases_+4": 514.9601835151788,
+   "cum_cases_+4": 12575.31628813827,
+   "d_cum_cases_pct": -0.08594306168560051,
+   "cum_deaths_+4": 6204.898352169256,
+   "d_cum_deaths_pct": -0.0849800615614571
+  },
+  {
+   "judgement": "Tshopo rate",
+   "alternative": "flat 0.000",
+   "new_cases_+4": 518.5731890948006,
+   "cum_cases_+4": 12586.745452251625,
+   "d_cum_cases_pct": 0.004864527389214501,
+   "cum_deaths_+4": 6210.473644231184,
+   "d_cum_deaths_pct": 0.0047966577195968085
+  },
+  {
+   "judgement": "Other rate",
+   "alternative": "raw 2-block slope, unshrunk",
+   "new_cases_+4": 517.604407159297,
+   "cum_cases_+4": 12583.296246619637,
+   "d_cum_cases_pct": -0.022540280570293447,
+   "cum_deaths_+4": 6208.780109133764,
+   "d_cum_deaths_pct": -0.022473667017641752
+  },
+  {
+   "judgement": "Other rate",
+   "alternative": "raw 4-block OLS slope, unshrunk",
+   "new_cases_+4": 518.1111239457795,
+   "cum_cases_+4": 12585.329770073115,
+   "d_cum_cases_pct": -0.006383424276512617,
+   "cum_deaths_+4": 6209.784410715349,
+   "d_cum_deaths_pct": -0.0063017965287182065
+  },
+  {
+   "judgement": "Other rate",
+   "alternative": "alignment-free, unshrunk",
+   "new_cases_+4": 517.5834751391142,
+   "cum_cases_+4": 12583.133924536845,
+   "d_cum_cases_pct": -0.023829970423872027,
+   "cum_deaths_+4": 6208.69827182786,
+   "d_cum_deaths_pct": -0.023791460732713876
+  },
+  {
+   "judgement": "Other rate",
+   "alternative": "flat 0.000",
+   "new_cases_+4": 518.305105202543,
+   "cum_cases_+4": 12585.935020117173,
+   "d_cum_cases_pct": -0.001574560151085258,
+   "cum_deaths_+4": 6210.079413349447,
+   "d_cum_deaths_pct": -0.0015514859845411344
+  },
+  {
+   "judgement": "single national rate for every component",
+   "alternative": "14-day pace",
+   "new_cases_+4": 619.184527320089,
+   "cum_cases_+4": 12882.566164955037,
+   "d_cum_cases_pct": 2.3552346377983424,
+   "cum_deaths_+4": 6354.108473698661,
+   "d_cum_deaths_pct": 2.3176914120840886
+  },
+  {
+   "judgement": "single national rate for every component",
+   "alternative": "21-day pace",
+   "new_cases_+4": 595.4730441871792,
+   "cum_cases_+4": 12814.846094337983,
+   "d_cum_cases_pct": 1.8171816110223116,
+   "cum_deaths_+4": 6321.290704110363,
+   "d_cum_deaths_pct": 1.789239869988557
+  },
+  {
+   "judgement": "single national rate for every component",
+   "alternative": "28-day pace",
+   "new_cases_+4": 486.3525053069631,
+   "cum_cases_+4": 12495.408396112365,
+   "d_cum_cases_pct": -0.7208314009337968,
+   "cum_deaths_+4": 6166.230726392122,
+   "d_cum_deaths_pct": -0.7076295202981586
+  },
+  {
+   "judgement": "single national rate for every component",
+   "alternative": "national log-linear, last 3 blocks",
+   "new_cases_+4": 552.0521416267708,
+   "cum_cases_+4": 12689.355831419134,
+   "d_cum_cases_pct": 0.8201298480933206,
+   "cum_deaths_+4": 6260.427974889286,
+   "d_cum_deaths_pct": 0.8091914536425104
+  },
+  {
+   "judgement": "single national rate for every component",
+   "alternative": "national log-linear, last 4 blocks",
+   "new_cases_+4": 614.2545153868067,
+   "cum_cases_+4": 12868.53078684388,
+   "d_cum_cases_pct": 2.243720021734852,
+   "cum_deaths_+4": 6347.308283162672,
+   "d_cum_deaths_pct": 2.2081906379495697
+  },
+  {
+   "judgement": "single national rate for every component",
+   "alternative": "national log-linear, last 6 blocks",
+   "new_cases_+4": 593.0684206703882,
+   "cum_cases_+4": 12807.947629559556,
+   "d_cum_cases_pct": 1.762371569917498,
+   "cum_deaths_+4": 6317.946622588543,
+   "d_cum_deaths_pct": 1.7353914500846779
+  },
+  {
+   "judgement": "single national rate for every component",
+   "alternative": "national log-linear, last 8 blocks",
+   "new_cases_+4": 482.4374692114814,
+   "cum_cases_+4": 12483.680202563819,
+   "d_cum_cases_pct": -0.814014854227807,
+   "cum_deaths_+4": 6160.529076998047,
+   "d_cum_deaths_pct": -0.7994409216391496
+  },
+  {
+   "judgement": "single national rate for every component",
+   "alternative": "national log-linear, last 10 blocks",
+   "new_cases_+4": 461.78908922238094,
+   "cum_cases_+4": 12421.478201690008,
+   "d_cum_cases_pct": -1.3082254263185544,
+   "cum_deaths_+4": 6130.278783445863,
+   "d_cum_deaths_pct": -1.2865494142953349
+  },
+  {
+   "judgement": "TREND_WEIGHTS",
+   "alternative": "anchor week only (0,0,0,1)",
+   "new_cases_+4": 529.5622564509376,
+   "cum_cases_+4": 12629.106237572703,
+   "d_cum_cases_pct": 0.3414316418493213,
+   "cum_deaths_+4": 6231.347281060162,
+   "d_cum_deaths_pct": 0.34091656196038045
+  },
+  {
+   "judgement": "TREND_WEIGHTS",
+   "alternative": "flat (0.25 each)",
+   "new_cases_+4": 504.4172620993967,
+   "cum_cases_+4": 12529.515355969665,
+   "d_cum_cases_pct": -0.4498430097798267,
+   "cum_deaths_+4": 6182.211469928462,
+   "d_cum_deaths_pct": -0.45029793830596576
+  },
+  {
+   "judgement": "TREND_WEIGHTS",
+   "alternative": "as last round, 3 blocks (0,0.18,0.27,0.55)",
+   "new_cases_+4": 521.0235313252134,
+   "cum_cases_+4": 12598.576060753447,
+   "d_cum_cases_pct": 0.09886169329595962,
+   "cum_deaths_+4": 6216.3583805378785,
+   "d_cum_deaths_pct": 0.09955623508000055
+  },
+  {
+   "judgement": "damping phi",
+   "alternative": "none (phi = 1)",
+   "new_cases_+4": 525.5858475507924,
+   "cum_cases_+4": 12597.263498103111,
+   "d_cum_cases_pct": 0.08843305226811093,
+   "cum_deaths_+4": 6215.244779856703,
+   "d_cum_deaths_pct": 0.08162436449192789
+  },
+  {
+   "judgement": "damping phi",
+   "alternative": "hard (phi = 0.75)",
+   "new_cases_+4": 515.7921163514006,
+   "cum_cases_+4": 12582.065092131095,
+   "d_cum_cases_pct": -0.032322113237515104,
+   "cum_deaths_+4": 6208.316994628946,
+   "d_cum_deaths_pct": -0.0299310164142641
+  },
+  {
+   "judgement": "rate blend weights",
+   "alternative": "2-block slope only",
+   "new_cases_+4": 541.8445697630381,
+   "cum_cases_+4": 12648.27690017616,
+   "d_cum_cases_pct": 0.49374738731600143,
+   "cum_deaths_+4": 6240.130949957166,
+   "d_cum_deaths_pct": 0.4823565023374998
+  },
+  {
+   "judgement": "rate blend weights",
+   "alternative": "4-block OLS only",
+   "new_cases_+4": 547.3218700095417,
+   "cum_cases_+4": 12675.559102146506,
+   "d_cum_cases_pct": 0.710511357192356,
+   "cum_deaths_+4": 6253.733353392126,
+   "d_cum_deaths_pct": 0.7013906159164307
+  },
+  {
+   "judgement": "rate blend weights",
+   "alternative": "alignment-free only",
+   "new_cases_+4": 476.6412222391576,
+   "cum_cases_+4": 12459.497643916027,
+   "d_cum_cases_pct": -1.0061513767841923,
+   "cum_deaths_+4": 6148.561460683224,
+   "d_cum_deaths_pct": -0.9921507058845314
+  },
+  {
+   "judgement": "half-week calibration",
+   "alternative": "off",
+   "new_cases_+4": 513.9420426592577,
+   "cum_cases_+4": 12570.848226351498,
+   "d_cum_cases_pct": -0.12144293855060884,
+   "cum_deaths_+4": 6202.685313809263,
+   "d_cum_deaths_pct": -0.12061574152162358
+  },
+  {
+   "judgement": "day-of-week adjustment",
+   "alternative": "off",
+   "new_cases_+4": 518.3712139726746,
+   "cum_cases_+4": 12577.923079652446,
+   "d_cum_cases_pct": -0.06523144618377774,
+   "cum_deaths_+4": 6205.987137802041,
+   "d_cum_deaths_pct": -0.06744777786654721
+  },
+  {
+   "judgement": "kappa estimator",
+   "alternative": "trailing_14d",
+   "new_cases_+4": 518.3712139726746,
+   "cum_cases_+4": 12586.133196355046,
+   "d_cum_cases_pct": 0.0,
+   "cum_deaths_+4": 6236.22918962395,
+   "d_cum_deaths_pct": 0.4195280014722247
+  },
+  {
+   "judgement": "kappa estimator",
+   "alternative": "blend_30_35_35",
+   "new_cases_+4": 518.3712139726746,
+   "cum_cases_+4": 12586.133196355046,
+   "d_cum_cases_pct": 0.0,
+   "cum_deaths_+4": 6184.122337088111,
+   "d_cum_deaths_pct": -0.4195280014722247
+  },
+  {
+   "judgement": "kappa estimator",
+   "alternative": "trailing_28d",
+   "new_cases_+4": 518.3712139726746,
+   "cum_cases_+4": 12586.133196355046,
+   "d_cum_cases_pct": 0.0,
+   "cum_deaths_+4": 6191.2182020334,
+   "d_cum_deaths_pct": -0.30526609946359695
+  },
+  {
+   "judgement": "kappa estimator",
+   "alternative": "last5_mean",
+   "new_cases_+4": 518.3712139726746,
+   "cum_cases_+4": 12586.133196355046,
+   "d_cum_cases_pct": 0.0,
+   "cum_deaths_+4": 6161.269426953533,
+   "d_cum_deaths_pct": -0.7875193596141972
+  },
+  {
+   "judgement": "kappa estimator",
+   "alternative": "anchor_block",
+   "new_cases_+4": 518.3712139726746,
+   "cum_cases_+4": 12586.133196355046,
+   "d_cum_cases_pct": 0.0,
+   "cum_deaths_+4": 6205.128631361838,
+   "d_cum_deaths_pct": -0.08127196695419947
+  },
+  {
+   "judgement": "kappa estimator",
+   "alternative": "lagged_anchor",
+   "new_cases_+4": 518.3712139726746,
+   "cum_cases_+4": 12586.133196355046,
+   "d_cum_cases_pct": 0.0,
+   "cum_deaths_+4": 6202.505556475615,
+   "d_cum_deaths_pct": -0.1235103026499651
+  },
+  {
+   "judgement": "kappa estimator",
+   "alternative": "expanding_mean",
+   "new_cases_+4": 518.3712139726746,
+   "cum_cases_+4": 12586.133196355046,
+   "d_cum_cases_pct": 0.0,
+   "cum_deaths_+4": 6187.720943482938,
+   "d_cum_deaths_pct": -0.36158106837475
+  },
+  {
+   "judgement": "death lag weights",
+   "alternative": "1.00 / 0.00 (all same-day)",
+   "new_cases_+4": 518.3712139726746,
+   "cum_cases_+4": 12586.133196355046,
+   "d_cum_cases_pct": 0.0,
+   "cum_deaths_+4": 6211.857776587669,
+   "d_cum_deaths_pct": 0.02708479269721842
+  },
+  {
+   "judgement": "death lag weights",
+   "alternative": "0.60 / 0.40",
+   "new_cases_+4": 518.3712139726746,
+   "cum_cases_+4": 12586.133196355046,
+   "d_cum_cases_pct": 0.0,
+   "cum_deaths_+4": 6208.493750124393,
+   "d_cum_deaths_pct": -0.02708479269721842
+  }
+ ]
+}

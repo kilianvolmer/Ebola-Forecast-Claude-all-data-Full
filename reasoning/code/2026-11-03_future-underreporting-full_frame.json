@@ -1,0 +1,856 @@
+{
+ "tag": "2026-11-03_future-underreporting-full",
+ "contract": {
+  "forecast_date": "2026-11-03",
+  "information_cutoff": "2026-11-03T00:00:00Z",
+  "country": "DRC",
+  "current_week_ending": "2026-11-01",
+  "cohort_monday": "2026-10-26",
+  "iso_week": "2026-W44",
+  "cut_offsets_from_cohort_monday": {
+   "0": 5,
+   "1": 12,
+   "2": 19,
+   "3": 26,
+   "4": 33
+  },
+  "cut_data_days": {
+   "0": "2026-10-31",
+   "1": "2026-11-07",
+   "2": "2026-11-14",
+   "3": "2026-11-21",
+   "4": "2026-11-28"
+  },
+  "cut0_data_day_is_anchor": true,
+  "horizon_week_endings": {
+   "0": "2026-11-01",
+   "1": "2026-11-08",
+   "2": "2026-11-15",
+   "3": "2026-11-22",
+   "4": "2026-11-29"
+  },
+  "days_from_anchor": {
+   "0": 1,
+   "1": 8,
+   "2": 15,
+   "3": 22,
+   "4": 29
+  },
+  "cohort_week_fully_observed": false
+ },
+ "anchor": {
+  "anchor_date": "2026-10-31",
+  "cumulative_confirmed_cases": 10467,
+  "cumulative_confirmed_deaths": 5103,
+  "cases_from_data_day": "2026-10-31",
+  "deaths_from_data_day": "2026-10-31",
+  "insp_report_number": "170",
+  "post_url": "https://insp.cd/sitrep-n170-mve-bdbv-31-10-2026/",
+  "pdf_url": "https://insp.cd/wp-content/uploads/2026/11/final_draft_SitRep_MVE_RDC_N_170_31-10-2026.pdf"
+ },
+ "series_integrity": {
+  "monotone": {
+   "cases": true,
+   "deaths": true,
+   "violations": []
+  },
+  "revision_check": {
+   "2026-10-24": {
+    "cases": 9964,
+    "deaths": 4841
+   },
+   "2026-10-18": {
+    "cases": 9552,
+    "deaths": 4602
+   },
+   "2026-10-11": {
+    "cases": 9066,
+    "deaths": 4381
+   },
+   "2026-09-27": {
+    "cases": 8116,
+    "deaths": 3924
+   },
+   "unchanged_vs_prev_vintages": true
+  },
+  "rows_with_no_cumulative_value": [
+   "2026-10-07",
+   "2026-10-08"
+  ],
+  "rows_with_one_metric_missing": [
+   {
+    "date": "2026-10-30",
+    "cases": 10414,
+    "deaths": null
+   }
+  ],
+  "github_mirror_latest": {
+   "insp_sitrep__national_cumulative_confirmed_cases__daily.csv": {
+    "latest_date": "2026-10-29",
+    "latest_value": 10351
+   },
+   "insp_sitrep__national_cumulative_confirmed_deaths__daily.csv": {
+    "latest_date": "2026-10-29",
+    "latest_value": 5026
+   },
+   "insp_sitrep__national_cumulative_recovered_cases__daily.csv": {
+    "latest_date": "2026-10-29",
+    "latest_value": 2788
+   }
+  }
+ },
+ "right_truncation": {
+  "cohort_days": [
+   "2026-10-26",
+   "2026-10-27",
+   "2026-10-28",
+   "2026-10-29",
+   "2026-10-30",
+   "2026-10-31",
+   "2026-11-01"
+  ],
+  "cohort_report_days_present": [
+   "2026-10-26",
+   "2026-10-27",
+   "2026-10-28",
+   "2026-10-29",
+   "2026-10-30",
+   "2026-10-31"
+  ],
+  "cohort_report_days_missing": [
+   "2026-11-01"
+  ],
+  "delay_available_at_cut0_days": [
+   5.5,
+   4.5,
+   3.5,
+   2.5,
+   1.5,
+   0.5,
+   -0.5
+  ]
+ },
+ "weekly_totals_from_series": {
+  "2026-10-25": {
+   "cases": 508,
+   "deaths": 285
+  },
+  "2026-10-18": {
+   "cases": 486,
+   "deaths": 221
+  },
+  "2026-10-11": {
+   "cases": 463,
+   "deaths": 233
+  },
+  "2026-10-04": {
+   "cases": 487,
+   "deaths": 224
+  },
+  "2026-09-27": {
+   "cases": 383,
+   "deaths": 192
+  },
+  "2026-09-20": {
+   "cases": 475,
+   "deaths": 222
+  },
+  "2026-09-13": {
+   "cases": 572,
+   "deaths": 284
+  },
+  "2026-09-06": {
+   "cases": 586,
+   "deaths": 276
+  }
+ },
+ "cohort_week_partial_from_series": {
+  "cases": 407,
+  "deaths": 216,
+  "window": [
+   "2026-10-26",
+   "2026-10-31"
+  ]
+ },
+ "previous_week_mon_sat_from_series": {
+  "cases": 412,
+  "deaths": 239,
+  "window": [
+   "2026-10-19",
+   "2026-10-24"
+  ]
+ },
+ "insp_daily_line": {
+  "2026-10-26": {
+   "sitrep": 165,
+   "new_cases": 81,
+   "community_pm_deaths": 28,
+   "intra_cte_deaths": 13,
+   "stated_day_deaths": 41,
+   "samples_analysed": 383,
+   "sentence": "situation report N\u00b0165 for the reporting day of 26 October 2026 records 81 new confirmed cases in four provinces - Ituri (36), Nord-Kivu (36), Haut-U\u00e9l\u00e9 (6) and Tshopo (3) - with 28 community deaths confirmed by post-mortem swab (14 in Ituri, 12 in Nord-Kivu and 2 in Haut-U\u00e9l\u00e9) and 13 deaths of confirmed cases in treatment centres (9 in Nord-Kivu and 4 in Ituri), for 41 confirmed deaths on the day"
+  },
+  "2026-10-27": {
+   "sitrep": 166,
+   "new_cases": 52,
+   "community_pm_deaths": 20,
+   "intra_cte_deaths": 12,
+   "stated_day_deaths": 32,
+   "samples_analysed": 474,
+   "sentence": "situation report N\u00b0166 for the reporting day of 27 October 2026 records 52 new confirmed cases in four provinces - Ituri (31), Nord-Kivu (16), Tshopo (3) and Haut-U\u00e9l\u00e9 (2) - with 20 community deaths confirmed by post-mortem swab (12 in Ituri, 7 in Nord-Kivu and 1 in Haut-U\u00e9l\u00e9) and 12 deaths of confirmed cases in treatment centres (7 in Ituri, 4 in Nord-Kivu and 1 in Haut-U\u00e9l\u00e9), for 32 confirmed de"
+  },
+  "2026-10-28": {
+   "sitrep": 167,
+   "new_cases": 78,
+   "community_pm_deaths": 18,
+   "intra_cte_deaths": 14,
+   "stated_day_deaths": 32,
+   "samples_analysed": 488,
+   "sentence": "situation report N\u00b0167 for the reporting day of 28 October 2026 records 78 new confirmed cases of Ebola virus disease in four provinces - Ituri (40), Nord-Kivu (30), Haut-U\u00e9l\u00e9 (6) and Tshopo (2) - with 18 community deaths confirmed by post-mortem swab (7 in Ituri, 7 in Nord-Kivu and 4 in Haut-U\u00e9l\u00e9) and 14 deaths of confirmed cases in treatment centres (9 in Nord-Kivu, 4 in Ituri and 1 in Haut-U\u00e9l\u00e9"
+  },
+  "2026-10-29": {
+   "sitrep": 168,
+   "new_cases": 77,
+   "community_pm_deaths": 20,
+   "intra_cte_deaths": 14,
+   "stated_day_deaths": 34,
+   "samples_analysed": 430,
+   "sentence": "situation report N\u00b0168 for the reporting day of 29 October 2026 records 77 new confirmed cases of Ebola virus disease in four provinces - Nord-Kivu (45), Ituri (28), Haut-U\u00e9l\u00e9 (3) and Tshopo (1) - with 20 community deaths confirmed by post-mortem swab (11 in Nord-Kivu, 8 in Ituri and 1 in Haut-U\u00e9l\u00e9) and 14 deaths of confirmed cases in treatment centres (10 in Ituri and 4 in Nord-Kivu), for 34 conf"
+  },
+  "2026-10-30": {
+   "sitrep": 169,
+   "new_cases": 63,
+   "community_pm_deaths": 23,
+   "intra_cte_deaths": 9,
+   "stated_day_deaths": 32,
+   "samples_analysed": 439,
+   "sentence": "situation report N\u00b0169 for the reporting day of 30 October 2026 records 63 new confirmed cases of Ebola virus disease in three provinces - Ituri (34), Nord-Kivu (25) and Haut-U\u00e9l\u00e9 (4) - with 23 community deaths confirmed by post-mortem swab (12 in Ituri, 8 in Nord-Kivu and 3 in Haut-U\u00e9l\u00e9) and 9 deaths of confirmed cases in treatment centres (7 in Ituri and 2 in Nord-Kivu), for 32 confirmed deaths "
+  },
+  "2026-10-31": {
+   "sitrep": 170,
+   "new_cases": 53,
+   "community_pm_deaths": 26,
+   "intra_cte_deaths": 19,
+   "stated_day_deaths": 45,
+   "samples_analysed": 421,
+   "sentence": "situation report N\u00b0170 for the reporting day of 31 October 2026 records 53 new confirmed cases of Ebola virus disease (Bundibugyo) in three provinces - Ituri (32), Nord-Kivu (18) and Haut-U\u00e9l\u00e9 (3) - together with 45 confirmed deaths (26 community deaths confirmed by post-mortem swab, namely Ituri 13, Nord-Kivu 12 and Haut-U\u00e9l\u00e9 1, and 19 deaths of confirmed cases in treatment centres, Ituri 15 and "
+  },
+  "2026-10-25": {
+   "sitrep": 164,
+   "new_cases": 96,
+   "community_pm_deaths": 40,
+   "intra_cte_deaths": 6,
+   "stated_day_deaths": 46,
+   "samples_analysed": 479,
+   "sentence": "situation report N\u00b0164 for the reporting day of 25 October 2026 records 96 new confirmed cases in three provinces - Nord-Kivu (58), Ituri (32) and Tshopo (6) - with 40 community deaths confirmed by post-mortem swab (27 in Nord-Kivu and 13 in Ituri) and 6 deaths of confirmed cases in treatment centres (4 in Nord-Kivu and 2 in Ituri), for 46 confirmed deaths on the day. Of 479 samples analysed, 96 ("
+  }
+ },
+ "narrative_vs_series": {
+  "2026-10-26": {
+   "narrative_cases": 81,
+   "series_case_increment": 81,
+   "cases_agree": true,
+   "narrative_deaths": 41,
+   "series_death_increment": 41,
+   "deaths_agree": true
+  },
+  "2026-10-27": {
+   "narrative_cases": 52,
+   "series_case_increment": 52,
+   "cases_agree": true,
+   "narrative_deaths": 32,
+   "series_death_increment": 32,
+   "deaths_agree": true
+  },
+  "2026-10-28": {
+   "narrative_cases": 78,
+   "series_case_increment": 81,
+   "cases_agree": false,
+   "narrative_deaths": 32,
+   "series_death_increment": 32,
+   "deaths_agree": true
+  },
+  "2026-10-29": {
+   "narrative_cases": 77,
+   "series_case_increment": 77,
+   "cases_agree": true,
+   "narrative_deaths": 34,
+   "series_death_increment": 34,
+   "deaths_agree": true
+  },
+  "2026-10-30": {
+   "narrative_cases": 63,
+   "series_case_increment": 63,
+   "cases_agree": true,
+   "narrative_deaths": 32,
+   "series_death_increment": null,
+   "deaths_agree": null
+  },
+  "2026-10-31": {
+   "narrative_cases": 53,
+   "series_case_increment": 53,
+   "cases_agree": true,
+   "narrative_deaths": 45,
+   "series_death_increment": null,
+   "deaths_agree": null
+  },
+  "2026-10-30+2026-10-31": {
+   "narrative_deaths": 77,
+   "series_death_increment": 77,
+   "deaths_agree": true
+  }
+ },
+ "lab_identity_check": {
+  "2026-10-26": {
+   "series_increment": 81,
+   "positives": 81,
+   "holds": true,
+   "break": 0
+  },
+  "2026-10-27": {
+   "series_increment": 52,
+   "positives": 52,
+   "holds": true,
+   "break": 0
+  },
+  "2026-10-28": {
+   "series_increment": 81,
+   "positives": 78,
+   "holds": false,
+   "break": 3
+  },
+  "2026-10-29": {
+   "series_increment": 77,
+   "positives": 77,
+   "holds": true,
+   "break": 0
+  },
+  "2026-10-30": {
+   "series_increment": 63,
+   "positives": 63,
+   "holds": true,
+   "break": 0
+  },
+  "2026-10-31": {
+   "series_increment": 53,
+   "positives": 53,
+   "holds": true,
+   "break": 0
+  }
+ },
+ "lab_identity_summary": {
+  "days": 6,
+  "holds_on": 5,
+  "breaks": {
+   "2026-10-28": 3
+  }
+ },
+ "yakoma_retrospective_addition": {
+  "cases": 3,
+  "data_day": "2026-10-28",
+  "sentence": "The narrative states that no new health zone was affected in the last 24 hours, but the national count rises from 66 to 67 of 178 affected health zones and Yakoma health zone (Nord-Ubangi Province) appears for the first time in the cumulative table with 3 confirmed cases, taking Nord-Ubangi from 1 to 2 affected health zones."
+ },
+ "testing": {
+  "cohort_week_samples_total": 2635,
+  "cohort_week_days": 6,
+  "cohort_week_positives_total": 404,
+  "cohort_week_samples_per_day": 439.2,
+  "cohort_week_pooled_positivity": 0.1533,
+  "prev_week_mon_sat": {
+   "samples_total": 3063,
+   "days": 6,
+   "samples_per_day": 510.5,
+   "positives_total": 422,
+   "pooled_positivity": 0.1378,
+   "source": "reasoning/code/2026-10-27_future-underreporting-full_frame.json"
+  },
+  "throughput_change_vs_prev_week": -0.1397,
+  "positivity_change_pts": 1.55
+ },
+ "composition": {
+  "cohort_W44_partial_6d": {
+   "new_cases": 404,
+   "pm": 135,
+   "cte": 81,
+   "deaths": 216,
+   "w_pm": 0.3342,
+   "w_cte": 0.375
+  },
+  "W43_complete_7d": {
+   "new_cases": 518,
+   "pm": 184,
+   "cte": 102,
+   "deaths": 286,
+   "w_pm": 0.3552,
+   "w_cte": 0.3566,
+   "note": "Mon-Sat totals 422/144/96/240 from the 2026-10-27 vintage frame; the Sunday 2026-10-25 line (SitRep N\u00b0164) is added here"
+  },
+  "W43_six_day_reading_used_by_prev_vintage": {
+   "w_pm": 0.3412,
+   "w_cte": 0.4
+  },
+  "W42_complete": {
+   "w_pm": 0.2772,
+   "w_cte": 0.3891
+  },
+  "W41_complete": {
+   "w_pm": 0.3391,
+   "w_cte": 0.3262
+  },
+  "W41_six_day_reading_used_by_1013_vintage": {
+   "w_cte": 0.3617
+  },
+  "pooled_W43complete_plus_W44partial": {
+   "w_pm": 0.346,
+   "w_cte": 0.3645
+  },
+  "measured_sunday_corrections": {
+   "w_cte_W41_6d_to_7d": -0.0355,
+   "w_cte_W43_6d_to_7d": -0.0434,
+   "w_pm_W43_6d_to_7d": 0.014,
+   "w_cte_mean_of_two": -0.0394
+  },
+  "W44_sunday_corrected_estimate": {
+   "w_cte": 0.3356,
+   "w_pm": 0.3482
+  }
+ },
+ "occurrence_tilt_evidence": {
+  "mon_sat_cases": [
+   412,
+   407
+  ],
+  "mon_sat_deaths": [
+   239,
+   216
+  ],
+  "log_per_day_cases": -0.00174,
+  "log_per_day_deaths": -0.01446,
+  "gap_per_day": 0.01272
+ },
+ "backlog_dump_screen": {
+  "cases": {
+   "n": 89,
+   "mean": 74.24,
+   "sd": 16.59,
+   "hi": 107.42,
+   "lo": 41.05,
+   "cohort_increments": {
+    "2026-10-26": 81,
+    "2026-10-27": 52,
+    "2026-10-28": 81,
+    "2026-10-29": 77,
+    "2026-10-30": 63,
+    "2026-10-31": 53
+   },
+   "exceedances": {}
+  },
+  "deaths": {
+   "n": 87,
+   "mean": 37.87,
+   "sd": 9.83,
+   "hi": 57.53,
+   "lo": 18.22,
+   "cohort_increments": {
+    "2026-10-26": 41,
+    "2026-10-27": 32,
+    "2026-10-28": 32,
+    "2026-10-29": 34
+   },
+   "exceedances": {}
+  },
+  "narrative_dump_candidate": {
+   "data_day": "2026-10-30",
+   "insp_sitrep_cumulative_deaths": 5372,
+   "insp_sitrep_cumulative_cases": 10414,
+   "processed_series_deaths": null,
+   "processed_series_cases": 10414,
+   "next_day_sitrep_cumulative_deaths": 5103,
+   "post_url_169": "https://insp.cd/sitrep-n169-mve-bdbv-30-10-2026/",
+   "post_url_170": "https://insp.cd/sitrep-n170-mve-bdbv-31-10-2026/"
+  }
+ },
+ "harmonisation": {
+  "date_of_exercise": "2026-10-29",
+  "province": "Ituri",
+  "health_zones_affected_pct": 97,
+  "ituri_cumulative_deaths_before": 3436,
+  "ituri_cumulative_deaths_after": 3750,
+  "added_deaths": 314,
+  "share_of_ituri_post_revision_total": 0.0837,
+  "national_total_after": 5372,
+  "national_total_in_processed_series_next_day": 5103,
+  "withdrawn_next_sitrep": true,
+  "africa_cdc_carried_it": "continental brief of 1 November 2026",
+  "sentence": "A retrospective data-harmonisation exercise has rewritten the mortality series of the epicentre: INSP reports that the exercise carried out on 29 October 2026 between the national data-management pillar and the provincial incident-management system of Ituri affects the data reported for 97% of the province's health zones and raised the province's cumulative deaths from 3 436 to 3 750, bringing the national cumulative death total to 5 372, so the province's series and the indicators derived from it are not comparable with those published in earlier situation reports."
+ },
+ "harmonisation_record_in_metadata": {
+  "data_day": "2026-10-30",
+  "insp_sitrep_cumulative_deaths": 5372,
+  "insp_sitrep_cumulative_cases": 10414,
+  "processed_series_deaths": null,
+  "processed_series_cases": 10414,
+  "next_day_sitrep_cumulative_deaths": 5103,
+  "post_url_169": "https://insp.cd/sitrep-n169-mve-bdbv-30-10-2026/",
+  "post_url_170": "https://insp.cd/sitrep-n170-mve-bdbv-31-10-2026/"
+ },
+ "insp_publication_lag": {
+  "n": 40,
+  "lag_1_day": 39,
+  "other": [
+   {
+    "data_day": "2026-10-11",
+    "date_report": "2026-10-13",
+    "lag_days": 2
+   }
+  ],
+  "anchor_data_day_published": "2026-11-01",
+  "cohort_sunday_published": null
+ },
+ "investigation": {
+  "2026-10-26": {
+   "validated": 581,
+   "investigated": 557,
+   "uninvestigated": 24,
+   "src": "26",
+   "investigation_rate": 0.9587
+  },
+  "2026-10-27": {
+   "validated": 632,
+   "investigated": 614,
+   "uninvestigated": 18,
+   "src": "27",
+   "investigation_rate": 0.9715
+  },
+  "2026-10-30": {
+   "validated": 465,
+   "investigated": 366,
+   "uninvestigated": 99,
+   "src": "30",
+   "investigation_rate": 0.7871
+  }
+ },
+ "prev_sunday_investigation": {
+  "date": "2026-10-25",
+  "validated": 249,
+  "investigated": 142,
+  "uninvestigated": 107,
+  "investigation_rate": 0.5703
+ },
+ "cutday_province_investigation": {
+  "ituri": {
+   "alerts": 1406,
+   "validated": 221,
+   "investigated": 210,
+   "uninvestigated": 11,
+   "sentence": "Alert investigation in the epicentre remained incomplete on 31 October 2026: of the 1 406 alerts notified in Ituri (1 324 among living persons and 82 among the dead), 139 living alerts and 82 deaths were validated as suspected cases, 210 suspects were investigated and 112 transferred to a transit or treatment centre, 11 validated suspects remaining uninvestigated - the largest such gap of the coun"
+  },
+  "north_kivu": {
+   "alerts": 1487,
+   "validated": 211,
+   "investigated": 210,
+   "uninvestigated": 1,
+   "sentence": "North Kivu's investigation gap narrowed sharply on 31 October 2026: of the province's 1 487 alerts (1 423 among living persons and 64 among the dead), 210 of its 211 validated suspected cases were investigated and 95 transferred to a transit or treatment centre, leaving a single suspect uninvestigated against 86 the previous day, while the completeness of its case-management data was only 71% and "
+  }
+ },
+ "case_side_deferral": {
+  "observed_national_days": [
+   "2026-10-26",
+   "2026-10-27",
+   "2026-10-30"
+  ],
+  "missing_national_days": [
+   "2026-10-28",
+   "2026-10-29",
+   "2026-10-31"
+  ],
+  "week_validated": 1678,
+  "week_investigated": 1537,
+  "week_uninvestigated": 141,
+  "confirmations_on_those_days": 196,
+  "uninvestigated_share": 0.084,
+  "confirmation_yield_per_validated": 0.1168,
+  "expected_deferred_confirmations_those_days": 16.5,
+  "share_of_those_days_confirmations": 0.0842,
+  "prev_vintage_W43_six_days": {
+   "week_uninvestigated": 232,
+   "week_validated": 3124,
+   "uninvestigated_share": 0.0743,
+   "expected_deferred_confirmations": 31.3,
+   "share_of_cohort": 0.076
+  },
+  "W43_complete_with_realised_sunday": {
+   "validated": 3373,
+   "uninvestigated": 339,
+   "uninvestigated_share": 0.1005
+  }
+ },
+ "national_alerts": {
+  "2026-10-26": {
+   "notified": 4203,
+   "verified": 4203,
+   "verified_pct": 1.0,
+   "validated": 581,
+   "provinces": 6,
+   "sentence": "Alert verification recovered fully on 26 October 2026: all 4 203 alerts notified in the six provinces that transmitted data (4 048 living persons and 155 deaths) were verified (100%), 581 (13.8%) being validated as suspected cases and 3 622 (86.2%) invalidated."
+  },
+  "2026-10-27": {
+   "notified": 3990,
+   "verified": 3724,
+   "verified_pct": 0.933,
+   "validated": 632,
+   "pending": 266,
+   "provinces": 5,
+   "sentence": "Verification slipped again on 27 October 2026: of the 3 990 alerts notified in the five provinces that transmitted data, only 3 724 (93.3%) were verified and 266 remained pending (171 in North Kivu and 95 in Ituri), 632 (17.0%) being validated as suspected cases and 3 092 (83.0%) invalidated."
+  }
+ },
+ "reporting_outages": {
+  "tshopo_strike": "Health personnel in the newly affected Tshopo province are on strike: INSP reports for 27 October 2026 that the strike of the health personnel, together with the aggressions and threats against the response teams, is affecting the surveillance activities and the contact follow-up of the province, whose contact-follow-up rate fell to 44.5% (594 of 1 335 contacts seen), the lowest of the country, the day's key messages singling out the need to reinforce contact follow-up there.",
+  "tshopo_burials_stopped": "Safe and dignified burials and post-mortem sampling have stopped in Tshopo: INSP reports for 28 October 2026 that no safe and dignified burial was carried out in the province and that none of the six bodies concerned was swabbed (none of six), attributing the failure to the non-execution of the recommendations of the provincial decree, so the deaths of the day escape laboratory ascertainment.",
+  "bas_uele_strike": "A strike of the response providers has paralysed infection-prevention and burial work in the newly affected Bas-Uele province: INSP reports for 29 October 2026 that the activities are disturbed by the strike of the providers at Buta, Ganga and Viadana, where no ring was opened and no safe and dignified burial was carried out that day, and attributes to the strike, together with problems of network connectivity and of mobility, the low completeness of the province's point-of-control reporting (64%;",
+  "haut_uele_pawa_unpaid": "Unpaid wages have stopped infection-prevention supervision in a health zone of Haut-Uele: INSP reports for 27 October 2026 that the infection-prevention supervisors of Pawa refuse to work because they have not been paid, listing the refusal among the province's infection-prevention challenges alongside the resistance to household decontamination at Ibambi Etat (Pawa).",
+  "bolebole_refusal": "The community of Bolebole is refusing the establishment of traveller screening at the crossings of Haut-Uele: INSP reports for 28 October 2026 that the community of Bolebole (Pawa and Wamba health zones) refuses the activation of the points of control on both banks of the river and threatens the teams, listing the refusal among the constraints on the operationalisation of the province's points of entry and control, so movements across that axis remain unscreened.",
+  "nord_ubangi_na_28": "Nord-Ubangi's alert data were again unavailable on 28 October 2026, all of the province's alert indicators being carried as 'not available' in the provincial alert table, so its contribution to the national detection picture remains missing.",
+  "nord_ubangi_absent_29": "Nord-Ubangi was absent altogether from the alert table published for 29 October 2026, which covers only the five provinces that transmitted their data - Bas-Uele, Haut-Uele, Ituri, North Kivu and Tshopo.",
+  "sud_ubangi_intermittent": "Sud-Ubangi transmitted a reduced alert line for 26 October 2026 - 31 alerts received, all verified, one validated as a suspected case and investigated with none transferred, and a contact-follow-up rate of 97.3% (109 of 112) - but transmitted no continuity-of-care data; it then transmitted no alert or contact data at all for 27 October 2026, all of its alert indicators being carried as 'not available' again, so its appearance in the national figures remains partial and intermittent.",
+  "africa_cdc_missing_components_25": "Africa CDC reports that the number of patients in isolation was not published at all in the national situation report covering 25 October 2026 and that the risk-communication and infection-prevention data of Ituri and of North Kivu were not published that day, so the corresponding components of its continental brief could not be compiled.",
+  "lab_capacity_19oct": "WHO reports for 13 September 2026 that diagnostic capacity continued to expand and decentralise, from two laboratories at the onset of the outbreak to 26 active laboratories - ten primarily using open RT-PCR platforms and 16 primarily using RadiOne near-point-of-care platforms - providing a reported combined testing capacity of more than 4 700 samples a day, new capacity having been established in"
+ },
+ "contact_followup": {
+  "2026-10-26": 0.845,
+  "2026-10-27": 0.854,
+  "2026-10-28": 0.872,
+  "2026-10-29": 0.845,
+  "2026-10-30": 0.858,
+  "2026-10-31": 0.866,
+  "prev_week_mon_sat": [
+   0.778,
+   0.797,
+   0.848,
+   0.891,
+   0.884,
+   0.871
+  ],
+  "prev_sunday_2026_10_25": 0.816,
+  "cohort_mean": 0.8567,
+  "prev_week_mean": 0.8448
+ },
+ "burial": {
+  "north_kivu": {
+   "2026-10-26": {
+    "burials": 59,
+    "alerts": 108,
+    "swabbed": 55,
+    "postponed": null
+   },
+   "2026-10-27": {
+    "burials": 52,
+    "alerts": 89,
+    "swabbed": 57,
+    "postponed": 37
+   },
+   "2026-10-28": {
+    "burials": 66,
+    "alerts": 71,
+    "swabbed": 67,
+    "postponed": 40
+   },
+   "2026-10-29": {
+    "burials": 47,
+    "alerts": 47,
+    "swabbed": 47,
+    "postponed": 40
+   },
+   "2026-10-30": {
+    "burials": 46,
+    "alerts": 51,
+    "swabbed": 51,
+    "postponed": 42
+   },
+   "2026-10-31": {
+    "burials": 58,
+    "alerts": 79,
+    "swabbed": 59,
+    "postponed": 48
+   }
+  },
+  "ituri": {
+   "2026-10-26": {
+    "burials": 46,
+    "alerts": 84,
+    "swabbed": 40,
+    "postponed": null
+   },
+   "2026-10-27": {
+    "burials": 44,
+    "alerts": 72,
+    "swabbed": 58,
+    "postponed": null
+   },
+   "2026-10-28": {
+    "burials": 66,
+    "alerts": 93,
+    "swabbed": 58,
+    "postponed": null
+   },
+   "2026-10-29": {
+    "burials": 47,
+    "alerts": 68,
+    "swabbed": 40,
+    "postponed": null
+   },
+   "2026-10-30": {
+    "burials": 60,
+    "alerts": 83,
+    "swabbed": 56,
+    "postponed": null
+   },
+   "2026-10-31": {
+    "burials": 66,
+    "alerts": 91,
+    "swabbed": 59,
+    "postponed": 12
+   }
+  },
+  "tshopo": {
+   "2026-10-26": {
+    "alerts": 10,
+    "burials": 1,
+    "swabbed": 2
+   },
+   "2026-10-27": {
+    "alerts": 10,
+    "burials": 1,
+    "swabbed": 1
+   },
+   "2026-10-28": {
+    "alerts": 6,
+    "burials": 0,
+    "swabbed": 0
+   },
+   "2026-10-29": {
+    "alerts": 11,
+    "burials": 0,
+    "swabbed": null
+   },
+   "2026-10-31": {
+    "alerts": null,
+    "burials": 5,
+    "swabbed": 1
+   }
+  },
+  "tshopo_summary": {
+   "alerts_stated": 37,
+   "burials_carried_out": 7,
+   "bodies_swabbed": 4,
+   "note": "post-mortem swabbing of community deaths effectively stopped in Tshopo across the cohort week; no data published for 2026-10-30"
+  },
+  "bas_uele": {
+   "sentence": "INSP reported that on 29 October 2026 in Bas-Uele no infection prevention and control ring was opened and no safe and dignified burial was carried out, the activities being disrupted by the strike of the providers at Buta, Ganga and Viadana.",
+   "swabbed_2026-10-28": 1,
+   "swabbed_2026-10-30": 1,
+   "burials_2026-10-29_to_31": 0
+  }
+ },
+ "burial_queue": {
+  "cut_day": "2026-10-31",
+  "north_kivu_carried_over_at_cut": 48,
+  "ituri_carried_over_at_cut": 12,
+  "north_kivu_mean_swabs_per_day": 56.0,
+  "ituri_mean_swabs_per_day": 51.83,
+  "littles_law_days_north_kivu": 0.857,
+  "littles_law_days_ituri": 0.232,
+  "littles_law_days_swab_weighted": 0.556,
+  "north_kivu_postponement_series": [
+   null,
+   37,
+   40,
+   40,
+   42,
+   48
+  ],
+  "prev_vintage_W43": {
+   "north_kivu_carried_over": 50,
+   "ituri_carried_over": 9.4,
+   "littles_law_days_swab_weighted": 0.5
+  },
+  "queue_growth_vs_prev_week": 0.112,
+  "bodies_swabbed_week_all_provinces": 676,
+  "community_pm_confirmations_week": 135,
+  "confirmation_rate_per_body_swabbed": 0.1997,
+  "expected_confirmed_deaths_in_queue_at_cut": 12.0,
+  "share_of_observed_cohort_deaths": 0.0556,
+  "prev_vintage_expected_in_queue": {
+   "expected": 13.2,
+   "share_of_cohort": 0.055
+  }
+ },
+ "publication_convention": "INSP reported for 26 October 2026 (reported 27 October 2026), among the holistic case-management activities, that in Ituri Province 94 new admissions had been recorded against 88 exits, including 14 recoveries, bringing to 412 the number of patients hospitalized, an occupancy rate of 40.6%, that 378",
+ "web_reporting_environment": {
+  "incompatible_national_tolls": {
+   "topic": "reporting discrepancy: incompatible national tolls at the turn of November 2026, including an unexplained retrospective upward revision",
+   "starting_date": "2026-10-28",
+   "end_date": "2026-11-02",
+   "confidence": "high",
+   "sources": [
+    "Radio Okapi",
+    "T\u00fcrkiye Today",
+    "NBC News",
+    "The Manila Times (AP)",
+    "Al Jazeera",
+    "Bastille Post",
+    "Business Today"
+   ],
+   "urls": [
+    "https://www.radiookapi.net/2026/10/28/actualite/sante/ebola-en-rdc-plus-de-10-000-cas-recenses-lituri-concentre-plus-de-70-des",
+    "https://www.turkiyetoday.com/lifestyle/ebola-outbreak-tops-10000-cases-as-global-health-concerns-grow-3231515",
+    "https://www.nbcnews.com/world/africa/congo-ebola-outbreak-deaths-top-5000-fear-continent-wide-spread-mounts-rcna606677",
+    "https://www.manilatimes.net/2026/11/01/world/congos-ebola-deaths-top-5000-as-fear-of-continent-wide-spread-mounts/2458913",
+    "https://www.aljazeera.com/news/2026/10/31/ebola-death-toll-in-dr-congo-passes-5000",
+    "https://www.bastillepost.com/global/article/6314806-ebola-fatality-rate-in-dr-congo-tops-50-percent-as-death-toll-reaches-5372",
+    "https://www.businesstoday.in/world/story/ebola-outbreak-kills-over-5000-in-dr-congo-10300-infected-cases-reported-in-kenya-uganda-and-nigeria-565154-2026-11-02"
+   ],
+   "dates_published": [
+    "2026-10-28",
+    "2026-11-02",
+    "2026-10-31",
+    "2026-11-01",
+    "2026-10-31",
+    "2026-11-02",
+    "2026-11-02"
+   ],
+   "excerpt": "Within six days, outlets published materially different national tolls for near-identical dates. Radio Okapi (28 October 2026, French), citing health ministry data released on 25 October, reported 10,060 confirmed cases and 4,887 deaths. Turkiye Today (2 November 2026), citing the US CDC as of 28 October, reported 10,305 confirmed infections and 4,996 confirmed deaths across all affected countries, of which the DRC accounted for 10,274 and 4,992. Associated Press copy carried by NBC News (31 October 2026) and The Manila Times (1 November 2026), citing Congolese health ministry data released on the Saturday, reported 5,026 deaths among 10,351 infections, a lethality rate of nearly 50 percent, with 2,788 recoveries; Al Jazeera (31 October 2026, with Reuters) reported the toll passing 5,000 on government data announced on the Friday. Bastille Post (2 November 2026), citing the latest official report released on the Sunday and a situation report from the national biomedical research institute (INRB), reported 5,372 deaths as of the Friday with a case-fatality rate of 51.6 percent, and 10,414 confirmed cases as of 30 October. Business Today (2 November 2026, citing a BBC report) gave ov"
+  },
+  "kasindi_figures_need_clarification": {
+   "topic": "data quality: a local outlet publishes Kasindi response figures with an explicit caveat that they need clarification",
+   "starting_date": null,
+   "end_date": "2026-10-30",
+   "confidence": "low",
+   "sources": [
+    "Radio Moto"
+   ],
+   "urls": [
+    "https://www.radiomoto.net/2026/10/30/nord-kivu-une-delegation-de-la-coordination-provinciale-de-la-riposte-contre-ebola-recue-a-kasindi/"
+   ],
+   "dates_published": [
+    "2026-10-30"
+   ],
+   "excerpt": "Radio Moto (30 October 2026, French) publishes figures given for Kasindi (North Kivu) during a provincial response delegation's visit on 29 October - 29 confirmed cases, 16 deaths, one recovery, 13 patients followed at the Ebola treatment centre and two confirmed positives who escaped and were lost to follow-up - and states that they need clarification, particularly regarding active cases, the number of patients actually under care, and the untraced people. This is an unusual instance of a local outlet flagging the internal inconsistency of figures supplied by the response at health-zone level, and is recorded as a data-quality signal rather than as a tally."
+  }
+ },
+ "mobility": {
+  "dir": "data/raw/bdbv2026_mobility_data",
+  "files": [
+   "README_bdbv2026_mobility_data.md",
+   "data",
+   "manifest.json"
+  ],
+  "checked_at": "2026-07-27T00:18:32.987112+00:00"
+ },
+ "prior_forecasts_mount": {
+  "prior_forecasts": false,
+  "/home/user/prior_forecasts": false,
+  "/prior_forecasts": false,
+  "/home/user/Ebola-Forecast-Claude-all-data-Full/prior_forecasts": false
+ }
+}
