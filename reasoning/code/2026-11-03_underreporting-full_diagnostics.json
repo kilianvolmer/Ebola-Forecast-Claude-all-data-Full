@@ -1,0 +1,180 @@
+{
+ "forecast_date": "2026-11-03",
+ "cutoff": "2026-11-03T00:00Z",
+ "country": "DRC",
+ "anchor_date": "2026-10-31",
+ "anchor_cases": 10467.0,
+ "anchor_deaths": 5103.0,
+ "crude_cfr": 0.48753224419604474,
+ "cfr_adj_series_median": 0.5057727964787612,
+ "cfr_adj_90": [
+  0.4986183788707734,
+  0.5242743954364254
+ ],
+ "cfr_adj_ever_reported_median": 0.5242645993887616,
+ "community_share_window_25Oct_31Oct": 0.6679389312977099,
+ "cumulative_community_equivalent_share_g": 0.614486557103841,
+ "death_narration_gap_units": 0,
+ "case_narration_gap_units": 3,
+ "harmonisation_block_deaths": 314.0,
+ "harm_ratio_if_block_real": 0.9420343363485324,
+ "ituri_swab_per_alert": 0.6334012219959266,
+ "ituri_swab_per_body_reached": 0.782312925170068,
+ "ituri_safeburial_per_alert": 0.670061099796334,
+ "north_kivu_swab_per_alert_backlog_inclusive": 0.755056179775281,
+ "north_kivu_burials_postponed_per_day": 41.4,
+ "haut_uele_swab_per_alert": 0.92,
+ "tshopo_swab_per_alert": 0.08108108108108109,
+ "four_province_pooled_swab_per_alert": 0.6743486973947895,
+ "samples_per_day": 444.85714285714283,
+ "pooled_positivity": 0.16056518946692358,
+ "alerts_per_day_2days": 4096.5,
+ "validated_suspects_per_day": 481.75,
+ "investigation_rate_pooled": 0.8713025428126622,
+ "suspects_left_uninvestigated": 248,
+ "referral_rate_pooled": 0.5574746873138773,
+ "contact_followup_pct_mean": 85.08571428571429,
+ "suspects_in_isolation_per_day": 1011.6666666666666,
+ "rho_out_internal_consistency_inversion": 0.7731347181542394,
+ "priors": {
+  "f": [
+   0.662,
+   0.575,
+   0.75
+  ],
+  "rho_etc": [
+   0.95,
+   0.888,
+   0.988
+  ],
+  "rho_out": [
+   0.63,
+   0.445,
+   0.785
+  ],
+  "resid": [
+   0.903,
+   0.805,
+   0.973
+  ],
+  "harm_D": [
+   0.965,
+   0.925,
+   0.999
+  ],
+  "pre_D": [
+   0.982,
+   0.956,
+   0.995
+  ],
+  "pre_C": [
+   0.986,
+   0.965,
+   0.996
+  ],
+  "c_true": [
+   0.365,
+   0.265,
+   0.5
+  ],
+  "CFR_adj_series": [
+   0.5057727964787612,
+   0.4986183788707734,
+   0.5242743954364254
+  ],
+  "external_case_factor": [
+   2.55,
+   1.58,
+   4.65
+  ],
+  "external_death_factor": [
+   2.19,
+   1.21,
+   3.89
+  ],
+  "external_death_temper": 0.35
+ },
+ "epiforecasts_build": {
+  "last_updated": "2026-10-31",
+  "data_cutoff": "2026-10-25",
+  "infections_30CrI": [
+   18572.0,
+   22214.0
+  ],
+  "infections_90CrI": [
+   14455.0,
+   29685.0
+  ],
+  "cfr_30CrI": [
+   0.5,
+   0.55
+  ],
+  "cfr_90CrI": [
+   0.41,
+   0.64
+  ],
+  "confirmed_cases_at_cutoff": 10060.0,
+  "confirmed_deaths_at_cutoff": 4887.0,
+  "url": "https://epiforecasts.io/BVDOutbreakSize/dev/estimates/summary"
+ },
+ "n_draws": 300000,
+ "seed": 20261103,
+ "ess": 273015.90050357324,
+ "rho_C_quantiles": {
+  "0.05": 0.32766288986244796,
+  "0.1": 0.3530517047068694,
+  "0.15": 0.37089214812044136,
+  "0.2": 0.38579160823067277,
+  "0.25": 0.39752519667418,
+  "0.3": 0.4075624080459197,
+  "0.35": 0.41713679667546183,
+  "0.4": 0.42649964267296536,
+  "0.45": 0.43581721641716414,
+  "0.5": 0.4452313778904322,
+  "0.55": 0.45517159224856835,
+  "0.6": 0.46538184432648827,
+  "0.65": 0.47608912401572534,
+  "0.7": 0.4879178500599287,
+  "0.75": 0.5013159853190774,
+  "0.8": 0.5162538200631672,
+  "0.85": 0.5343163505815636,
+  "0.9": 0.5577722312148871,
+  "0.95": 0.593853062864
+ },
+ "rho_D_quantiles": {
+  "0.05": 0.5253458551116909,
+  "0.1": 0.5520270850931502,
+  "0.15": 0.5695864087966223,
+  "0.2": 0.5838400350596576,
+  "0.25": 0.5960986647890718,
+  "0.3": 0.6068117542290072,
+  "0.35": 0.6167283168328045,
+  "0.4": 0.6262963245364834,
+  "0.45": 0.6354025319766481,
+  "0.5": 0.6443925467928631,
+  "0.55": 0.65345692044359,
+  "0.6": 0.6625417002317205,
+  "0.65": 0.6718802831738367,
+  "0.7": 0.6814753292292834,
+  "0.75": 0.6920778602736924,
+  "0.8": 0.7034475581565366,
+  "0.85": 0.7167358238293948,
+  "0.9": 0.73322905447082,
+  "0.95": 0.7563693691057368
+ },
+ "harm_D_posterior_median": 0.9647281107067692,
+ "rho_C_median_unweighted": 0.45141573862397366,
+ "rho_D_median_unweighted": 0.6494969557479281,
+ "rho_C_median_case_lik_only": 0.44680237426578756,
+ "rho_D_median_case_lik_only": 0.6480348624882787,
+ "deterministic_rho_C": 0.4576989161556636,
+ "deterministic_rho_D": 0.65456042736,
+ "implied_true_cases_median": 23509.12473778037,
+ "implied_true_deaths_median_ever_reported_base": 8208.61952565889,
+ "implied_true_deaths_median_series_base": 7919.0860064995995,
+ "implied_true_cfr": 0.36223114486155783,
+ "epiforecasts_30CrI_infections_scaled_to_anchor": [
+  19323.37216699801,
+  23112.71749502982
+ ]
+}

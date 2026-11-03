@@ -1,0 +1,484 @@
+{
+ "CALIB_SHRINK": 0.35,
+ "rows": [
+  {
+   "round": "2026-09-29",
+   "h": "+1",
+   "metric": "cases",
+   "median": 440,
+   "obs": 536,
+   "ratio": 1.2181818181818183,
+   "pctile": 89.28571428571429,
+   "covered": true,
+   "note": "full window",
+   "t_centre_wk": 0.5714285714285714,
+   "log_ratio": 0.1973594341584952
+  },
+  {
+   "round": "2026-09-29",
+   "h": "+2",
+   "metric": "cases",
+   "median": 362,
+   "obs": 463,
+   "ratio": 1.2790055248618784,
+   "pctile": 88.57142857142857,
+   "covered": true,
+   "note": "full window",
+   "t_centre_wk": 1.6428571428571428,
+   "log_ratio": 0.24608284226046293
+  },
+  {
+   "round": "2026-09-29",
+   "h": "+3",
+   "metric": "cases",
+   "median": 344,
+   "obs": 486,
+   "ratio": 1.4127906976744187,
+   "pctile": 92.25,
+   "covered": true,
+   "note": "full window",
+   "t_centre_wk": 2.642857142857143,
+   "log_ratio": 0.34556696652709545
+  },
+  {
+   "round": "2026-09-29",
+   "h": "+4",
+   "metric": "cases",
+   "median": 328,
+   "obs": 508,
+   "ratio": 1.548780487804878,
+   "pctile": 93.85416666666667,
+   "covered": true,
+   "note": "full window",
+   "t_centre_wk": 3.642857142857143,
+   "log_ratio": 0.4374678391943382
+  },
+  {
+   "round": "2026-09-29",
+   "h": "+1",
+   "metric": "deaths",
+   "median": 215,
+   "obs": 247,
+   "ratio": 1.1488372093023256,
+   "pctile": 78.57142857142857,
+   "covered": true,
+   "note": "full window",
+   "t_centre_wk": 0.5714285714285714,
+   "log_ratio": 0.1387503085003144
+  },
+  {
+   "round": "2026-09-29",
+   "h": "+2",
+   "metric": "deaths",
+   "median": 174,
+   "obs": 233,
+   "ratio": 1.339080459770115,
+   "pctile": 91.17647058823529,
+   "covered": true,
+   "note": "full window",
+   "t_centre_wk": 1.6428571428571428,
+   "log_ratio": 0.2919831543511715
+  },
+  {
+   "round": "2026-09-29",
+   "h": "+3",
+   "metric": "deaths",
+   "median": 164,
+   "obs": 221,
+   "ratio": 1.3475609756097562,
+   "pctile": 88.07692307692308,
+   "covered": true,
+   "note": "full window",
+   "t_centre_wk": 2.642857142857143,
+   "log_ratio": 0.29829627369355444
+  },
+  {
+   "round": "2026-09-29",
+   "h": "+4",
+   "metric": "deaths",
+   "median": 156,
+   "obs": 285,
+   "ratio": 1.8269230769230769,
+   "pctile": 100.0,
+   "covered": false,
+   "note": "full window",
+   "t_centre_wk": 3.642857142857143,
+   "log_ratio": 0.6026331730191135
+  },
+  {
+   "round": "2026-10-06",
+   "h": "+1",
+   "metric": "cases",
+   "median": 540,
+   "obs": 624,
+   "ratio": 1.1555555555555554,
+   "pctile": 82.10526315789474,
+   "covered": true,
+   "note": "full window",
+   "t_centre_wk": 0.6428571428571429,
+   "log_ratio": 0.1445812288111075
+  },
+  {
+   "round": "2026-10-06",
+   "h": "+2",
+   "metric": "cases",
+   "median": 398,
+   "obs": 486,
+   "ratio": 1.221105527638191,
+   "pctile": 84.41176470588235,
+   "covered": true,
+   "note": "full window",
+   "t_centre_wk": 1.7857142857142858,
+   "log_ratio": 0.19975661861605612
+  },
+  {
+   "round": "2026-10-06",
+   "h": "+3",
+   "metric": "cases",
+   "median": 380,
+   "obs": 508,
+   "ratio": 1.3368421052631578,
+   "pctile": 88.79310344827586,
+   "covered": true,
+   "note": "full window",
+   "t_centre_wk": 2.7857142857142856,
+   "log_ratio": 0.2903101948580504
+  },
+  {
+   "round": "2026-10-06",
+   "h": "+4",
+   "metric": "cases",
+   "median": 314,
+   "obs": 407,
+   "ratio": 1.2961783439490446,
+   "pctile": 82.04545454545455,
+   "covered": true,
+   "note": "partial 0.86 of window (DOW-neutral)",
+   "t_centre_wk": 3.7857142857142856,
+   "log_ratio": 0.25942019953434164
+  },
+  {
+   "round": "2026-10-06",
+   "h": "+1",
+   "metric": "deaths",
+   "median": 279,
+   "obs": 301,
+   "ratio": 1.0788530465949822,
+   "pctile": 70.0,
+   "covered": true,
+   "note": "full window",
+   "t_centre_wk": 0.6428571428571429,
+   "log_ratio": 0.07589848292751017
+  },
+  {
+   "round": "2026-10-06",
+   "h": "+2",
+   "metric": "deaths",
+   "median": 200,
+   "obs": 221,
+   "ratio": 1.105,
+   "pctile": 67.85714285714286,
+   "covered": true,
+   "note": "full window",
+   "t_centre_wk": 1.7857142857142858,
+   "log_ratio": 0.09984533496971612
+  },
+  {
+   "round": "2026-10-06",
+   "h": "+3",
+   "metric": "deaths",
+   "median": 192,
+   "obs": 285,
+   "ratio": 1.484375,
+   "pctile": 100.0,
+   "covered": false,
+   "note": "full window",
+   "t_centre_wk": 2.7857142857142856,
+   "log_ratio": 0.394993808240869
+  },
+  {
+   "round": "2026-10-06",
+   "h": "+4",
+   "metric": "deaths",
+   "median": 156,
+   "obs": 216,
+   "ratio": 1.3846153846153846,
+   "pctile": 87.33333333333333,
+   "covered": true,
+   "note": "partial 0.85 of window (DOW-neutral)",
+   "t_centre_wk": 3.7857142857142856,
+   "log_ratio": 0.32542240043462795
+  },
+  {
+   "round": "2026-10-13",
+   "h": "+1",
+   "metric": "cases",
+   "median": 493,
+   "obs": 574,
+   "ratio": 1.1643002028397567,
+   "pctile": 84.6875,
+   "covered": true,
+   "note": "full window",
+   "t_centre_wk": 0.5714285714285714,
+   "log_ratio": 0.15212022227687638
+  },
+  {
+   "round": "2026-10-13",
+   "h": "+2",
+   "metric": "cases",
+   "median": 423,
+   "obs": 508,
+   "ratio": 1.2009456264775413,
+   "pctile": 83.15789473684211,
+   "covered": true,
+   "note": "full window",
+   "t_centre_wk": 1.6428571428571428,
+   "log_ratio": 0.18310926853220388
+  },
+  {
+   "round": "2026-10-13",
+   "h": "+3",
+   "metric": "cases",
+   "median": 355,
+   "obs": 407,
+   "ratio": 1.1464788732394366,
+   "pctile": 72.66666666666667,
+   "covered": true,
+   "note": "partial 0.86 of window (DOW-neutral)",
+   "t_centre_wk": 2.642857142857143,
+   "log_ratio": 0.13669539596717922
+  },
+  {
+   "round": "2026-10-13",
+   "h": "+1",
+   "metric": "deaths",
+   "median": 240,
+   "obs": 266,
+   "ratio": 1.1083333333333334,
+   "pctile": 76.66666666666667,
+   "covered": true,
+   "note": "full window",
+   "t_centre_wk": 0.5714285714285714,
+   "log_ratio": 0.10285738543970782
+  },
+  {
+   "round": "2026-10-13",
+   "h": "+2",
+   "metric": "deaths",
+   "median": 205,
+   "obs": 285,
+   "ratio": 1.3902439024390243,
+   "pctile": 100.0,
+   "covered": false,
+   "note": "full window",
+   "t_centre_wk": 1.6428571428571428,
+   "log_ratio": 0.32947920113024226
+  },
+  {
+   "round": "2026-10-13",
+   "h": "+3",
+   "metric": "deaths",
+   "median": 170,
+   "obs": 216,
+   "ratio": 1.2705882352941176,
+   "pctile": 85.0,
+   "covered": true,
+   "note": "partial 0.85 of window (DOW-neutral)",
+   "t_centre_wk": 2.642857142857143,
+   "log_ratio": 0.2394799706339032
+  },
+  {
+   "round": "2026-10-20",
+   "h": "+1",
+   "metric": "cases",
+   "median": 478,
+   "obs": 508,
+   "ratio": 1.0627615062761506,
+   "pctile": 71.25,
+   "covered": true,
+   "note": "full window",
+   "t_centre_wk": 0.5,
+   "log_ratio": 0.06087071508702591
+  },
+  {
+   "round": "2026-10-20",
+   "h": "+2",
+   "metric": "cases",
+   "median": 420,
+   "obs": 407,
+   "ratio": 0.969047619047619,
+   "pctile": 40.714285714285715,
+   "covered": true,
+   "note": "partial 0.86 of window (DOW-neutral)",
+   "t_centre_wk": 1.5,
+   "log_ratio": -0.031441525834819004
+  },
+  {
+   "round": "2026-10-20",
+   "h": "+1",
+   "metric": "deaths",
+   "median": 218,
+   "obs": 285,
+   "ratio": 1.3073394495412844,
+   "pctile": 100.0,
+   "covered": false,
+   "note": "full window",
+   "t_centre_wk": 0.5,
+   "log_ratio": 0.26799411747956153
+  },
+  {
+   "round": "2026-10-20",
+   "h": "+2",
+   "metric": "deaths",
+   "median": 188,
+   "obs": 216,
+   "ratio": 1.148936170212766,
+   "pctile": 80.83333333333333,
+   "covered": true,
+   "note": "partial 0.85 of window (DOW-neutral)",
+   "t_centre_wk": 1.5,
+   "log_ratio": 0.1388364448542159
+  },
+  {
+   "round": "2026-10-27",
+   "h": "+1",
+   "metric": "cases",
+   "median": 487,
+   "obs": 503,
+   "ratio": 1.0328542094455853,
+   "pctile": 61.875,
+   "covered": true,
+   "note": "partial 0.88 of window (DOW-neutral)",
+   "t_centre_wk": 0.5714285714285714,
+   "log_ratio": 0.03232604701714946
+  },
+  {
+   "round": "2026-10-27",
+   "h": "+1",
+   "metric": "deaths",
+   "median": 257,
+   "obs": 262,
+   "ratio": 1.0194552529182879,
+   "pctile": 57.0,
+   "covered": true,
+   "note": "partial 0.87 of window (DOW-neutral)",
+   "t_centre_wk": 0.5714285714285714,
+   "log_ratio": 0.019268418865876987
+  }
+ ],
+ "pooled": {
+  "cases": {
+   "n": 14,
+   "a": 0.0578486245718797,
+   "b_per_week": 0.07398517433234808,
+   "mean_log_ratio": 0.18958753192896882
+  },
+  "deaths": {
+   "n": 14,
+   "a": 0.05702935042470545,
+   "b_per_week": 0.10138276779462221,
+   "mean_log_ratio": 0.23755274818145608
+  }
+ },
+ "fixed_effects": {
+  "cases": {
+   "rounds": [
+    "2026-09-29",
+    "2026-10-06",
+    "2026-10-13",
+    "2026-10-20",
+    "2026-10-27"
+   ],
+   "intercepts": [
+    0.2131595981530352,
+    0.12455976028564603,
+    0.08610092615813403,
+    -0.029266427671337813,
+    0.007194034275754462
+   ],
+   "b_within_round_per_week": 0.043981022297441205,
+   "resid_sd": 0.057469719069336164,
+   "r2": 0.8682669148782696
+  },
+  "deaths": {
+   "rounds": [
+    "2026-09-29",
+    "2026-10-06",
+    "2026-10-13",
+    "2026-10-20",
+    "2026-10-27"
+   ],
+   "intercepts": [
+    0.11949909508275333,
+    -0.001930545212650528,
+    0.06133570397592429,
+    0.10298392478651924,
+    -0.038120927637191285
+   ],
+   "b_within_round_per_week": 0.10043135638036943,
+   "resid_sd": 0.10626870344680459,
+   "r2": 0.7106379959191315
+  }
+ },
+ "fixed_effects_uncorrected": {
+  "cases": {
+   "n": 13,
+   "rounds": [
+    "2026-09-29",
+    "2026-10-06",
+    "2026-10-13",
+    "2026-10-20"
+   ],
+   "intercepts": [
+    0.21315959815303534,
+    0.12455976028564618,
+    0.08610092615813408,
+    -0.029266427671337778
+   ],
+   "b_within_round_per_week": 0.04398102229744122,
+   "r2": 0.848096012397609
+  },
+  "deaths": {
+   "n": 13,
+   "rounds": [
+    "2026-09-29",
+    "2026-10-06",
+    "2026-10-13",
+    "2026-10-20"
+   ],
+   "intercepts": [
+    0.11949909508275326,
+    -0.0019305452126505002,
+    0.061335703975924326,
+    0.10298392478651931
+   ],
+   "b_within_round_per_week": 0.1004313563803695,
+   "r2": 0.6537280980827613
+  }
+ },
+ "post_correction_residual": [
+  {
+   "metric": "cases",
+   "h": "+1",
+   "ratio": 1.0328542094455853,
+   "pctile": 61.875,
+   "log_ratio": 0.03232604701714946,
+   "t_centre_wk": 0.5714285714285714
+  },
+  {
+   "metric": "deaths",
+   "h": "+1",
+   "ratio": 1.0194552529182879,
+   "pctile": 57.0,
+   "log_ratio": 0.019268418865876987,
+   "t_centre_wk": 0.5714285714285714
+  }
+ ],
+ "ALREADY_APPLIED_GROWTH_WK": 0.02265,
+ "applied": {
+  "cases_growth_shift_per_week": 0.015393357804104425,
+  "cases_level_log_shift": 0.0,
+  "dc_ratio_drift_per_week": 0.009878808464512449,
+  "dc_drift_uncapped": 0.019757616929024897
+ }
+}

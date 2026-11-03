@@ -1,0 +1,213 @@
+{
+ "cut0": 5,
+ "occurrence_weights": [
+  0.145,
+  0.1443,
+  0.1436,
+  0.1429,
+  0.1421,
+  0.1414,
+  0.1407
+ ],
+ "rows": {
+  "cases": [
+   {
+    "k": 0,
+    "routine_weighted_F": 0.1212,
+    "Hcum": 0.0,
+    "p_k_handcheck": 0.1024,
+    "p_k_model": 0.0977,
+    "diff": 0.0047,
+    "per_day": [
+     {
+      "u": 0,
+      "delay_available": 5.5,
+      "F": 0.316,
+      "w": 0.145
+     },
+     {
+      "u": 1,
+      "delay_available": 4.5,
+      "F": 0.2477,
+      "w": 0.1443
+     },
+     {
+      "u": 2,
+      "delay_available": 3.5,
+      "F": 0.1621,
+      "w": 0.1436
+     },
+     {
+      "u": 3,
+      "delay_available": 2.5,
+      "F": 0.0868,
+      "w": 0.1429
+     },
+     {
+      "u": 4,
+      "delay_available": 1.5,
+      "F": 0.027,
+      "w": 0.1421
+     },
+     {
+      "u": 5,
+      "delay_available": 0.5,
+      "F": 0.0009,
+      "w": 0.1414
+     },
+     {
+      "u": 6,
+      "delay_available": -0.5,
+      "F": 0.0,
+      "w": 0.1407
+     }
+    ]
+   },
+   {
+    "k": 1,
+    "routine_weighted_F": 0.5548,
+    "Hcum": 0.25,
+    "p_k_handcheck": 0.5075,
+    "p_k_model": 0.5071,
+    "diff": 0.0004,
+    "per_day": null
+   },
+   {
+    "k": 2,
+    "routine_weighted_F": 0.7988,
+    "Hcum": 0.51,
+    "p_k_handcheck": 0.754,
+    "p_k_model": 0.7612,
+    "diff": -0.0072,
+    "per_day": null
+   },
+   {
+    "k": 3,
+    "routine_weighted_F": 0.9072,
+    "Hcum": 0.68,
+    "p_k_handcheck": 0.8719,
+    "p_k_model": 0.8782,
+    "diff": -0.0063,
+    "per_day": null
+   },
+   {
+    "k": 4,
+    "routine_weighted_F": 0.9459,
+    "Hcum": 0.79,
+    "p_k_handcheck": 0.9218,
+    "p_k_model": 0.9338,
+    "diff": -0.012,
+    "per_day": null
+   }
+  ],
+  "deaths": [
+   {
+    "k": 0,
+    "routine_weighted_F": 0.4856,
+    "Hcum": 0.0,
+    "p_k_handcheck": 0.3812,
+    "p_k_model": 0.3802,
+    "diff": 0.001,
+    "per_day": [
+     {
+      "u": 0,
+      "delay_available": 5.5,
+      "F": 0.7955,
+      "w": 0.145
+     },
+     {
+      "u": 1,
+      "delay_available": 4.5,
+      "F": 0.7433,
+      "w": 0.1443
+     },
+     {
+      "u": 2,
+      "delay_available": 3.5,
+      "F": 0.6779,
+      "w": 0.1436
+     },
+     {
+      "u": 3,
+      "delay_available": 2.5,
+      "F": 0.5819,
+      "w": 0.1429
+     },
+     {
+      "u": 4,
+      "delay_available": 1.5,
+      "F": 0.4347,
+      "w": 0.1421
+     },
+     {
+      "u": 5,
+      "delay_available": 0.5,
+      "F": 0.1466,
+      "w": 0.1414
+     },
+     {
+      "u": 6,
+      "delay_available": -0.5,
+      "F": 0.0,
+      "w": 0.1407
+     }
+    ]
+   },
+   {
+    "k": 1,
+    "routine_weighted_F": 0.8933,
+    "Hcum": 0.16,
+    "p_k_handcheck": 0.7357,
+    "p_k_model": 0.7419,
+    "diff": -0.0062,
+    "per_day": null
+   },
+   {
+    "k": 2,
+    "routine_weighted_F": 0.9591,
+    "Hcum": 0.36,
+    "p_k_handcheck": 0.8303,
+    "p_k_model": 0.8393,
+    "diff": -0.009,
+    "per_day": null
+   },
+   {
+    "k": 3,
+    "routine_weighted_F": 0.9803,
+    "Hcum": 0.54,
+    "p_k_handcheck": 0.8857,
+    "p_k_model": 0.8945,
+    "diff": -0.0088,
+    "per_day": null
+   },
+   {
+    "k": 4,
+    "routine_weighted_F": 0.9875,
+    "Hcum": 0.67,
+    "p_k_handcheck": 0.9192,
+    "p_k_model": 0.9286,
+    "diff": -0.0094,
+    "per_day": null
+   }
+  ]
+ },
+ "p_k": {
+  "cases": [
+   0.1024,
+   0.5075,
+   0.754,
+   0.8719,
+   0.9218
+  ],
+  "deaths": [
+   0.3812,
+   0.7357,
+   0.8303,
+   0.8857,
+   0.9192
+  ]
+ },
+ "max_abs_diff": 0.012048076141307096,
+ "structural_ceiling_on_p0": 0.8593,
+ "structural_floor_on_unreported_this_week": 0.1407
+}
