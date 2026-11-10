@@ -1,0 +1,33 @@
+{
+ "centre_weeks_plus4": 4.143,
+ "cases": {
+  "last week persists": 453.0,
+  "mean of the last three weeks": 488.3,
+  "3-week trend extrapolated": 355.8,
+  "4-week trend extrapolated": 422.8,
+  "8-week trend extrapolated": 480.9,
+  "phylodynamic R 0.86": 340.4,
+  "phylodynamic R 0.73 (HPD low)": 249.5,
+  "phylodynamic R 0.99 (HPD high)": 444.5,
+  "THIS FORECAST (+4 median)": 410.0,
+  "THIS FORECAST (+4 90% band)": [
+   261,
+   587
+  ]
+ },
+ "deaths": {
+  "last week persists": 220.0,
+  "mean of the last three weeks": 254.0,
+  "3-week trend extrapolated": 133.5,
+  "4-week trend extrapolated": 208.1,
+  "8-week trend extrapolated": 242.9,
+  "phylodynamic R 0.86": 165.3,
+  "phylodynamic R 0.73 (HPD low)": 121.2,
+  "phylodynamic R 0.99 (HPD high)": 215.8,
+  "THIS FORECAST (+4 median)": 210.0,
+  "THIS FORECAST (+4 90% band)": [
+   131,
+   333
+  ]
+ }
+}

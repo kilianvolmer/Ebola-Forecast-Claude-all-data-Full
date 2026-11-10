@@ -1,0 +1,1071 @@
+{
+ "ndraw": 60000,
+ "variants": {
+  "BASE": {
+   "cases_new_medians": [
+    509.0,
+    436.0,
+    425.0,
+    411.0
+   ],
+   "cases_tp_plus4": {
+    "continued_trend": 0.527,
+    "plateau": 0.189,
+    "peak_decline": 0.201,
+    "reacceleration": 0.082
+   },
+   "cases_tp_plus1": {
+    "continued_trend": 0.651,
+    "plateau": 0.097,
+    "peak_decline": 0.145,
+    "reacceleration": 0.107
+   },
+   "deaths_new_medians": [
+    260.0,
+    223.0,
+    217.0,
+    211.0
+   ],
+   "deaths_tp_plus4": {
+    "continued_trend": 0.486,
+    "plateau": 0.182,
+    "peak_decline": 0.197,
+    "reacceleration": 0.136
+   },
+   "deaths_tp_plus1": {
+    "continued_trend": 0.568,
+    "plateau": 0.093,
+    "peak_decline": 0.15,
+    "reacceleration": 0.189
+   },
+   "gC_bma_pct_wk": -3.422,
+   "dc_drift": 0.0021,
+   "L0_cases_per_day": 65.09
+  },
+  "growth prior sd 0.040 (tighter, more shrink to flat)": {
+   "cases_new_medians": [
+    512.0,
+    442.0,
+    433.0,
+    422.0
+   ],
+   "cases_tp_plus4": {
+    "continued_trend": 0.586,
+    "plateau": 0.148,
+    "peak_decline": 0.181,
+    "reacceleration": 0.085
+   },
+   "cases_tp_plus1": {
+    "continued_trend": 0.659,
+    "plateau": 0.077,
+    "peak_decline": 0.15,
+    "reacceleration": 0.114
+   },
+   "deaths_new_medians": [
+    261.0,
+    226.0,
+    221.0,
+    216.0
+   ],
+   "deaths_tp_plus4": {
+    "continued_trend": 0.536,
+    "plateau": 0.142,
+    "peak_decline": 0.181,
+    "reacceleration": 0.142
+   },
+   "deaths_tp_plus1": {
+    "continued_trend": 0.581,
+    "plateau": 0.071,
+    "peak_decline": 0.15,
+    "reacceleration": 0.197
+   },
+   "gC_bma_pct_wk": -2.486,
+   "dc_drift": 0.0021,
+   "L0_cases_per_day": 65.09
+  },
+  "growth prior sd 0.090 (looser, windows speak)": {
+   "cases_new_medians": [
+    506.0,
+    431.0,
+    417.0,
+    403.0
+   ],
+   "cases_tp_plus4": {
+    "continued_trend": 0.469,
+    "plateau": 0.235,
+    "peak_decline": 0.216,
+    "reacceleration": 0.079
+   },
+   "cases_tp_plus1": {
+    "continued_trend": 0.633,
+    "plateau": 0.12,
+    "peak_decline": 0.145,
+    "reacceleration": 0.102
+   },
+   "deaths_new_medians": [
+    258.0,
+    220.0,
+    214.0,
+    206.0
+   ],
+   "deaths_tp_plus4": {
+    "continued_trend": 0.434,
+    "plateau": 0.225,
+    "peak_decline": 0.211,
+    "reacceleration": 0.13
+   },
+   "deaths_tp_plus1": {
+    "continued_trend": 0.556,
+    "plateau": 0.116,
+    "peak_decline": 0.146,
+    "reacceleration": 0.182
+   },
+   "gC_bma_pct_wk": -4.355,
+   "dc_drift": 0.0021,
+   "L0_cases_per_day": 65.09
+  },
+  "no calibration correction (CALIB=0)": {
+   "cases_new_medians": [
+    511.0,
+    441.0,
+    432.0,
+    421.0
+   ],
+   "cases_tp_plus4": {
+    "continued_trend": 0.529,
+    "plateau": 0.165,
+    "peak_decline": 0.205,
+    "reacceleration": 0.101
+   },
+   "cases_tp_plus1": {
+    "continued_trend": 0.655,
+    "plateau": 0.08,
+    "peak_decline": 0.149,
+    "reacceleration": 0.116
+   },
+   "deaths_new_medians": [
+    261.0,
+    225.0,
+    221.0,
+    216.0
+   ],
+   "deaths_tp_plus4": {
+    "continued_trend": 0.48,
+    "plateau": 0.16,
+    "peak_decline": 0.202,
+    "reacceleration": 0.158
+   },
+   "deaths_tp_plus1": {
+    "continued_trend": 0.568,
+    "plateau": 0.079,
+    "peak_decline": 0.158,
+    "reacceleration": 0.195
+   },
+   "gC_bma_pct_wk": -2.763,
+   "dc_drift": 0.0021,
+   "L0_cases_per_day": 65.09
+  },
+  "previous round's calibration (+1.54 %/wk)": {
+   "cases_new_medians": [
+    516.0,
+    453.0,
+    451.0,
+    446.0
+   ],
+   "cases_tp_plus4": {
+    "continued_trend": 0.524,
+    "plateau": 0.105,
+    "peak_decline": 0.214,
+    "reacceleration": 0.157
+   },
+   "cases_tp_plus1": {
+    "continued_trend": 0.651,
+    "plateau": 0.049,
+    "peak_decline": 0.166,
+    "reacceleration": 0.135
+   },
+   "deaths_new_medians": [
+    263.0,
+    232.0,
+    230.0,
+    229.0
+   ],
+   "deaths_tp_plus4": {
+    "continued_trend": 0.49,
+    "plateau": 0.089,
+    "peak_decline": 0.205,
+    "reacceleration": 0.217
+   },
+   "deaths_tp_plus1": {
+    "continued_trend": 0.578,
+    "plateau": 0.042,
+    "peak_decline": 0.164,
+    "reacceleration": 0.215
+   },
+   "gC_bma_pct_wk": -1.224,
+   "dc_drift": 0.0021,
+   "L0_cases_per_day": 65.09
+  },
+  "full combined-need calibration (shrink 1.0, -5.5 %/wk)": {
+   "cases_new_medians": [
+    496.0,
+    409.0,
+    382.0,
+    356.0
+   ],
+   "cases_tp_plus4": {
+    "continued_trend": 0.513,
+    "plateau": 0.278,
+    "peak_decline": 0.186,
+    "reacceleration": 0.022
+   },
+   "cases_tp_plus1": {
+    "continued_trend": 0.635,
+    "plateau": 0.178,
+    "peak_decline": 0.114,
+    "reacceleration": 0.074
+   },
+   "deaths_new_medians": [
+    253.0,
+    209.0,
+    195.0,
+    183.0
+   ],
+   "deaths_tp_plus4": {
+    "continued_trend": 0.47,
+    "plateau": 0.282,
+    "peak_decline": 0.186,
+    "reacceleration": 0.061
+   },
+   "deaths_tp_plus1": {
+    "continued_trend": 0.554,
+    "plateau": 0.172,
+    "peak_decline": 0.124,
+    "reacceleration": 0.15
+   },
+   "gC_bma_pct_wk": -7.263,
+   "dc_drift": 0.0021,
+   "L0_cases_per_day": 65.09
+  },
+  "pre-correction-block calibration only (+0.28 %/wk)": {
+   "cases_new_medians": [
+    512.0,
+    443.0,
+    435.0,
+    426.0
+   ],
+   "cases_tp_plus4": {
+    "continued_trend": 0.526,
+    "plateau": 0.159,
+    "peak_decline": 0.206,
+    "reacceleration": 0.11
+   },
+   "cases_tp_plus1": {
+    "continued_trend": 0.65,
+    "plateau": 0.078,
+    "peak_decline": 0.154,
+    "reacceleration": 0.119
+   },
+   "deaths_new_medians": [
+    261.0,
+    226.0,
+    223.0,
+    218.0
+   ],
+   "deaths_tp_plus4": {
+    "continued_trend": 0.484,
+    "plateau": 0.149,
+    "peak_decline": 0.202,
+    "reacceleration": 0.166
+   },
+   "deaths_tp_plus1": {
+    "continued_trend": 0.574,
+    "plateau": 0.072,
+    "peak_decline": 0.154,
+    "reacceleration": 0.2
+   },
+   "gC_bma_pct_wk": -2.48,
+   "dc_drift": 0.0021,
+   "L0_cases_per_day": 65.09
+  },
+  "no anchor-week dip (P_DIP_SUPPRESSION=0)": {
+   "cases_new_medians": [
+    510.0,
+    428.0,
+    414.0,
+    404.0
+   ],
+   "cases_tp_plus4": {
+    "continued_trend": 0.534,
+    "plateau": 0.176,
+    "peak_decline": 0.22,
+    "reacceleration": 0.07
+   },
+   "cases_tp_plus1": {
+    "continued_trend": 0.671,
+    "plateau": 0.097,
+    "peak_decline": 0.133,
+    "reacceleration": 0.1
+   },
+   "deaths_new_medians": [
+    260.0,
+    218.0,
+    211.0,
+    207.0
+   ],
+   "deaths_tp_plus4": {
+    "continued_trend": 0.495,
+    "plateau": 0.167,
+    "peak_decline": 0.214,
+    "reacceleration": 0.125
+   },
+   "deaths_tp_plus1": {
+    "continued_trend": 0.581,
+    "plateau": 0.096,
+    "peak_decline": 0.141,
+    "reacceleration": 0.182
+   },
+   "gC_bma_pct_wk": -3.422,
+   "dc_drift": 0.0021,
+   "L0_cases_per_day": 65.09
+  },
+  "dip certain and twice as deep": {
+   "cases_new_medians": [
+    504.0,
+    461.0,
+    453.0,
+    430.0
+   ],
+   "cases_tp_plus4": {
+    "continued_trend": 0.492,
+    "plateau": 0.23,
+    "peak_decline": 0.161,
+    "reacceleration": 0.118
+   },
+   "cases_tp_plus1": {
+    "continued_trend": 0.568,
+    "plateau": 0.084,
+    "peak_decline": 0.197,
+    "reacceleration": 0.151
+   },
+   "deaths_new_medians": [
+    258.0,
+    236.0,
+    232.0,
+    220.0
+   ],
+   "deaths_tp_plus4": {
+    "continued_trend": 0.459,
+    "plateau": 0.207,
+    "peak_decline": 0.156,
+    "reacceleration": 0.178
+   },
+   "deaths_tp_plus1": {
+    "continued_trend": 0.505,
+    "plateau": 0.084,
+    "peak_decline": 0.191,
+    "reacceleration": 0.22
+   },
+   "gC_bma_pct_wk": -3.422,
+   "dc_drift": 0.0021,
+   "L0_cases_per_day": 65.09
+  },
+  "dip never persists (all catch-up at +1)": {
+   "cases_new_medians": [
+    525.0,
+    435.0,
+    421.0,
+    411.0
+   ],
+   "cases_tp_plus4": {
+    "continued_trend": 0.526,
+    "plateau": 0.19,
+    "peak_decline": 0.201,
+    "reacceleration": 0.083
+   },
+   "cases_tp_plus1": {
+    "continued_trend": 0.613,
+    "plateau": 0.124,
+    "peak_decline": 0.092,
+    "reacceleration": 0.171
+   },
+   "deaths_new_medians": [
+    268.0,
+    222.0,
+    215.0,
+    211.0
+   ],
+   "deaths_tp_plus4": {
+    "continued_trend": 0.486,
+    "plateau": 0.182,
+    "peak_decline": 0.197,
+    "reacceleration": 0.136
+   },
+   "deaths_tp_plus1": {
+    "continued_trend": 0.532,
+    "plateau": 0.112,
+    "peak_decline": 0.101,
+    "reacceleration": 0.255
+   },
+   "gC_bma_pct_wk": -3.422,
+   "dc_drift": 0.0021,
+   "L0_cases_per_day": 65.09
+  },
+  "dip fully recovered (DIP_CATCHUP=1)": {
+   "cases_new_medians": [
+    510.0,
+    441.0,
+    427.0,
+    411.0
+   ],
+   "cases_tp_plus4": {
+    "continued_trend": 0.524,
+    "plateau": 0.19,
+    "peak_decline": 0.204,
+    "reacceleration": 0.082
+   },
+   "cases_tp_plus1": {
+    "continued_trend": 0.637,
+    "plateau": 0.098,
+    "peak_decline": 0.141,
+    "reacceleration": 0.124
+   },
+   "deaths_new_medians": [
+    261.0,
+    226.0,
+    219.0,
+    211.0
+   ],
+   "deaths_tp_plus4": {
+    "continued_trend": 0.487,
+    "plateau": 0.181,
+    "peak_decline": 0.197,
+    "reacceleration": 0.136
+   },
+   "deaths_tp_plus1": {
+    "continued_trend": 0.556,
+    "plateau": 0.094,
+    "peak_decline": 0.147,
+    "reacceleration": 0.203
+   },
+   "gC_bma_pct_wk": -3.422,
+   "dc_drift": 0.0021,
+   "L0_cases_per_day": 65.09
+  },
+  "dip never recovered (DIP_CATCHUP=0)": {
+   "cases_new_medians": [
+    507.0,
+    432.0,
+    421.0,
+    412.0
+   ],
+   "cases_tp_plus4": {
+    "continued_trend": 0.525,
+    "plateau": 0.189,
+    "peak_decline": 0.204,
+    "reacceleration": 0.082
+   },
+   "cases_tp_plus1": {
+    "continued_trend": 0.66,
+    "plateau": 0.092,
+    "peak_decline": 0.149,
+    "reacceleration": 0.099
+   },
+   "deaths_new_medians": [
+    259.0,
+    220.0,
+    215.0,
+    211.0
+   ],
+   "deaths_tp_plus4": {
+    "continued_trend": 0.487,
+    "plateau": 0.179,
+    "peak_decline": 0.196,
+    "reacceleration": 0.138
+   },
+   "deaths_tp_plus1": {
+    "continued_trend": 0.576,
+    "plateau": 0.09,
+    "peak_decline": 0.155,
+    "reacceleration": 0.179
+   },
+   "gC_bma_pct_wk": -3.422,
+   "dc_drift": 0.0021,
+   "L0_cases_per_day": 65.09
+  },
+  "NPI transmission effect certain, 3 %/wk": {
+   "cases_new_medians": [
+    500.0,
+    417.0,
+    395.0,
+    374.0
+   ],
+   "cases_tp_plus4": {
+    "continued_trend": 0.538,
+    "plateau": 0.108,
+    "peak_decline": 0.318,
+    "reacceleration": 0.035
+   },
+   "cases_tp_plus1": {
+    "continued_trend": 0.655,
+    "plateau": 0.081,
+    "peak_decline": 0.18,
+    "reacceleration": 0.084
+   },
+   "deaths_new_medians": [
+    255.0,
+    213.0,
+    202.0,
+    191.0
+   ],
+   "deaths_tp_plus4": {
+    "continued_trend": 0.504,
+    "plateau": 0.115,
+    "peak_decline": 0.304,
+    "reacceleration": 0.077
+   },
+   "deaths_tp_plus1": {
+    "continued_trend": 0.572,
+    "plateau": 0.081,
+    "peak_decline": 0.182,
+    "reacceleration": 0.164
+   },
+   "gC_bma_pct_wk": -3.422,
+   "dc_drift": 0.0021,
+   "L0_cases_per_day": 65.09
+  },
+  "no NPI transmission effect": {
+   "cases_new_medians": [
+    510.0,
+    440.0,
+    429.0,
+    418.0
+   ],
+   "cases_tp_plus4": {
+    "continued_trend": 0.519,
+    "plateau": 0.202,
+    "peak_decline": 0.187,
+    "reacceleration": 0.093
+   },
+   "cases_tp_plus1": {
+    "continued_trend": 0.649,
+    "plateau": 0.097,
+    "peak_decline": 0.14,
+    "reacceleration": 0.114
+   },
+   "deaths_new_medians": [
+    260.0,
+    224.0,
+    220.0,
+    214.0
+   ],
+   "deaths_tp_plus4": {
+    "continued_trend": 0.478,
+    "plateau": 0.191,
+    "peak_decline": 0.182,
+    "reacceleration": 0.149
+   },
+   "deaths_tp_plus1": {
+    "continued_trend": 0.565,
+    "plateau": 0.096,
+    "peak_decline": 0.144,
+    "reacceleration": 0.194
+   },
+   "gC_bma_pct_wk": -3.422,
+   "dc_drift": 0.0021,
+   "L0_cases_per_day": 65.09
+  },
+  "level all on the 7-day rate": {
+   "cases_new_medians": [
+    506.0,
+    434.0,
+    422.0,
+    409.0
+   ],
+   "cases_tp_plus4": {
+    "continued_trend": 0.523,
+    "plateau": 0.192,
+    "peak_decline": 0.202,
+    "reacceleration": 0.082
+   },
+   "cases_tp_plus1": {
+    "continued_trend": 0.647,
+    "plateau": 0.102,
+    "peak_decline": 0.144,
+    "reacceleration": 0.108
+   },
+   "deaths_new_medians": [
+    258.0,
+    221.0,
+    216.0,
+    209.0
+   ],
+   "deaths_tp_plus4": {
+    "continued_trend": 0.483,
+    "plateau": 0.188,
+    "peak_decline": 0.196,
+    "reacceleration": 0.133
+   },
+   "deaths_tp_plus1": {
+    "continued_trend": 0.562,
+    "plateau": 0.094,
+    "peak_decline": 0.154,
+    "reacceleration": 0.19
+   },
+   "gC_bma_pct_wk": -3.422,
+   "dc_drift": 0.0021,
+   "L0_cases_per_day": 64.71
+  },
+  "level all on the BMA intercept": {
+   "cases_new_medians": [
+    495.0,
+    425.0,
+    413.0,
+    401.0
+   ],
+   "cases_tp_plus4": {
+    "continued_trend": 0.526,
+    "plateau": 0.191,
+    "peak_decline": 0.201,
+    "reacceleration": 0.082
+   },
+   "cases_tp_plus1": {
+    "continued_trend": 0.651,
+    "plateau": 0.098,
+    "peak_decline": 0.142,
+    "reacceleration": 0.109
+   },
+   "deaths_new_medians": [
+    253.0,
+    217.0,
+    211.0,
+    205.0
+   ],
+   "deaths_tp_plus4": {
+    "continued_trend": 0.481,
+    "plateau": 0.183,
+    "peak_decline": 0.2,
+    "reacceleration": 0.136
+   },
+   "deaths_tp_plus1": {
+    "continued_trend": 0.565,
+    "plateau": 0.089,
+    "peak_decline": 0.152,
+    "reacceleration": 0.193
+   },
+   "gC_bma_pct_wk": -3.422,
+   "dc_drift": 0.0021,
+   "L0_cases_per_day": 63.42
+  },
+  "rho pinned at the anchor (no reversion)": {
+   "cases_new_medians": [
+    508.0,
+    437.0,
+    424.0,
+    411.0
+   ],
+   "cases_tp_plus4": {
+    "continued_trend": 0.524,
+    "plateau": 0.19,
+    "peak_decline": 0.202,
+    "reacceleration": 0.083
+   },
+   "cases_tp_plus1": {
+    "continued_trend": 0.653,
+    "plateau": 0.094,
+    "peak_decline": 0.144,
+    "reacceleration": 0.109
+   },
+   "deaths_new_medians": [
+    259.0,
+    221.0,
+    215.0,
+    209.0
+   ],
+   "deaths_tp_plus4": {
+    "continued_trend": 0.491,
+    "plateau": 0.174,
+    "peak_decline": 0.205,
+    "reacceleration": 0.129
+   },
+   "deaths_tp_plus1": {
+    "continued_trend": 0.555,
+    "plateau": 0.09,
+    "peak_decline": 0.166,
+    "reacceleration": 0.188
+   },
+   "gC_bma_pct_wk": -3.422,
+   "dc_drift": 0.0021,
+   "L0_cases_per_day": 65.09
+  },
+  "rho snaps back (phi 2-4 /wk)": {
+   "cases_new_medians": [
+    508.0,
+    437.0,
+    424.0,
+    411.0
+   ],
+   "cases_tp_plus4": {
+    "continued_trend": 0.526,
+    "plateau": 0.188,
+    "peak_decline": 0.203,
+    "reacceleration": 0.083
+   },
+   "cases_tp_plus1": {
+    "continued_trend": 0.652,
+    "plateau": 0.093,
+    "peak_decline": 0.144,
+    "reacceleration": 0.111
+   },
+   "deaths_new_medians": [
+    260.0,
+    223.0,
+    217.0,
+    211.0
+   ],
+   "deaths_tp_plus4": {
+    "continued_trend": 0.485,
+    "plateau": 0.18,
+    "peak_decline": 0.197,
+    "reacceleration": 0.138
+   },
+   "deaths_tp_plus1": {
+    "continued_trend": 0.571,
+    "plateau": 0.095,
+    "peak_decline": 0.142,
+    "reacceleration": 0.192
+   },
+   "gC_bma_pct_wk": -3.422,
+   "dc_drift": 0.0021,
+   "L0_cases_per_day": 65.09
+  },
+  "no death:case drift": {
+   "cases_new_medians": [
+    508.0,
+    436.0,
+    424.0,
+    411.0
+   ],
+   "cases_tp_plus4": {
+    "continued_trend": 0.524,
+    "plateau": 0.19,
+    "peak_decline": 0.203,
+    "reacceleration": 0.083
+   },
+   "cases_tp_plus1": {
+    "continued_trend": 0.65,
+    "plateau": 0.095,
+    "peak_decline": 0.145,
+    "reacceleration": 0.11
+   },
+   "deaths_new_medians": [
+    259.0,
+    222.0,
+    216.0,
+    209.0
+   ],
+   "deaths_tp_plus4": {
+    "continued_trend": 0.486,
+    "plateau": 0.188,
+    "peak_decline": 0.197,
+    "reacceleration": 0.129
+   },
+   "deaths_tp_plus1": {
+    "continued_trend": 0.57,
+    "plateau": 0.101,
+    "peak_decline": 0.144,
+    "reacceleration": 0.185
+   },
+   "gC_bma_pct_wk": -3.422,
+   "dc_drift": 0.0,
+   "L0_cases_per_day": 65.09
+  },
+  "death:case drift at the uncapped 4.0 %/wk": {
+   "cases_new_medians": [
+    509.0,
+    436.0,
+    424.0,
+    411.0
+   ],
+   "cases_tp_plus4": {
+    "continued_trend": 0.526,
+    "plateau": 0.189,
+    "peak_decline": 0.203,
+    "reacceleration": 0.082
+   },
+   "cases_tp_plus1": {
+    "continued_trend": 0.65,
+    "plateau": 0.096,
+    "peak_decline": 0.145,
+    "reacceleration": 0.109
+   },
+   "deaths_new_medians": [
+    266.0,
+    238.0,
+    241.0,
+    242.0
+   ],
+   "deaths_tp_plus4": {
+    "continued_trend": 0.493,
+    "plateau": 0.043,
+    "peak_decline": 0.169,
+    "reacceleration": 0.294
+   },
+   "deaths_tp_plus1": {
+    "continued_trend": 0.58,
+    "plateau": 0.032,
+    "peak_decline": 0.153,
+    "reacceleration": 0.236
+   },
+   "gC_bma_pct_wk": -3.422,
+   "dc_drift": 0.04,
+   "L0_cases_per_day": 65.09
+  },
+  "ascertainment drift sd doubled": {
+   "cases_new_medians": [
+    509.0,
+    436.0,
+    424.0,
+    410.0
+   ],
+   "cases_tp_plus4": {
+    "continued_trend": 0.499,
+    "plateau": 0.186,
+    "peak_decline": 0.216,
+    "reacceleration": 0.099
+   },
+   "cases_tp_plus1": {
+    "continued_trend": 0.645,
+    "plateau": 0.095,
+    "peak_decline": 0.148,
+    "reacceleration": 0.112
+   },
+   "deaths_new_medians": [
+    260.0,
+    223.0,
+    217.0,
+    210.0
+   ],
+   "deaths_tp_plus4": {
+    "continued_trend": 0.463,
+    "plateau": 0.176,
+    "peak_decline": 0.209,
+    "reacceleration": 0.152
+   },
+   "deaths_tp_plus1": {
+    "continued_trend": 0.567,
+    "plateau": 0.092,
+    "peak_decline": 0.151,
+    "reacceleration": 0.19
+   },
+   "gC_bma_pct_wk": -3.422,
+   "dc_drift": 0.0021,
+   "L0_cases_per_day": 65.09
+  },
+  "backlog release twice as likely": {
+   "cases_new_medians": [
+    510.0,
+    438.0,
+    426.0,
+    413.0
+   ],
+   "cases_tp_plus4": {
+    "continued_trend": 0.522,
+    "plateau": 0.191,
+    "peak_decline": 0.2,
+    "reacceleration": 0.087
+   },
+   "cases_tp_plus1": {
+    "continued_trend": 0.641,
+    "plateau": 0.097,
+    "peak_decline": 0.14,
+    "reacceleration": 0.122
+   },
+   "deaths_new_medians": [
+    260.0,
+    224.0,
+    218.0,
+    211.0
+   ],
+   "deaths_tp_plus4": {
+    "continued_trend": 0.48,
+    "plateau": 0.184,
+    "peak_decline": 0.195,
+    "reacceleration": 0.141
+   },
+   "deaths_tp_plus1": {
+    "continued_trend": 0.56,
+    "plateau": 0.096,
+    "peak_decline": 0.147,
+    "reacceleration": 0.198
+   },
+   "gC_bma_pct_wk": -3.422,
+   "dc_drift": 0.0021,
+   "L0_cases_per_day": 65.09
+  },
+  "NO Ituri harmonisation step (P=0)": {
+   "cases_new_medians": [
+    509.0,
+    436.0,
+    425.0,
+    411.0
+   ],
+   "cases_tp_plus4": {
+    "continued_trend": 0.527,
+    "plateau": 0.189,
+    "peak_decline": 0.201,
+    "reacceleration": 0.082
+   },
+   "cases_tp_plus1": {
+    "continued_trend": 0.651,
+    "plateau": 0.097,
+    "peak_decline": 0.145,
+    "reacceleration": 0.107
+   },
+   "deaths_new_medians": [
+    257.0,
+    220.0,
+    215.0,
+    209.0
+   ],
+   "deaths_tp_plus4": {
+    "continued_trend": 0.5,
+    "plateau": 0.187,
+    "peak_decline": 0.203,
+    "reacceleration": 0.11
+   },
+   "deaths_tp_plus1": {
+    "continued_trend": 0.604,
+    "plateau": 0.099,
+    "peak_decline": 0.16,
+    "reacceleration": 0.137
+   },
+   "gC_bma_pct_wk": -3.422,
+   "dc_drift": 0.0021,
+   "L0_cases_per_day": 65.09
+  },
+  "Ituri harmonisation step certain (P=1)": {
+   "cases_new_medians": [
+    509.0,
+    436.0,
+    425.0,
+    411.0
+   ],
+   "cases_tp_plus4": {
+    "continued_trend": 0.527,
+    "plateau": 0.189,
+    "peak_decline": 0.201,
+    "reacceleration": 0.082
+   },
+   "cases_tp_plus1": {
+    "continued_trend": 0.651,
+    "plateau": 0.097,
+    "peak_decline": 0.145,
+    "reacceleration": 0.107
+   },
+   "deaths_new_medians": [
+    280.0,
+    239.0,
+    231.0,
+    221.0
+   ],
+   "deaths_tp_plus4": {
+    "continued_trend": 0.422,
+    "plateau": 0.157,
+    "peak_decline": 0.17,
+    "reacceleration": 0.251
+   },
+   "deaths_tp_plus1": {
+    "continued_trend": 0.4,
+    "plateau": 0.065,
+    "peak_decline": 0.106,
+    "reacceleration": 0.428
+   },
+   "gC_bma_pct_wk": -3.422,
+   "dc_drift": 0.0021,
+   "L0_cases_per_day": 65.09
+  },
+  "harmonisation step at the previous round's P=0.30": {
+   "cases_new_medians": [
+    509.0,
+    436.0,
+    425.0,
+    411.0
+   ],
+   "cases_tp_plus4": {
+    "continued_trend": 0.527,
+    "plateau": 0.189,
+    "peak_decline": 0.201,
+    "reacceleration": 0.082
+   },
+   "cases_tp_plus1": {
+    "continued_trend": 0.651,
+    "plateau": 0.097,
+    "peak_decline": 0.145,
+    "reacceleration": 0.107
+   },
+   "deaths_new_medians": [
+    262.0,
+    225.0,
+    219.0,
+    212.0
+   ],
+   "deaths_tp_plus4": {
+    "continued_trend": 0.477,
+    "plateau": 0.178,
+    "peak_decline": 0.193,
+    "reacceleration": 0.153
+   },
+   "deaths_tp_plus1": {
+    "continued_trend": 0.543,
+    "plateau": 0.089,
+    "peak_decline": 0.144,
+    "reacceleration": 0.225
+   },
+   "gC_bma_pct_wk": -3.422,
+   "dc_drift": 0.0021,
+   "L0_cases_per_day": 65.09
+  },
+  "BASE re-run last (leak check)": {
+   "cases_new_medians": [
+    509.0,
+    436.0,
+    425.0,
+    411.0
+   ],
+   "cases_tp_plus4": {
+    "continued_trend": 0.527,
+    "plateau": 0.189,
+    "peak_decline": 0.201,
+    "reacceleration": 0.082
+   },
+   "cases_tp_plus1": {
+    "continued_trend": 0.651,
+    "plateau": 0.097,
+    "peak_decline": 0.145,
+    "reacceleration": 0.107
+   },
+   "deaths_new_medians": [
+    260.0,
+    223.0,
+    217.0,
+    211.0
+   ],
+   "deaths_tp_plus4": {
+    "continued_trend": 0.486,
+    "plateau": 0.182,
+    "peak_decline": 0.197,
+    "reacceleration": 0.136
+   },
+   "deaths_tp_plus1": {
+    "continued_trend": 0.568,
+    "plateau": 0.093,
+    "peak_decline": 0.15,
+    "reacceleration": 0.189
+   },
+   "gC_bma_pct_wk": -3.422,
+   "dc_drift": 0.0021,
+   "L0_cases_per_day": 65.09
+  }
+ }
+}
