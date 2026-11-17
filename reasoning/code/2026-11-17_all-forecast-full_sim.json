@@ -1,0 +1,317 @@
+{
+ "seed": 20261117,
+ "n_paths": 400000,
+ "bma_mean_growth_wk": -0.02005,
+ "blended_central_growth_wk": -0.01102,
+ "L0_per_day": 64.2451,
+ "W_now_cases": 449.7,
+ "rho0": 0.53234,
+ "rho_bar": 0.50672,
+ "W_now_deaths": 239.4,
+ "exposure_cases": [
+  7.9988,
+  7.0,
+  7.0,
+  7.0
+ ],
+ "exposure_deaths": [
+  8.0158,
+  7.0,
+  7.0,
+  7.0
+ ],
+ "median_new_cases": [
+  502,
+  439,
+  439,
+  433
+ ],
+ "median_new_deaths": [
+  264,
+  226,
+  225,
+  222
+ ],
+ "median_new_deaths_no_harm": [
+  262,
+  225,
+  224,
+  220
+ ],
+ "median_cum_cases": [
+  11878,
+  12318,
+  12759,
+  13193
+ ],
+ "median_cum_deaths": [
+  5832,
+  6061,
+  6292,
+  6523
+ ],
+ "median_cum_deaths_no_harm": [
+  5830,
+  6056,
+  6281,
+  6502
+ ],
+ "median_weekly_equiv_cases": [
+  439.3,
+  439.0,
+  439.0,
+  433.0
+ ],
+ "median_weekly_equiv_deaths": [
+  230.5,
+  226.0,
+  225.0,
+  222.0
+ ],
+ "median_death_case_ratio": [
+  0.5254,
+  0.5153,
+  0.5121,
+  0.5108
+ ],
+ "mean_reporting_multiplier": [
+  0.9852,
+  0.997,
+  1.0105,
+  1.0071
+ ],
+ "p_harmon_by_k": [
+  0.036,
+  0.0682,
+  0.0955,
+  0.1195
+ ],
+ "turning_points_cases": {
+  "+1": {
+   "continued": 0.75292,
+   "reacceleration": 0.062055,
+   "peak_decline": 0.1383425,
+   "plateau": 0.0466825,
+   "mu": -0.011872654009214554,
+   "b": 0.127,
+   "th": 0.14200000000000002,
+   "median_rate_ratio": 0.9768777731059388,
+   "p_above_now": 0.4166725
+  },
+  "+2": {
+   "continued": 0.7089125,
+   "reacceleration": 0.08624,
+   "peak_decline": 0.147265,
+   "plateau": 0.0575825,
+   "mu": -0.02375639359640223,
+   "b": 0.149,
+   "th": 0.169,
+   "median_rate_ratio": 0.9761716717293435,
+   "p_above_now": 0.4312075
+  },
+  "+3": {
+   "continued": 0.658615,
+   "reacceleration": 0.11411,
+   "peak_decline": 0.1554075,
+   "plateau": 0.0718675,
+   "mu": -0.034841971569525065,
+   "b": 0.17099999999999999,
+   "th": 0.196,
+   "median_rate_ratio": 0.9761716717293435,
+   "p_above_now": 0.4481425
+  },
+  "+4": {
+   "continued": 0.6081625,
+   "reacceleration": 0.126925,
+   "peak_decline": 0.1877425,
+   "plateau": 0.07717,
+   "mu": -0.0459275495426479,
+   "b": 0.193,
+   "th": 0.223,
+   "median_rate_ratio": 0.9628299176738171,
+   "p_above_now": 0.4305925
+  }
+ },
+ "turning_points_deaths": {
+  "+1": {
+   "continued": 0.701845,
+   "reacceleration": 0.08405,
+   "peak_decline": 0.13531,
+   "plateau": 0.078795,
+   "mu": -0.043840599980890294,
+   "b": 0.127,
+   "th": 0.14200000000000002,
+   "median_rate_ratio": 0.9629941760327988,
+   "p_above_now": 0.3682225
+  },
+  "+2": {
+   "continued": 0.65954,
+   "reacceleration": 0.09214,
+   "peak_decline": 0.145375,
+   "plateau": 0.102945,
+   "mu": -0.06698187658588327,
+   "b": 0.149,
+   "th": 0.169,
+   "median_rate_ratio": 0.9440118995743177,
+   "p_above_now": 0.3582875
+  },
+  "+3": {
+   "continued": 0.61478,
+   "reacceleration": 0.1113075,
+   "peak_decline": 0.156605,
+   "plateau": 0.1173075,
+   "mu": -0.08186973472197767,
+   "b": 0.17099999999999999,
+   "th": 0.196,
+   "median_rate_ratio": 0.9398348557708915,
+   "p_above_now": 0.3779775
+  },
+  "+4": {
+   "continued": 0.57156,
+   "reacceleration": 0.1248525,
+   "peak_decline": 0.191675,
+   "plateau": 0.1119125,
+   "mu": -0.09438950369867817,
+   "b": 0.193,
+   "th": 0.223,
+   "median_rate_ratio": 0.927303724360613,
+   "p_above_now": 0.373465
+  }
+ },
+ "turning_points_deaths_no_harmon": {
+  "+1": {
+   "continued": 0.72824,
+   "reacceleration": 0.049865,
+   "peak_decline": 0.140315,
+   "plateau": 0.08158,
+   "mu": -0.043840599980890294,
+   "b": 0.127,
+   "th": 0.14200000000000002,
+   "median_rate_ratio": 0.9556987656083079,
+   "p_above_now": 0.344515
+  },
+  "+2": {
+   "continued": 0.6813575,
+   "reacceleration": 0.0618875,
+   "peak_decline": 0.150295,
+   "plateau": 0.10646,
+   "mu": -0.06698187658588327,
+   "b": 0.149,
+   "th": 0.169,
+   "median_rate_ratio": 0.9398348557708915,
+   "p_above_now": 0.33678
+  },
+  "+3": {
+   "continued": 0.6321225,
+   "reacceleration": 0.086345,
+   "peak_decline": 0.16103,
+   "plateau": 0.1205025,
+   "mu": -0.08186973472197767,
+   "b": 0.17099999999999999,
+   "th": 0.196,
+   "median_rate_ratio": 0.9356578119674654,
+   "p_above_now": 0.360385
+  },
+  "+4": {
+   "continued": 0.58602,
+   "reacceleration": 0.1032625,
+   "peak_decline": 0.1961775,
+   "plateau": 0.11454,
+   "mu": -0.09438950369867817,
+   "b": 0.193,
+   "th": 0.223,
+   "median_rate_ratio": 0.9189496367537607,
+   "p_above_now": 0.3579275
+  }
+ },
+ "turning_points_cases_rounded": {
+  "+1": {
+   "continued_trend": 0.75,
+   "any_substantial_change": 0.25,
+   "plateau": 0.05,
+   "peak_decline": 0.14,
+   "reacceleration": 0.06
+  },
+  "+2": {
+   "continued_trend": 0.71,
+   "any_substantial_change": 0.29,
+   "plateau": 0.06,
+   "peak_decline": 0.14,
+   "reacceleration": 0.09
+  },
+  "+3": {
+   "continued_trend": 0.66,
+   "any_substantial_change": 0.34,
+   "plateau": 0.07,
+   "peak_decline": 0.16,
+   "reacceleration": 0.11
+  },
+  "+4": {
+   "continued_trend": 0.61,
+   "any_substantial_change": 0.39,
+   "plateau": 0.08,
+   "peak_decline": 0.18,
+   "reacceleration": 0.13
+  }
+ },
+ "turning_points_deaths_rounded": {
+  "+1": {
+   "continued_trend": 0.7,
+   "any_substantial_change": 0.3,
+   "plateau": 0.08,
+   "peak_decline": 0.14,
+   "reacceleration": 0.08
+  },
+  "+2": {
+   "continued_trend": 0.66,
+   "any_substantial_change": 0.34,
+   "plateau": 0.1,
+   "peak_decline": 0.15,
+   "reacceleration": 0.09
+  },
+  "+3": {
+   "continued_trend": 0.61,
+   "any_substantial_change": 0.39,
+   "plateau": 0.12,
+   "peak_decline": 0.16,
+   "reacceleration": 0.11
+  },
+  "+4": {
+   "continued_trend": 0.57,
+   "any_substantial_change": 0.43,
+   "plateau": 0.11,
+   "peak_decline": 0.2,
+   "reacceleration": 0.12
+  }
+ },
+ "params": {
+  "W_BMA": 0.65,
+  "W_EPIFORECASTS": 0.2,
+  "W_PLATEAU": 0.15,
+  "EPIFORECASTS_GROWTH_WK": 0.0141,
+  "EPIFORECASTS_SD_WK": 0.07,
+  "PLATEAU_SD_WK": 0.04,
+  "CALIB_GROWTH_SHIFT_WK": 0.0,
+  "GROWTH_SE_INFLATE": 1.3,
+  "GROWTH_RW_SD_DAY": 0.0075,
+  "P_REGIME_STEP": 0.33,
+  "REGIME_STEP_SD_WK": 0.075,
+  "P_CONTROL_EFFECT": 0.45,
+  "CONTROL_EFFECT_WK": -0.012,
+  "P_RESURGENCE": 0.4,
+  "RESURGENCE_WK": 0.012,
+  "PHARMA_GROWTH_EFFECT": 0.0,
+  "LEVEL_LOG_SD": 0.055,
+  "SHARED_DAY_LOG_SD": 0.055,
+  "ASCERT_DRIFT_SD_DAY": 0.002,
+  "P_STRIKE": 0.45,
+  "STRIKE_LOSS_MEAN": 0.04,
+  "P_STRIKE_PERSIST": 0.5,
+  "STRIKE_CATCHUP": 0.45,
+  "P_BACKLOG": 0.15,
+  "P_HARMON_STEP": 0.12,
+  "HARMON_SIZE": 314,
+  "RHO_DRIFT_MEAN": 0.0,
+  "RHO_DRIFT_SD": 0.015
+ }
+}

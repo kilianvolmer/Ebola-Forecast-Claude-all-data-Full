@@ -1,0 +1,48 @@
+{
+ "anchor_date": "2026-11-14",
+ "n_rows_used": 174,
+ "C_T": 11376.0,
+ "D_T": 5568.0,
+ "crude_cfr": 0.48945147679324896,
+ "recovered_series": 3083.0,
+ "recovered_series_asof": "2026-11-14",
+ "suspected_in_isolation_at_anchor": 1681,
+ "resolved_case_cfr": 0.6436250144491966,
+ "outcome_known_share": 0.7604606188466948,
+ "table": {
+  "3_2.5": {
+   "u_T": 0.9804668903003552,
+   "cfr_adj": 0.49920245307142486
+  },
+  "4_3.0": {
+   "u_T": 0.9747631391617737,
+   "cfr_adj": 0.5021234976264511
+  },
+  "5_4.0": {
+   "u_T": 0.969014696563472,
+   "cfr_adj": 0.505102222421442
+  },
+  "6_4.5": {
+   "u_T": 0.9632681561878358,
+   "cfr_adj": 0.5081154958244116
+  },
+  "8_6.0": {
+   "u_T": 0.9516158942391981,
+   "cfr_adj": 0.5143372234073051
+  },
+  "10_7.0": {
+   "u_T": 0.9398891339754732,
+   "cfr_adj": 0.520754479544841
+  }
+ },
+ "central_cfr_adj_series": 0.505102222421442,
+ "cfr_adj_lo": 0.49920245307142486,
+ "cfr_adj_hi": 0.520754479544841,
+ "historical_series_gap_date": "2026-11-02",
+ "window_gap_deaths": 0,
+ "window_gap_cases": 0,
+ "harmonisation_block_deaths": 314.0,
+ "ever_reported_deaths_if_block_real": 5882.0,
+ "harm_ratio_if_block_real": 0.9466167970078204,
+ "ituri_cumulative_deaths_at_anchor_derived": 3715.0
+}

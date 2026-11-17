@@ -1,0 +1,2606 @@
+{
+ "meta": {
+  "forecast_date": "2026-11-17",
+  "information_cutoff": "2026-11-17T00:00:00Z",
+  "country": "DRC",
+  "series_path": "data/processed/DRC_numerical_data_daily.csv",
+  "spread_path": "data/spread-summaries/spread_summary.json",
+  "generated_by": "reasoning/code/2026-11-17_future-underreporting-full_frame.py"
+ },
+ "frame": {
+  "current_week_ending": "2026-11-15",
+  "current_week_ending_is_sunday": true,
+  "cohort_monday": "2026-11-09",
+  "iso_week": "2026-W46",
+  "anchor_date": "2026-11-14",
+  "anchor": {
+   "cases": 11376,
+   "deaths": 5568
+  },
+  "cut0_offset_days": 5,
+  "cut0_data_day": "2026-11-14",
+  "cut0_data_day_is_anchor": true,
+  "horizons": [
+   {
+    "horizon": "0",
+    "k": 0,
+    "horizon_week_ending": "2026-11-15",
+    "cut_data_day": "2026-11-14",
+    "days_from_anchor": 0
+   },
+   {
+    "horizon": "+1",
+    "k": 1,
+    "horizon_week_ending": "2026-11-22",
+    "cut_data_day": "2026-11-21",
+    "days_from_anchor": 8
+   },
+   {
+    "horizon": "+2",
+    "k": 2,
+    "horizon_week_ending": "2026-11-29",
+    "cut_data_day": "2026-11-28",
+    "days_from_anchor": 15
+   },
+   {
+    "horizon": "+3",
+    "k": 3,
+    "horizon_week_ending": "2026-12-06",
+    "cut_data_day": "2026-12-05",
+    "days_from_anchor": 22
+   },
+   {
+    "horizon": "+4",
+    "k": 4,
+    "horizon_week_ending": "2026-12-13",
+    "cut_data_day": "2026-12-12",
+    "days_from_anchor": 29
+   }
+  ]
+ },
+ "series_integrity": {
+  "first_date": "2026-05-14",
+  "last_date": "2026-11-14",
+  "n_rows": 176,
+  "calendar_days_with_no_row": [
+   "2026-05-15",
+   "2026-05-16",
+   "2026-06-12",
+   "2026-06-26",
+   "2026-06-28",
+   "2026-07-16",
+   "2026-07-28",
+   "2026-07-29",
+   "2026-11-02"
+  ],
+  "rows_with_one_metric_missing": [],
+  "rows_with_no_cumulative_metric": [
+   "2026-10-07",
+   "2026-10-08"
+  ],
+  "monotonicity_violations_cases": [],
+  "revision_check": {
+   "2026-10-11": {
+    "cases": 9066,
+    "deaths": 4381
+   },
+   "2026-10-18": {
+    "cases": 9552,
+    "deaths": 4602
+   },
+   "2026-10-24": {
+    "cases": 9964,
+    "deaths": 4841
+   },
+   "2026-10-30": {
+    "cases": 10414,
+    "deaths": 5058
+   },
+   "2026-10-31": {
+    "cases": 10467,
+    "deaths": 5103
+   },
+   "2026-11-01": {
+    "cases": 10532,
+    "deaths": 5126
+   },
+   "2026-11-07": {
+    "cases": 10920,
+    "deaths": 5323
+   }
+  }
+ },
+ "right_truncation": {
+  "cohort_report_days": [
+   "2026-11-09",
+   "2026-11-10",
+   "2026-11-11",
+   "2026-11-12",
+   "2026-11-13",
+   "2026-11-14",
+   "2026-11-15"
+  ],
+  "cohort_report_days_in_series": [
+   "2026-11-09",
+   "2026-11-10",
+   "2026-11-11",
+   "2026-11-12",
+   "2026-11-13",
+   "2026-11-14"
+  ],
+  "cohort_report_days_missing": [
+   "2026-11-15"
+  ],
+  "cohort_sitrep_days": [
+   "2026-11-09",
+   "2026-11-10",
+   "2026-11-11",
+   "2026-11-12",
+   "2026-11-13",
+   "2026-11-14"
+  ],
+  "cohort_sitrep_missing": [
+   "2026-11-15"
+  ],
+  "delay_available_at_cut0_days": [
+   5.5,
+   4.5,
+   3.5,
+   2.5,
+   1.5,
+   0.5,
+   -0.5
+  ]
+ },
+ "weekly_totals_from_series": {
+  "2026-09-13": {
+   "cases": 572,
+   "deaths": 284,
+   "complete": true
+  },
+  "2026-09-20": {
+   "cases": 475,
+   "deaths": 222,
+   "complete": true
+  },
+  "2026-09-27": {
+   "cases": 383,
+   "deaths": 192,
+   "complete": true
+  },
+  "2026-10-04": {
+   "cases": 487,
+   "deaths": 224,
+   "complete": true
+  },
+  "2026-10-11": {
+   "cases": 463,
+   "deaths": 233,
+   "complete": true
+  },
+  "2026-10-18": {
+   "cases": 486,
+   "deaths": 221,
+   "complete": true
+  },
+  "2026-10-25": {
+   "cases": 508,
+   "deaths": 285,
+   "complete": true
+  },
+  "2026-11-01": {
+   "cases": 472,
+   "deaths": 239,
+   "complete": true
+  },
+  "2026-11-08": {
+   "cases": 458,
+   "deaths": 228,
+   "complete": true
+  },
+  "2026-11-15": {
+   "cases": null,
+   "deaths": null,
+   "complete": false
+  }
+ },
+ "cohort_week_observed": {
+  "cases": 386,
+  "deaths": 214
+ },
+ "previous_week_like_for_like": {
+  "cases": 388,
+  "deaths": 197
+ },
+ "occurrence_tilt_readings": {
+  "cases_per_day": -0.0007382814512060801,
+  "deaths_per_day": 0.011824612326266129,
+  "gap_per_day": 0.012562893777472208,
+  "mean_per_day": 0.0055431654375300244,
+  "complete_week_W45_vs_W44_cases_per_day": -0.0043014002101957795,
+  "complete_week_W45_vs_W44_deaths_per_day": -0.0067311318538671215
+ },
+ "insp_daily_line": {
+  "cohort_week": {
+   "2026-11-09": {
+    "sitrep": 179,
+    "date": "2026-11-09",
+    "new_cases": 52,
+    "community_pm_deaths": 19,
+    "cte_deaths": 14,
+    "day_deaths_stated": 33,
+    "cum_cases_stated": 11042,
+    "cum_deaths_stated": 5387
+   },
+   "2026-11-10": {
+    "sitrep": 180,
+    "date": "2026-11-10",
+    "new_cases": 72,
+    "community_pm_deaths": 30,
+    "cte_deaths": 16,
+    "day_deaths_stated": 46,
+    "cum_cases_stated": 11114,
+    "cum_deaths_stated": 5433
+   },
+   "2026-11-11": {
+    "sitrep": 181,
+    "date": "2026-11-11",
+    "new_cases": 83,
+    "community_pm_deaths": 28,
+    "cte_deaths": 10,
+    "day_deaths_stated": 38,
+    "cum_cases_stated": 11197,
+    "cum_deaths_stated": 5471
+   },
+   "2026-11-12": {
+    "sitrep": 182,
+    "date": "2026-11-12",
+    "new_cases": 57,
+    "community_pm_deaths": 19,
+    "cte_deaths": 15,
+    "day_deaths_stated": 34,
+    "cum_cases_stated": 11254,
+    "cum_deaths_stated": 5505
+   },
+   "2026-11-13": {
+    "sitrep": 183,
+    "date": "2026-11-13",
+    "new_cases": 62,
+    "community_pm_deaths": 14,
+    "cte_deaths": 13,
+    "day_deaths_stated": 27,
+    "cum_cases_stated": 11316,
+    "cum_deaths_stated": 5532
+   },
+   "2026-11-14": {
+    "sitrep": 184,
+    "date": "2026-11-14",
+    "new_cases": 60,
+    "community_pm_deaths": 14,
+    "cte_deaths": 22,
+    "day_deaths_stated": 36,
+    "cum_cases_stated": 11376,
+    "cum_deaths_stated": 5568
+   }
+  },
+  "previous_week": {
+   "2026-11-03": {
+    "sitrep": 173,
+    "date": "2026-11-03",
+    "new_cases": 62,
+    "community_pm_deaths": 18,
+    "cte_deaths": 16,
+    "day_deaths_stated": 34,
+    "positives_stated": 62,
+    "samples": 441,
+    "cum_cases_stated": 10668,
+    "cum_deaths_stated": 5198
+   },
+   "2026-11-04": {
+    "sitrep": 174,
+    "date": "2026-11-04",
+    "new_cases": 73,
+    "community_pm_deaths": 23,
+    "cte_deaths": 9,
+    "day_deaths_stated": 32,
+    "positives_stated": 73,
+    "samples": 526,
+    "cum_cases_stated": 10741,
+    "cum_deaths_stated": 5230
+   },
+   "2026-11-05": {
+    "sitrep": 175,
+    "date": "2026-11-05",
+    "new_cases": 62,
+    "community_pm_deaths": 22,
+    "cte_deaths": 15,
+    "day_deaths_stated": 37,
+    "positives_stated": 62,
+    "samples": 454,
+    "cum_cases_stated": 10803,
+    "cum_deaths_stated": 5267
+   },
+   "2026-11-06": {
+    "sitrep": 176,
+    "date": "2026-11-06",
+    "new_cases": 76,
+    "community_pm_deaths": 22,
+    "cte_deaths": 13,
+    "day_deaths_stated": 35,
+    "positives_stated": 76,
+    "samples": 456,
+    "cum_cases_stated": 10879,
+    "cum_deaths_stated": 5302
+   },
+   "2026-11-07": {
+    "sitrep": 177,
+    "date": "2026-11-07",
+    "new_cases": 41,
+    "community_pm_deaths": 12,
+    "cte_deaths": 9,
+    "day_deaths_stated": 21,
+    "positives_stated": 41,
+    "samples": 423,
+    "cum_cases_stated": 10920,
+    "cum_deaths_stated": 5323
+   },
+   "2026-11-08": {
+    "sitrep": 178,
+    "date": "2026-11-08",
+    "new_cases": 70,
+    "community_pm_deaths": 22,
+    "cte_deaths": 9,
+    "day_deaths_stated": 31,
+    "cum_cases_stated": 10990,
+    "cum_deaths_stated": 5354
+   }
+  }
+ },
+ "lab_identity_check": [
+  {
+   "date": "2026-11-03",
+   "series_increment": 136,
+   "span_days": 2,
+   "positives": 62,
+   "new_cases_stated": 62,
+   "identity_holds": false
+  },
+  {
+   "date": "2026-11-04",
+   "series_increment": 73,
+   "span_days": 1,
+   "positives": 73,
+   "new_cases_stated": 73,
+   "identity_holds": true
+  },
+  {
+   "date": "2026-11-05",
+   "series_increment": 62,
+   "span_days": 1,
+   "positives": 62,
+   "new_cases_stated": 62,
+   "identity_holds": true
+  },
+  {
+   "date": "2026-11-06",
+   "series_increment": 75,
+   "span_days": 1,
+   "positives": 76,
+   "new_cases_stated": 76,
+   "identity_holds": false
+  },
+  {
+   "date": "2026-11-07",
+   "series_increment": 42,
+   "span_days": 1,
+   "positives": 41,
+   "new_cases_stated": 41,
+   "identity_holds": false
+  },
+  {
+   "date": "2026-11-08",
+   "series_increment": 70,
+   "span_days": 1,
+   "positives": 70,
+   "new_cases_stated": 70,
+   "identity_holds": true
+  },
+  {
+   "date": "2026-11-09",
+   "series_increment": 52,
+   "span_days": 1,
+   "positives": 52,
+   "new_cases_stated": 52,
+   "identity_holds": true
+  },
+  {
+   "date": "2026-11-10",
+   "series_increment": 72,
+   "span_days": 1,
+   "positives": 72,
+   "new_cases_stated": 72,
+   "identity_holds": true
+  },
+  {
+   "date": "2026-11-11",
+   "series_increment": 83,
+   "span_days": 1,
+   "positives": 83,
+   "new_cases_stated": 83,
+   "identity_holds": true
+  },
+  {
+   "date": "2026-11-12",
+   "series_increment": 57,
+   "span_days": 1,
+   "positives": 57,
+   "new_cases_stated": 57,
+   "identity_holds": true
+  },
+  {
+   "date": "2026-11-13",
+   "series_increment": 62,
+   "span_days": 1,
+   "positives": 62,
+   "new_cases_stated": 62,
+   "identity_holds": true
+  },
+  {
+   "date": "2026-11-14",
+   "series_increment": 60,
+   "span_days": 1,
+   "positives": 60,
+   "new_cases_stated": 60,
+   "identity_holds": true
+  }
+ ],
+ "death_split_check": [
+  {
+   "date": "2026-11-03",
+   "community_pm": 18,
+   "cte": 16,
+   "stated_day_total": 34,
+   "closes": true
+  },
+  {
+   "date": "2026-11-04",
+   "community_pm": 23,
+   "cte": 9,
+   "stated_day_total": 32,
+   "closes": true
+  },
+  {
+   "date": "2026-11-05",
+   "community_pm": 22,
+   "cte": 15,
+   "stated_day_total": 37,
+   "closes": true
+  },
+  {
+   "date": "2026-11-06",
+   "community_pm": 22,
+   "cte": 13,
+   "stated_day_total": 35,
+   "closes": true
+  },
+  {
+   "date": "2026-11-07",
+   "community_pm": 12,
+   "cte": 9,
+   "stated_day_total": 21,
+   "closes": true
+  },
+  {
+   "date": "2026-11-08",
+   "community_pm": 22,
+   "cte": 9,
+   "stated_day_total": 31,
+   "closes": true
+  },
+  {
+   "date": "2026-11-09",
+   "community_pm": 19,
+   "cte": 14,
+   "stated_day_total": 33,
+   "closes": true
+  },
+  {
+   "date": "2026-11-10",
+   "community_pm": 30,
+   "cte": 16,
+   "stated_day_total": 46,
+   "closes": true
+  },
+  {
+   "date": "2026-11-11",
+   "community_pm": 28,
+   "cte": 10,
+   "stated_day_total": 38,
+   "closes": true
+  },
+  {
+   "date": "2026-11-12",
+   "community_pm": 19,
+   "cte": 15,
+   "stated_day_total": 34,
+   "closes": true
+  },
+  {
+   "date": "2026-11-13",
+   "community_pm": 14,
+   "cte": 13,
+   "stated_day_total": 27,
+   "closes": true
+  },
+  {
+   "date": "2026-11-14",
+   "community_pm": 14,
+   "cte": 22,
+   "stated_day_total": 36,
+   "closes": true
+  }
+ ],
+ "cum_stated_vs_series": [
+  {
+   "date": "2026-11-09",
+   "stated_cases": 11042,
+   "series_cases": 11042,
+   "stated_deaths": 5387,
+   "series_deaths": 5387,
+   "case_gap": 0,
+   "death_gap": 0
+  },
+  {
+   "date": "2026-11-10",
+   "stated_cases": 11114,
+   "series_cases": 11114,
+   "stated_deaths": 5433,
+   "series_deaths": 5433,
+   "case_gap": 0,
+   "death_gap": 0
+  },
+  {
+   "date": "2026-11-11",
+   "stated_cases": 11197,
+   "series_cases": 11197,
+   "stated_deaths": 5471,
+   "series_deaths": 5471,
+   "case_gap": 0,
+   "death_gap": 0
+  },
+  {
+   "date": "2026-11-12",
+   "stated_cases": 11254,
+   "series_cases": 11254,
+   "stated_deaths": 5505,
+   "series_deaths": 5505,
+   "case_gap": 0,
+   "death_gap": 0
+  },
+  {
+   "date": "2026-11-13",
+   "stated_cases": 11316,
+   "series_cases": 11316,
+   "stated_deaths": 5532,
+   "series_deaths": 5532,
+   "case_gap": 0,
+   "death_gap": 0
+  },
+  {
+   "date": "2026-11-14",
+   "stated_cases": 11376,
+   "series_cases": 11376,
+   "stated_deaths": 5568,
+   "series_deaths": 5568,
+   "case_gap": 0,
+   "death_gap": 0
+  }
+ ],
+ "backlog_dump_screen": {
+  "cases": {
+   "n": 101,
+   "mean": 73.07,
+   "sd": 16.31,
+   "mean_plus_2sd": 105.69,
+   "mean_minus_2sd": 40.45,
+   "cohort_increments": [
+    [
+     "2026-11-09",
+     52
+    ],
+    [
+     "2026-11-10",
+     72
+    ],
+    [
+     "2026-11-11",
+     83
+    ],
+    [
+     "2026-11-12",
+     57
+    ],
+    [
+     "2026-11-13",
+     62
+    ],
+    [
+     "2026-11-14",
+     60
+    ]
+   ],
+   "exceedances": []
+  },
+  "deaths": {
+   "n": 101,
+   "mean": 37.28,
+   "sd": 9.58,
+   "mean_plus_2sd": 56.44,
+   "mean_minus_2sd": 18.12,
+   "cohort_increments": [
+    [
+     "2026-11-09",
+     33
+    ],
+    [
+     "2026-11-10",
+     46
+    ],
+    [
+     "2026-11-11",
+     38
+    ],
+    [
+     "2026-11-12",
+     34
+    ],
+    [
+     "2026-11-13",
+     27
+    ],
+    [
+     "2026-11-14",
+     36
+    ]
+   ],
+   "exceedances": []
+  }
+ },
+ "composition": {
+  "W43_complete": {
+   "days": [
+    "2026-10-19",
+    "2026-10-20",
+    "2026-10-21",
+    "2026-10-22",
+    "2026-10-23",
+    "2026-10-24",
+    "2026-10-25"
+   ],
+   "days_w_pm": [
+    "2026-10-19",
+    "2026-10-20",
+    "2026-10-21",
+    "2026-10-22",
+    "2026-10-23",
+    "2026-10-24",
+    "2026-10-25"
+   ],
+   "days_w_cte": [
+    "2026-10-19",
+    "2026-10-20",
+    "2026-10-21",
+    "2026-10-22",
+    "2026-10-23",
+    "2026-10-24",
+    "2026-10-25"
+   ],
+   "cases": 518,
+   "pm": 184,
+   "cte": 102,
+   "deaths": 286,
+   "w_pm": 0.3552123552123552,
+   "w_cte": 0.35664335664335667
+  },
+  "W44_complete": {
+   "days": [
+    "2026-10-26",
+    "2026-10-27",
+    "2026-10-28",
+    "2026-10-29",
+    "2026-10-30",
+    "2026-10-31",
+    "2026-11-01"
+   ],
+   "days_w_pm": [
+    "2026-10-26",
+    "2026-10-27",
+    "2026-10-28",
+    "2026-10-29",
+    "2026-10-30",
+    "2026-10-31",
+    "2026-11-01"
+   ],
+   "days_w_cte": [
+    "2026-10-26",
+    "2026-10-27",
+    "2026-10-28",
+    "2026-10-29",
+    "2026-10-30",
+    "2026-10-31",
+    "2026-11-01"
+   ],
+   "cases": 469,
+   "pm": 155,
+   "cte": 84,
+   "deaths": 239,
+   "w_pm": 0.3304904051172708,
+   "w_cte": 0.3514644351464435
+  },
+  "W45_complete": {
+   "days": [
+    "2026-11-03",
+    "2026-11-04",
+    "2026-11-05",
+    "2026-11-06",
+    "2026-11-07",
+    "2026-11-08"
+   ],
+   "days_w_pm": [
+    "2026-11-03",
+    "2026-11-04",
+    "2026-11-05",
+    "2026-11-06",
+    "2026-11-07",
+    "2026-11-08"
+   ],
+   "days_w_cte": [
+    "2026-11-03",
+    "2026-11-04",
+    "2026-11-05",
+    "2026-11-06",
+    "2026-11-07",
+    "2026-11-08"
+   ],
+   "cases": 384,
+   "pm": 119,
+   "cte": 71,
+   "deaths": 190,
+   "w_pm": 0.3098958333333333,
+   "w_cte": 0.3736842105263158
+  },
+  "W45_TueSat": {
+   "days": [
+    "2026-11-03",
+    "2026-11-04",
+    "2026-11-05",
+    "2026-11-06",
+    "2026-11-07"
+   ],
+   "days_w_pm": [
+    "2026-11-03",
+    "2026-11-04",
+    "2026-11-05",
+    "2026-11-06",
+    "2026-11-07"
+   ],
+   "days_w_cte": [
+    "2026-11-03",
+    "2026-11-04",
+    "2026-11-05",
+    "2026-11-06",
+    "2026-11-07"
+   ],
+   "cases": 314,
+   "pm": 97,
+   "cte": 62,
+   "deaths": 159,
+   "w_pm": 0.3089171974522293,
+   "w_cte": 0.389937106918239
+  },
+  "W45_MonSat": {
+   "days": [
+    "2026-11-03",
+    "2026-11-04",
+    "2026-11-05",
+    "2026-11-06",
+    "2026-11-07"
+   ],
+   "days_w_pm": [
+    "2026-11-03",
+    "2026-11-04",
+    "2026-11-05",
+    "2026-11-06",
+    "2026-11-07"
+   ],
+   "days_w_cte": [
+    "2026-11-03",
+    "2026-11-04",
+    "2026-11-05",
+    "2026-11-06",
+    "2026-11-07"
+   ],
+   "cases": 314,
+   "pm": 97,
+   "cte": 62,
+   "deaths": 159,
+   "w_pm": 0.3089171974522293,
+   "w_cte": 0.389937106918239
+  },
+  "W46_MonSat": {
+   "days": [
+    "2026-11-09",
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12",
+    "2026-11-13",
+    "2026-11-14"
+   ],
+   "days_w_pm": [
+    "2026-11-09",
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12",
+    "2026-11-13",
+    "2026-11-14"
+   ],
+   "days_w_cte": [
+    "2026-11-09",
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12",
+    "2026-11-13",
+    "2026-11-14"
+   ],
+   "cases": 386,
+   "pm": 124,
+   "cte": 90,
+   "deaths": 214,
+   "w_pm": 0.32124352331606215,
+   "w_cte": 0.4205607476635514
+  },
+  "sunday_correction_w_cte": {
+   "W43_from_MonSat": -0.043356643356643354,
+   "W44_from_MonSat": -0.023535564853556512,
+   "W44_from_TueSat": -0.03710699342498508,
+   "W45_from_TueSat": -0.016252896391923233
+  },
+  "sunday_correction_w_pm": {
+   "W43_from_MonSat": 0.01398012772420354,
+   "W44_from_MonSat": -0.0036680107243133864,
+   "W44_from_TueSat": -0.0007789447279304418,
+   "W45_from_TueSat": 0.0009786358811040285
+  },
+  "pooled_W45complete_plus_W46obs": {
+   "w_pm": 0.3155844155844156,
+   "w_cte": 0.39851485148514854
+  }
+ },
+ "testing": {
+  "per_day": {
+   "2026-10-26": {
+    "samples": 383,
+    "positives": 81,
+    "sources": [
+     "spread_narrative"
+    ]
+   },
+   "2026-10-27": {
+    "samples": 474,
+    "positives": 52,
+    "sources": [
+     "spread_narrative"
+    ]
+   },
+   "2026-10-28": {
+    "samples": 488,
+    "positives": 78,
+    "sources": [
+     "spread_narrative"
+    ]
+   },
+   "2026-10-29": {
+    "samples": 430,
+    "positives": 77,
+    "sources": [
+     "spread_narrative"
+    ]
+   },
+   "2026-10-30": {
+    "samples": 439,
+    "positives": 63,
+    "sources": [
+     "spread_narrative"
+    ]
+   },
+   "2026-10-31": {
+    "samples": 421,
+    "positives": 53,
+    "sources": [
+     "spread_narrative"
+    ]
+   },
+   "2026-11-01": {
+    "samples": 464,
+    "positives": 65,
+    "sources": [
+     "spread_narrative"
+    ]
+   },
+   "2026-11-03": {
+    "samples": 441,
+    "positives": 62,
+    "sources": [
+     "spread_narrative"
+    ]
+   },
+   "2026-11-04": {
+    "samples": 526,
+    "positives": 73,
+    "sources": [
+     "spread_narrative"
+    ]
+   },
+   "2026-11-05": {
+    "samples": 454,
+    "positives": 62,
+    "sources": [
+     "spread_narrative"
+    ]
+   },
+   "2026-11-06": {
+    "samples": 456,
+    "positives": 76,
+    "sources": [
+     "context[265]",
+     "spread_narrative"
+    ]
+   },
+   "2026-11-07": {
+    "samples": 423,
+    "positives": 41,
+    "sources": [
+     "npi[5]",
+     "spread_narrative"
+    ]
+   },
+   "2026-11-08": {
+    "samples": 614,
+    "positives": 70,
+    "sources": [
+     "npi[5]"
+    ]
+   },
+   "2026-11-09": {
+    "samples": 557,
+    "positives": 52,
+    "sources": [
+     "npi[5]"
+    ]
+   },
+   "2026-11-10": {
+    "samples": 603,
+    "positives": 72,
+    "sources": [
+     "context[265]"
+    ]
+   },
+   "2026-11-11": {
+    "samples": 647,
+    "positives": 83,
+    "sources": [
+     "context[265]"
+    ]
+   },
+   "2026-11-12": {
+    "samples": 602,
+    "positives": 57,
+    "sources": [
+     "context[265]",
+     "npi[5]"
+    ]
+   },
+   "2026-11-13": {
+    "samples": 485,
+    "positives": 62,
+    "sources": [
+     "context[265]",
+     "npi[5]"
+    ]
+   },
+   "2026-11-14": {
+    "samples": 634,
+    "positives": 60,
+    "sources": [
+     "context[265]",
+     "npi[5]"
+    ]
+   }
+  },
+  "W45_TueSat": {
+   "days": [
+    "2026-11-03",
+    "2026-11-04",
+    "2026-11-05",
+    "2026-11-06",
+    "2026-11-07"
+   ],
+   "n_days": 5,
+   "samples": 2300,
+   "positives": 314,
+   "samples_per_day": 460.0,
+   "pooled_positivity": 0.13652173913043478
+  },
+  "W46_TueSat": {
+   "days": [
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12",
+    "2026-11-13",
+    "2026-11-14"
+   ],
+   "n_days": 5,
+   "samples": 2971,
+   "positives": 334,
+   "samples_per_day": 594.2,
+   "pooled_positivity": 0.1124200605856614
+  },
+  "W46_MonSat": {
+   "days": [
+    "2026-11-09",
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12",
+    "2026-11-13",
+    "2026-11-14"
+   ],
+   "n_days": 6,
+   "samples": 3528,
+   "positives": 386,
+   "samples_per_day": 588.0,
+   "pooled_positivity": 0.10941043083900227
+  },
+  "like_for_like_TueSat": {
+   "samples_per_day_change_pct": 29.173913043478272,
+   "positivity_change_pts": -2.410167854477338
+  }
+ },
+ "insp_publication_lag": {
+  "n": 53,
+  "lag_1_count": 52,
+  "exceptions": [
+   {
+    "data_day": "2026-10-11",
+    "published": "2026-10-13",
+    "lag_days": 2
+   }
+  ],
+  "anchor_published": "2026-11-15",
+  "cohort_sunday_published": null,
+  "cohort_data_days_with_report": [
+   "2026-11-09",
+   "2026-11-10",
+   "2026-11-11",
+   "2026-11-12",
+   "2026-11-13",
+   "2026-11-14"
+  ],
+  "cohort_data_days_without_report": [
+   "2026-11-15"
+  ],
+  "anchor_published_on_or_before_week_end": true
+ },
+ "publication_convention_pharma": [
+  {
+   "data_day": "2026-11-05",
+   "reported": "2026-11-06"
+  },
+  {
+   "data_day": "2026-11-06",
+   "reported": "2026-11-07"
+  },
+  {
+   "data_day": "2026-11-07",
+   "reported": "2026-11-08"
+  },
+  {
+   "data_day": "2026-11-08",
+   "reported": "2026-11-09"
+  },
+  {
+   "data_day": "2026-11-09",
+   "reported": "2026-11-10"
+  },
+  {
+   "data_day": "2026-11-10",
+   "reported": "2026-11-11"
+  },
+  {
+   "data_day": "2026-11-11",
+   "reported": "2026-11-12"
+  },
+  {
+   "data_day": "2026-11-12",
+   "reported": "2026-11-13"
+  },
+  {
+   "data_day": "2026-11-13",
+   "reported": "2026-11-14"
+  },
+  {
+   "data_day": "2026-11-14",
+   "reported": "2026-11-15"
+  }
+ ],
+ "qualitative_evidence": {
+  "contact_followup": {
+   "label": "national contact follow-up",
+   "n": 9,
+   "hits": [
+    {
+     "record": 18,
+     "location": "Democratic Republic of the Congo",
+     "sentence": "The national follow-up rate recovered partially on 10 November 2026: 31 528 of the 36 863 contacts under follow-up in the six reporting provinces were seen (85.5%, against 79.7% the previous day), North Kivu remaining the weakest at 79.1% against 92.9% in Ituri, 92.0% in Haut-Uele, 87.6% in Tshopo, 98.1% in Nord-Ubangi and 97.3% in Sud-Ubangi, Bas-Uele carrying no contact at all."
+    },
+    {
+     "record": 18,
+     "location": "Democratic Republic of the Congo",
+     "sentence": "The national follow-up rate rose to 82.6% on 12 November 2026 (30 557 of 36 990 contacts under follow-up in the five reporting provinces), against 80.9% the previous day, North Kivu again being the weakest at 77.8% against 88.6% in Ituri, 83.0% in Haut-Uele, 85.7% in Tshopo and 98.5% in Nord-Ubangi, Sud-Ubangi and Bas-Uele transmitting no contact data, INSP noting that the rate remains below the required threshold of 95%."
+    },
+    {
+     "record": 18,
+     "location": "Democratic Republic of the Congo",
+     "sentence": "The national follow-up rate rose to 83.8% on 13 November 2026 (28 356 of 33 828 contacts under follow-up in the six reporting provinces), against 82.6% the previous day, Tshopo this time being the weakest at 77.6% against 80.4% in North Kivu, 87.9% in Haut-Uele, 88.9% in Ituri, 99.0% in Nord-Ubangi and 100% in Sud-Ubangi, Bas-Uele carrying no contact at all."
+    },
+    {
+     "record": 18,
+     "location": "Democratic Republic of the Congo",
+     "sentence": "It fell back to 83.1% on 14 November 2026 (21 492 of 25 864 contacts under follow-up in the five reporting provinces), Ituri this time being the weakest at 80.4% against 82.8% in North Kivu, 86.0% in Tshopo, 89.2% in Haut-Uele and 100% in Nord-Ubangi, Sud-Ubangi transmitting no contact data and Bas-Uele carrying no contact at all, INSP noting on both days that the rate remains below the required threshold of 95%."
+    },
+    {
+     "record": 189,
+     "location": "Bafwasende Health Zone, Tshopo Province",
+     "sentence": "INSP confirms the suspension for 7, 8 and 9 November 2026, attributing to it the unavailability of Bafwasende's data and Tshopo's position as the province with the lowest contact-follow-up rate of the country (49.3% on 7 November, 49.8% on 8 November and 56.1% on 9 November)."
+    },
+    {
+     "record": 242,
+     "location": "national",
+     "sentence": "The contact denominator moved again in mid-November 2026: the number of contacts under follow-up rose to 36 863 across six reporting provinces on 10 November 2026, from 33 900 the previous day, and to 38 645 across only five provinces on 11 November 2026, Sud-Ubangi having again stopped transmitting its contact data while Bas-Uele carried no contact at all, so the published national follow-up rates of 85.5% and 80.9% are not comparable between the two days."
+    },
+    {
+     "record": 242,
+     "location": "national",
+     "sentence": "The denominator moved again on 12 November 2026: 36 990 contacts were under follow-up across five reporting provinces, against 38 645 across five provinces the previous day, Sud-Ubangi and Bas-Uele carrying 'not available' for all their contact indicators, while the alert table again covered only six provinces, all of Haut-Uele's alert indicators being carried as zero although the province transmitted its contact-follow-up data and 12 of its 13 points of control reported the same day, so the published national follow-up rate of 82.6% rests on an incomplete and shifting base."
+    },
+    {
+     "record": 242,
+     "location": "national",
+     "sentence": "The denominator moved sharply again in mid-November 2026: 33 828 contacts were under follow-up across six reporting provinces on 13 November 2026, against 36 990 across five provinces the previous day, before falling to 25 864 across five provinces on 14 November 2026, a loss of 7 964 contacts (23.5%) in a single day driven by Ituri, whose contacts under follow-up fell from 11 510 to 5 298 (-54%), while North Kivu fell from 19 127 to 17 074; the alert table covered seven provinces on 13 November 2026 but only six on 14 November 2026, Nord-Ubangi's alert indicators being carried as zero although the province reported 154 contacts followed at 100% the same day, while Sud-Ubangi returned to the alert table on 14 November but transmitted no contact data at all, so the published national follow-up rates of 83.8% and 83.1% are not comparable between the two days."
+    },
+    {
+     "record": 333,
+     "location": "Tshopo Province",
+     "sentence": "The strike persisted on 8 and 9 November 2026: INSP reports that the strike of the public agents is among the challenges of the province's continuity-of-care pillar, with a decline in the attendance of curative services, of antenatal care and of vaccination in the establishments assessed, that a nurses' strike is hampering the safeguarding pillar, and that the province's contact-follow-up rate remained the lowest of the country (49.8% then 56.1%)."
+    }
+   ]
+  },
+  "alert_table_coverage": {
+   "label": "alert-table provincial coverage",
+   "n": 5,
+   "hits": [
+    {
+     "record": 150,
+     "location": "Haut-Uele Province",
+     "sentence": "Haut-Uele's reporting remained partial on 12 November 2026: the province transmitted no alert data at all - all of its alert indicators being carried as zero or blank in the national table - although 12 of its 13 points of control reported (92% completeness) and it transmitted its contact-follow-up data the same day."
+    },
+    {
+     "record": 194,
+     "location": "national",
+     "sentence": "Reporting remained incomplete in mid-November 2026: INSP's alert table covered seven of the eight affected provinces on 13 November 2026 but only six on 14 November 2026, the national sample totals of 485 and 634 covering only the laboratories that transmitted their data, while Sud-Ubangi's point-of-entry indicators were entirely 'not determined' and Nord-Ubangi's 'not applicable' on 13 November 2026, and Sud-Ubangi transmitted no contact-follow-up data on 14 November 2026."
+    },
+    {
+     "record": 242,
+     "location": "national",
+     "sentence": "The alert table also lost a province: it covered seven provinces on 10 November 2026 but only six on 11 November 2026, all of Haut-Uele's alert indicators being carried as 'not available' although the province transmitted its contact-follow-up data the same day."
+    },
+    {
+     "record": 242,
+     "location": "national",
+     "sentence": "The denominator moved again on 12 November 2026: 36 990 contacts were under follow-up across five reporting provinces, against 38 645 across five provinces the previous day, Sud-Ubangi and Bas-Uele carrying 'not available' for all their contact indicators, while the alert table again covered only six provinces, all of Haut-Uele's alert indicators being carried as zero although the province transmitted its contact-follow-up data and 12 of its 13 points of control reported the same day, so the published national follow-up rate of 82.6% rests on an incomplete and shifting base."
+    },
+    {
+     "record": 242,
+     "location": "national",
+     "sentence": "The denominator moved sharply again in mid-November 2026: 33 828 contacts were under follow-up across six reporting provinces on 13 November 2026, against 36 990 across five provinces the previous day, before falling to 25 864 across five provinces on 14 November 2026, a loss of 7 964 contacts (23.5%) in a single day driven by Ituri, whose contacts under follow-up fell from 11 510 to 5 298 (-54%), while North Kivu fell from 19 127 to 17 074; the alert table covered seven provinces on 13 November 2026 but only six on 14 November 2026, Nord-Ubangi's alert indicators being carried as zero although the province reported 154 contacts followed at 100% the same day, while Sud-Ubangi returned to the alert table on 14 November but transmitted no contact data at all, so the published national follow-up rates of 83.8% and 83.1% are not comparable between the two days."
+    }
+   ]
+  },
+  "investigation": {
+   "label": "investigation / isolation cascade",
+   "n": 3,
+   "hits": [
+    {
+     "record": 215,
+     "location": "Democratic Republic of the Congo",
+     "sentence": "INSP confirms the pattern in mid-November 2026: 306 of the 562 investigated suspected cases were transferred to a transit or treatment centre on 10 November 2026 (54.4%) and 267 of 522 on 11 November 2026 (51.1%), so about half of the investigated suspected cases are still not isolated."
+    },
+    {
+     "record": 215,
+     "location": "Democratic Republic of the Congo",
+     "sentence": "INSP confirms the pattern on 12 November 2026: 210 of the 349 investigated suspected cases (60.2%) were transferred to a transit or treatment centre, so two in five investigated suspects were again not isolated."
+    },
+    {
+     "record": 370,
+     "location": "Tshopo Province",
+     "sentence": "Infections among response providers in Tshopo are largely uninvestigated: INSP reports for 8 and 9 November 2026 that only nine of the province's 25 infected providers (36%) have been investigated, and that of 17 front-line people assessed on 9 November eight were at high risk of exposure at the CELPA hospital centre, so the occupational and nosocomial component of transmission in the province is neither measured nor contained."
+    }
+   ]
+  },
+  "lab_pending": {
+   "label": "samples pending / laboratory down",
+   "n": 3,
+   "hits": [
+    {
+     "record": 29,
+     "location": "Democratic Republic of the Congo",
+     "sentence": "Samples again waited for analysis in the newly affected Nord-Ubangi on 12 November 2026: INSP reports that 18 samples from Yakoma were pending analysis and that the province's RadiOne laboratory was being moved to Yakoma to speed up rapid testing, while three of North Kivu's 309 samples of the day were still being processed."
+    },
+    {
+     "record": 29,
+     "location": "Democratic Republic of the Congo",
+     "sentence": "Samples again waited for analysis in Nord-Ubangi on 13 November 2026: INSP reports that 18 samples from Yakoma remained pending and that the province's RadiOne laboratory was being moved to Yakoma to speed up rapid testing."
+    },
+    {
+     "record": 29,
+     "location": "Democratic Republic of the Congo",
+     "sentence": "The blockage worsened on 14 November 2026: INSP reports that the Yakoma laboratory remains non-operational, which blocks the analysis of 51 pending samples, and that no sample at all could be taken in the province that day, while 118 of North Kivu's 250 samples of the day were still being processed and Bas-Uele sent no sample to the Isiro laboratory."
+    }
+   ]
+  },
+  "transmission_outages": {
+   "label": "provinces not transmitting",
+   "n": 11,
+   "hits": [
+    {
+     "record": 19,
+     "location": "Democratic Republic of the Congo",
+     "sentence": "Point-of-entry reporting remained partial on 10 and 11 November 2026: INSP reports an unchanged completeness of 92% in Ituri (57 of 62 sites), 95% in North Kivu (20 of 21), 100% in Tshopo (18 of 18), 92% in Haut-Uele (12 of 13), 64% in Bas-Uele (14 of 22) and 56% in South Kivu (five of nine), Nord-Ubangi being carried as not applicable on both days;"
+    },
+    {
+     "record": 19,
+     "location": "Democratic Republic of the Congo",
+     "sentence": "Bas-Uele transmitted none of its point-of-entry indicators on 10 November 2026 and Sud-Ubangi, whose completeness was 60% (three of five) on 10 November, transmitted none on 11 November."
+    },
+    {
+     "record": 19,
+     "location": "Democratic Republic of the Congo",
+     "sentence": "Point-of-entry reporting completeness on 13 November 2026 stood at 94% in Ituri (58 of 62 sites), 95% in North Kivu (20 of 21), 100% in Tshopo (18 of 18), 85% in Haut-Uele (11 of 13), 82% in Bas-Uele (18 of 22) and 56% in South Kivu (five of nine), Sud-Ubangi transmitting nothing and Nord-Ubangi carrying 'not applicable', while neither of the two lifeless bodies intercepted at Ituri's crossings was swabbed or secured (0%) against the single body intercepted in Bas-Uele (100%), and none of Ituri's suspected cases detected at the crossings was transferred to a transit or treatment centre (0%)."
+    },
+    {
+     "record": 19,
+     "location": "Democratic Republic of the Congo",
+     "sentence": "Completeness on 14 November 2026 stood at 95% in Ituri (58 of 62), 95% in North Kivu (20 of 21), 100% in Tshopo (18 of 18), 85% in Haut-Uele (11 of 13), 72% in Bas-Uele (17 of 22), 60% in Sud-Ubangi (three of five) and 56% in South Kivu (five of nine), Nord-Ubangi again carrying 'not applicable', while none of the suspected cases detected at the crossings was transferred to a transit or treatment centre in any province (0% everywhere) and only Bas-Uele swabbed or secured the body it intercepted (100%), against 0% for the three bodies intercepted in Ituri and the one intercepted in South Kivu; the Ituri narrative for that day moreover reports 23 living alerts and 14 lifeless bodies signalled at the province's crossings while the indicator table records five alerts and three bodies for the same province and day, so the point-of-entry alert figures do not reconcile within the report itself."
+    },
+    {
+     "record": 130,
+     "location": "Democratic Republic of the Congo",
+     "sentence": "The coverage gaps persisted through 7-9 November 2026: INSP reports that North Kivu followed 17 of its 24 latest confirmed cases (70.8%) and 28 of 36 children in the community, with weak coverage in nine health zones, no creche in ten health zones and a lack of logistics; that Ituri covered 19 of 24 then 30 of 40 of its latest confirmed cases but still only 15 of its 28 health zones and transmitted no data from Fataki; and that Tshopo's psychosocial agents at Wanie-Rukula remain to be trained and the pillar still lacks motorcycles and communication credit."
+    },
+    {
+     "record": 150,
+     "location": "Haut-Uele Province",
+     "sentence": "Haut-Uele's reporting remained partial on 12 November 2026: the province transmitted no alert data at all - all of its alert indicators being carried as zero or blank in the national table - although 12 of its 13 points of control reported (92% completeness) and it transmitted its contact-follow-up data the same day."
+    },
+    {
+     "record": 194,
+     "location": "national",
+     "sentence": "Reporting remained incomplete in mid-November 2026: INSP's alert table covered seven of the eight affected provinces on 13 November 2026 but only six on 14 November 2026, the national sample totals of 485 and 634 covering only the laboratories that transmitted their data, while Sud-Ubangi's point-of-entry indicators were entirely 'not determined' and Nord-Ubangi's 'not applicable' on 13 November 2026, and Sud-Ubangi transmitted no contact-follow-up data on 14 November 2026."
+    },
+    {
+     "record": 225,
+     "location": "Sud Ubangi Province",
+     "sentence": "109 of its 112 contacts seen, 97.3%; and a point-of-entry completeness of 60%, three of five sites, with 2 034 travellers recorded), but its reporting lapsed again on 11 November 2026: it notified 12 alerts of which none was validated and one suspected case was investigated and none transferred, while its contact-follow-up indicators are carried as 'not available' and it transmitted no point-of-entry indicator at all, so its contribution to the national picture is again only partial."
+    },
+    {
+     "record": 242,
+     "location": "national",
+     "sentence": "The alert table also lost a province: it covered seven provinces on 10 November 2026 but only six on 11 November 2026, all of Haut-Uele's alert indicators being carried as 'not available' although the province transmitted its contact-follow-up data the same day."
+    },
+    {
+     "record": 242,
+     "location": "national",
+     "sentence": "The denominator moved again on 12 November 2026: 36 990 contacts were under follow-up across five reporting provinces, against 38 645 across five provinces the previous day, Sud-Ubangi and Bas-Uele carrying 'not available' for all their contact indicators, while the alert table again covered only six provinces, all of Haut-Uele's alert indicators being carried as zero although the province transmitted its contact-follow-up data and 12 of its 13 points of control reported the same day, so the published national follow-up rate of 82.6% rests on an incomplete and shifting base."
+    },
+    {
+     "record": 242,
+     "location": "national",
+     "sentence": "The denominator moved sharply again in mid-November 2026: 33 828 contacts were under follow-up across six reporting provinces on 13 November 2026, against 36 990 across five provinces the previous day, before falling to 25 864 across five provinces on 14 November 2026, a loss of 7 964 contacts (23.5%) in a single day driven by Ituri, whose contacts under follow-up fell from 11 510 to 5 298 (-54%), while North Kivu fell from 19 127 to 17 074; the alert table covered seven provinces on 13 November 2026 but only six on 14 November 2026, Nord-Ubangi's alert indicators being carried as zero although the province reported 154 contacts followed at 100% the same day, while Sud-Ubangi returned to the alert table on 14 November but transmitted no contact data at all, so the published national follow-up rates of 83.8% and 83.1% are not comparable between the two days."
+    }
+   ]
+  },
+  "security": {
+   "label": "security / strikes / suspensions",
+   "n": 30,
+   "hits": [
+    {
+     "record": 7,
+     "location": "Ituri Province",
+     "sentence": "The supply and staffing gaps persisted in the epicentre on 10 and 11 November 2026: INSP reports for 10 November 2026 that the infection-prevention teams are insufficient at Mangala and Mandima and that inputs are lacking at Mandima and Mambasa, and for 11 November 2026 that the input shortages persist at Mandima and Mambasa, a strike disrupting the activities at Tchomia on both days."
+    },
+    {
+     "record": 19,
+     "location": "Democratic Republic of the Congo",
+     "sentence": "Point-of-entry reporting remained partial on 8 and 9 November 2026: INSP reports completeness of 55.6% in Tshopo on 8 November, several private ports being closed on Sundays because of taxes, and on 9 November that only Uvira reports in South Kivu while the Baraka-Fizi antennas (Aibaze, Mushimbakye, Kazimia and Mboko) do not, that three points of control of Haut-Uele did not report for want of network, that four points of control of the Viadana health zone in Bas-Uele are at a standstill because of the providers' strike and four others reported late, and that national border-health services are not functional in Bas-Uele."
+    },
+    {
+     "record": 172,
+     "location": "Ituri Province",
+     "sentence": "INSP adds for 8 and 9 November 2026 that the reporting mechanism is known in only five of North Kivu's 34 health zones (14.7%) and that the complaints mechanism is installed in only 11 health areas of Tshopo (7.4% of the affected areas), where a nurses' strike and missing tools further limit the pillar."
+    },
+    {
+     "record": 206,
+     "location": "Tshopo Province",
+     "sentence": "Insecurity and threats against the response teams persisted in Tshopo on 10 and 11 November 2026, INSP listing on both days persistent insecurity and threats against the response teams in certain zones of the province, above all in the Bafwasende, Kabondo and Mangobo health zones."
+    },
+    {
+     "record": 206,
+     "location": "Tshopo Province",
+     "sentence": "Insecurity and threats against the response teams persisted in Tshopo on 12 November 2026, INSP again listing persistent insecurity and threats against the response teams in certain zones of the province, above all in the Bafwasende, Kabondo and Mangobo health zones."
+    },
+    {
+     "record": 206,
+     "location": "Tshopo Province",
+     "sentence": "Insecurity and threats against the response teams persisted in Tshopo on 13 November 2026, INSP again listing persistent insecurity and threats against the response teams in certain zones of the province, above all in the Bafwasende, Kabondo and Mangobo health zones."
+    },
+    {
+     "record": 237,
+     "location": "Ituri Province",
+     "sentence": "Ring opening recovered to 41 of 46 rings (89.1%) on 9 November 2026 with 58 of 78 households (74.4%) and 12 of 13 health facilities decontaminated, but INSP reports that the teams remain insufficient at Mangala and Mandima, that inputs are still lacking at Mandima and Mambasa, that a strike is disrupting activities at Tchomia and that the burial teams are insufficient at Damas, Mambasa and Gety."
+    },
+    {
+     "record": 237,
+     "location": "Ituri Province",
+     "sentence": "Ring opening stood at 46 of 54 expected rings (85.2%) on 10 November 2026 with 10 of 12 households and health facilities decontaminated, the teams remaining insufficient at Mangala and Mandima, the inputs lacking at Mandima and Mambasa and a strike disrupting the activities at Tchomia; on 11 November 2026 INSP reports 45 households and six health facilities decontaminated in the province with the same input shortages at Mandima and Mambasa and the same strike at Tchomia."
+    },
+    {
+     "record": 262,
+     "location": "Kalunguta Health Zone, North Kivu Province",
+     "sentence": "The Butuhe point of control was still closed on 10 November 2026, INSP again reporting that it has remained closed since the security incident of September 2026, and on 11 November 2026 INSP lists Butuhe among the points of entry and control that are not functional because of insecurity, so traveller screening at that North Kivu crossing has now been suspended for more than six weeks."
+    },
+    {
+     "record": 262,
+     "location": "Kalunguta Health Zone, North Kivu Province",
+     "sentence": "The Butuhe point of control was still non-functional on 12 November 2026, INSP again attributing its closure to the security incident in which a provider was killed, so traveller screening at that North Kivu crossing has now been suspended for more than six weeks."
+    },
+    {
+     "record": 262,
+     "location": "Kalunguta Health Zone, North Kivu Province",
+     "sentence": "The Butuhe point of control was still non-functional on 13 November 2026, INSP again listing it among the points of entry and control that are not functional because of insecurity, so traveller screening at that North Kivu crossing has now been suspended for about seven weeks."
+    },
+    {
+     "record": 264,
+     "location": "Tshopo Province",
+     "sentence": "The assessments continued to find the same gaps on 8 and 9 November 2026: INSP reports that of the establishments evaluated none has a triage circuit or an incinerator, that registers and partograms are missing, that staff training is very uneven (seven of eight providers trained at the CS Kwetu, 87.5%, against three of 15 at the CM Masikilizano, 20%), that recovery plans have been drawn up for three further establishments and that attendance keeps falling at Jamaa, Kwetu and Mbilinga, while the strike of the public agents persists and the continuity plan of the expanded programme on immunization still has to be activated."
+    },
+    {
+     "record": 274,
+     "location": "Bas-Uele Province",
+     "sentence": "The province's point-of-entry reporting stood at 63.6% (14 of 22) on 12 November 2026: INSP reports that four points of control of the Viadana health zone were not functional because of the providers' strike, while 3 132 travellers were registered and a lifeless body was intercepted and swabbed at the Rive Gauche crossing (Buta)."
+    },
+    {
+     "record": 333,
+     "location": "Tshopo Province",
+     "sentence": "The strike persisted on 8 and 9 November 2026: INSP reports that the strike of the public agents is among the challenges of the province's continuity-of-care pillar, with a decline in the attendance of curative services, of antenatal care and of vaccination in the establishments assessed, that a nurses' strike is hampering the safeguarding pillar, and that the province's contact-follow-up rate remained the lowest of the country (49.8% then 56.1%)."
+    },
+    {
+     "record": 339,
+     "location": "Bas-Uele Province",
+     "sentence": "The strike was still unresolved on 9 November 2026: INSP reports that four points of control of the Viadana health zone are at a standstill because of the continuing providers' strike, that four others did not report in time, that only 83% of travellers were sensitised and that the national border-health services are not functional in the province."
+    },
+    {
+     "record": 339,
+     "location": "Bas-Uele Province",
+     "sentence": "The strike was still unresolved on 12 November 2026: INSP reports that four points of control of the Viadana health zone are not functional because of the providers' strike, the province's point-of-entry reporting standing at 63.6% (14 of 22 sites)."
+    },
+    {
+     "record": 371,
+     "location": "national",
+     "sentence": "Unpaid salaries have generalised industrial action across the affected provinces: INSP reports for 8 November 2026 that strikes are under way in four provinces because of unpaid salaries, and specifies for 9 November 2026 that the September salaries remain unpaid in Ituri and Haut-Uele, that North Kivu is three months in arrears and that the strike continues at Viadana (Bas-Uele); the payment of the 133 response actors of the Oicha health zone, settled on 9 November, covered only the month of July 2026."
+    },
+    {
+     "record": 371,
+     "location": "national",
+     "sentence": "The arrears persisted into mid-November 2026 while a first regularisation was recorded: INSP reports for 10 November 2026 that the payment of the IOM providers of Haut-Uele's points of control for the month of September was being regularised, and lists for 11 November 2026 strikes and payment delays, alongside insecurity, among the causes of the non-functionality of several points of entry and control across the country."
+    },
+    {
+     "record": 371,
+     "location": "national",
+     "sentence": "The industrial action continued on 12 November 2026: INSP lists strikes and delayed payments, alongside insecurity, among the causes of the non-functionality of several points of entry and control, three Ituri crossings being on strike over unpaid September and October bonuses, four crossings of the Viadana health zone in Bas-Uele remaining at a standstill and the providers of the Kasenyi treatment centre in Ituri still on strike over non-payment."
+    },
+    {
+     "record": 371,
+     "location": "national",
+     "sentence": "The industrial action continued on 13 November 2026 while one of its fronts was lifted: INSP again lists strikes and payment delays, alongside insecurity, among the causes of the non-functionality of several points of entry and control, and reports that the providers of the Kasenyi treatment centre in Ituri remain on strike over non-payment, but also that activities officially resumed at the four points of control of the Viadana health zone in Bas-Uele (PK12 Isiro, Nawiwi, Zambasende and PK7) following talks held with the zone's chief medical officer and the partners, ending a standstill that had lasted since the start of the providers' strike there."
+    },
+    {
+     "record": 372,
+     "location": "Ituri Province",
+     "sentence": "Non-payment is interrupting treatment, burial and screening work in the epicentre: INSP reports for 8 and 9 November 2026 that the providers of the Kasenyi Ebola treatment centre are on strike over non-payment, that a strike is disrupting infection-prevention activities at Tchomia and that four points of control of the Nia-Nia area did not work because their staff are two months in arrears of payment, so parts of the province's case-management, infection-prevention and traveller-screening network are at a standstill."
+    },
+    {
+     "record": 372,
+     "location": "Ituri Province",
+     "sentence": "The stoppages continued on 10 and 11 November 2026: INSP reports on both days that a strike is disrupting the infection-prevention activities at Tchomia, and lists for 11 November 2026 the strike of the providers of the Kasenyi Ebola treatment centre over non-payment among the major challenges of the province's case-management pillar, so parts of the epicentre's case-management and infection-prevention network remain interrupted."
+    },
+    {
+     "record": 372,
+     "location": "Ituri Province",
+     "sentence": "The stoppages persisted and widened on 12 November 2026: INSP reports that the providers of the Kasenyi Ebola treatment centre remain on strike over non-payment and that three points of control of the epicentre - Base Yedi, Pont Shari and Bavamazuwa 2 - are on strike because their September and October bonuses have not been paid, so parts of the province's case-management and traveller-screening network remain at a standstill."
+    },
+    {
+     "record": 372,
+     "location": "Ituri Province",
+     "sentence": "The stoppage continued on 13 November 2026: INSP lists the strike of the providers of the Kasenyi Ebola treatment centre over non-payment among the major challenges of the province's case-management pillar, so part of the epicentre's treatment capacity remains at a standstill."
+    },
+    {
+     "record": 376,
+     "location": "Ituri Province",
+     "sentence": "A point of control of the epicentre is closed by insecurity: WHO and INSP report for 6 and 7 November 2026 that the Avakubi point of control in Ituri remains non-functional because of insecurity, and INSP confirms on 9 November 2026 that Avakubi is closed for insecurity in the Nia-Nia area, so travellers on that axis pass without any health control."
+    },
+    {
+     "record": 376,
+     "location": "Ituri Province",
+     "sentence": "The closure persisted on 11 November 2026: INSP lists the Avakubi point of control, recorded that day under Tshopo, among the points of entry and control that are not functional because of insecurity."
+    },
+    {
+     "record": 376,
+     "location": "Ituri Province",
+     "sentence": "The closure persisted on 12 November 2026: INSP reports that the Avakubi points of control, in the Nia-Nia health zone, are non-functional because of insecurity."
+    },
+    {
+     "record": 376,
+     "location": "Ituri Province",
+     "sentence": "The closure persisted on 13 November 2026: INSP again lists the Avakubi point of control, recorded that day under Tshopo, among the points of entry and control that are not functional because of insecurity, so travellers on that axis continue to pass without any health control."
+    },
+    {
+     "record": 379,
+     "location": "Tshopo Province",
+     "sentence": "Denial and politicisation rumours dominate community feedback in Tshopo: INSP reports for 8 November 2026 that the dominant rumours are that 'Ebola is a business', that 'Ebola does not exist' and that 'Ebola is political', and for 9 November 2026 that the rumours circulating at Bafwasende also include the poisoning of the water and a call to set fire to the general referral hospital, while at Makiso the outbreak is described as a 'political strategy', so the province's communities are being urged towards refusal and even towards attacking a health facility."
+    },
+    {
+     "record": 380,
+     "location": "Beni and Katwa Health Zones, North Kivu Province",
+     "sentence": "INSP adds for 8 November 2026 that rumours are circulating about the strike of the health workers and that a complaint was lodged at Katwa about police harassment, and for 9 November 2026 that only 21 of 34 infodemic items and community feedbacks were resolved within 48 hours, one of them being a complaint about the insufficiency of drinking water for handwashing."
+    }
+   ]
+  },
+  "burials": {
+   "label": "safe and dignified burials / bodies swabbed",
+   "n": 95,
+   "hits": [
+    {
+     "record": 4,
+     "location": "Ituri",
+     "sentence": "INSP reported that on 3 November 2026 in Ituri, 83 safe and dignified burials were carried out of 115 alerts, including six postponed (72.2%), and 75 bodies were swabbed, while the risk communication teams facilitated all 30 safe and dignified burials in the Bankoko health area of Bunia (30/30) and the securing of three bodies."
+    },
+    {
+     "record": 4,
+     "location": "Ituri",
+     "sentence": "INSP reported that on 4 November 2026 in Ituri, 53 safe and dignified burials were carried out of 90 alerts, including 16 postponed (58.9%), and 49 bodies were swabbed, while the risk communication teams facilitated 76 of 79 safe and dignified burials (96.2%) and the securing of 14 bodies, and 22 body swab failures were recorded."
+    },
+    {
+     "record": 4,
+     "location": "Ituri",
+     "sentence": "INSP reported that on 5 November 2026 in Ituri, 69 safe and dignified burials were carried out of 102 alerts, including 15 postponed (67.6%), and 75 of 84 bodies were swabbed, while the risk communication teams facilitated 40 of 43 safe and dignified burials (93.0%) and the securing of 11 bodies, and 16 body swab failures were recorded."
+    },
+    {
+     "record": 4,
+     "location": "Ituri",
+     "sentence": "INSP reported that on 8 November 2026 in Ituri, 64 of 77 safe and dignified burials were carried out (83%) and 59 of 68 bodies were swabbed, with four failures and nine postponements."
+    },
+    {
+     "record": 4,
+     "location": "Ituri",
+     "sentence": "INSP reported that on 9 November 2026 in Ituri, 82 safe and dignified burials were carried out for 125 alerts (66%, against 83% the previous day) and 78 of 108 bodies were swabbed, with 23 failures (18%) and 20 postponements, Bunia recording 28 alerts for 14 burials and 13 postponements, Rwampara five postponements and the teams being insufficient at Damas, Mambasa and Gety."
+    },
+    {
+     "record": 4,
+     "location": "Ituri",
+     "sentence": "WHO reported that safe and dignified burial completion in Ituri reached 625 of 679 requests (92.0%) during 30 October - 5 November 2026, requests having increased from 575 during the preceding week."
+    },
+    {
+     "record": 4,
+     "location": "Ituri",
+     "sentence": "INSP reported that on 10 November 2026 in Ituri 102 safe and dignified burial alerts were received and 75 burials were carried out (74%), allowing the securing and swabbing of 16 bodies."
+    },
+    {
+     "record": 4,
+     "location": "Ituri",
+     "sentence": "INSP reported that on 11 November 2026 in Ituri 79 safe and dignified burial alerts were received and 61 burials were carried out (77%), with 58 bodies swabbed, nine failures and 14 postponements."
+    },
+    {
+     "record": 4,
+     "location": "Ituri",
+     "sentence": "INSP reported that on 12 November 2026 in Ituri 65 safe and dignified burial alerts were received (including nine carried over from the previous day) and 41 burials were carried out (63%), 38 bodies being swabbed, with eight swabbing failures (12%) and 14 postponements at the end of the day."
+    },
+    {
+     "record": 4,
+     "location": "Ituri",
+     "sentence": "INSP reported that on 13 November 2026 in Ituri 13 safe and dignified burial alerts were received (with 16 postponements) and 67 burials were carried out (59%), 23 bodies being swabbed, with 23 failures (20%) due to refusals or to intervention constraints."
+    },
+    {
+     "record": 4,
+     "location": "Ituri",
+     "sentence": "INSP reported that on 14 November 2026 in Ituri 73 safe and dignified burial alerts were received, including those carried over, and 55 burials were carried out (59%), 44 bodies being swabbed, with 23 failures or refusals (20%)."
+    },
+    {
+     "record": 5,
+     "location": "national (DRC)",
+     "sentence": "INSP reported that on 3 November 2026, 441 new samples were analysed in the laboratories that transmitted their data, of which 62 were positive for Bundibugyo virus (positivity 14.1%): 202 samples in Ituri (23 positive, 11.4%), 202 samples analysed at the Beni and Butembo laboratories in North Kivu, eight samples in Tshopo (all negative) and 17 samples at the Isiro laboratory in Haut-Uele (three positive, 16.7%), while in Bas-Uele four new samples (three blood samples and one swab) from Buta and Likati were received at the Buta laboratory but none could be analysed because of a breakdown of the generator and 12 samples from Viadana analysed at the Isiro laboratory were all negative; the Bondo health zone of Bas-Uele was supplied with EDTA tubes for sample collection and no laboratory data were transmitted by Nord-Ubangi and Sud-Ubangi."
+    },
+    {
+     "record": 5,
+     "location": "national (DRC)",
+     "sentence": "INSP reported that on 4 November 2026, 526 new samples were analysed in the laboratories that transmitted their data, of which 73 were positive for Bundibugyo virus (positivity 13.8%): 246 samples in Ituri (30 positive, 12.2%), 249 samples at the Beni and Butembo laboratories in North Kivu (36 positive, 14.5%), three samples in Tshopo (one positive, 33.3%) and 24 samples in Haut-Uele (six positive, 25.0%), while in Bas-Uele nine new samples (eight blood samples and one swab) from Dakwa were received at the Buta laboratory, of which four were analysed and all negative, the remainder being pending because of the breakdown of the generator."
+    },
+    {
+     "record": 5,
+     "location": "national (DRC)",
+     "sentence": "INSP reported that on 5 November 2026, 454 new samples were analysed in the laboratories that transmitted their data, of which 62 were positive for Bundibugyo virus (positivity 13.7%): 186 samples in Ituri (28 positive, 15.1%), 232 of the 279 samples received by the Beni and Butembo laboratories in North Kivu (32 positive, 13.8%), six samples in Tshopo (one positive, 16.7%) and 18 samples analysed at the Isiro laboratory in Haut-Uele (one positive, 5.6%), while in Bas-Uele 12 samples (11 blood samples and one swab) from Bondo, Buta and Titule were analysed at the Buta laboratory and 15 others from Ganga and Viadana at the Isiro laboratory, all of them negative."
+    },
+    {
+     "record": 5,
+     "location": "national (DRC)",
+     "sentence": "INSP reported that on 8 November 2026, 614 new samples were analysed nationally, 70 of them positive (11.4%), including 11 samples in Tshopo (two newly confirmed) and 30 samples in Haut-Uele (five positive), while the Tshopo laboratory faced a pre-stock-out of diesel for the incinerator and the generator, a stock-out of Ebola buffer reagent and persistent invalid swabs."
+    },
+    {
+     "record": 12,
+     "location": "national (DRC)",
+     "sentence": "INSP reported that on 7 November 2026 safe and dignified burial and infection prevention and control inputs were delivered to the Beni health zone of North Kivu for the launch of the activities of the community burial teams (ECUMERS), infection prevention and control inputs (body bags, gloves, waste bags, thermoflash thermometers, safety boxes, gowns, plastic boots and gel) were delivered to the Kalunguta health zone and a shipment of infection prevention and control inputs destined for Goma on behalf of WHO was in transit at Beni, while infection prevention and control kits were lacking for the health-care establishments of Haut-Uele."
+    },
+    {
+     "record": 12,
+     "location": "national (DRC)",
+     "sentence": "INSP reported that on 8 November 2026 in North Kivu 41 vials of gel, 200 Tyvek suits (for the Nobili and Kasindi points of entry), 72 pairs of goggles (community burial teams of Beni) and five tarpaulins (Byakato) were delivered, the same deliveries being reported again on 9 November 2026."
+    },
+    {
+     "record": 12,
+     "location": "national (DRC)",
+     "sentence": "INSP reported that on 9 November 2026, 10 tonnes of infection prevention and control, safe and dignified burial and laboratory inputs arrived at the WHO depot of Kisangani in Tshopo."
+    },
+    {
+     "record": 12,
+     "location": "national (DRC)",
+     "sentence": "WHO reported that in North Kivu safe and dignified burial and infection prevention and control supplies were delivered to Beni for the launch of community burial teams and infection prevention and control supplies (body bags, gloves, waste bags, thermometers, safety boxes, gowns, boots and hand gel) to Kalunguta, while a shipment destined for Goma remained in transit at Beni, and that in Haut-Uele infection prevention and control kits remained insufficient for health-care facilities (data as of 7 November 2026)."
+    },
+    {
+     "record": 12,
+     "location": "national (DRC)",
+     "sentence": "INSP reported that on 10 November 2026 in North Kivu infection prevention and control and safe and dignified burial inputs supplied by AFENET were received and the works on the incinerator of the Katwa general referral hospital were followed up."
+    },
+    {
+     "record": 13,
+     "location": "national (DRC)",
+     "sentence": "INSP reported that on 3 November 2026 a total of 260 995 travellers passed through the points of entry and points of control of five provinces (Ituri 143 881, North Kivu 82 100, Tshopo 25 363, South Kivu 6 600 and Bas-Uele 3 051), of whom 97% were screened, 97% washed their hands and 99% were sensitized, while Haut-Uele additionally recorded 21 398 travellers (11 of its 12 points of control) and Sud-Ubangi 2 622 (three of five posts), with no alert notified in either province; six alerts were notified at the points of entry and control (three in Ituri, one in North Kivu, one in South Kivu and one in Bas-Uele), one of the two validated live alerts was transferred (50%), five of the six alerts were investigated within 24 hours (83%) and two of the three bodies intercepted were swabbed or secured (67%): in Ituri a febrile 18-year-old woman at the Biakato Mayi point of control (Mandima) was validated, transferred to a health-care establishment and sampled, a 42-year-old man at the same point of control was validated but refused his transfer and the body of a 19-year-old man intercepted at the Mudzi Bala point of control (Bunia) was sampled; in Bas-Uele the body of a 26-year-old man intercepted at the PK25 Koteli point of control was swabbed at the morgue; and in South Kivu the body of a 77-year-old woman who died in Bujumbura and was repatriated through the Kavimvira point of entry to Nundu (Fizi) was notified without sampling."
+    },
+    {
+     "record": 13,
+     "location": "national (DRC)",
+     "sentence": "INSP reported that on 4 November 2026 a total of 256 045 travellers passed through the points of entry and points of control of five provinces (Ituri 136 554, North Kivu 82 984, Tshopo 25 672, South Kivu 8 729 and Bas-Uele 2 106), of whom 96% were screened, 96% washed their hands and 98% were sensitized, overall reporting completeness being 81.8% (108/132); nine alerts were notified (four in Ituri, four in Tshopo and one in South Kivu), one of the two validated live alerts was transferred (50%), seven of the nine alerts were investigated within 24 hours (78%) and one of the two bodies intercepted was swabbed or secured (50%): in Ituri an alert at the Biakato Mayi point of control (Mandima) was invalidated after investigation and a febrile 38-year-old man with headaches was validated and wished to be transferred to the Beni Ebola treatment centre for lack of one at Mandima, a febrile 60-year-old woman at the DGRPI Nizi point of control was validated and transferred to an Ebola treatment centre, and the body of a 37-year-old man coming from Arua (Uganda), intercepted at the Sans Plainte point of control (Ariwara), was validated and given a safe and dignified burial; in Tshopo four febrile travellers were isolated and investigated at the Congo Futur (two) and Bweta private ports and at the PK15 point of control on the Banalia axis, two alerts being invalidated and one person preferring to be treated at Kabondo; and in South Kivu a dead body was notified at the Kavimvira point of entry without sampling."
+    },
+    {
+     "record": 13,
+     "location": "national (DRC)",
+     "sentence": "INSP reported that on 5 November 2026, 276 403 travellers passed through the points of entry and control of the reporting provinces, 98% of them being screened, 97% having washed their hands and 99% having been sensitized, with report completeness of 84.1% (111/132) and one strategic point of control in Ituri; four alerts were notified (two in Ituri and two in North Kivu, none in South Kivu, Tshopo or Bas-Uele): in Ituri the two live alerts were validated and transferred and, in North Kivu, at the Kasitu point of control (Beni), a live alert was validated and referred to the Beni general referral hospital and the body of a person coming from Lukaya (Ituri) was intercepted, validated and taken to the morgue for swabbing, all three validated live alerts being transferred to a transit or Ebola treatment centre (3/3), the intercepted body being swabbed or secured (1/1) and all four alerts being investigated within 24 hours (4/4)."
+    },
+    {
+     "record": 13,
+     "location": "national (DRC)",
+     "sentence": "INSP reported for 6 November 2026 the same point-of-entry and point-of-control indicators as for the previous day: 276 403 travellers passed, 98% of them screened, 97% having washed their hands and 99% sensitized, with report completeness of 84.1% (111/132); four alerts were notified (two in Ituri and two in North Kivu), the three validated live alerts were transferred to transit or Ebola treatment centres (100%, 3/3), including one validated at the Kasitu point of control (Beni) and referred to the Beni general referral hospital, and the dead body coming from Lukaya (Ituri) intercepted at that point of control was validated and directed to the morgue for swabbing, all four alerts being investigated within 24 hours."
+    },
+    {
+     "record": 13,
+     "location": "national (DRC)",
+     "sentence": "WHO reported that at points of entry and points of control in the Democratic Republic of the Congo a total of 276 403 travellers were recorded on 6 November 2026, of whom 98% were screened and 97% washed their hands, overall reporting completeness improving to 84.1% (111 of 132 points of entry and control), ranging from 50% in Bas-Uele and 56% in Sud-Kivu to 92% in Ituri, 95% in North Kivu and 100% in Tshopo, that four alerts were notified on 6 November (two in Ituri and two in North Kivu) and all investigated within 24 hours, the three alerts among living travellers being validated and transferred to treatment centres and one body in transit from Lukaya (Ituri) being intercepted at the Kasitu point of control (Beni), validated and swabbed, and that operational challenges persisted, including the non-functional Avakubi point of control in Ituri owing to insecurity, continued threats against point-of-control staff on the Butembo axis in North Kivu and the Bolebole axis (Pawa and Wamba) in Haut-Uele, the absence of isolation facilities at points of entry in Sud-Kivu and low reporting completeness in Bas-Uele linked to the health-worker strike and to connectivity and mobility constraints (data as of 7 November 2026)."
+    },
+    {
+     "record": 13,
+     "location": "national (DRC)",
+     "sentence": "Africa CDC reported that on 3 November 2026 point-of-entry and point-of-control reporting completeness in the Democratic Republic of the Congo was 86.4% (114 of 132), with 260 995 travellers recorded and 97% screened, six alerts notified (three in Ituri, one in North Kivu, one in Sud-Kivu and one in Bas-Uele), one of the two validated live alerts transferred and two of three bodies swabbed."
+    },
+    {
+     "record": 13,
+     "location": "national (DRC)",
+     "sentence": "Africa CDC reported that on 4 November 2026 point-of-entry and point-of-control reporting completeness in the Democratic Republic of the Congo was 81.8% (108 of 132), with 256 045 travellers recorded and 96% screened, nine alerts notified (four in Ituri, four in Tshopo and one in Sud-Kivu), one of the two validated live alerts transferred and one of two bodies swabbed."
+    },
+    {
+     "record": 13,
+     "location": "national (DRC)",
+     "sentence": "INSP reported that on 13 November 2026 hundreds of thousands of travellers had cumulatively been controlled across the provinces: in Ituri intensive screening and sensitization continued at the borders, with 152 790 travellers registered (96% screened, 96% having washed their hands and 99% sensitized) and alerts managed on the sensitive axes of Mandima, Nizi and Bunia; in North Kivu 87 922 travellers passed (97% screened and 97% having washed their hands), the construction of the isolation cabins and of the travellers' walkways at Beni airport continued with the support of IOM and one alert was validated at the Mukulia point of control; in Tshopo prevention inputs and equipment were effectively deployed at the PK 23 RN3 and PK 23 RN4 points of control and 21 522 travellers passed (99% screened); in Bas-Uele activities officially resumed at four points of control of the Viadana health zone (PK 12 Isiro, Nawiwi, Zambasende and PK 7) following talks with the chief medical officer of the zone and the partners, 7 417 travellers passed (99% screened) and two alerts were validated at the Rive Gauche point of control (one living case and one body intercepted, both swabbed); in South Kivu (9 512 travellers) and Haut-Uele (26 526 travellers) routine control was reinforced together with supervision of the points of entry, including the Magambe point of control in Haut-Uele with IOM, and continued sensitization of travellers; and in Sud-Ubangi points of control and temporary isolation facilities remained under construction at Bokuda 1 and Karawa with the support of World Vision, while certain points of entry and of control remained non-functional because of insecurity (Avakubi in Tshopo and Butuhe in North Kivu), of strikes or of payment delays, adequate isolation infrastructure being lacking in several ports and barriers, notably in South Kivu."
+    },
+    {
+     "record": 24,
+     "location": "Ituri",
+     "sentence": "INSP reported that on 3 November 2026 in Ituri, 21 922 home visits reached 80 420 people, 618 educational talks 6 560 people, 53 mass sensitization sessions 1 435 people, 10 community debates 217 people and six advocacy actions 11 religious authorities, 402 community alerts including 191 deaths were notified and 29 of 36 feedbacks (80.6%) and 15 of 17 incidents (88.2%) were resolved within 48 hours, while the risk communication teams facilitated the pre-listing of 972 contacts around six confirmed cases, the decontamination of all 26 households concerned, including two structures, and of two health-care establishments, and the realization of all 30 safe and dignified burials in the Bankoko health area of Bunia; three megaphones, one carton of hydroalcoholic gel and 50 posters on the community case definition were handed over to the avenue chiefs and a hand-washing kit to the motorcycle-taxi committee."
+    },
+    {
+     "record": 24,
+     "location": "Ituri",
+     "sentence": "INSP reported that on 4 November 2026 in Ituri the risk communication teams sensitized 123 people, mostly pupils, around two deaths in the Lopa health area (Nizi), which made it possible to lift resistance and to carry out two safe and dignified burials and two swabs, and conducted advocacy with the head of the Nyakasanza commune (Bunia) to involve the community mutual health organizations in the reporting of alerts and in the acceptance of safe and dignified burials; in support of the other pillars they facilitated the pre-listing of 424 contacts around nine confirmed cases, the decontamination of all 47 households concerned (100%), including four structures and one church, and of all five health-care establishments, the realization of 76 of 79 safe and dignified burials (96.2%) and the securing of 14 bodies, the announcement of all 21 positive results and the transfer of 39 of 42 suspected cases (92.9%) to the Ebola treatment centres."
+    },
+    {
+     "record": 69,
+     "location": "Ituri",
+     "sentence": "INSP reported that 25 of 38 expected rings were opened in Ituri on 3 November 2026 (65.8%), with 25 of 37 households decontaminated (67.6%) and all 10 health facilities (100%), while the infection prevention and control and safe and dignified burial teams remained insufficient at Mangala, Mandima, Damas and Mambasa."
+    },
+    {
+     "record": 69,
+     "location": "Ituri",
+     "sentence": "INSP reported that 15 of 29 expected rings were opened in Ituri on 5 November 2026 (51.7%), with 42 of 52 households decontaminated (80.8%) and five of eight health facilities (62.5%), while the infection prevention and control and safe and dignified burial teams remained insufficient at Mangala, Mandima, Damas and Mambasa, infection prevention and control inputs were lacking at Mandima, Mambasa and Nia-Nia, the providers' strike disrupted activities at Mangala and 16 body swab failures were recorded."
+    },
+    {
+     "record": 70,
+     "location": "North Kivu and South Kivu",
+     "sentence": "INSP reported that on 3 November 2026 in North Kivu, 56 safe and dignified burials were carried out of 81 alerts, including 22 postponed (69.1%), 53 bodies were swabbed and 23 safe and dignified burials were postponed to the following day, while nine of 15 expected infection prevention and control rings were opened (60.0%), 16 of 29 households were decontaminated (55.2%) and 22 of 26 health-care establishments (84.6%), the gaps in the opening of rings and in decontamination persisting at Katwa, Butembo, Vuhovi and Beni."
+    },
+    {
+     "record": 70,
+     "location": "North Kivu and South Kivu",
+     "sentence": "INSP reported that on 4 November 2026 in North Kivu, 71 safe and dignified burials were carried out of 100 alerts, including 25 postponed (71.0%), and 69 bodies were swabbed, while 18 of 27 expected infection prevention and control rings were opened (66.7%), 13 of 21 households were decontaminated (61.9%) and 17 of 20 health-care establishments (85.0%)."
+    },
+    {
+     "record": 70,
+     "location": "North Kivu and South Kivu",
+     "sentence": "INSP reported that on 5 November 2026 in North Kivu, 64 safe and dignified burials were carried out and 61 bodies were swabbed, while nine of 16 expected infection prevention and control rings were opened (56.3%), seven of 19 households were decontaminated (36.8%), none of them being provided with kits, and 16 of 19 health-care establishments (84.2%)."
+    },
+    {
+     "record": 70,
+     "location": "North Kivu and South Kivu",
+     "sentence": "INSP reported on 8 and 9 November 2026 that in North Kivu, on data dating from 5 November 2026, 54 safe and dignified burials were carried out and 56 bodies were swabbed for 68 alerts, with 28 postponements and one failure at Musienene due to community resistance."
+    },
+    {
+     "record": 70,
+     "location": "North Kivu and South Kivu",
+     "sentence": "INSP reported that on 9 November 2026 in North Kivu the safe and dignified burial teams managed 79 alerts and carried out 71 effective burials, including four bodies swabbed."
+    },
+    {
+     "record": 70,
+     "location": "North Kivu and South Kivu",
+     "sentence": "WHO reported that safe and dignified burial completion in North Kivu reached 460 of 566 requests (81.3%) during 30 October - 5 November 2026, requests having increased from 453 the previous week."
+    },
+    {
+     "record": 70,
+     "location": "North Kivu and South Kivu",
+     "sentence": "INSP reported that on 10 November 2026 in North Kivu 77 safe and dignified burials were carried out in total, including 67 bodies swabbed."
+    },
+    {
+     "record": 70,
+     "location": "North Kivu and South Kivu",
+     "sentence": "INSP reported that on 11 November 2026 in North Kivu 84 safe and dignified burial alerts were received and 66 burials were carried out, 72 bodies being taken care of and seven swabbed, with swabbing failures and 29 postponements to the following day."
+    },
+    {
+     "record": 70,
+     "location": "North Kivu and South Kivu",
+     "sentence": "INSP reported that on 12 November 2026 in North Kivu 64 burials were carried out in total, including 57 bodies swabbed, with seven swabbing failures and 16 alerts postponed to the following day."
+    },
+    {
+     "record": 70,
+     "location": "North Kivu and South Kivu",
+     "sentence": "INSP reported that on 13 November 2026 in North Kivu 68 alerts were received and 53 safe and dignified burials were carried out, 55 bodies being taken care of, six bodies not being swabbed but secured in health zones such as Mabalako, Vuhovi and Manguredjipa, and 15 alerts being postponed."
+    },
+    {
+     "record": 70,
+     "location": "North Kivu and South Kivu",
+     "sentence": "INSP reported that on 14 November 2026 in North Kivu 59 death alerts were received and 53 safe and dignified burials were carried out (nine in the community, 42 in health-care establishments and two in Ebola treatment or transit centres), 50 swabs being carried out, two bodies not being swabbed but secured at Mabalako, Vuhovi and Manguredjipa, and 20 alerts being postponed to the following day."
+    },
+    {
+     "record": 80,
+     "location": "Ituri",
+     "sentence": "INSP reported that on 9 November 2026 in Ituri 335 community alerts were notified, including 43 deaths, 20 of 24 feedbacks were resolved and, around the cases, 1 842 contacts were pre-listed, 13 of 13 households were decontaminated, 21 of 21 safe and dignified burials were facilitated and 41 of 41 suspected cases were transferred, while a meeting of the provincial health division with WHO and UNICEF addressed the rise in cases at Mambasa, Salama, Mputu and Binase, where adherence to safe and dignified burial and to swabbing was low."
+    },
+    {
+     "record": 80,
+     "location": "Ituri",
+     "sentence": "INSP reported that on 12 November 2026 in Ituri the risk communication teams supported the other pillars through the pre-listing of 2 160 contacts around 26 confirmed cases, the decontamination of 51 of 51 households and structures (100%), the completion of 29 of 29 safe and dignified burials and the facilitation of result announcements and of transfers of suspected cases."
+    },
+    {
+     "record": 106,
+     "location": "Bunia health zone (Ituri)",
+     "sentence": "INSP reported that on 3 November 2026 the providers' strike continued to disrupt the response: in Bas-Uele five points of control of the Viadana health zone did not function and no complete safe and dignified burial could be carried out, in Ituri the Kasenyi Ebola treatment centre did not report, in Tshopo the strike of the staff of the public health-care establishments persisted and the strike of the health personnel continued to disrupt contact follow-up, and in Haut-Uele a threat of strike by the providers weighed on the Ebola treatment centres."
+    },
+    {
+     "record": 112,
+     "location": "Tshopo",
+     "sentence": "INSP reported that on 3 November 2026 in Tshopo seven bodies were not swabbed because the provincial decree was not applied."
+    },
+    {
+     "record": 112,
+     "location": "Tshopo",
+     "sentence": "INSP reported that on 4 November 2026 in Tshopo two complete safe and dignified burials were carried out and two bodies were swabbed."
+    },
+    {
+     "record": 112,
+     "location": "Tshopo",
+     "sentence": "INSP reported that on 5 November 2026 in Tshopo one complete safe and dignified burial was carried out and one body was swabbed."
+    },
+    {
+     "record": 112,
+     "location": "Tshopo",
+     "sentence": "INSP reported that on 8 November 2026 in Tshopo, of 14 alerts only one body was swabbed and one safe and dignified burial was carried out, with 13 failures attributed to the non-execution of the provincial decree and five postponements."
+    },
+    {
+     "record": 112,
+     "location": "Tshopo",
+     "sentence": "INSP reported that on 9 November 2026 in Tshopo the safe and dignified burial pillar deteriorated further, with 10 alerts, no body swabbed, no burial carried out, 10 failures attributed to the non-execution of the provincial decree and 10 postponements."
+    },
+    {
+     "record": 112,
+     "location": "Tshopo",
+     "sentence": "WHO reported that safe and dignified burial completion in Tshopo fell to 42 of 76 requests (55.3%) during 30 October - 5 November 2026 and that community resistance, delayed family consent and health-worker strikes contributed to outstanding requests."
+    },
+    {
+     "record": 112,
+     "location": "Tshopo",
+     "sentence": "INSP reported that on 10 November 2026 in Tshopo the training of three mobile safe and dignified burial teams (46 providers in total) began."
+    },
+    {
+     "record": 112,
+     "location": "Tshopo",
+     "sentence": "INSP reported that on 11 November 2026 in Tshopo seven safe and dignified burial alerts were received but no burial was carried out (seven failures), no body was swabbed and three alerts were postponed."
+    },
+    {
+     "record": 112,
+     "location": "Tshopo",
+     "sentence": "INSP reported that on 12 November 2026 in Tshopo the training of three safe and dignified burial teams (EMERS, 46 providers) continued on its third day, while one death alert was received, no body was swabbed and nine safe and dignified burial failures were recorded because of community and family resistance."
+    },
+    {
+     "record": 112,
+     "location": "Tshopo",
+     "sentence": "INSP reported that on 13 November 2026 in Tshopo the training of the mobile safe and dignified burial teams was closed, while five death alerts were received and no safe and dignified burial was carried out because of failures, refusals or intervention constraints, including one failure at Lubunga despite the awareness-raising conducted, attributed to the late arrival of the burial team."
+    },
+    {
+     "record": 112,
+     "location": "Tshopo",
+     "sentence": "INSP reported that on 14 November 2026 in Tshopo the training of the mobile safe and dignified burial teams was closed, while five bodies were not swabbed (failures) because of resistance or of other difficulties, the overall performance depending on community acceptance."
+    },
+    {
+     "record": 113,
+     "location": "Tshopo",
+     "sentence": "INSP reported that on 12 November 2026 in Tshopo three major resistances were overcome (for the sampling of a suspected case at DHKis, for the transfer to the Ebola treatment centre of a suspected case in the Kilanga health area and for a swab in the Matete health area), psychological support was given to a confirmed case under follow-up at the Meteo Ebola treatment centre and psychoeducation on compliance with the barrier measures was provided to 13 suspected cases and to 90 people in the community."
+    },
+    {
+     "record": 119,
+     "location": "Haut-Uele",
+     "sentence": "INSP reported that on 3 November 2026 in Haut-Uele the ambulance staff and the drivers of the safe and dignified burial teams were briefed on compliance with infection prevention and control measures, 29 providers were briefed (11 at Isiro, nine at Wamba and nine at Pawa) on the wearing and removal of personal protective equipment, waste management, bio-cleaning and hand hygiene, eight health-care establishments were visited in seven health areas of which three were assessed (Clinique Libiki 42%, CS Matyogo 46% and CH Bayenga 72.6%), two triage units were functional (Clinique Wamba and Clinique Matari) and 19 people were sensitized on the barrier measures at Boma Mangbetu, while no ring was opened and no household decontaminated around the three new cases."
+    },
+    {
+     "record": 119,
+     "location": "Haut-Uele",
+     "sentence": "INSP reported that on 4 November 2026 in Haut-Uele one household and the single health-care establishment concerned were decontaminated around an infected frontline provider at the CH Bolebole (Wamba), 47 frontline providers were briefed in the affected health zones (18 at Isiro, nine at Boma Mangbetu, 10 at Wamba and 10 at Pawa) on the wearing and removal of personal protective equipment, waste management and hand hygiene, 14 health-care establishments were visited in nine health areas of which seven were assessed (CS Tuluba 40.3%, CS La Fraternite 50.7%, CS Gombe 12.9%, CSR Abetane 9.7%, CS Babonde 19.0%, CH Babonde 48.0% and CS Bon Samaritain 53.0%), five triage units were functional and nine safe and dignified burials were carried out of 10 alerts (90.0%) with six bodies swabbed, while no ring could be opened at Isiro because of community resistance, only four of the seven health zones transmitted their infection prevention and control data, infection prevention and control kits were lacking for the health-care establishments and the infection prevention and control supervisors were not activated in four health zones (Rungu, Dungu, Boma Mangbetu and Gombari)."
+    },
+    {
+     "record": 119,
+     "location": "Haut-Uele",
+     "sentence": "INSP reported that on 5 November 2026 in Haut-Uele four rings were opened at Pawa, all 20 households (100%) and all six health-care establishments (100%) were decontaminated, including the Pawa Ebola treatment centre around the confirmed frontline providers, 11 nurses were briefed at Wamba on the functionality of the hand-washing devices, on safe injection and on standard precautions, with the provision of infection prevention and control kits and functional triage in the four health-care establishments visited of the health zone, and four safe and dignified burials were carried out of four alerts (100%) with four bodies swabbed (Pawa, Boma Mangbetu and Wamba), while no ring could be opened at Isiro because of community resistance, only four of the seven health zones transmitted their infection prevention and control data, infection prevention and control kits were lacking for the health-care establishments, the infection prevention and control supervisors were not activated in four health zones (Rungu, Dungu, Boma Mangbetu and Gombari), the safe and dignified burial teams trained by FHI 360 were not yet operational and the disappearance of hydroalcoholic gels was reported."
+    },
+    {
+     "record": 119,
+     "location": "Haut-Uele",
+     "sentence": "INSP reported that on 7 November 2026 in Haut-Uele only four of the seven health zones (57.1%) transmitted their infection prevention and control data, infection prevention and control kits were lacking for the health-care establishments and the safe and dignified burial teams trained by FHI 360 were being activated in the different health zones (Isiro)."
+    },
+    {
+     "record": 119,
+     "location": "Haut-Uele",
+     "sentence": "INSP reported that on 8 November 2026 in Haut-Uele one of one ring was opened and seven of seven households were decontaminated while no health-care establishment was decontaminated, infection prevention and control kits were lacking, the supervisors of Rungu, Dungu, Boma Mangbetu and Gombari were not active, eight death alerts gave rise to eight swabs and eight safe and dignified burials, and the safe and dignified burial team trained by FHI 360 was not activated at Isiro."
+    },
+    {
+     "record": 119,
+     "location": "Haut-Uele",
+     "sentence": "INSP reported that on 9 November 2026 in Haut-Uele five health zones reported interventions around cases, allowing 100% of the planned rings to be opened (one at Wamba, one at Boma-Mangbetu and one at Pawa) together with the decontamination of households and health-care establishments, while 12 safe and dignified burials were carried out for 14 death alerts with 13 bodies swabbed, logistical difficulties and the absence of vehicles being noted in some areas, and the ScoreCard assessment of the health structures revealed the absence of functional triage zones in certain centres (Libiki clinic, CH Bethesda) and an insufficiency of personal protective equipment."
+    },
+    {
+     "record": 119,
+     "location": "Haut-Uele",
+     "sentence": "WHO reported that in Haut-Uele only four of seven health zones (57.1%) transmitted infection prevention and control data and infection prevention and control kits remained lacking in health-care facilities, that the safe and dignified burial teams trained by FHI 360 were being activated in Isiro and that safe and dignified burial completion in Haut-Uele reached 27 of 31 requests (87.1%) during 30 October - 5 November 2026 (data as of 7 November 2026)."
+    },
+    {
+     "record": 119,
+     "location": "Haut-Uele",
+     "sentence": "INSP reported that on 10 November 2026 in Haut-Uele the ScoreCard of the Bethesda hospital centre was reassessed, the Red Cross provided tricycles and motorcycles to improve the mobility of the safe and dignified burial teams of the Pawa and Boma-Mangbetu health zones, and structures and households around confirmed and suspected cases were decontaminated, two households being decontaminated and one ring opened at Pawa."
+    },
+    {
+     "record": 119,
+     "location": "Haut-Uele",
+     "sentence": "INSP reported that on 11 November 2026 in Haut-Uele, of six death alerts four safe and dignified burials were carried out (two at Isiro, one at Pawa and one at Wamba) and two bodies were swabbed (one at Wamba and one at Isiro)."
+    },
+    {
+     "record": 119,
+     "location": "Haut-Uele",
+     "sentence": "INSP reported that on 12 November 2026 in Haut-Uele three health facilities were decontaminated (one in the Rungu health zone and two at Watsa) and providers were assessed and briefed in several structures at Isiro, Wamba and Pawa, while of seven death alerts five safe and dignified burials were carried out (three at Wamba and two at Isiro) and two failures were recorded because of community resistance, including one body not swabbed in the Bolebole health area at Wamba."
+    },
+    {
+     "record": 119,
+     "location": "Haut-Uele",
+     "sentence": "INSP reported that on 13 November 2026 in Haut-Uele providers were again assessed and briefed in several structures at Isiro, Wamba and Pawa, while of seven death alerts five safe and dignified burials were carried out (three at Wamba and two at Isiro) and two failures were recorded because of community resistance, including one body not swabbed in the Bolebole health area at Wamba."
+    },
+    {
+     "record": 119,
+     "location": "Haut-Uele",
+     "sentence": "INSP reported that on 14 November 2026 in Haut-Uele 17 households and six health-care establishments were decontaminated and two rings were opened in the Pawa health zone, while two safe and dignified burials were carried out and two bodies were swabbed at Wamba and Isiro, one burial failing at Isiro because of community resistance."
+    },
+    {
+     "record": 132,
+     "location": "Haut-Uele",
+     "sentence": "INSP reported that on 3 November 2026 in Haut-Uele, 281 home visits reached 3 111 people, 27 educational talks 192 people and 10 mass activities 3 087 people, bringing to 6 390 the number of people sensitized, nine community alerts (one at Isiro and eight at Wamba) and one death alert were notified and all 13 feedbacks (100%) were resolved within 48 hours, 31 people linked to two community deaths were sensitized on contact follow-up, decontamination and safe and dignified burial in the Tely health area and the Boma Mangbetu health zone, and the risk communication pillar supervised the integration of Ebola messages into the distribution of mosquito nets in the N'Sele, Gossamu and Mayogo health areas and the joint sensitization of passengers at the points of control."
+    },
+    {
+     "record": 132,
+     "location": "Haut-Uele",
+     "sentence": "INSP reported that on 4 November 2026 in Haut-Uele, 500 home visits reached 3 521 people, 70 educational talks 840 people and six mass activities 3 129 people, bringing to 7 490 the number of people sensitized, nine community alerts (three at Pawa, three at Isiro, two at Boma Mangbetu and one at Wamba) and three death alerts were notified and all resolved, 57 people including 39 women linked to four community deaths were sensitized on contact follow-up, decontamination and safe and dignified burial (Bavemo, Tshakatsha, Mambunga and Gossamu health areas), sensitization continued in the priority schools of Isiro with the provision of thermoflash thermometers to three affected schools (EP Tely 1, EP Kasongo and College Les Etoiles), and the risk communication pillar supervised the integration of Ebola messages into the distribution of mosquito nets in the N'Sele, Gossamu and Mayogo health areas."
+    },
+    {
+     "record": 132,
+     "location": "Haut-Uele",
+     "sentence": "INSP reported that on 5 November 2026 in Haut-Uele, 322 home visits reached 2 254 people, 10 educational talks 110 people and nine mass activities 2 225 people, bringing to 4 589 the number of people sensitized, and eight community alerts were notified (six at Wamba and two at Isiro); a meeting with the community animators and community leaders chaired by the deputy mayor of Isiro addressed the intensification of sensitization in the markets and transport agencies, a dialogue was facilitated with the young people presumed responsible for the disturbances at Bolebole, who undertook to support the response, and 12 people linked to two community suspected cases were sensitized on contact follow-up, on decontamination and on safe and dignified burial in the Gossamu health area; the risk communication teams also supported the decontamination of the CH Mayogo and of two households and supervised the integration of Ebola messages, together with routine immunization messages, into the mosquito-net distribution campaign, whose integrated supervision continued in the Niangara and Dungu health zones."
+    },
+    {
+     "record": 132,
+     "location": "Haut-Uele",
+     "sentence": "INSP reported that on 9 November 2026 in Haut-Uele 31 educational talks, mass sensitization sessions in churches reaching more than 3 044 worshippers, home visits and a multisectoral and professional dialogue held at Isiro with the heads of the care structures were conducted, the teams also supporting surveillance and safe and dignified burials through community negotiations and responding to feedback and rumours through interactive radio programmes, in particular on RTK."
+    },
+    {
+     "record": 143,
+     "location": "Bas-Uele",
+     "sentence": "INSP reported that on 3 November 2026 in Bas-Uele three swabs were carried out (at Buta, Koteli and Dakwa) but no complete safe and dignified burial could be realized, in a context of providers' strike, while the hand-washing devices were functional only at the CS Nagbongbo, CS Kavio and CS Nakeledi and triage only at the Viadana general referral hospital, 16 of the 20 priority health-care establishments had no functional triage, 17 of the 20 lacked water for 72 hours, none had fitted mattresses, the chlorine available was limited to 45 kg and no WASH partner supported the activities around the cases."
+    },
+    {
+     "record": 143,
+     "location": "Bas-Uele",
+     "sentence": "INSP reported that on 4 November 2026 in Bas-Uele two swabs were carried out (at Bondo and Buta) but two complete safe and dignified burials could not be realized, while the hand-washing devices were functional only at the CS Neru (4/4) and the CS Akpudu (1/1) and triage only at the Viadana general referral hospital, 16 of the 20 priority health-care establishments had no functional triage, 17 of the 20 lacked water for 72 hours, none had fitted mattresses, the chlorine available was limited to 45 kg and no WASH partner supported the activities around the cases."
+    },
+    {
+     "record": 174,
+     "location": "Sud-Ubangi",
+     "sentence": "INSP reported that on 9 November 2026 in Sud-Ubangi the pillar briefed the hygiene and infection prevention and control committee of the Mbako health centre on the ScoreCard and on the eight standard precautions, while major structural gaps were highlighted (absence of triage and isolation zones, lack of water, of personal protective equipment and of hygienic latrines); no new safe and dignified burial or swab was carried out during the day, the provincial cumulative total standing at seven safe and dignified burials and seven bodies swabbed since the beginning."
+    },
+    {
+     "record": 174,
+     "location": "Sud-Ubangi",
+     "sentence": "INSP reported that on 14 November 2026 in Sud-Ubangi the absence of triage at the point of production and of waste zones, the lack of water supply and storage and of adequate sanitary facilities in most of the structures and the non-respect of the three-bucket technique were reported, while one death alert led to one attempted safe and dignified burial which ended in failure, no body being swabbed, the cumulative total standing at eight safe and dignified burials carried out since the beginning."
+    },
+    {
+     "record": 175,
+     "location": "North Kivu",
+     "sentence": "INSP reported that on 9 November 2026 in North Kivu briefing sessions on the prevention of sexual exploitation and abuse funded by WHO were held in the Butembo and Katwa health zones for 143 participants, of whom 97 signed the code of good conduct, and mass sensitization activities were conducted with 315 parents at the Malkia wa Mbingu institute (Kalunguta health zone) and with the safe and dignified burial team at Mutwanga."
+    },
+    {
+     "record": 182,
+     "location": "Bas-Uele",
+     "sentence": "INSP reported that on 9 November 2026 in Bas-Uele no safe and dignified burial and no swab was carried out during the day because of the low reporting of community death alerts and of community reluctance."
+    },
+    {
+     "record": 182,
+     "location": "Bas-Uele",
+     "sentence": "WHO reported that safe and dignified burial completion was lowest in Bas-Uele during 30 October - 5 November 2026, at one of seven requests, community resistance, delayed family consent and the health-worker strike contributing to the outstanding requests."
+    },
+    {
+     "record": 182,
+     "location": "Bas-Uele",
+     "sentence": "INSP reported that on 11 November 2026 in Bas-Uele one complete safe and dignified burial was carried out in the Buta health zone, with 11 swabs carried out in the Du Congo health area, while no burial was carried out at Ganga and Viadana out of three alerts received."
+    },
+    {
+     "record": 182,
+     "location": "Bas-Uele",
+     "sentence": "INSP reported that on 12 November 2026 in Bas-Uele three community death alerts were recorded and three swabs were carried out, but no safe and dignified burial was performed because of low community engagement and a lack of acceptance."
+    },
+    {
+     "record": 182,
+     "location": "Bas-Uele",
+     "sentence": "INSP reported that on 13 November 2026 in Bas-Uele 22 swabs were carried out in the Buta health zone (Baruti and Rive Gauche health areas) but no safe and dignified burial was performed, because of a complete gap in safe and dignified burial teams, of low reporting of community death alerts and of low community engagement."
+    },
+    {
+     "record": 182,
+     "location": "Bas-Uele",
+     "sentence": "INSP reported that on 14 November 2026 in Bas-Uele 22 swabs were carried out at Dakwa and Buta but no safe and dignified burial was performed by the dedicated teams, revealing an important gap in the reporting and management of community death alerts, four community deaths having been reported but not managed by the burial teams that day."
+    },
+    {
+     "record": 225,
+     "location": "North Kivu",
+     "sentence": "INSP reported that on 3 November 2026 in North Kivu the safe and dignified burial teams were accompanied and secured by the security pillar for the burial of two confirmed cases at the Bundji cemetery, for the swabbing and burial of a body at Bwasa and for the swabbing of a body at the CM La Breche."
+    },
+    {
+     "record": 225,
+     "location": "North Kivu",
+     "sentence": "INSP reported that on 4 November 2026 in North Kivu the safe and dignified burial teams were accompanied and secured for the burial of three confirmed cases at the Bundji cemetery."
+    },
+    {
+     "record": 225,
+     "location": "North Kivu",
+     "sentence": "INSP reported that on 5 November 2026 in North Kivu the safe and dignified burial teams were accompanied and secured for the burial of two confirmed cases at the Bundji cemetery and for swabs at Butuhe and in the Vighole quarter, and the infection prevention and control team was secured for the decontamination of a household at Manziko (Benengule health area), while the threat against the providers of the points of control of the Butembo axis persisted."
+    },
+    {
+     "record": 225,
+     "location": "North Kivu",
+     "sentence": "INSP reported that on 7 November 2026 in North Kivu the safe and dignified burial teams were accompanied and secured for the burial of two confirmed cases at the Bundji cemetery and for swabs at Butuhe and in the Vighole quarter, and the infection prevention and control team was secured for the decontamination of a household at Manziko (Benengule health area), while a grenade was discovered in front of the entrance of the office of the Beni health zone and the threat against the providers of the points of control of the Butembo axis persisted."
+    },
+    {
+     "record": 225,
+     "location": "North Kivu",
+     "sentence": "WHO reported that on 7 November 2026 safe and dignified burial teams in North Kivu required security escorts for two burials at the Bundji cemetery and for swabbing in Butuhe and the Vighole district and that infection prevention and control teams required escorts for household decontamination at Manziko (Benengule health area, Beni), ring activation and household decontamination remaining inadequate, particularly in Beni and Katwa."
+    },
+    {
+     "record": 225,
+     "location": "North Kivu",
+     "sentence": "INSP reported that on 13 November 2026 in North Kivu the safe and dignified burial teams were given security accompaniment for the burials and the infection prevention and control teams for the household disinfection operations, for example at Mabolio and in the Beu district."
+    },
+    {
+     "record": 231,
+     "location": "Beni health zone (North Kivu)",
+     "sentence": "Launch of the activities of the community safe-burial teams (ECUMERS) in the Beni health zone of North Kivu: INSP reported that on 7 November 2026 safe and dignified burial and infection prevention and control inputs were delivered to the Beni health zone for the launch of the activities of the ECUMERS, and that on 8 and 9 November 2026, 72 pairs of goggles were delivered to the ECUMERS of Beni."
+    },
+    {
+     "record": 231,
+     "location": "Beni health zone (North Kivu)",
+     "sentence": "WHO reported that safe and dignified burial and infection prevention and control supplies were delivered to Beni for the launch of community burial teams (data as of 7 November 2026)."
+    },
+    {
+     "record": 233,
+     "location": "Nord-Ubangi",
+     "sentence": "INSP reported that on 12 November 2026 in Nord-Ubangi a rapid infection prevention and control and WASH assessment was carried out at the Tongomo health centre (score of 19.4%), pre-triage points were set up at the Tongomo and Wapinda 1 health centres and providers were briefed on hand hygiene, on waste management and on triage, while the capacities of 10 hygienists were strengthened, in collaboration with Africa CDC, on basic infection prevention and control, on safe and dignified burials (EDS) and on swab collection."
+    },
+    {
+     "record": 233,
+     "location": "Nord-Ubangi",
+     "sentence": "INSP reported that on 13 November 2026 in Nord-Ubangi pre-triage points were again set up at the Tongomo and Wapinda 1 health centres and providers were briefed on hand hygiene, on waste management and on triage, while the capacities of 10 hygienists were strengthened, in collaboration with Africa CDC, on basic infection prevention and control, on safe and dignified burials (EDS) and on swab collection."
+    }
+   ]
+  },
+  "new_zone": {
+   "label": "new / reactivated health zones",
+   "n": 1,
+   "hits": [
+    {
+     "record": 130,
+     "location": "Democratic Republic of the Congo",
+     "sentence": "The coverage gaps persisted on 12 November 2026: INSP reports that Ituri's psychosocial pillar covered only 15 of the province's 28 affected health zones (53.6%) and supported 32 of 37 new confirmed cases and 56 of 106 new suspected cases, with three of nine households of orphans or separated children accompanied; that North Kivu followed 35 of its 42 most recent confirmed cases (83.3%); and that Haut-Uele kept its creche in operation."
+    }
+   ]
+  }
+ },
+ "health_zone_events": [
+  {
+   "date": "2026-11-09",
+   "kind": "counts",
+   "health_zones": 67,
+   "health_areas": 247
+  },
+  {
+   "date": "2026-11-10",
+   "kind": "counts",
+   "health_zones": 67,
+   "health_areas": 247
+  },
+  {
+   "date": "2026-11-11",
+   "kind": "new_zone",
+   "sentence": "One new health zone - Watsa, in Haut-Uele - was affected in the last 24 hours, taking the national count to 68 of 178 affected health zones (38.2%) across the same eight provinces - Ituri, Nord-Kivu, Haut-Uele, Tshopo, Sud-Kivu, Bas-Uele, Sud-Ubangi and Nord-Ubangi - and 248 of 3104 health areas (8.0%)."
+  },
+  {
+   "date": "2026-11-11",
+   "kind": "counts",
+   "health_zones": 68,
+   "health_areas": 248
+  },
+  {
+   "date": "2026-11-12",
+   "kind": "reactivation",
+   "sentence": "although Kambala health zone in Ituri recorded its first confirmed case since 30 June 2026."
+  },
+  {
+   "date": "2026-11-12",
+   "kind": "counts",
+   "health_zones": 68,
+   "health_areas": 248
+  },
+  {
+   "date": "2026-11-13",
+   "kind": "counts",
+   "health_zones": 68,
+   "health_areas": 248
+  },
+  {
+   "date": "2026-11-14",
+   "kind": "counts",
+   "health_zones": 68,
+   "health_areas": 248
+  }
+ ],
+ "burial_numbers": [
+  {
+   "date": "2026-11-03",
+   "province": "Ituri",
+   "record": 4,
+   "swabbed": 75,
+   "postponed": 6
+  },
+  {
+   "date": "2026-11-04",
+   "province": "Ituri",
+   "record": 4,
+   "swabbed": 49,
+   "postponed": 16
+  },
+  {
+   "date": "2026-11-05",
+   "province": "Ituri",
+   "record": 4,
+   "swabbed": 75,
+   "postponed": 15
+  },
+  {
+   "date": "2026-11-08",
+   "province": "Ituri",
+   "record": 4,
+   "swabbed": 59,
+   "postponed": 9
+  },
+  {
+   "date": "2026-11-09",
+   "province": "Ituri",
+   "record": 4,
+   "swabbed": 78,
+   "postponed": 20
+  },
+  {
+   "date": "2026-11-10",
+   "province": "Ituri",
+   "record": 4,
+   "swabbed": 16
+  },
+  {
+   "date": "2026-11-11",
+   "province": "Ituri",
+   "record": 4,
+   "swabbed": 58,
+   "postponed": 14
+  },
+  {
+   "date": "2026-11-12",
+   "province": "Ituri",
+   "record": 4,
+   "swabbed": 38,
+   "postponed": 14
+  },
+  {
+   "date": "2026-11-13",
+   "province": "Ituri",
+   "record": 4,
+   "swabbed": 23,
+   "postponed": 16
+  },
+  {
+   "date": "2026-11-14",
+   "province": "Ituri",
+   "record": 4,
+   "swabbed": 44
+  },
+  {
+   "date": "2026-11-03",
+   "province": "North",
+   "record": 70,
+   "swabbed": 53,
+   "postponed": 23
+  },
+  {
+   "date": "2026-11-04",
+   "province": "North",
+   "record": 70,
+   "swabbed": 69,
+   "postponed": 25
+  },
+  {
+   "date": "2026-11-05",
+   "province": "North",
+   "record": 70,
+   "swabbed": 61
+  },
+  {
+   "date": "2026-11-09",
+   "province": "North",
+   "record": 70,
+   "swabbed": 4
+  },
+  {
+   "date": "2026-11-10",
+   "province": "North",
+   "record": 70,
+   "swabbed": 67
+  },
+  {
+   "date": "2026-11-11",
+   "province": "North",
+   "record": 70,
+   "swabbed": 7,
+   "postponed": 29
+  },
+  {
+   "date": "2026-11-12",
+   "province": "North",
+   "record": 70,
+   "swabbed": 57,
+   "postponed": 16
+  },
+  {
+   "date": "2026-11-13",
+   "province": "North",
+   "record": 70,
+   "swabbed": 49,
+   "not_swabbed_secured": 6,
+   "postponed": 15
+  },
+  {
+   "date": "2026-11-14",
+   "province": "North",
+   "record": 70,
+   "swabbed": 48,
+   "not_swabbed_secured": 2,
+   "postponed": 20
+  },
+  {
+   "date": "2026-11-04",
+   "province": "Tshopo",
+   "record": 112,
+   "swabbed": 2
+  },
+  {
+   "date": "2026-11-08",
+   "province": "Tshopo",
+   "record": 112,
+   "postponed": 5
+  },
+  {
+   "date": "2026-11-09",
+   "province": "Tshopo",
+   "record": 112,
+   "postponed": 10,
+   "swabbed": 0
+  },
+  {
+   "date": "2026-11-11",
+   "province": "Tshopo",
+   "record": 112,
+   "postponed": 3,
+   "swabbed": 0
+  },
+  {
+   "date": "2026-11-12",
+   "province": "Tshopo",
+   "record": 112,
+   "swabbed": 0
+  },
+  {
+   "date": "2026-11-04",
+   "province": "Haut-Uele",
+   "record": 119,
+   "swabbed": 6
+  },
+  {
+   "date": "2026-11-05",
+   "province": "Haut-Uele",
+   "record": 119,
+   "swabbed": 4
+  },
+  {
+   "date": "2026-11-09",
+   "province": "Haut-Uele",
+   "record": 119,
+   "swabbed": 13
+  },
+  {
+   "date": "2026-11-11",
+   "province": "Haut-Uele",
+   "record": 119,
+   "swabbed": 2
+  },
+  {
+   "date": "2026-11-14",
+   "province": "Haut-Uele",
+   "record": 119,
+   "swabbed": 2
+  },
+  {
+   "date": "2026-11-03",
+   "province": "Bas-Uele",
+   "record": 143,
+   "swabbed": 3
+  },
+  {
+   "date": "2026-11-04",
+   "province": "Bas-Uele",
+   "record": 143,
+   "swabbed": 2
+  },
+  {
+   "date": "2026-11-09",
+   "province": "Sud-Ubangi",
+   "record": 174,
+   "swabbed": 7
+  },
+  {
+   "date": "2026-11-12",
+   "province": "Bas-Uele",
+   "record": 182,
+   "swabbed": 3
+  },
+  {
+   "date": "2026-11-13",
+   "province": "Bas-Uele",
+   "record": 182,
+   "swabbed": 22
+  },
+  {
+   "date": "2026-11-14",
+   "province": "Bas-Uele",
+   "record": 182,
+   "swabbed": 22
+  }
+ ],
+ "burial_queue": {
+  "2026-11-11": {
+   "postponed": 43,
+   "swabbed": 65,
+   "provinces": [
+    "Ituri",
+    "North Kivu"
+   ],
+   "depth_days": 0.6615384615384615
+  },
+  "2026-11-12": {
+   "postponed": 30,
+   "swabbed": 95,
+   "provinces": [
+    "Ituri",
+    "North Kivu"
+   ],
+   "depth_days": 0.3157894736842105
+  },
+  "2026-11-13": {
+   "postponed": 31,
+   "swabbed": 72,
+   "provinces": [
+    "Ituri",
+    "North Kivu"
+   ],
+   "depth_days": 0.4305555555555556
+  }
+ },
+ "burial_queue_previous_week": {
+  "2026-11-03": {
+   "postponed": 29,
+   "swabbed": 128,
+   "provinces": [
+    "Ituri",
+    "North Kivu"
+   ],
+   "depth_days": 0.2265625
+  },
+  "2026-11-04": {
+   "postponed": 41,
+   "swabbed": 118,
+   "provinces": [
+    "Ituri",
+    "North Kivu"
+   ],
+   "depth_days": 0.3474576271186441
+  }
+ },
+ "burial_queue_summary": {
+  "cohort_week_depths": {
+   "2026-11-11": 0.6615384615384615,
+   "2026-11-12": 0.3157894736842105,
+   "2026-11-13": 0.4305555555555556
+  },
+  "previous_week_depths": {
+   "2026-11-03": 0.2265625,
+   "2026-11-04": 0.3474576271186441
+  },
+  "cohort_week_mean_depth": 0.4692944969260759,
+  "previous_week_mean_depth": 0.287010063559322
+ },
+ "swab_throughput": {
+  "2026-11-03": {
+   "total": 131,
+   "by_province": {
+    "Ituri": 75,
+    "North": 53,
+    "Bas-Uele": 3
+   }
+  },
+  "2026-11-04": {
+   "total": 128,
+   "by_province": {
+    "Ituri": 49,
+    "North": 69,
+    "Tshopo": 2,
+    "Haut-Uele": 6,
+    "Bas-Uele": 2
+   }
+  },
+  "2026-11-05": {
+   "total": 140,
+   "by_province": {
+    "Ituri": 75,
+    "North": 61,
+    "Haut-Uele": 4
+   }
+  },
+  "2026-11-08": {
+   "total": 59,
+   "by_province": {
+    "Ituri": 59
+   }
+  },
+  "2026-11-09": {
+   "total": 102,
+   "by_province": {
+    "Ituri": 78,
+    "North": 4,
+    "Tshopo": 0,
+    "Haut-Uele": 13,
+    "Sud-Ubangi": 7
+   }
+  },
+  "2026-11-10": {
+   "total": 83,
+   "by_province": {
+    "Ituri": 16,
+    "North": 67
+   }
+  },
+  "2026-11-11": {
+   "total": 67,
+   "by_province": {
+    "Ituri": 58,
+    "North": 7,
+    "Tshopo": 0,
+    "Haut-Uele": 2
+   }
+  },
+  "2026-11-12": {
+   "total": 98,
+   "by_province": {
+    "Ituri": 38,
+    "North": 57,
+    "Tshopo": 0,
+    "Bas-Uele": 3
+   }
+  },
+  "2026-11-13": {
+   "total": 94,
+   "by_province": {
+    "Ituri": 23,
+    "North": 49,
+    "Bas-Uele": 22
+   }
+  },
+  "2026-11-14": {
+   "total": 116,
+   "by_province": {
+    "Ituri": 44,
+    "North": 48,
+    "Haut-Uele": 2,
+    "Bas-Uele": 22
+   }
+  }
+ },
+ "swab_throughput_summary": {
+  "cohort_week_MonSat": {
+   "2026-11-09": 102,
+   "2026-11-10": 83,
+   "2026-11-11": 67,
+   "2026-11-12": 98,
+   "2026-11-13": 94,
+   "2026-11-14": 116
+  },
+  "previous_week_MonSat": {
+   "2026-11-03": 131,
+   "2026-11-04": 128,
+   "2026-11-05": 140
+  },
+  "cohort_week_mean_per_day": 93.33333333333333,
+  "previous_week_mean_per_day": 133.0,
+  "change_pct": -29.824561403508774
+ },
+ "lab_pending_counts": [
+  {
+   "date": "2026-11-12",
+   "what": "Nord-Ubangi pending",
+   "pending": 18,
+   "record": 29
+  },
+  {
+   "date": "2026-11-12",
+   "what": "North Kivu in process",
+   "pending": 3,
+   "denominator": 309,
+   "record": 29
+  },
+  {
+   "date": "2026-11-13",
+   "what": "Nord-Ubangi pending",
+   "pending": 18,
+   "record": 29
+  },
+  {
+   "date": "2026-11-14",
+   "what": "Nord-Ubangi blocked",
+   "pending": 51,
+   "record": 29
+  },
+  {
+   "date": "2026-11-14",
+   "what": "North Kivu in process",
+   "pending": 118,
+   "denominator": 250,
+   "record": 29
+  }
+ ],
+ "harmonisation_followup": {
+  "sitrep169_stated_cum_deaths": 5372,
+  "sitrep170_stated_cum_deaths": 5103,
+  "series_deaths_2026_10_30": 5058,
+  "series_deaths_2026_10_31": 5103,
+  "series_deaths_at_anchor": 5568,
+  "series_death_path_since": [
+   [
+    "2026-10-30",
+    5058
+   ],
+   [
+    "2026-10-31",
+    5103
+   ],
+   [
+    "2026-11-01",
+    5126
+   ],
+   [
+    "2026-11-03",
+    5198
+   ],
+   [
+    "2026-11-04",
+    5230
+   ],
+   [
+    "2026-11-05",
+    5267
+   ],
+   [
+    "2026-11-06",
+    5302
+   ],
+   [
+    "2026-11-07",
+    5323
+   ],
+   [
+    "2026-11-08",
+    5354
+   ],
+   [
+    "2026-11-09",
+    5387
+   ],
+   [
+    "2026-11-10",
+    5433
+   ],
+   [
+    "2026-11-11",
+    5471
+   ],
+   [
+    "2026-11-12",
+    5505
+   ],
+   [
+    "2026-11-13",
+    5532
+   ],
+   [
+    "2026-11-14",
+    5568
+   ]
+  ],
+  "days_since_withdrawal_at_anchor": 14,
+  "reapplied_in_cohort_week": false
+ },
+ "completion_rule_expost": {
+  "W45_MonSat_cases": 388,
+  "W45_MonSat_deaths": 197,
+  "W45_full_cases": 458,
+  "W45_full_deaths": 228,
+  "realised_MonSat_share_cases": 0.8471615720524017,
+  "realised_MonSat_share_deaths": 0.8640350877192983,
+  "prev_vintage_two_week_share": {
+   "cases": 0.8357,
+   "deaths": 0.8683
+  },
+  "prev_vintage_six_week_share": {
+   "cases": 0.8378,
+   "deaths": 0.8479
+  },
+  "prev_vintage_projection": {
+   "cases": 464.3,
+   "deaths": 226.9
+  },
+  "prev_projection_error_pct": {
+   "cases": 1.3755458515283925,
+   "deaths": -0.48245614035087314
+  },
+  "six_week_rule_projection": {
+   "cases": 463.11768918596323,
+   "deaths": 232.33871918858355
+  },
+  "six_week_rule_error_pct": {
+   "cases": 1.1173993855814857,
+   "deaths": 1.9029470125366377
+  }
+ },
+ "realised_mon_sat_share": {
+  "2026-10-11": {
+   "cases": 0.8099352051835853,
+   "deaths": 0.8068669527896996
+  },
+  "2026-10-18": {
+   "cases": 0.8004115226337448,
+   "deaths": 0.8144796380090498
+  },
+  "2026-10-25": {
+   "cases": 0.8110236220472441,
+   "deaths": 0.8385964912280702
+  },
+  "2026-11-01": {
+   "cases": 0.8622881355932204,
+   "deaths": 0.9037656903765691
+  },
+  "2026-11-08": {
+   "cases": 0.8471615720524017,
+   "deaths": 0.8640350877192983
+  }
+ },
+ "mobility": {
+  "manifest_checked_at": "2026-07-27T00:18:32.987112+00:00",
+  "weeks_stale_vs_cohort_monday": 15.0
+ },
+ "prior_forecasts_mount": {
+  "prior_forecasts": false,
+  "/home/user/Ebola-Forecast-Claude-all-data-Full/prior_forecasts": false,
+  "/home/user/prior_forecasts": false,
+  "/prior_forecasts": false
+ },
+ "previous_vintage_csv": {
+  "path": "forecasts/future_underreporting/2026-11-10_full.csv",
+  "medians": {
+   "cases|unreported_this_week|0": 0.896,
+   "cases|late_report_fraction|+1": 0.417,
+   "cases|late_report_fraction|+2": 0.246,
+   "cases|late_report_fraction|+3": 0.109,
+   "cases|late_report_fraction|+4": 0.05,
+   "cases|still_unreported_fraction|+1": 0.476,
+   "cases|still_unreported_fraction|+2": 0.226,
+   "cases|still_unreported_fraction|+3": 0.114,
+   "cases|still_unreported_fraction|+4": 0.062,
+   "deaths|unreported_this_week|0": 0.601,
+   "deaths|late_report_fraction|+1": 0.352,
+   "deaths|late_report_fraction|+2": 0.083,
+   "deaths|late_report_fraction|+3": 0.044,
+   "deaths|late_report_fraction|+4": 0.026,
+   "deaths|still_unreported_fraction|+1": 0.242,
+   "deaths|still_unreported_fraction|+2": 0.153,
+   "deaths|still_unreported_fraction|+3": 0.102,
+   "deaths|still_unreported_fraction|+4": 0.071
+  }
+ }
+}

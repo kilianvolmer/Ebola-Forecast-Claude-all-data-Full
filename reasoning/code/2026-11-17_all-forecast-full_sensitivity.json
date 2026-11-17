@@ -1,0 +1,546 @@
+{
+ "generated": "2026-11-17",
+ "benchmarks": {
+  "last_week_persists": {
+   "cases": 456,
+   "deaths": 245
+  },
+  "mean_last_3_weeks": {
+   "cases": 470.7,
+   "deaths": 242.3
+  },
+  "3wk_trend": {
+   "cases": 372.1,
+   "deaths": 213.2
+  },
+  "4wk_trend": {
+   "cases": 380.9,
+   "deaths": 193.0
+  },
+  "5wk_trend": {
+   "cases": 418.6,
+   "deaths": 237.9
+  },
+  "8wk_trend": {
+   "cases": 485.1,
+   "deaths": 273.5
+  },
+  "13wk_trend": {
+   "cases": 426.9,
+   "deaths": 230.5
+  },
+  "phylodynamic_R_0.86": {
+   "cases": 342.6,
+   "deaths": 184.1
+  },
+  "epiforecasts_R_1.03": {
+   "cases": 482.3,
+   "deaths": 259.1
+  },
+  "epiforecasts_R_low_0.76": {
+   "cases": 271.0,
+   "deaths": 145.6
+  },
+  "epiforecasts_R_high_1.40": {
+   "cases": 862.9,
+   "deaths": 463.6
+  },
+  "this_forecast_median": {
+   "cases": 433.0,
+   "deaths": 222.0
+  }
+ },
+ "sensitivity": {
+  "BASE": {
+   "new_cases": [
+    502,
+    439,
+    439,
+    433
+   ],
+   "new_deaths": [
+    264,
+    226,
+    226,
+    222
+   ],
+   "central_growth_wk": -0.01092
+  },
+  "no_epiforecasts_anchor": {
+   "new_cases": [
+    500,
+    435,
+    434,
+    426
+   ],
+   "new_deaths": [
+    263,
+    224,
+    223,
+    218
+   ],
+   "central_growth_wk": -0.01673,
+   "dev_plus4_cases_pct": -1.62,
+   "dev_plus4_deaths_pct": -1.8,
+   "tp_cases_plus4_continued": 0.64,
+   "tp_deaths_plus4_continued": 0.6
+  },
+  "BMA_only": {
+   "new_cases": [
+    499,
+    432,
+    430,
+    421
+   ],
+   "new_deaths": [
+    262,
+    223,
+    220,
+    215
+   ],
+   "central_growth_wk": -0.02054,
+   "dev_plus4_cases_pct": -2.77,
+   "dev_plus4_deaths_pct": -3.15,
+   "tp_cases_plus4_continued": 0.64,
+   "tp_deaths_plus4_continued": 0.6
+  },
+  "epiforecasts_weight_doubled": {
+   "new_cases": [
+    504,
+    443,
+    445,
+    441
+   ],
+   "new_deaths": [
+    265,
+    229,
+    229,
+    226
+   ],
+   "central_growth_wk": -0.00514,
+   "dev_plus4_cases_pct": 1.85,
+   "dev_plus4_deaths_pct": 1.8,
+   "tp_cases_plus4_continued": 0.57,
+   "tp_deaths_plus4_continued": 0.53
+  },
+  "prev_round_calibration_-0.0066": {
+   "new_cases": [
+    500,
+    434,
+    432,
+    423
+   ],
+   "new_deaths": [
+    263,
+    224,
+    222,
+    216
+   ],
+   "central_growth_wk": -0.01743,
+   "dev_plus4_cases_pct": -2.31,
+   "dev_plus4_deaths_pct": -2.7,
+   "tp_cases_plus4_continued": 0.61,
+   "tp_deaths_plus4_continued": 0.57
+  },
+  "growth_se_inflate_1.0": {
+   "new_cases": [
+    502,
+    438,
+    439,
+    432
+   ],
+   "new_deaths": [
+    264,
+    226,
+    225,
+    221
+   ],
+   "central_growth_wk": -0.01094,
+   "dev_plus4_cases_pct": -0.23,
+   "dev_plus4_deaths_pct": -0.45,
+   "tp_cases_plus4_continued": 0.64,
+   "tp_deaths_plus4_continued": 0.59
+  },
+  "growth_se_inflate_1.6": {
+   "new_cases": [
+    502,
+    440,
+    440,
+    434
+   ],
+   "new_deaths": [
+    264,
+    227,
+    226,
+    223
+   ],
+   "central_growth_wk": -0.0109,
+   "dev_plus4_cases_pct": 0.23,
+   "dev_plus4_deaths_pct": 0.45,
+   "tp_cases_plus4_continued": 0.58,
+   "tp_deaths_plus4_continued": 0.55
+  },
+  "level_all_7day": {
+   "new_cases": [
+    509,
+    445,
+    446,
+    439
+   ],
+   "new_deaths": [
+    269,
+    230,
+    229,
+    225
+   ],
+   "central_growth_wk": -0.01092,
+   "dev_plus4_cases_pct": 1.39,
+   "dev_plus4_deaths_pct": 1.35,
+   "tp_cases_plus4_continued": 0.61,
+   "tp_deaths_plus4_continued": 0.57
+  },
+  "level_all_BMA": {
+   "new_cases": [
+    493,
+    431,
+    431,
+    425
+   ],
+   "new_deaths": [
+    261,
+    223,
+    222,
+    218
+   ],
+   "central_growth_wk": -0.01092,
+   "dev_plus4_cases_pct": -1.85,
+   "dev_plus4_deaths_pct": -1.8,
+   "tp_cases_plus4_continued": 0.61,
+   "tp_deaths_plus4_continued": 0.57
+  },
+  "no_control_effect": {
+   "new_cases": [
+    504,
+    443,
+    446,
+    442
+   ],
+   "new_deaths": [
+    265,
+    229,
+    229,
+    226
+   ],
+   "central_growth_wk": -0.00552,
+   "dev_plus4_cases_pct": 2.08,
+   "dev_plus4_deaths_pct": 1.8,
+   "tp_cases_plus4_continued": 0.61,
+   "tp_deaths_plus4_continued": 0.57
+  },
+  "control_effect_certain_3pct": {
+   "new_cases": [
+    494,
+    420,
+    411,
+    395
+   ],
+   "new_deaths": [
+    260,
+    217,
+    211,
+    202
+   ],
+   "central_growth_wk": -0.03536,
+   "dev_plus4_cases_pct": -8.78,
+   "dev_plus4_deaths_pct": -9.01,
+   "tp_cases_plus4_continued": 0.61,
+   "tp_deaths_plus4_continued": 0.57
+  },
+  "no_resurgence": {
+   "new_cases": [
+    501,
+    435,
+    434,
+    426
+   ],
+   "new_deaths": [
+    263,
+    225,
+    223,
+    218
+   ],
+   "central_growth_wk": -0.01558,
+   "dev_plus4_cases_pct": -1.62,
+   "dev_plus4_deaths_pct": -1.8,
+   "tp_cases_plus4_continued": 0.61,
+   "tp_deaths_plus4_continued": 0.57
+  },
+  "resurgence_certain_3pct": {
+   "new_cases": [
+    510,
+    458,
+    470,
+    475
+   ],
+   "new_deaths": [
+    268,
+    236,
+    241,
+    243
+   ],
+   "central_growth_wk": 0.01395,
+   "dev_plus4_cases_pct": 9.7,
+   "dev_plus4_deaths_pct": 9.46,
+   "tp_cases_plus4_continued": 0.61,
+   "tp_deaths_plus4_continued": 0.57
+  },
+  "no_strike": {
+   "new_cases": [
+    512,
+    442,
+    436,
+    431
+   ],
+   "new_deaths": [
+    269,
+    228,
+    224,
+    221
+   ],
+   "central_growth_wk": -0.01092,
+   "dev_plus4_cases_pct": -0.46,
+   "dev_plus4_deaths_pct": -0.45,
+   "tp_cases_plus4_continued": 0.61,
+   "tp_deaths_plus4_continued": 0.57
+  },
+  "strike_certain_twice_as_deep": {
+   "new_cases": [
+    470,
+    429,
+    449,
+    438
+   ],
+   "new_deaths": [
+    247,
+    221,
+    231,
+    224
+   ],
+   "central_growth_wk": -0.01092,
+   "dev_plus4_cases_pct": 1.15,
+   "dev_plus4_deaths_pct": 0.9,
+   "tp_cases_plus4_continued": 0.61,
+   "tp_deaths_plus4_continued": 0.57
+  },
+  "strike_no_catchup": {
+   "new_cases": [
+    502,
+    438,
+    436,
+    431
+   ],
+   "new_deaths": [
+    264,
+    226,
+    224,
+    221
+   ],
+   "central_growth_wk": -0.01092,
+   "dev_plus4_cases_pct": -0.46,
+   "dev_plus4_deaths_pct": -0.45,
+   "tp_cases_plus4_continued": 0.61,
+   "tp_deaths_plus4_continued": 0.57
+  },
+  "no_backlog": {
+   "new_cases": [
+    501,
+    438,
+    438,
+    431
+   ],
+   "new_deaths": [
+    263,
+    226,
+    225,
+    221
+   ],
+   "central_growth_wk": -0.01092,
+   "dev_plus4_cases_pct": -0.46,
+   "dev_plus4_deaths_pct": -0.45,
+   "tp_cases_plus4_continued": 0.61,
+   "tp_deaths_plus4_continued": 0.57
+  },
+  "backlog_twice_as_likely": {
+   "new_cases": [
+    504,
+    441,
+    441,
+    434
+   ],
+   "new_deaths": [
+    265,
+    227,
+    226,
+    222
+   ],
+   "central_growth_wk": -0.01092,
+   "dev_plus4_cases_pct": 0.23,
+   "dev_plus4_deaths_pct": 0.0,
+   "tp_cases_plus4_continued": 0.61,
+   "tp_deaths_plus4_continued": 0.57
+  },
+  "no_harmonisation_step": {
+   "new_cases": [
+    502,
+    439,
+    439,
+    433
+   ],
+   "new_deaths": [
+    263,
+    225,
+    224,
+    220
+   ],
+   "central_growth_wk": -0.01092,
+   "dev_plus4_cases_pct": 0.0,
+   "dev_plus4_deaths_pct": -0.9,
+   "tp_cases_plus4_continued": 0.61,
+   "tp_deaths_plus4_continued": 0.59
+  },
+  "harmonisation_prev_P_0.18": {
+   "new_cases": [
+    502,
+    439,
+    439,
+    433
+   ],
+   "new_deaths": [
+    265,
+    227,
+    226,
+    223
+   ],
+   "central_growth_wk": -0.01092,
+   "dev_plus4_cases_pct": 0.0,
+   "dev_plus4_deaths_pct": 0.45,
+   "tp_cases_plus4_continued": 0.61,
+   "tp_deaths_plus4_continued": 0.56
+  },
+  "harmonisation_certain": {
+   "new_cases": [
+    502,
+    439,
+    439,
+    433
+   ],
+   "new_deaths": [
+    279,
+    242,
+    241,
+    237
+   ],
+   "central_growth_wk": -0.01092,
+   "dev_plus4_cases_pct": 0.0,
+   "dev_plus4_deaths_pct": 6.76,
+   "tp_cases_plus4_continued": 0.61,
+   "tp_deaths_plus4_continued": 0.47
+  },
+  "rho_drift_+2pct_wk": {
+   "new_cases": [
+    502,
+    439,
+    439,
+    433
+   ],
+   "new_deaths": [
+    267,
+    234,
+    238,
+    239
+   ],
+   "central_growth_wk": -0.01092,
+   "dev_plus4_cases_pct": 0.0,
+   "dev_plus4_deaths_pct": 7.66,
+   "tp_cases_plus4_continued": 0.61,
+   "tp_deaths_plus4_continued": 0.54
+  },
+  "rho_drift_-2pct_wk": {
+   "new_cases": [
+    502,
+    439,
+    439,
+    433
+   ],
+   "new_deaths": [
+    261,
+    219,
+    214,
+    206
+   ],
+   "central_growth_wk": -0.01092,
+   "dev_plus4_cases_pct": 0.0,
+   "dev_plus4_deaths_pct": -7.21,
+   "tp_cases_plus4_continued": 0.61,
+   "tp_deaths_plus4_continued": 0.55
+  },
+  "no_regime_step": {
+   "new_cases": [
+    502,
+    439,
+    440,
+    433
+   ],
+   "new_deaths": [
+    264,
+    227,
+    225,
+    222
+   ],
+   "central_growth_wk": -0.01092,
+   "dev_plus4_cases_pct": 0.0,
+   "dev_plus4_deaths_pct": 0.0,
+   "tp_cases_plus4_continued": 0.63,
+   "tp_deaths_plus4_continued": 0.59
+  },
+  "ascertainment_drift_sd_doubled": {
+   "new_cases": [
+    502,
+    439,
+    440,
+    433
+   ],
+   "new_deaths": [
+    264,
+    227,
+    226,
+    222
+   ],
+   "central_growth_wk": -0.01092,
+   "dev_plus4_cases_pct": 0.0,
+   "dev_plus4_deaths_pct": 0.0,
+   "tp_cases_plus4_continued": 0.57,
+   "tp_deaths_plus4_continued": 0.54
+  },
+  "pharma_effect_-2pct_wk": {
+   "new_cases": [
+    496,
+    424,
+    416,
+    402
+   ],
+   "new_deaths": [
+    260,
+    219,
+    214,
+    206
+   ],
+   "central_growth_wk": -0.0307,
+   "dev_plus4_cases_pct": -7.16,
+   "dev_plus4_deaths_pct": -7.21,
+   "tp_cases_plus4_continued": 0.61,
+   "tp_deaths_plus4_continued": 0.57
+  },
+  "BASE_rerun_identical": true
+ }
+}

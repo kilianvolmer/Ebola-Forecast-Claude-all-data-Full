@@ -1,0 +1,143 @@
+{
+ "seed": 20261117,
+ "underreporting": {
+  "cfr_reported_grid": [
+   0.5119,
+   0.5154,
+   0.5184,
+   0.5219,
+   0.5287,
+   0.5287,
+   0.532,
+   0.5347,
+   0.5379
+  ],
+  "cfr_reported_median": 0.5287,
+  "posterior_medians": {
+   "f_f": 0.1953,
+   "q_f": 0.9305,
+   "q_c": 0.3525,
+   "cfr_true": 0.3874,
+   "model_comm_share": 0.6092,
+   "r_C": 0.3412,
+   "r_D": 0.4663
+  },
+  "implied_true_cases": 33338,
+  "implied_true_deaths": 11940,
+  "implied_true_cfr": 0.3582,
+  "reporting_rate_cases": [
+   0.256,
+   0.274,
+   0.286,
+   0.296,
+   0.305,
+   0.312,
+   0.32,
+   0.327,
+   0.334,
+   0.341,
+   0.348,
+   0.355,
+   0.363,
+   0.371,
+   0.38,
+   0.39,
+   0.402,
+   0.416,
+   0.439
+  ],
+  "reporting_rate_deaths": [
+   0.348,
+   0.373,
+   0.39,
+   0.404,
+   0.416,
+   0.427,
+   0.437,
+   0.447,
+   0.457,
+   0.466,
+   0.476,
+   0.486,
+   0.496,
+   0.508,
+   0.52,
+   0.533,
+   0.549,
+   0.569,
+   0.6
+  ],
+  "params": {
+   "FF_MEAN": 0.185,
+   "QF_MEAN": 0.93,
+   "QC_MEAN": 0.39,
+   "COMM_SHARE_OBS": 0.596,
+   "CFR_TRUE_MEAN": 0.395,
+   "STMT_MEAN": 0.333,
+   "BOX1": [
+    0.25,
+    0.5
+   ],
+   "BOX2": [
+    0.325,
+    0.677
+   ],
+   "BOX2_W": 0.45
+  }
+ },
+ "late_reporting": {
+  "cohort_week": [
+   "2026-11-09",
+   "2026-11-15"
+  ],
+  "mean_delay_days": {
+   "cases": 10.121,
+   "deaths": 5.505
+  },
+  "max_scenario_residual": {
+   "cases": 1.1102230246251565e-16,
+   "deaths": 1.1102230246251565e-16
+  },
+  "median_unreported_this_week": {
+   "cases": 0.8593,
+   "deaths": 0.5754
+  },
+  "median_late": {
+   "cases": [
+    0.4689,
+    0.2311,
+    0.0828,
+    0.0328
+   ],
+   "deaths": [
+    0.4372,
+    0.0775,
+    0.0201,
+    0.0121
+   ]
+  },
+  "median_still": {
+   "cases": [
+    0.3857,
+    0.146,
+    0.062,
+    0.0282
+   ],
+   "deaths": [
+    0.1366,
+    0.0546,
+    0.0331,
+    0.0206
+   ]
+  },
+  "params": {
+   "C_FAST_SHARE": 0.22,
+   "C_MID_MEAN": 8.2,
+   "C_SLOW_SHARE": 0.25,
+   "C_REC_SHARE": 0.05,
+   "D_FAST_SHARE": 0.37,
+   "D_SLOW_MEAN": 5.5,
+   "D_REC_SHARE": 0.07
+  }
+ }
+}
