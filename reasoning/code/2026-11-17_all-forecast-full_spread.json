@@ -1,0 +1,313 @@
+{
+ "seed": 20261117,
+ "weeks_event_free": 20.857,
+ "obs_events": 0.6,
+ "kappa_raw": 0.06029,
+ "mean_weekly_since": 495.2,
+ "W_now": 456,
+ "incidence_scale": 0.9478,
+ "kappa": 0.06286,
+ "kappa_uplift": 1.1,
+ "cutoff_offset_weeks": 0.4286,
+ "weeks_exposed": [
+  0.7143,
+  1.7143,
+  2.7143,
+  3.7143
+ ],
+ "mean_pressure": {
+  "Angola": 3.65,
+  "Burundi": 3.65,
+  "Central African Republic": 24.18,
+  "Republic of the Congo": 7.74,
+  "Rwanda": 10.95,
+  "South Sudan": 36.48,
+  "Tanzania": 3.65,
+  "Uganda": 165.3,
+  "Zambia": 3.65
+ },
+ "mean_hazard_wk": {
+  "Angola": 0.00049,
+  "Burundi": 0.00142,
+  "Central African Republic": 0.00376,
+  "Republic of the Congo": 0.00179,
+  "Rwanda": 0.00513,
+  "South Sudan": 0.00393,
+  "Tanzania": 0.00071,
+  "Uganda": 0.04498,
+  "Zambia": 0.0006
+ },
+ "hazard_share": {
+  "Angola": 0.0079,
+  "Burundi": 0.0226,
+  "Central African Republic": 0.0599,
+  "Republic of the Congo": 0.0284,
+  "Rwanda": 0.0817,
+  "South Sudan": 0.0626,
+  "Tanzania": 0.0114,
+  "Uganda": 0.7159,
+  "Zambia": 0.0096
+ },
+ "imported": {
+  "Angola": [
+   0.001,
+   0.001,
+   0.001,
+   0.002
+  ],
+  "Burundi": [
+   0.001,
+   0.002,
+   0.004,
+   0.005
+  ],
+  "Central African Republic": [
+   0.003,
+   0.006,
+   0.01,
+   0.014
+  ],
+  "Republic of the Congo": [
+   0.001,
+   0.003,
+   0.005,
+   0.007
+  ],
+  "Rwanda": [
+   0.004,
+   0.009,
+   0.014,
+   0.019
+  ],
+  "South Sudan": [
+   0.003,
+   0.007,
+   0.011,
+   0.014
+  ],
+  "Tanzania": [
+   0.001,
+   0.001,
+   0.002,
+   0.003
+  ],
+  "Uganda": [
+   0.032,
+   0.074,
+   0.113,
+   0.151
+  ],
+  "Zambia": [
+   0.001,
+   0.001,
+   0.002,
+   0.002
+  ],
+  "ANY_NEIGHBOUR": [
+   0.044,
+   0.101,
+   0.154,
+   0.204
+  ]
+ },
+ "local": {
+  "Angola": [
+   0.001,
+   0.001,
+   0.001,
+   0.001
+  ],
+  "Burundi": [
+   0.001,
+   0.001,
+   0.001,
+   0.001
+  ],
+  "Central African Republic": [
+   0.001,
+   0.001,
+   0.001,
+   0.002
+  ],
+  "Republic of the Congo": [
+   0.001,
+   0.001,
+   0.001,
+   0.001
+  ],
+  "Rwanda": [
+   0.001,
+   0.001,
+   0.001,
+   0.002
+  ],
+  "South Sudan": [
+   0.001,
+   0.001,
+   0.001,
+   0.002
+  ],
+  "Tanzania": [
+   0.001,
+   0.001,
+   0.001,
+   0.001
+  ],
+  "Uganda": [
+   0.001,
+   0.002,
+   0.008,
+   0.016
+  ],
+  "Zambia": [
+   0.001,
+   0.001,
+   0.001,
+   0.001
+  ],
+  "ANY_NEIGHBOUR": [
+   0.001,
+   0.003,
+   0.011,
+   0.023
+  ]
+ },
+ "any_bounds": {
+  "imported_max": [
+   0.032,
+   0.074,
+   0.113,
+   0.151
+  ],
+  "imported_sum": [
+   0.047,
+   0.104,
+   0.162,
+   0.217
+  ],
+  "local_max": [
+   0.001,
+   0.002,
+   0.008,
+   0.016
+  ],
+  "local_sum": [
+   0.009,
+   0.01,
+   0.016,
+   0.027
+  ]
+ },
+ "params": {
+  "PROV_SHARE": {
+   "Ituri": 0.52,
+   "North Kivu": 0.348,
+   "Haut-Uele": 0.079,
+   "Tshopo": 0.03,
+   "Nord-Ubangi": 0.012,
+   "Bas-Uele": 0.007,
+   "Sud-Ubangi": 0.004
+  },
+  "UNDERASC": {
+   "Ituri": 1.0,
+   "North Kivu": 1.15,
+   "Haut-Uele": 1.4,
+   "Tshopo": 1.8,
+   "Bas-Uele": 2.2,
+   "Nord-Ubangi": 2.8,
+   "Sud-Ubangi": 2.3
+  },
+  "BORDER_SHARE": {
+   "Uganda": {
+    "Ituri": 0.22,
+    "North Kivu": 0.62
+   },
+   "South Sudan": {
+    "Ituri": 0.09,
+    "Haut-Uele": 0.3
+   },
+   "Rwanda": {
+    "North Kivu": 0.06
+   },
+   "Central African Republic": {
+    "Bas-Uele": 0.6,
+    "Nord-Ubangi": 0.85,
+    "Sud-Ubangi": 0.4,
+    "Haut-Uele": 0.08,
+    "Tshopo": 0.05
+   },
+   "Republic of the Congo": {
+    "Nord-Ubangi": 0.15,
+    "Sud-Ubangi": 0.4,
+    "Tshopo": 0.15
+   },
+   "Burundi": {},
+   "Tanzania": {},
+   "Zambia": {},
+   "Angola": {}
+  },
+  "MOVEMENT": {
+   "Uganda": 1.0,
+   "Rwanda": 0.45,
+   "Burundi": 0.25,
+   "South Sudan": 0.22,
+   "Republic of the Congo": 0.16,
+   "Central African Republic": 0.14,
+   "Tanzania": 0.1,
+   "Zambia": 0.08,
+   "Angola": 0.08
+  },
+  "ENTRY_RESTRICTION": {
+   "Angola": 1.0,
+   "Burundi": 1.0,
+   "Central African Republic": 1.0,
+   "Republic of the Congo": 1.0,
+   "Rwanda": 1.0,
+   "South Sudan": 1.0,
+   "Tanzania": 1.0,
+   "Uganda": 0.7,
+   "Zambia": 1.0
+  },
+  "DETECTION": {
+   "Uganda": 0.86,
+   "Rwanda": 0.8,
+   "Burundi": 0.55,
+   "Tanzania": 0.55,
+   "Zambia": 0.55,
+   "Republic of the Congo": 0.5,
+   "Central African Republic": 0.5,
+   "Angola": 0.45,
+   "South Sudan": 0.35
+  },
+  "EXIT_LEAK": {
+   "Central African Republic": 0.95,
+   "Republic of the Congo": 0.85,
+   "South Sudan": 0.75,
+   "Burundi": 0.7,
+   "Tanzania": 0.7,
+   "Zambia": 0.7,
+   "Angola": 0.7,
+   "Uganda": 0.55,
+   "Rwanda": 0.55
+  },
+  "P_ONWARD": {
+   "South Sudan": 0.4,
+   "Central African Republic": 0.38,
+   "Republic of the Congo": 0.32,
+   "Uganda": 0.3,
+   "Burundi": 0.27,
+   "Rwanda": 0.26,
+   "Tanzania": 0.22,
+   "Zambia": 0.2,
+   "Angola": 0.2
+  },
+  "CONFIRM_BY_LAG": [
+   0.03,
+   0.2,
+   0.5,
+   0.72
+  ],
+  "SHARED_FACTOR_LOG_SD": 0.45,
+  "FLOOR_SHARE": 0.008
+ }
+}
