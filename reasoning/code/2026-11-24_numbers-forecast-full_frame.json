@@ -1,0 +1,5875 @@
+{
+ "generated_by": "reasoning/code/2026-11-24_numbers-forecast-full_fit.py",
+ "forecast_date": "2026-11-24",
+ "cutoff": "2026-11-24T00:00Z",
+ "series_file": "data/processed/DRC_numerical_data_daily.csv",
+ "anchor": {
+  "date": "2026-11-20",
+  "weekday": "Friday",
+  "cases": 11762,
+  "deaths": 5775,
+  "cumulative_cfr": 0.49098792722326134,
+  "last_case_date": "2026-11-20",
+  "last_death_date": "2026-11-20",
+  "missing_death_rows": []
+ },
+ "horizons": [
+  {
+   "horizon": "+1",
+   "date": "2026-11-29",
+   "days_from_anchor": 9,
+   "block_days": 9
+  },
+  {
+   "horizon": "+2",
+   "date": "2026-12-06",
+   "days_from_anchor": 16,
+   "block_days": 7
+  },
+  {
+   "horizon": "+3",
+   "date": "2026-12-13",
+   "days_from_anchor": 23,
+   "block_days": 7
+  },
+  {
+   "horizon": "+4",
+   "date": "2026-12-20",
+   "days_from_anchor": 30,
+   "block_days": 7
+  }
+ ],
+ "calendar_gaps_last_10w": [
+  "2026-10-07",
+  "2026-10-08",
+  "2026-11-02"
+ ],
+ "dow_window_days": 35,
+ "weekly_blocks": [
+  {
+   "end": "2026-07-10",
+   "cases": 345,
+   "deaths": 180,
+   "kappa": 0.5217391304347826
+  },
+  {
+   "end": "2026-07-17",
+   "cases": 394,
+   "deaths": 221,
+   "kappa": 0.5609137055837563
+  },
+  {
+   "end": "2026-07-24",
+   "cases": 808,
+   "deaths": 461,
+   "kappa": 0.5705445544554455
+  },
+  {
+   "end": "2026-07-31",
+   "cases": 599,
+   "deaths": 267,
+   "kappa": 0.44574290484140233
+  },
+  {
+   "end": "2026-08-07",
+   "cases": 535,
+   "deaths": 295,
+   "kappa": 0.5514018691588785
+  },
+  {
+   "end": "2026-08-14",
+   "cases": 634,
+   "deaths": 356,
+   "kappa": 0.5615141955835962
+  },
+  {
+   "end": "2026-08-21",
+   "cases": 615,
+   "deaths": 334,
+   "kappa": 0.5430894308943089
+  },
+  {
+   "end": "2026-08-28",
+   "cases": 487,
+   "deaths": 256,
+   "kappa": 0.5256673511293635
+  },
+  {
+   "end": "2026-09-04",
+   "cases": 577,
+   "deaths": 272,
+   "kappa": 0.4714038128249567
+  },
+  {
+   "end": "2026-09-11",
+   "cases": 591,
+   "deaths": 303,
+   "kappa": 0.5126903553299492
+  },
+  {
+   "end": "2026-09-18",
+   "cases": 501,
+   "deaths": 239,
+   "kappa": 0.47704590818363274
+  },
+  {
+   "end": "2026-09-25",
+   "cases": 375,
+   "deaths": 176,
+   "kappa": 0.4693333333333333
+  },
+  {
+   "end": "2026-10-02",
+   "cases": 453,
+   "deaths": 228,
+   "kappa": 0.5033112582781457
+  },
+  {
+   "end": "2026-10-09",
+   "cases": 472,
+   "deaths": 235,
+   "kappa": 0.4978813559322034
+  },
+  {
+   "end": "2026-10-16",
+   "cases": 501,
+   "deaths": 221,
+   "kappa": 0.4411177644710579
+  },
+  {
+   "end": "2026-10-23",
+   "cases": 461,
+   "deaths": 267,
+   "kappa": 0.579175704989154
+  },
+  {
+   "end": "2026-10-30",
+   "cases": 538,
+   "deaths": 255,
+   "kappa": 0.4739776951672863
+  },
+  {
+   "end": "2026-11-06",
+   "cases": 464,
+   "deaths": 244,
+   "kappa": 0.5258620689655172
+  },
+  {
+   "end": "2026-11-13",
+   "cases": 438,
+   "deaths": 230,
+   "kappa": 0.5251141552511416
+  },
+  {
+   "end": "2026-11-20",
+   "cases": 446,
+   "deaths": 243,
+   "kappa": 0.5448430493273543
+  }
+ ],
+ "kappa_blocks": [
+  {
+   "end": "2026-07-10",
+   "cases": 345,
+   "deaths": 180,
+   "kappa": 0.5217391304347826
+  },
+  {
+   "end": "2026-07-17",
+   "cases": 394,
+   "deaths": 221,
+   "kappa": 0.5609137055837563
+  },
+  {
+   "end": "2026-07-24",
+   "cases": 808,
+   "deaths": 461,
+   "kappa": 0.5705445544554455
+  },
+  {
+   "end": "2026-07-31",
+   "cases": 599,
+   "deaths": 267,
+   "kappa": 0.44574290484140233
+  },
+  {
+   "end": "2026-08-07",
+   "cases": 535,
+   "deaths": 295,
+   "kappa": 0.5514018691588785
+  },
+  {
+   "end": "2026-08-14",
+   "cases": 634,
+   "deaths": 356,
+   "kappa": 0.5615141955835962
+  },
+  {
+   "end": "2026-08-21",
+   "cases": 615,
+   "deaths": 334,
+   "kappa": 0.5430894308943089
+  },
+  {
+   "end": "2026-08-28",
+   "cases": 487,
+   "deaths": 256,
+   "kappa": 0.5256673511293635
+  },
+  {
+   "end": "2026-09-04",
+   "cases": 577,
+   "deaths": 272,
+   "kappa": 0.4714038128249567
+  },
+  {
+   "end": "2026-09-11",
+   "cases": 591,
+   "deaths": 303,
+   "kappa": 0.5126903553299492
+  },
+  {
+   "end": "2026-09-18",
+   "cases": 501,
+   "deaths": 239,
+   "kappa": 0.47704590818363274
+  },
+  {
+   "end": "2026-09-25",
+   "cases": 375,
+   "deaths": 176,
+   "kappa": 0.4693333333333333
+  },
+  {
+   "end": "2026-10-02",
+   "cases": 453,
+   "deaths": 228,
+   "kappa": 0.5033112582781457
+  },
+  {
+   "end": "2026-10-09",
+   "cases": 472,
+   "deaths": 235,
+   "kappa": 0.4978813559322034
+  },
+  {
+   "end": "2026-10-16",
+   "cases": 501,
+   "deaths": 221,
+   "kappa": 0.4411177644710579
+  },
+  {
+   "end": "2026-10-23",
+   "cases": 461,
+   "deaths": 267,
+   "kappa": 0.579175704989154
+  },
+  {
+   "end": "2026-10-30",
+   "cases": 538,
+   "deaths": 255,
+   "kappa": 0.4739776951672863
+  },
+  {
+   "end": "2026-11-06",
+   "cases": 464,
+   "deaths": 244,
+   "kappa": 0.5258620689655172
+  },
+  {
+   "end": "2026-11-13",
+   "cases": 438,
+   "deaths": 230,
+   "kappa": 0.5251141552511416
+  },
+  {
+   "end": "2026-11-20",
+   "cases": 446,
+   "deaths": 243,
+   "kappa": 0.5448430493273543
+  }
+ ],
+ "paces": {
+  "cases": [
+   {
+    "days": 14,
+    "recent": 884,
+    "previous": 1002,
+    "log_growth_per_week": -0.06264810950358334
+   },
+   {
+    "days": 21,
+    "recent": 1348,
+    "previous": 1500,
+    "log_growth_per_week": -0.035614365206016387
+   },
+   {
+    "days": 28,
+    "recent": 1886,
+    "previous": 1887,
+    "log_growth_per_week": -0.00013252054378685326
+   }
+  ],
+  "deaths": [
+   {
+    "days": 14,
+    "recent": 473,
+    "previous": 499,
+    "log_growth_per_week": -0.026755353629792877
+   },
+   {
+    "days": 21,
+    "recent": 717,
+    "previous": 743,
+    "log_growth_per_week": -0.011873401372712948
+   },
+   {
+    "days": 28,
+    "recent": 972,
+    "previous": 951,
+    "log_growth_per_week": 0.0054604354787622135
+   }
+  ]
+ },
+ "loglin_fits": {
+  "3": {
+   "n": 3,
+   "slope_per_week": -0.01978280010309552,
+   "level_at_anchor": 440.4034938197871
+  },
+  "4": {
+   "n": 4,
+   "slope_per_week": -0.06202844662749696,
+   "level_at_anchor": 428.17310885644764
+  },
+  "6": {
+   "n": 6,
+   "slope_per_week": -0.025227061460575354,
+   "level_at_anchor": 444.51325127841204
+  },
+  "8": {
+   "n": 8,
+   "slope_per_week": -0.006649008567821733,
+   "level_at_anchor": 459.8374230012285
+  },
+  "10": {
+   "n": 10,
+   "slope_per_week": 0.002847628173428028,
+   "level_at_anchor": 468.94390815606926
+  }
+ },
+ "daily_increments": {
+  "2026-10-11": 88,
+  "2026-10-12": 78,
+  "2026-10-13": 68,
+  "2026-10-14": 65,
+  "2026-10-15": 71,
+  "2026-10-16": 67,
+  "2026-10-17": 40,
+  "2026-10-18": 97,
+  "2026-10-19": 85,
+  "2026-10-20": 67,
+  "2026-10-21": 61,
+  "2026-10-22": 51,
+  "2026-10-23": 60,
+  "2026-10-24": 88,
+  "2026-10-25": 96,
+  "2026-10-26": 81,
+  "2026-10-27": 52,
+  "2026-10-28": 81,
+  "2026-10-29": 77,
+  "2026-10-30": 63,
+  "2026-10-31": 53,
+  "2026-11-01": 65,
+  "2026-11-04": 73,
+  "2026-11-05": 62,
+  "2026-11-06": 75,
+  "2026-11-07": 42,
+  "2026-11-08": 70,
+  "2026-11-09": 52,
+  "2026-11-10": 72,
+  "2026-11-11": 83,
+  "2026-11-12": 57,
+  "2026-11-13": 62,
+  "2026-11-14": 60,
+  "2026-11-15": 56,
+  "2026-11-16": 72,
+  "2026-11-17": 109,
+  "2026-11-18": 67,
+  "2026-11-19": 43,
+  "2026-11-20": 39
+ },
+ "daily_increments_deaths": {
+  "2026-10-11": 45,
+  "2026-10-12": 29,
+  "2026-10-13": 31,
+  "2026-10-14": 37,
+  "2026-10-15": 32,
+  "2026-10-16": 26,
+  "2026-10-17": 25,
+  "2026-10-18": 41,
+  "2026-10-19": 44,
+  "2026-10-20": 41,
+  "2026-10-21": 40,
+  "2026-10-22": 30,
+  "2026-10-23": 46,
+  "2026-10-24": 38,
+  "2026-10-25": 46,
+  "2026-10-26": 41,
+  "2026-10-27": 32,
+  "2026-10-28": 32,
+  "2026-10-29": 34,
+  "2026-10-30": 32,
+  "2026-10-31": 45,
+  "2026-11-01": 23,
+  "2026-11-04": 32,
+  "2026-11-05": 37,
+  "2026-11-06": 35,
+  "2026-11-07": 21,
+  "2026-11-08": 31,
+  "2026-11-09": 33,
+  "2026-11-10": 46,
+  "2026-11-11": 38,
+  "2026-11-12": 34,
+  "2026-11-13": 27,
+  "2026-11-14": 36,
+  "2026-11-15": 25,
+  "2026-11-16": 37,
+  "2026-11-17": 48,
+  "2026-11-18": 37,
+  "2026-11-19": 37,
+  "2026-11-20": 23
+ },
+ "dow_mean_cases": [
+  76.8,
+  72.5,
+  75.0,
+  73.0,
+  58.0,
+  59.8,
+  56.6
+ ],
+ "dow_factor": [
+  1.1397074411702353,
+  1.0758956964172144,
+  1.112995548017808,
+  1.0833156667373331,
+  0.8607165571337715,
+  0.8874284502861988,
+  0.8399406402374391
+ ],
+ "dow_n": [
+  5,
+  4,
+  4,
+  5,
+  5,
+  5,
+  5
+ ],
+ "prov_daily": {
+  "2026-07-30": {
+   "components": {
+    "Ituri": 0,
+    "North Kivu": 15,
+    "Haut-Uele": 6,
+    "Tshopo": 0,
+    "Other": 0
+   },
+   "narrative_total": 21,
+   "csv_daily": null,
+   "source": "per-province-sentences",
+   "agrees_with_csv": false
+  },
+  "2026-07-31": {
+   "components": {
+    "Ituri": 0,
+    "North Kivu": 12,
+    "Haut-Uele": 4,
+    "Tshopo": 0,
+    "Other": 0
+   },
+   "narrative_total": 16,
+   "csv_daily": 69,
+   "source": "per-province-sentences",
+   "agrees_with_csv": false
+  },
+  "2026-08-01": {
+   "components": {
+    "Ituri": 0,
+    "North Kivu": 22,
+    "Haut-Uele": 3,
+    "Tshopo": 0,
+    "Other": 0
+   },
+   "narrative_total": 25,
+   "csv_daily": 74,
+   "source": "per-province-sentences",
+   "agrees_with_csv": false
+  },
+  "2026-08-05": {
+   "components": {
+    "Ituri": 0,
+    "North Kivu": 0,
+    "Haut-Uele": 0,
+    "Tshopo": 1,
+    "Other": 0
+   },
+   "narrative_total": 1,
+   "csv_daily": 80,
+   "source": "per-province-sentences",
+   "agrees_with_csv": false
+  },
+  "2026-08-12": {
+   "components": {
+    "Ituri": 67,
+    "North Kivu": 25,
+    "Haut-Uele": 0,
+    "Tshopo": 1,
+    "Other": 0
+   },
+   "narrative_total": 93,
+   "csv_daily": 99,
+   "source": "per-province-sentences",
+   "agrees_with_csv": false
+  },
+  "2026-08-13": {
+   "components": {
+    "Ituri": 41,
+    "North Kivu": 16,
+    "Haut-Uele": 0,
+    "Tshopo": 1,
+    "Other": 0
+   },
+   "narrative_total": 58,
+   "csv_daily": 62,
+   "source": "per-province-sentences",
+   "agrees_with_csv": false
+  },
+  "2026-08-14": {
+   "components": {
+    "Ituri": 85,
+    "North Kivu": 19,
+    "Haut-Uele": 12,
+    "Tshopo": 0,
+    "Other": 0
+   },
+   "narrative_total": 116,
+   "csv_daily": 116,
+   "source": "per-province-sentences",
+   "agrees_with_csv": true
+  },
+  "2026-08-15": {
+   "components": {
+    "Ituri": 0,
+    "North Kivu": 8,
+    "Haut-Uele": 3,
+    "Tshopo": 0,
+    "Other": 0
+   },
+   "narrative_total": 11,
+   "csv_daily": 102,
+   "source": "per-province-sentences",
+   "agrees_with_csv": false
+  },
+  "2026-09-01": {
+   "components": {
+    "Ituri": 0,
+    "North Kivu": 0,
+    "Haut-Uele": 4,
+    "Tshopo": 1,
+    "Other": 0
+   },
+   "narrative_total": 5,
+   "csv_daily": 64,
+   "source": "per-province-sentences",
+   "agrees_with_csv": false
+  },
+  "2026-09-02": {
+   "components": {
+    "Ituri": 0,
+    "North Kivu": 0,
+    "Haut-Uele": 0,
+    "Tshopo": 2,
+    "Other": 0
+   },
+   "narrative_total": 2,
+   "csv_daily": 92,
+   "source": "per-province-sentences",
+   "agrees_with_csv": false
+  },
+  "2026-09-08": {
+   "components": {
+    "Ituri": 0,
+    "North Kivu": 0,
+    "Haut-Uele": 2,
+    "Tshopo": 2,
+    "Other": 0
+   },
+   "narrative_total": 4,
+   "csv_daily": 86,
+   "source": "per-province-sentences",
+   "agrees_with_csv": false
+  },
+  "2026-09-09": {
+   "components": {
+    "Ituri": 47,
+    "North Kivu": 46,
+    "Haut-Uele": 6,
+    "Tshopo": 0,
+    "Other": 0
+   },
+   "narrative_total": 99,
+   "csv_daily": 99,
+   "source": "per-province-sentences",
+   "agrees_with_csv": true
+  },
+  "2026-09-10": {
+   "components": {
+    "Ituri": 30,
+    "North Kivu": 43,
+    "Haut-Uele": 6,
+    "Tshopo": 0,
+    "Other": 0
+   },
+   "narrative_total": 79,
+   "csv_daily": 80,
+   "source": "per-province-sentences",
+   "agrees_with_csv": false
+  },
+  "2026-09-11": {
+   "components": {
+    "Ituri": 33,
+    "North Kivu": 50,
+    "Haut-Uele": 6,
+    "Tshopo": 1,
+    "Other": 0
+   },
+   "narrative_total": 90,
+   "csv_daily": 91,
+   "source": "per-province-sentences",
+   "agrees_with_csv": false
+  },
+  "2026-09-12": {
+   "components": {
+    "Ituri": 44,
+    "North Kivu": 37,
+    "Haut-Uele": 3,
+    "Tshopo": 3,
+    "Other": 0
+   },
+   "narrative_total": 87,
+   "csv_daily": 87,
+   "source": "per-province-sentences",
+   "agrees_with_csv": true
+  },
+  "2026-09-13": {
+   "components": {
+    "Ituri": 44,
+    "North Kivu": 12,
+    "Haut-Uele": 2,
+    "Tshopo": 0,
+    "Other": 0
+   },
+   "narrative_total": 58,
+   "csv_daily": 58,
+   "source": "per-province-sentences",
+   "agrees_with_csv": true
+  },
+  "2026-09-14": {
+   "components": {
+    "Ituri": 57,
+    "North Kivu": 21,
+    "Haut-Uele": 9,
+    "Tshopo": 0,
+    "Other": 0
+   },
+   "narrative_total": 87,
+   "csv_daily": 87,
+   "source": "per-province-sentences",
+   "agrees_with_csv": true
+  },
+  "2026-09-15": {
+   "components": {
+    "Ituri": 35,
+    "North Kivu": 21,
+    "Haut-Uele": 0,
+    "Tshopo": 1,
+    "Other": 0
+   },
+   "narrative_total": 57,
+   "csv_daily": 59,
+   "source": "per-province-sentences",
+   "agrees_with_csv": false
+  },
+  "2026-09-16": {
+   "components": {
+    "Ituri": 41,
+    "North Kivu": 27,
+    "Haut-Uele": 2,
+    "Tshopo": 1,
+    "Other": 0
+   },
+   "narrative_total": 71,
+   "csv_daily": 71,
+   "source": "per-province-sentences",
+   "agrees_with_csv": true
+  },
+  "2026-09-17": {
+   "components": {
+    "Ituri": 37,
+    "North Kivu": 20,
+    "Haut-Uele": 4,
+    "Tshopo": 5,
+    "Other": 0
+   },
+   "narrative_total": 66,
+   "csv_daily": 66,
+   "source": "per-province-sentences",
+   "agrees_with_csv": true
+  },
+  "2026-09-18": {
+   "components": {
+    "Ituri": 46,
+    "North Kivu": 18,
+    "Haut-Uele": 6,
+    "Tshopo": 3,
+    "Other": 0
+   },
+   "narrative_total": 73,
+   "csv_daily": 73,
+   "source": "per-province-sentences",
+   "agrees_with_csv": true
+  },
+  "2026-09-19": {
+   "components": {
+    "Ituri": 38,
+    "North Kivu": 14,
+    "Haut-Uele": 5,
+    "Tshopo": 1,
+    "Other": 0
+   },
+   "narrative_total": 58,
+   "csv_daily": 58,
+   "source": "per-province-sentences",
+   "agrees_with_csv": true
+  },
+  "2026-09-23": {
+   "components": {
+    "Ituri": 0,
+    "North Kivu": 31,
+    "Haut-Uele": 6,
+    "Tshopo": 1,
+    "Other": 0
+   },
+   "narrative_total": 38,
+   "csv_daily": 70,
+   "source": "per-province-sentences",
+   "agrees_with_csv": false
+  },
+  "2026-09-26": {
+   "components": {
+    "Ituri": 57,
+    "North Kivu": 17,
+    "Haut-Uele": 3,
+    "Tshopo": 0,
+    "Other": 0
+   },
+   "narrative_total": 77,
+   "csv_daily": 78,
+   "source": "per-province-sentences",
+   "agrees_with_csv": false
+  },
+  "2026-09-27": {
+   "components": {
+    "Ituri": 27,
+    "North Kivu": 18,
+    "Haut-Uele": 4,
+    "Tshopo": 0,
+    "Other": 0
+   },
+   "narrative_total": 49,
+   "csv_daily": 49,
+   "source": "per-province-sentences",
+   "agrees_with_csv": true
+  },
+  "2026-09-28": {
+   "components": {
+    "Ituri": 36,
+    "North Kivu": 12,
+    "Haut-Uele": 5,
+    "Tshopo": 2,
+    "Other": 0
+   },
+   "narrative_total": 55,
+   "csv_daily": 55,
+   "source": "per-province-sentences",
+   "agrees_with_csv": true
+  },
+  "2026-09-29": {
+   "components": {
+    "Ituri": 32,
+    "North Kivu": 17,
+    "Haut-Uele": 4,
+    "Tshopo": 0,
+    "Other": 0
+   },
+   "narrative_total": 53,
+   "csv_daily": 53,
+   "source": "per-province-sentences",
+   "agrees_with_csv": true
+  },
+  "2026-09-30": {
+   "components": {
+    "Ituri": 43,
+    "North Kivu": 31,
+    "Haut-Uele": 2,
+    "Tshopo": 0,
+    "Other": 0
+   },
+   "narrative_total": 76,
+   "csv_daily": 76,
+   "source": "national-sentence",
+   "agrees_with_csv": true
+  },
+  "2026-10-01": {
+   "components": {
+    "Ituri": 49,
+    "North Kivu": 23,
+    "Haut-Uele": 3,
+    "Tshopo": 1,
+    "Other": 0
+   },
+   "narrative_total": 76,
+   "csv_daily": 76,
+   "source": "national-sentence",
+   "agrees_with_csv": true
+  },
+  "2026-10-02": {
+   "components": {
+    "Ituri": 28,
+    "North Kivu": 33,
+    "Haut-Uele": 3,
+    "Tshopo": 2,
+    "Other": 0
+   },
+   "narrative_total": 66,
+   "csv_daily": 66,
+   "source": "national-sentence",
+   "agrees_with_csv": true
+  },
+  "2026-10-04": {
+   "components": {
+    "Ituri": 23,
+    "North Kivu": 33,
+    "Haut-Uele": 2,
+    "Tshopo": 1,
+    "Other": 0
+   },
+   "narrative_total": 59,
+   "csv_daily": 59,
+   "source": "national-sentence",
+   "agrees_with_csv": true
+  },
+  "2026-10-05": {
+   "components": {
+    "Ituri": 30,
+    "North Kivu": 26,
+    "Haut-Uele": 5,
+    "Tshopo": 1,
+    "Other": 0
+   },
+   "narrative_total": 62,
+   "csv_daily": 62,
+   "source": "national-sentence",
+   "agrees_with_csv": true
+  },
+  "2026-10-06": {
+   "components": {
+    "Ituri": 33,
+    "North Kivu": 30,
+    "Haut-Uele": 0,
+    "Tshopo": 0,
+    "Other": 0
+   },
+   "narrative_total": 63,
+   "csv_daily": 63,
+   "source": "national-sentence",
+   "agrees_with_csv": true
+  },
+  "2026-10-07": {
+   "components": {
+    "Ituri": 29,
+    "North Kivu": 26,
+    "Haut-Uele": 4,
+    "Tshopo": 0,
+    "Other": 0
+   },
+   "narrative_total": 59,
+   "csv_daily": null,
+   "source": "national-sentence",
+   "agrees_with_csv": false
+  },
+  "2026-10-08": {
+   "components": {
+    "Ituri": 20,
+    "North Kivu": 30,
+    "Haut-Uele": 3,
+    "Tshopo": 4,
+    "Other": 1
+   },
+   "narrative_total": 58,
+   "csv_daily": null,
+   "source": "national-sentence",
+   "agrees_with_csv": false
+  },
+  "2026-10-09": {
+   "components": {
+    "Ituri": 47,
+    "North Kivu": 17,
+    "Haut-Uele": 1,
+    "Tshopo": 2,
+    "Other": 2
+   },
+   "narrative_total": 69,
+   "csv_daily": null,
+   "source": "national-sentence",
+   "agrees_with_csv": false
+  },
+  "2026-10-10": {
+   "components": {
+    "Ituri": 30,
+    "North Kivu": 25,
+    "Haut-Uele": 7,
+    "Tshopo": 2,
+    "Other": 0
+   },
+   "narrative_total": 64,
+   "csv_daily": 64,
+   "source": "national-sentence",
+   "agrees_with_csv": true
+  },
+  "2026-10-11": {
+   "components": {
+    "Ituri": 56,
+    "North Kivu": 28,
+    "Haut-Uele": 4,
+    "Tshopo": 0,
+    "Other": 0
+   },
+   "narrative_total": 88,
+   "csv_daily": 88,
+   "source": "national-sentence",
+   "agrees_with_csv": true
+  },
+  "2026-10-12": {
+   "components": {
+    "Ituri": 40,
+    "North Kivu": 27,
+    "Haut-Uele": 8,
+    "Tshopo": 4,
+    "Other": 0
+   },
+   "narrative_total": 79,
+   "csv_daily": 78,
+   "source": "national-sentence",
+   "agrees_with_csv": false
+  },
+  "2026-10-13": {
+   "components": {
+    "Ituri": 41,
+    "North Kivu": 25,
+    "Haut-Uele": 2,
+    "Tshopo": 0,
+    "Other": 0
+   },
+   "narrative_total": 68,
+   "csv_daily": 68,
+   "source": "national-sentence",
+   "agrees_with_csv": true
+  },
+  "2026-10-14": {
+   "components": {
+    "Ituri": 31,
+    "North Kivu": 28,
+    "Haut-Uele": 5,
+    "Tshopo": 1,
+    "Other": 0
+   },
+   "narrative_total": 65,
+   "csv_daily": 65,
+   "source": "national-sentence",
+   "agrees_with_csv": true
+  },
+  "2026-10-15": {
+   "components": {
+    "Ituri": 41,
+    "North Kivu": 22,
+    "Haut-Uele": 1,
+    "Tshopo": 7,
+    "Other": 0
+   },
+   "narrative_total": 71,
+   "csv_daily": 71,
+   "source": "national-sentence",
+   "agrees_with_csv": true
+  },
+  "2026-10-16": {
+   "components": {
+    "Ituri": 44,
+    "North Kivu": 14,
+    "Haut-Uele": 7,
+    "Tshopo": 0,
+    "Other": 2
+   },
+   "narrative_total": 67,
+   "csv_daily": 67,
+   "source": "national-sentence",
+   "agrees_with_csv": true
+  },
+  "2026-10-17": {
+   "components": {
+    "Ituri": 27,
+    "North Kivu": 9,
+    "Haut-Uele": 2,
+    "Tshopo": 2,
+    "Other": 0
+   },
+   "narrative_total": 40,
+   "csv_daily": 40,
+   "source": "national-sentence",
+   "agrees_with_csv": true
+  },
+  "2026-10-18": {
+   "components": {
+    "Ituri": 42,
+    "North Kivu": 48,
+    "Haut-Uele": 7,
+    "Tshopo": 0,
+    "Other": 0
+   },
+   "narrative_total": 97,
+   "csv_daily": 97,
+   "source": "national-sentence",
+   "agrees_with_csv": true
+  },
+  "2026-10-19": {
+   "components": {
+    "Ituri": 43,
+    "North Kivu": 33,
+    "Haut-Uele": 6,
+    "Tshopo": 2,
+    "Other": 1
+   },
+   "narrative_total": 85,
+   "csv_daily": 85,
+   "source": "national-sentence",
+   "agrees_with_csv": true
+  },
+  "2026-10-20": {
+   "components": {
+    "Ituri": 37,
+    "North Kivu": 29,
+    "Haut-Uele": 0,
+    "Tshopo": 1,
+    "Other": 0
+   },
+   "narrative_total": 67,
+   "csv_daily": 67,
+   "source": "national-sentence",
+   "agrees_with_csv": true
+  },
+  "2026-10-21": {
+   "components": {
+    "Ituri": 40,
+    "North Kivu": 27,
+    "Haut-Uele": 4,
+    "Tshopo": 0,
+    "Other": 0
+   },
+   "narrative_total": 71,
+   "csv_daily": 61,
+   "source": "national-sentence",
+   "agrees_with_csv": false
+  },
+  "2026-10-22": {
+   "components": {
+    "Ituri": 27,
+    "North Kivu": 20,
+    "Haut-Uele": 4,
+    "Tshopo": 0,
+    "Other": 0
+   },
+   "narrative_total": 51,
+   "csv_daily": 51,
+   "source": "national-sentence",
+   "agrees_with_csv": true
+  },
+  "2026-10-23": {
+   "components": {
+    "Ituri": 28,
+    "North Kivu": 29,
+    "Haut-Uele": 2,
+    "Tshopo": 1,
+    "Other": 0
+   },
+   "narrative_total": 60,
+   "csv_daily": 60,
+   "source": "national-sentence",
+   "agrees_with_csv": true
+  },
+  "2026-10-24": {
+   "components": {
+    "Ituri": 44,
+    "North Kivu": 39,
+    "Haut-Uele": 5,
+    "Tshopo": 0,
+    "Other": 0
+   },
+   "narrative_total": 88,
+   "csv_daily": 88,
+   "source": "national-sentence",
+   "agrees_with_csv": true
+  },
+  "2026-10-25": {
+   "components": {
+    "Ituri": 32,
+    "North Kivu": 58,
+    "Haut-Uele": 0,
+    "Tshopo": 6,
+    "Other": 0
+   },
+   "narrative_total": 96,
+   "csv_daily": 96,
+   "source": "national-sentence",
+   "agrees_with_csv": true
+  },
+  "2026-10-26": {
+   "components": {
+    "Ituri": 36,
+    "North Kivu": 36,
+    "Haut-Uele": 6,
+    "Tshopo": 3,
+    "Other": 0
+   },
+   "narrative_total": 81,
+   "csv_daily": 81,
+   "source": "national-sentence",
+   "agrees_with_csv": true
+  },
+  "2026-10-27": {
+   "components": {
+    "Ituri": 31,
+    "North Kivu": 16,
+    "Haut-Uele": 2,
+    "Tshopo": 3,
+    "Other": 0
+   },
+   "narrative_total": 52,
+   "csv_daily": 52,
+   "source": "national-sentence",
+   "agrees_with_csv": true
+  },
+  "2026-10-28": {
+   "components": {
+    "Ituri": 40,
+    "North Kivu": 30,
+    "Haut-Uele": 6,
+    "Tshopo": 2,
+    "Other": 0
+   },
+   "narrative_total": 78,
+   "csv_daily": 81,
+   "source": "national-sentence",
+   "agrees_with_csv": false
+  },
+  "2026-10-29": {
+   "components": {
+    "Ituri": 28,
+    "North Kivu": 45,
+    "Haut-Uele": 3,
+    "Tshopo": 1,
+    "Other": 0
+   },
+   "narrative_total": 77,
+   "csv_daily": 77,
+   "source": "national-sentence",
+   "agrees_with_csv": true
+  },
+  "2026-10-30": {
+   "components": {
+    "Ituri": 34,
+    "North Kivu": 25,
+    "Haut-Uele": 4,
+    "Tshopo": 0,
+    "Other": 0
+   },
+   "narrative_total": 63,
+   "csv_daily": 63,
+   "source": "national-sentence",
+   "agrees_with_csv": true
+  },
+  "2026-10-31": {
+   "components": {
+    "Ituri": 32,
+    "North Kivu": 18,
+    "Haut-Uele": 3,
+    "Tshopo": 0,
+    "Other": 0
+   },
+   "narrative_total": 53,
+   "csv_daily": 53,
+   "source": "national-sentence",
+   "agrees_with_csv": true
+  },
+  "2026-11-01": {
+   "components": {
+    "Ituri": 19,
+    "North Kivu": 39,
+    "Haut-Uele": 7,
+    "Tshopo": 0,
+    "Other": 0
+   },
+   "narrative_total": 65,
+   "csv_daily": 65,
+   "source": "national-sentence",
+   "agrees_with_csv": true
+  },
+  "2026-11-03": {
+   "components": {
+    "Ituri": 23,
+    "North Kivu": 36,
+    "Haut-Uele": 3,
+    "Tshopo": 0,
+    "Other": 0
+   },
+   "narrative_total": 62,
+   "csv_daily": null,
+   "source": "national-sentence",
+   "agrees_with_csv": false
+  },
+  "2026-11-04": {
+   "components": {
+    "Ituri": 30,
+    "North Kivu": 36,
+    "Haut-Uele": 6,
+    "Tshopo": 1,
+    "Other": 0
+   },
+   "narrative_total": 73,
+   "csv_daily": 73,
+   "source": "national-sentence",
+   "agrees_with_csv": true
+  },
+  "2026-11-05": {
+   "components": {
+    "Ituri": 28,
+    "North Kivu": 32,
+    "Haut-Uele": 1,
+    "Tshopo": 1,
+    "Other": 0
+   },
+   "narrative_total": 62,
+   "csv_daily": 62,
+   "source": "per-province-sentences",
+   "agrees_with_csv": true
+  },
+  "2026-11-06": {
+   "components": {
+    "Ituri": 47,
+    "North Kivu": 24,
+    "Haut-Uele": 0,
+    "Tshopo": 0,
+    "Other": 0
+   },
+   "narrative_total": 71,
+   "csv_daily": 75,
+   "source": "per-province-sentences",
+   "agrees_with_csv": false
+  },
+  "2026-11-07": {
+   "components": {
+    "Ituri": 24,
+    "North Kivu": 12,
+    "Haut-Uele": 5,
+    "Tshopo": 0,
+    "Other": 0
+   },
+   "narrative_total": 41,
+   "csv_daily": 42,
+   "source": "national-sentence",
+   "agrees_with_csv": false
+  },
+  "2026-11-08": {
+   "components": {
+    "Ituri": 40,
+    "North Kivu": 23,
+    "Haut-Uele": 5,
+    "Tshopo": 2,
+    "Other": 0
+   },
+   "narrative_total": 70,
+   "csv_daily": 70,
+   "source": "national-sentence",
+   "agrees_with_csv": true
+  },
+  "2026-11-09": {
+   "components": {
+    "Ituri": 30,
+    "North Kivu": 17,
+    "Haut-Uele": 5,
+    "Tshopo": 0,
+    "Other": 0
+   },
+   "narrative_total": 52,
+   "csv_daily": 52,
+   "source": "national-sentence",
+   "agrees_with_csv": true
+  },
+  "2026-11-10": {
+   "components": {
+    "Ituri": 44,
+    "North Kivu": 24,
+    "Haut-Uele": 3,
+    "Tshopo": 0,
+    "Other": 1
+   },
+   "narrative_total": 72,
+   "csv_daily": 72,
+   "source": "national-sentence",
+   "agrees_with_csv": true
+  },
+  "2026-11-11": {
+   "components": {
+    "Ituri": 37,
+    "North Kivu": 41,
+    "Haut-Uele": 5,
+    "Tshopo": 0,
+    "Other": 0
+   },
+   "narrative_total": 83,
+   "csv_daily": 83,
+   "source": "national-sentence",
+   "agrees_with_csv": true
+  },
+  "2026-11-12": {
+   "components": {
+    "Ituri": 25,
+    "North Kivu": 26,
+    "Haut-Uele": 4,
+    "Tshopo": 2,
+    "Other": 0
+   },
+   "narrative_total": 57,
+   "csv_daily": 57,
+   "source": "national-sentence",
+   "agrees_with_csv": true
+  },
+  "2026-11-13": {
+   "components": {
+    "Ituri": 40,
+    "North Kivu": 7,
+    "Haut-Uele": 13,
+    "Tshopo": 2,
+    "Other": 0
+   },
+   "narrative_total": 62,
+   "csv_daily": 62,
+   "source": "national-sentence",
+   "agrees_with_csv": true
+  },
+  "2026-11-14": {
+   "components": {
+    "Ituri": 28,
+    "North Kivu": 25,
+    "Haut-Uele": 2,
+    "Tshopo": 5,
+    "Other": 0
+   },
+   "narrative_total": 60,
+   "csv_daily": 60,
+   "source": "national-sentence",
+   "agrees_with_csv": true
+  },
+  "2026-11-15": {
+   "components": {
+    "Ituri": 23,
+    "North Kivu": 29,
+    "Haut-Uele": 3,
+    "Tshopo": 1,
+    "Other": 0
+   },
+   "narrative_total": 56,
+   "csv_daily": 56,
+   "source": "national-sentence",
+   "agrees_with_csv": true
+  },
+  "2026-11-16": {
+   "components": {
+    "Ituri": 30,
+    "North Kivu": 36,
+    "Haut-Uele": 6,
+    "Tshopo": 0,
+    "Other": 0
+   },
+   "narrative_total": 72,
+   "csv_daily": 72,
+   "source": "national-sentence",
+   "agrees_with_csv": true
+  },
+  "2026-11-17": {
+   "components": {
+    "Ituri": 35,
+    "North Kivu": 71,
+    "Haut-Uele": 2,
+    "Tshopo": 1,
+    "Other": 0
+   },
+   "narrative_total": 109,
+   "csv_daily": 109,
+   "source": "national-sentence",
+   "agrees_with_csv": true
+  },
+  "2026-11-18": {
+   "components": {
+    "Ituri": 33,
+    "North Kivu": 28,
+    "Haut-Uele": 6,
+    "Tshopo": 0,
+    "Other": 0
+   },
+   "narrative_total": 67,
+   "csv_daily": 67,
+   "source": "national-sentence",
+   "agrees_with_csv": true
+  },
+  "2026-11-19": {
+   "components": {
+    "Ituri": 26,
+    "North Kivu": 16,
+    "Haut-Uele": 1,
+    "Tshopo": 0,
+    "Other": 0
+   },
+   "narrative_total": 43,
+   "csv_daily": 43,
+   "source": "national-sentence",
+   "agrees_with_csv": true
+  },
+  "2026-11-20": {
+   "components": {
+    "Ituri": 23,
+    "North Kivu": 15,
+    "Haut-Uele": 1,
+    "Tshopo": 0,
+    "Other": 0
+   },
+   "narrative_total": 39,
+   "csv_daily": 39,
+   "source": "national-sentence",
+   "agrees_with_csv": true
+  }
+ },
+ "prov_blocks": [
+  {
+   "end": "2026-10-16",
+   "national_block": 501,
+   "narr_total": 502,
+   "days_parsed": 7,
+   "raw_counts": {
+    "Ituri": 283,
+    "North Kivu": 169,
+    "Haut-Uele": 34,
+    "Tshopo": 14,
+    "Other": 2
+   },
+   "components": {
+    "Ituri": 282.4362549800797,
+    "North Kivu": 168.66334661354583,
+    "Haut-Uele": 33.93227091633466,
+    "Tshopo": 13.97211155378486,
+    "Other": 1.99601593625498
+   },
+   "rescale": 0.99800796812749
+  },
+  {
+   "end": "2026-10-23",
+   "national_block": 461,
+   "narr_total": 471,
+   "days_parsed": 7,
+   "raw_counts": {
+    "Ituri": 244,
+    "North Kivu": 195,
+    "Haut-Uele": 25,
+    "Tshopo": 6,
+    "Other": 1
+   },
+   "components": {
+    "Ituri": 238.81953290870487,
+    "North Kivu": 190.85987261146497,
+    "Haut-Uele": 24.469214437367302,
+    "Tshopo": 5.872611464968153,
+    "Other": 0.9787685774946921
+   },
+   "rescale": 0.9787685774946921
+  },
+  {
+   "end": "2026-10-30",
+   "national_block": 538,
+   "narr_total": 535,
+   "days_parsed": 7,
+   "raw_counts": {
+    "Ituri": 245,
+    "North Kivu": 249,
+    "Haut-Uele": 26,
+    "Tshopo": 15,
+    "Other": 0
+   },
+   "components": {
+    "Ituri": 246.37383177570092,
+    "North Kivu": 250.396261682243,
+    "Haut-Uele": 26.145794392523364,
+    "Tshopo": 15.08411214953271,
+    "Other": 0.0
+   },
+   "rescale": 1.005607476635514
+  },
+  {
+   "end": "2026-11-06",
+   "national_block": 464,
+   "narr_total": 386,
+   "days_parsed": 6,
+   "raw_counts": {
+    "Ituri": 179,
+    "North Kivu": 185,
+    "Haut-Uele": 20,
+    "Tshopo": 2,
+    "Other": 0
+   },
+   "components": {
+    "Ituri": 215.17098445595855,
+    "North Kivu": 222.38341968911917,
+    "Haut-Uele": 24.041450777202073,
+    "Tshopo": 2.4041450777202074,
+    "Other": 0.0
+   },
+   "rescale": 1.2020725388601037
+  },
+  {
+   "end": "2026-11-13",
+   "national_block": 438,
+   "narr_total": 437,
+   "days_parsed": 7,
+   "raw_counts": {
+    "Ituri": 240,
+    "North Kivu": 150,
+    "Haut-Uele": 40,
+    "Tshopo": 6,
+    "Other": 1
+   },
+   "components": {
+    "Ituri": 240.5491990846682,
+    "North Kivu": 150.3432494279176,
+    "Haut-Uele": 40.09153318077803,
+    "Tshopo": 6.0137299771167045,
+    "Other": 1.002288329519451
+   },
+   "rescale": 1.002288329519451
+  },
+  {
+   "end": "2026-11-20",
+   "national_block": 446,
+   "narr_total": 446,
+   "days_parsed": 7,
+   "raw_counts": {
+    "Ituri": 198,
+    "North Kivu": 220,
+    "Haut-Uele": 21,
+    "Tshopo": 7,
+    "Other": 0
+   },
+   "components": {
+    "Ituri": 198.0,
+    "North Kivu": 220.0,
+    "Haut-Uele": 21.0,
+    "Tshopo": 7.0,
+    "Other": 0.0
+   },
+   "rescale": 1.0
+  }
+ ],
+ "alignment_free_rate": {
+  "Ituri": {
+   "mean_first10": 30.333333333333332,
+   "mean_last11": 31.272727272727273,
+   "log_per_week": 0.02033277781752494,
+   "n_first": 9,
+   "n_last": 11
+  },
+  "North Kivu": {
+   "mean_first10": 26.333333333333332,
+   "mean_last11": 28.90909090909091,
+   "log_per_week": 0.06221369745526301,
+   "n_first": 9,
+   "n_last": 11
+  },
+  "Haut-Uele": {
+   "mean_first10": 3.888888888888889,
+   "mean_last11": 4.181818181818182,
+   "log_per_week": 0.048415093025020055,
+   "n_first": 9,
+   "n_last": 11
+  },
+  "Tshopo": {
+   "mean_first10": 0.4444444444444444,
+   "mean_last11": 1.0,
+   "log_per_week": 0.5406201441442192,
+   "n_first": 9,
+   "n_last": 11
+  },
+  "Other": {
+   "mean_first10": 0.0,
+   "mean_last11": 0.09090909090909091,
+   "log_per_week": 0.08522224767325666,
+   "n_first": 9,
+   "n_last": 11
+  }
+ },
+ "lab_daily": {
+  "2026-09-19": {
+   "positivity": 0.9620000000000001,
+   "positives": 101,
+   "samples": 105
+  },
+  "2026-09-27": {
+   "positivity": 0.18100000000000002,
+   "positives": 49,
+   "samples": 270
+  },
+  "2026-09-28": {
+   "positivity": 0.145,
+   "positives": 55,
+   "samples": 380
+  },
+  "2026-09-30": {
+   "positivity": 0.16,
+   "positives": 76,
+   "samples": 474
+  },
+  "2026-10-02": {
+   "positivity": 0.204,
+   "positives": 66,
+   "samples": 323
+  },
+  "2026-10-04": {
+   "positivity": 0.17800000000000002,
+   "positives": 59,
+   "samples": 331
+  },
+  "2026-10-05": {
+   "positivity": 0.19899999999999998,
+   "positives": 62,
+   "samples": 311
+  },
+  "2026-10-06": {
+   "positivity": 0.12,
+   "positives": 63,
+   "samples": 523
+  },
+  "2026-10-13": {
+   "positivity": 0.17300000000000001,
+   "positives": 68,
+   "samples": 394
+  },
+  "2026-10-14": {
+   "positivity": 0.128,
+   "positives": 65,
+   "samples": 506
+  },
+  "2026-10-15": {
+   "positivity": 0.154,
+   "positives": 71,
+   "samples": 462
+  },
+  "2026-10-16": {
+   "positivity": 0.14300000000000002,
+   "positives": 65,
+   "samples": 455
+  },
+  "2026-10-17": {
+   "positivity": 0.09699999999999999,
+   "positives": 40,
+   "samples": 411
+  },
+  "2026-10-18": {
+   "positivity": 0.19399999999999998,
+   "positives": 97,
+   "samples": 500
+  },
+  "2026-10-19": {
+   "positivity": 0.165,
+   "positives": 85,
+   "samples": 514
+  },
+  "2026-10-23": {
+   "positivity": 0.133,
+   "positives": 60,
+   "samples": 450
+  },
+  "2026-10-24": {
+   "positivity": 0.172,
+   "positives": 88,
+   "samples": 512
+  },
+  "2026-10-25": {
+   "positivity": 0.201,
+   "positives": 96,
+   "samples": 479
+  },
+  "2026-10-26": {
+   "positivity": 0.214,
+   "positives": 81,
+   "samples": 383
+  },
+  "2026-10-27": {
+   "positivity": 0.11,
+   "positives": 52,
+   "samples": 474
+  },
+  "2026-10-28": {
+   "positivity": 0.16,
+   "positives": 78,
+   "samples": 488
+  },
+  "2026-10-29": {
+   "positivity": 0.179,
+   "positives": 77,
+   "samples": 430
+  },
+  "2026-10-30": {
+   "positivity": 0.14400000000000002,
+   "positives": 63,
+   "samples": 439
+  },
+  "2026-11-01": {
+   "positivity": 0.14,
+   "positives": 65,
+   "samples": 464
+  },
+  "2026-11-03": {
+   "positivity": 0.141,
+   "positives": 62,
+   "samples": 441
+  },
+  "2026-11-05": {
+   "positivity": 0.13699999999999998,
+   "positives": 62,
+   "samples": 454
+  },
+  "2026-11-06": {
+   "positivity": 0.16699999999999998,
+   "positives": 76,
+   "samples": 456
+  },
+  "2026-11-10": {
+   "positivity": 0.11900000000000001,
+   "positives": 72,
+   "samples": 603
+  },
+  "2026-11-11": {
+   "positivity": 0.128,
+   "positives": 83,
+   "samples": 647
+  },
+  "2026-11-12": {
+   "positivity": 0.095,
+   "positives": 57,
+   "samples": 602
+  },
+  "2026-11-13": {
+   "positivity": 0.128,
+   "positives": 62,
+   "samples": 485
+  },
+  "2026-11-14": {
+   "positivity": 0.095,
+   "positives": 60,
+   "samples": 634
+  },
+  "2026-11-15": {
+   "positivity": 0.129,
+   "positives": 56,
+   "samples": 435
+  },
+  "2026-11-16": {
+   "positivity": 0.14800000000000002,
+   "positives": 72,
+   "samples": 488
+  },
+  "2026-11-19": {
+   "positivity": 0.057,
+   "positives": 43,
+   "samples": 753
+  }
+ },
+ "lab_weeks": [
+  {
+   "week_ending": "2026-10-16",
+   "days": 4,
+   "days_parsed": [
+    "2026-10-13",
+    "2026-10-14",
+    "2026-10-15",
+    "2026-10-16"
+   ],
+   "samples_per_day": 454.25,
+   "positivity": 0.14804623004953218,
+   "confirmed_per_day": 71.57142857142857
+  },
+  {
+   "week_ending": "2026-10-23",
+   "days": 4,
+   "days_parsed": [
+    "2026-10-17",
+    "2026-10-18",
+    "2026-10-19",
+    "2026-10-23"
+   ],
+   "samples_per_day": 468.75,
+   "positivity": 0.1504,
+   "confirmed_per_day": 65.85714285714286
+  },
+  {
+   "week_ending": "2026-10-30",
+   "days": 7,
+   "days_parsed": [
+    "2026-10-24",
+    "2026-10-25",
+    "2026-10-26",
+    "2026-10-27",
+    "2026-10-28",
+    "2026-10-29",
+    "2026-10-30"
+   ],
+   "samples_per_day": 457.85714285714283,
+   "positivity": 0.1669266770670827,
+   "confirmed_per_day": 76.85714285714286
+  },
+  {
+   "week_ending": "2026-11-06",
+   "days": 4,
+   "days_parsed": [
+    "2026-11-01",
+    "2026-11-03",
+    "2026-11-05",
+    "2026-11-06"
+   ],
+   "samples_per_day": 453.75,
+   "positivity": 0.14600550964187328,
+   "confirmed_per_day": 66.28571428571429
+  },
+  {
+   "week_ending": "2026-11-13",
+   "days": 4,
+   "days_parsed": [
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12",
+    "2026-11-13"
+   ],
+   "samples_per_day": 584.25,
+   "positivity": 0.11724433033804023,
+   "confirmed_per_day": 62.57142857142857
+  },
+  {
+   "week_ending": "2026-11-20",
+   "days": 4,
+   "days_parsed": [
+    "2026-11-14",
+    "2026-11-15",
+    "2026-11-16",
+    "2026-11-19"
+   ],
+   "samples_per_day": 577.5,
+   "positivity": 0.1,
+   "confirmed_per_day": 63.714285714285715
+  }
+ ],
+ "lab_vs_csv": {
+  "2026-10-13": {
+   "lab_positives": 68,
+   "csv_daily": 68,
+   "agree": true
+  },
+  "2026-10-14": {
+   "lab_positives": 65,
+   "csv_daily": 65,
+   "agree": true
+  },
+  "2026-10-15": {
+   "lab_positives": 71,
+   "csv_daily": 71,
+   "agree": true
+  },
+  "2026-10-16": {
+   "lab_positives": 65,
+   "csv_daily": 67,
+   "agree": false
+  },
+  "2026-10-17": {
+   "lab_positives": 40,
+   "csv_daily": 40,
+   "agree": true
+  },
+  "2026-10-18": {
+   "lab_positives": 97,
+   "csv_daily": 97,
+   "agree": true
+  },
+  "2026-10-19": {
+   "lab_positives": 85,
+   "csv_daily": 85,
+   "agree": true
+  },
+  "2026-10-23": {
+   "lab_positives": 60,
+   "csv_daily": 60,
+   "agree": true
+  },
+  "2026-10-24": {
+   "lab_positives": 88,
+   "csv_daily": 88,
+   "agree": true
+  },
+  "2026-10-25": {
+   "lab_positives": 96,
+   "csv_daily": 96,
+   "agree": true
+  },
+  "2026-10-26": {
+   "lab_positives": 81,
+   "csv_daily": 81,
+   "agree": true
+  },
+  "2026-10-27": {
+   "lab_positives": 52,
+   "csv_daily": 52,
+   "agree": true
+  },
+  "2026-10-28": {
+   "lab_positives": 78,
+   "csv_daily": 81,
+   "agree": false
+  },
+  "2026-10-29": {
+   "lab_positives": 77,
+   "csv_daily": 77,
+   "agree": true
+  },
+  "2026-10-30": {
+   "lab_positives": 63,
+   "csv_daily": 63,
+   "agree": true
+  },
+  "2026-11-01": {
+   "lab_positives": 65,
+   "csv_daily": 65,
+   "agree": true
+  },
+  "2026-11-03": {
+   "lab_positives": 62,
+   "csv_daily": null,
+   "agree": false
+  },
+  "2026-11-05": {
+   "lab_positives": 62,
+   "csv_daily": 62,
+   "agree": true
+  },
+  "2026-11-06": {
+   "lab_positives": 76,
+   "csv_daily": 75,
+   "agree": false
+  },
+  "2026-11-10": {
+   "lab_positives": 72,
+   "csv_daily": 72,
+   "agree": true
+  },
+  "2026-11-11": {
+   "lab_positives": 83,
+   "csv_daily": 83,
+   "agree": true
+  },
+  "2026-11-12": {
+   "lab_positives": 57,
+   "csv_daily": 57,
+   "agree": true
+  },
+  "2026-11-13": {
+   "lab_positives": 62,
+   "csv_daily": 62,
+   "agree": true
+  },
+  "2026-11-14": {
+   "lab_positives": 60,
+   "csv_daily": 60,
+   "agree": true
+  },
+  "2026-11-15": {
+   "lab_positives": 56,
+   "csv_daily": 56,
+   "agree": true
+  },
+  "2026-11-16": {
+   "lab_positives": 72,
+   "csv_daily": 72,
+   "agree": true
+  },
+  "2026-11-19": {
+   "lab_positives": 43,
+   "csv_daily": 43,
+   "agree": true
+  }
+ },
+ "isolation_weeks": [
+  {
+   "week_ending": "2026-10-16",
+   "n_days": 7,
+   "mean_in_isolation": 914.0
+  },
+  {
+   "week_ending": "2026-10-23",
+   "n_days": 7,
+   "mean_in_isolation": 1024.4285714285713
+  },
+  {
+   "week_ending": "2026-10-30",
+   "n_days": 6,
+   "mean_in_isolation": 1016.3333333333334
+  },
+  {
+   "week_ending": "2026-11-06",
+   "n_days": 6,
+   "mean_in_isolation": 1009.8333333333334
+  },
+  {
+   "week_ending": "2026-11-13",
+   "n_days": 7,
+   "mean_in_isolation": 1125.2857142857142
+  },
+  {
+   "week_ending": "2026-11-20",
+   "n_days": 7,
+   "mean_in_isolation": 1812.142857142857
+  }
+ ],
+ "contact_followup_daily": {
+  "2026-10-24": {
+   "under_followup": 37552,
+   "seen": 32697,
+   "rate": 0.871
+  },
+  "2026-10-25": {
+   "under_followup": 19853,
+   "seen": 16205,
+   "rate": 0.816
+  },
+  "2026-10-26": {
+   "under_followup": 34935,
+   "seen": 29528,
+   "rate": 0.845
+  },
+  "2026-10-27": {
+   "under_followup": 38538,
+   "seen": 32930,
+   "rate": 0.8540000000000001
+  },
+  "2026-10-28": {
+   "under_followup": 36095,
+   "seen": 31489,
+   "rate": 0.872
+  },
+  "2026-10-29": {
+   "under_followup": 37367,
+   "seen": 31573,
+   "rate": 0.845
+  },
+  "2026-10-30": {
+   "under_followup": 37674,
+   "seen": 32306,
+   "rate": 0.858
+  },
+  "2026-10-31": {
+   "under_followup": 36517,
+   "seen": 31621,
+   "rate": 0.866
+  },
+  "2026-11-01": {
+   "under_followup": 36126,
+   "seen": 30362,
+   "rate": 0.84
+  },
+  "2026-11-03": {
+   "under_followup": 39667,
+   "seen": 33281,
+   "rate": 0.8390000000000001
+  },
+  "2026-11-04": {
+   "under_followup": 37364,
+   "seen": 30882,
+   "rate": 0.8270000000000001
+  },
+  "2026-11-05": {
+   "under_followup": 38054,
+   "seen": 31419,
+   "rate": 0.826
+  },
+  "2026-11-06": {
+   "under_followup": 33053,
+   "seen": 24930,
+   "rate": 0.754
+  },
+  "2026-11-10": {
+   "under_followup": 36863,
+   "seen": 31528,
+   "rate": 0.855
+  },
+  "2026-11-11": {
+   "under_followup": 38645,
+   "seen": 31255,
+   "rate": 0.809
+  },
+  "2026-11-12": {
+   "under_followup": 36990,
+   "seen": 30557,
+   "rate": 0.826
+  },
+  "2026-11-13": {
+   "under_followup": 33828,
+   "seen": 28356,
+   "rate": 0.838
+  },
+  "2026-11-14": {
+   "under_followup": 25864,
+   "seen": 21492,
+   "rate": 0.831
+  },
+  "2026-11-15": {
+   "under_followup": 35559,
+   "seen": 30243,
+   "rate": 0.851
+  },
+  "2026-11-16": {
+   "under_followup": 35570,
+   "seen": 29015,
+   "rate": 0.816
+  },
+  "2026-11-17": {
+   "under_followup": 33019,
+   "seen": 27278,
+   "rate": 0.826
+  },
+  "2026-11-19": {
+   "under_followup": 29891,
+   "seen": 25501,
+   "rate": 0.853
+  },
+  "2026-11-20": {
+   "under_followup": 35643,
+   "seen": 28945,
+   "rate": 0.812
+  }
+ },
+ "contact_followup_weeks": [
+  {
+   "week_ending": "2026-10-30",
+   "days": 7,
+   "mean_rate": 0.8515714285714286,
+   "mean_under_followup": 34573.42857142857
+  },
+  {
+   "week_ending": "2026-11-06",
+   "days": 6,
+   "mean_rate": 0.8253333333333334,
+   "mean_under_followup": 36796.833333333336
+  },
+  {
+   "week_ending": "2026-11-13",
+   "days": 4,
+   "mean_rate": 0.832,
+   "mean_under_followup": 36581.5
+  },
+  {
+   "week_ending": "2026-11-20",
+   "days": 6,
+   "mean_rate": 0.8315,
+   "mean_under_followup": 32591.0
+  }
+ ],
+ "scores": [
+  {
+   "file": "2026-07-28_full.csv",
+   "forecast_date": "2026-07-28",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+1",
+   "horizon_date": "2026-08-02",
+   "observed": 602,
+   "partial_fraction": 1.0,
+   "median": 877.0,
+   "log_ratio": -0.37624954706336206,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-07-28_full.csv",
+   "forecast_date": "2026-07-28",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+2",
+   "horizon_date": "2026-08-09",
+   "observed": 579,
+   "partial_fraction": 1.0,
+   "median": 926.0,
+   "log_ratio": -0.4695717570731842,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-07-28_full.csv",
+   "forecast_date": "2026-07-28",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+3",
+   "horizon_date": "2026-08-16",
+   "observed": 640,
+   "partial_fraction": 1.0,
+   "median": 1044.0,
+   "log_ratio": -0.48934659208886655,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-07-28_full.csv",
+   "forecast_date": "2026-07-28",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+4",
+   "horizon_date": "2026-08-23",
+   "observed": 563,
+   "partial_fraction": 1.0,
+   "median": 1146.0,
+   "log_ratio": -0.7107532691349946,
+   "in50": false,
+   "in90": false
+  },
+  {
+   "file": "2026-07-28_full.csv",
+   "forecast_date": "2026-07-28",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+1",
+   "horizon_date": "2026-08-02",
+   "observed": 3802,
+   "partial_fraction": 1.0,
+   "median": 4077.0,
+   "log_ratio": -0.06983417977087888,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-07-28_full.csv",
+   "forecast_date": "2026-07-28",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+2",
+   "horizon_date": "2026-08-09",
+   "observed": 4381,
+   "partial_fraction": 1.0,
+   "median": 5003.0,
+   "log_ratio": -0.13276072367430658,
+   "in50": false,
+   "in90": false
+  },
+  {
+   "file": "2026-07-28_full.csv",
+   "forecast_date": "2026-07-28",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+3",
+   "horizon_date": "2026-08-16",
+   "observed": 5021,
+   "partial_fraction": 1.0,
+   "median": 6047.0,
+   "log_ratio": -0.18593316423850734,
+   "in50": false,
+   "in90": false
+  },
+  {
+   "file": "2026-07-28_full.csv",
+   "forecast_date": "2026-07-28",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+4",
+   "horizon_date": "2026-08-23",
+   "observed": 5584,
+   "partial_fraction": 1.0,
+   "median": 7193.0,
+   "log_ratio": -0.25320296542514775,
+   "in50": false,
+   "in90": false
+  },
+  {
+   "file": "2026-07-28_full.csv",
+   "forecast_date": "2026-07-28",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+1",
+   "horizon_date": "2026-08-02",
+   "observed": 302,
+   "partial_fraction": 1.0,
+   "median": 473.0,
+   "log_ratio": -0.4486683711170633,
+   "in50": false,
+   "in90": false
+  },
+  {
+   "file": "2026-07-28_full.csv",
+   "forecast_date": "2026-07-28",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+2",
+   "horizon_date": "2026-08-09",
+   "observed": 304,
+   "partial_fraction": 1.0,
+   "median": 485.0,
+   "log_ratio": -0.4671211895312615,
+   "in50": false,
+   "in90": false
+  },
+  {
+   "file": "2026-07-28_full.csv",
+   "forecast_date": "2026-07-28",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+3",
+   "horizon_date": "2026-08-16",
+   "observed": 367,
+   "partial_fraction": 1.0,
+   "median": 554.0,
+   "log_ratio": -0.41180283869271356,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-07-28_full.csv",
+   "forecast_date": "2026-07-28",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+4",
+   "horizon_date": "2026-08-23",
+   "observed": 302,
+   "partial_fraction": 1.0,
+   "median": 602.0,
+   "log_ratio": -0.6898304279339514,
+   "in50": false,
+   "in90": false
+  },
+  {
+   "file": "2026-07-28_full.csv",
+   "forecast_date": "2026-07-28",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+1",
+   "horizon_date": "2026-08-02",
+   "observed": 1707,
+   "partial_fraction": 1.0,
+   "median": 1878.0,
+   "log_ratio": -0.09546993697376763,
+   "in50": false,
+   "in90": false
+  },
+  {
+   "file": "2026-07-28_full.csv",
+   "forecast_date": "2026-07-28",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+2",
+   "horizon_date": "2026-08-09",
+   "observed": 2011,
+   "partial_fraction": 1.0,
+   "median": 2363.0,
+   "log_ratio": -0.16129988741425583,
+   "in50": false,
+   "in90": false
+  },
+  {
+   "file": "2026-07-28_full.csv",
+   "forecast_date": "2026-07-28",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+3",
+   "horizon_date": "2026-08-16",
+   "observed": 2378,
+   "partial_fraction": 1.0,
+   "median": 2917.0,
+   "log_ratio": -0.20429589261699424,
+   "in50": false,
+   "in90": false
+  },
+  {
+   "file": "2026-07-28_full.csv",
+   "forecast_date": "2026-07-28",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+4",
+   "horizon_date": "2026-08-23",
+   "observed": 2680,
+   "partial_fraction": 1.0,
+   "median": 3519.0,
+   "log_ratio": -0.2723600638166828,
+   "in50": false,
+   "in90": false
+  },
+  {
+   "file": "2026-08-04_full.csv",
+   "forecast_date": "2026-08-04",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+1",
+   "horizon_date": "2026-08-09",
+   "observed": 579,
+   "partial_fraction": 1.0,
+   "median": 472.0,
+   "log_ratio": 0.20432349198743982,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-08-04_full.csv",
+   "forecast_date": "2026-08-04",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+2",
+   "horizon_date": "2026-08-16",
+   "observed": 640,
+   "partial_fraction": 1.0,
+   "median": 471.0,
+   "log_ratio": 0.30661008233729975,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-08-04_full.csv",
+   "forecast_date": "2026-08-04",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+3",
+   "horizon_date": "2026-08-23",
+   "observed": 563,
+   "partial_fraction": 1.0,
+   "median": 459.0,
+   "log_ratio": 0.2042294180791452,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-08-04_full.csv",
+   "forecast_date": "2026-08-04",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+4",
+   "horizon_date": "2026-08-30",
+   "observed": 516,
+   "partial_fraction": 1.0,
+   "median": 446.0,
+   "log_ratio": 0.14578781346149866,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-08-04_full.csv",
+   "forecast_date": "2026-08-04",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+1",
+   "horizon_date": "2026-08-09",
+   "observed": 4381,
+   "partial_fraction": 1.0,
+   "median": 4274.0,
+   "log_ratio": 0.0247268519348056,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-08-04_full.csv",
+   "forecast_date": "2026-08-04",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+2",
+   "horizon_date": "2026-08-16",
+   "observed": 5021,
+   "partial_fraction": 1.0,
+   "median": 4745.0,
+   "log_ratio": 0.05653768499067726,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-08-04_full.csv",
+   "forecast_date": "2026-08-04",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+3",
+   "horizon_date": "2026-08-23",
+   "observed": 5584,
+   "partial_fraction": 1.0,
+   "median": 5204.0,
+   "log_ratio": 0.07047780480981257,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-08-04_full.csv",
+   "forecast_date": "2026-08-04",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+4",
+   "horizon_date": "2026-08-30",
+   "observed": 6100,
+   "partial_fraction": 1.0,
+   "median": 5650.0,
+   "log_ratio": 0.07663322602091589,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-08-04_full.csv",
+   "forecast_date": "2026-08-04",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+1",
+   "horizon_date": "2026-08-09",
+   "observed": 304,
+   "partial_fraction": 1.0,
+   "median": 258.0,
+   "log_ratio": 0.16406811648460434,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-08-04_full.csv",
+   "forecast_date": "2026-08-04",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+2",
+   "horizon_date": "2026-08-16",
+   "observed": 367,
+   "partial_fraction": 1.0,
+   "median": 241.0,
+   "log_ratio": 0.4205649145639152,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-08-04_full.csv",
+   "forecast_date": "2026-08-04",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+3",
+   "horizon_date": "2026-08-23",
+   "observed": 302,
+   "partial_fraction": 1.0,
+   "median": 238.0,
+   "log_ratio": 0.2381563437033949,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-08-04_full.csv",
+   "forecast_date": "2026-08-04",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+4",
+   "horizon_date": "2026-08-30",
+   "observed": 270,
+   "partial_fraction": 1.0,
+   "median": 232.0,
+   "log_ratio": 0.15168458733206475,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-08-04_full.csv",
+   "forecast_date": "2026-08-04",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+1",
+   "horizon_date": "2026-08-09",
+   "observed": 2011,
+   "partial_fraction": 1.0,
+   "median": 1965.0,
+   "log_ratio": 0.023139865469290533,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-08-04_full.csv",
+   "forecast_date": "2026-08-04",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+2",
+   "horizon_date": "2026-08-16",
+   "observed": 2378,
+   "partial_fraction": 1.0,
+   "median": 2206.0,
+   "log_ratio": 0.0750788774372794,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-08-04_full.csv",
+   "forecast_date": "2026-08-04",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+3",
+   "horizon_date": "2026-08-23",
+   "observed": 2680,
+   "partial_fraction": 1.0,
+   "median": 2444.0,
+   "log_ratio": 0.09218075321341643,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-08-04_full.csv",
+   "forecast_date": "2026-08-04",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+4",
+   "horizon_date": "2026-08-30",
+   "observed": 2950,
+   "partial_fraction": 1.0,
+   "median": 2676.0,
+   "log_ratio": 0.09748202808574648,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-08-11_full.csv",
+   "forecast_date": "2026-08-11",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+1",
+   "horizon_date": "2026-08-16",
+   "observed": 812,
+   "partial_fraction": 1.0,
+   "median": 676.0,
+   "log_ratio": 0.1833072641187138,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-08-11_full.csv",
+   "forecast_date": "2026-08-11",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+2",
+   "horizon_date": "2026-08-23",
+   "observed": 563,
+   "partial_fraction": 1.0,
+   "median": 546.0,
+   "log_ratio": 0.030660652394785232,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-08-11_full.csv",
+   "forecast_date": "2026-08-11",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+3",
+   "horizon_date": "2026-08-30",
+   "observed": 516,
+   "partial_fraction": 1.0,
+   "median": 534.0,
+   "log_ratio": -0.034289073478632075,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-08-11_full.csv",
+   "forecast_date": "2026-08-11",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+4",
+   "horizon_date": "2026-09-06",
+   "observed": 586,
+   "partial_fraction": 1.0,
+   "median": 532.0,
+   "log_ratio": 0.0966763002353682,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-08-11_full.csv",
+   "forecast_date": "2026-08-11",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+1",
+   "horizon_date": "2026-08-16",
+   "observed": 5021,
+   "partial_fraction": 1.0,
+   "median": 4885.0,
+   "log_ratio": 0.027459831557822327,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-08-11_full.csv",
+   "forecast_date": "2026-08-11",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+2",
+   "horizon_date": "2026-08-23",
+   "observed": 5584,
+   "partial_fraction": 1.0,
+   "median": 5431.0,
+   "log_ratio": 0.027782086407363182,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-08-11_full.csv",
+   "forecast_date": "2026-08-11",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+3",
+   "horizon_date": "2026-08-30",
+   "observed": 6100,
+   "partial_fraction": 1.0,
+   "median": 5965.0,
+   "log_ratio": 0.022379715629386236,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-08-11_full.csv",
+   "forecast_date": "2026-08-11",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+4",
+   "horizon_date": "2026-09-06",
+   "observed": 6686,
+   "partial_fraction": 1.0,
+   "median": 6497.0,
+   "log_ratio": 0.02867525609951301,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-08-11_full.csv",
+   "forecast_date": "2026-08-11",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+1",
+   "horizon_date": "2026-08-16",
+   "observed": 462,
+   "partial_fraction": 1.0,
+   "median": 357.0,
+   "log_ratio": 0.25782910930209985,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-08-11_full.csv",
+   "forecast_date": "2026-08-11",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+2",
+   "horizon_date": "2026-08-23",
+   "observed": 302,
+   "partial_fraction": 1.0,
+   "median": 280.0,
+   "log_ratio": 0.07563741420561998,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-08-11_full.csv",
+   "forecast_date": "2026-08-11",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+3",
+   "horizon_date": "2026-08-30",
+   "observed": 270,
+   "partial_fraction": 1.0,
+   "median": 281.0,
+   "log_ratio": -0.03993271033537099,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-08-11_full.csv",
+   "forecast_date": "2026-08-11",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+4",
+   "horizon_date": "2026-09-06",
+   "observed": 276,
+   "partial_fraction": 1.0,
+   "median": 279.0,
+   "log_ratio": -0.010810916104215617,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-08-11_full.csv",
+   "forecast_date": "2026-08-11",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+1",
+   "horizon_date": "2026-08-16",
+   "observed": 2378,
+   "partial_fraction": 1.0,
+   "median": 2273.0,
+   "log_ratio": 0.04515925339818393,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-08-11_full.csv",
+   "forecast_date": "2026-08-11",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+2",
+   "horizon_date": "2026-08-23",
+   "observed": 2680,
+   "partial_fraction": 1.0,
+   "median": 2553.0,
+   "log_ratio": 0.04854765626341856,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-08-11_full.csv",
+   "forecast_date": "2026-08-11",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+3",
+   "horizon_date": "2026-08-30",
+   "observed": 2950,
+   "partial_fraction": 1.0,
+   "median": 2834.0,
+   "log_ratio": 0.040116029083239656,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-08-11_full.csv",
+   "forecast_date": "2026-08-11",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+4",
+   "horizon_date": "2026-09-06",
+   "observed": 3226,
+   "partial_fraction": 1.0,
+   "median": 3113.0,
+   "log_ratio": 0.035656088243546095,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-08-18_full.csv",
+   "forecast_date": "2026-08-18",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+1",
+   "horizon_date": "2026-08-23",
+   "observed": 639,
+   "partial_fraction": 1.0,
+   "median": 803.0,
+   "log_ratio": -0.2284502595692269,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-08-18_full.csv",
+   "forecast_date": "2026-08-18",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+2",
+   "horizon_date": "2026-08-30",
+   "observed": 516,
+   "partial_fraction": 1.0,
+   "median": 778.0,
+   "log_ratio": -0.4106197586968289,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-08-18_full.csv",
+   "forecast_date": "2026-08-18",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+3",
+   "horizon_date": "2026-09-06",
+   "observed": 586,
+   "partial_fraction": 1.0,
+   "median": 814.0,
+   "log_ratio": -0.3286405764255277,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-08-18_full.csv",
+   "forecast_date": "2026-08-18",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+4",
+   "horizon_date": "2026-09-13",
+   "observed": 572,
+   "partial_fraction": 1.0,
+   "median": 853.0,
+   "log_ratio": -0.39962055611188113,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-08-18_full.csv",
+   "forecast_date": "2026-08-18",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+1",
+   "horizon_date": "2026-08-23",
+   "observed": 5584,
+   "partial_fraction": 1.0,
+   "median": 5748.0,
+   "log_ratio": -0.028946602756707178,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-08-18_full.csv",
+   "forecast_date": "2026-08-18",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+2",
+   "horizon_date": "2026-08-30",
+   "observed": 6100,
+   "partial_fraction": 1.0,
+   "median": 6526.0,
+   "log_ratio": -0.06750542699186333,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-08-18_full.csv",
+   "forecast_date": "2026-08-18",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+3",
+   "horizon_date": "2026-09-06",
+   "observed": 6686,
+   "partial_fraction": 1.0,
+   "median": 7340.0,
+   "log_ratio": -0.0933230546285174,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-08-18_full.csv",
+   "forecast_date": "2026-08-18",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+4",
+   "horizon_date": "2026-09-13",
+   "observed": 7258,
+   "partial_fraction": 1.0,
+   "median": 8193.0,
+   "log_ratio": -0.12117582236879904,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-08-18_full.csv",
+   "forecast_date": "2026-08-18",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+1",
+   "horizon_date": "2026-08-23",
+   "observed": 355,
+   "partial_fraction": 1.0,
+   "median": 436.0,
+   "log_ratio": -0.2055244538736186,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-08-18_full.csv",
+   "forecast_date": "2026-08-18",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+2",
+   "horizon_date": "2026-08-30",
+   "observed": 270,
+   "partial_fraction": 1.0,
+   "median": 416.0,
+   "log_ratio": -0.4322633012628885,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-08-18_full.csv",
+   "forecast_date": "2026-08-18",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+3",
+   "horizon_date": "2026-09-06",
+   "observed": 276,
+   "partial_fraction": 1.0,
+   "median": 444.0,
+   "log_ratio": -0.4754236967150748,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-08-18_full.csv",
+   "forecast_date": "2026-08-18",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+4",
+   "horizon_date": "2026-09-13",
+   "observed": 284,
+   "partial_fraction": 1.0,
+   "median": 466.0,
+   "log_ratio": -0.49521139596443986,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-08-18_full.csv",
+   "forecast_date": "2026-08-18",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+1",
+   "horizon_date": "2026-08-23",
+   "observed": 2680,
+   "partial_fraction": 1.0,
+   "median": 2761.0,
+   "log_ratio": -0.029776138425252043,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-08-18_full.csv",
+   "forecast_date": "2026-08-18",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+2",
+   "horizon_date": "2026-08-30",
+   "observed": 2950,
+   "partial_fraction": 1.0,
+   "median": 3177.0,
+   "log_ratio": -0.07413218493565066,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-08-18_full.csv",
+   "forecast_date": "2026-08-18",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+3",
+   "horizon_date": "2026-09-06",
+   "observed": 3226,
+   "partial_fraction": 1.0,
+   "median": 3621.0,
+   "log_ratio": -0.11550725108048701,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-08-18_full.csv",
+   "forecast_date": "2026-08-18",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+4",
+   "horizon_date": "2026-09-13",
+   "observed": 3510,
+   "partial_fraction": 1.0,
+   "median": 4087.0,
+   "log_ratio": -0.15219516710436584,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-08-25_full.csv",
+   "forecast_date": "2026-08-25",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+1",
+   "horizon_date": "2026-08-30",
+   "observed": 586,
+   "partial_fraction": 1.0,
+   "median": 636.0,
+   "log_ratio": -0.08187877376310951,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-08-25_full.csv",
+   "forecast_date": "2026-08-25",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+2",
+   "horizon_date": "2026-09-06",
+   "observed": 586,
+   "partial_fraction": 1.0,
+   "median": 552.0,
+   "log_ratio": 0.05977174329991735,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-08-25_full.csv",
+   "forecast_date": "2026-08-25",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+3",
+   "horizon_date": "2026-09-13",
+   "observed": 572,
+   "partial_fraction": 1.0,
+   "median": 528.0,
+   "log_ratio": 0.08004270767353636,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-08-25_full.csv",
+   "forecast_date": "2026-08-25",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+4",
+   "horizon_date": "2026-09-20",
+   "observed": 475,
+   "partial_fraction": 1.0,
+   "median": 512.0,
+   "log_ratio": -0.07500982100486657,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-08-25_full.csv",
+   "forecast_date": "2026-08-25",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+1",
+   "horizon_date": "2026-08-30",
+   "observed": 6100,
+   "partial_fraction": 1.0,
+   "median": 6150.0,
+   "log_ratio": -0.008163310639160981,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-08-25_full.csv",
+   "forecast_date": "2026-08-25",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+2",
+   "horizon_date": "2026-09-06",
+   "observed": 6686,
+   "partial_fraction": 1.0,
+   "median": 6702.0,
+   "log_ratio": -0.002390201317211829,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-08-25_full.csv",
+   "forecast_date": "2026-08-25",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+3",
+   "horizon_date": "2026-09-13",
+   "observed": 7258,
+   "partial_fraction": 1.0,
+   "median": 7230.0,
+   "log_ratio": 0.0038652726202052577,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-08-25_full.csv",
+   "forecast_date": "2026-08-25",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+4",
+   "horizon_date": "2026-09-20",
+   "observed": 7733,
+   "partial_fraction": 1.0,
+   "median": 7742.0,
+   "log_ratio": -0.001163166528557992,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-08-25_full.csv",
+   "forecast_date": "2026-08-25",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+1",
+   "horizon_date": "2026-08-30",
+   "observed": 308,
+   "partial_fraction": 1.0,
+   "median": 341.0,
+   "log_ratio": -0.10178269430994236,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-08-25_full.csv",
+   "forecast_date": "2026-08-25",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+2",
+   "horizon_date": "2026-09-06",
+   "observed": 276,
+   "partial_fraction": 1.0,
+   "median": 322.0,
+   "log_ratio": -0.15415067982725836,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-08-25_full.csv",
+   "forecast_date": "2026-08-25",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+3",
+   "horizon_date": "2026-09-13",
+   "observed": 284,
+   "partial_fraction": 1.0,
+   "median": 298.0,
+   "log_ratio": -0.04811924834419846,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-08-25_full.csv",
+   "forecast_date": "2026-08-25",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+4",
+   "horizon_date": "2026-09-20",
+   "observed": 222,
+   "partial_fraction": 1.0,
+   "median": 288.0,
+   "log_ratio": -0.2602830982636664,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-08-25_full.csv",
+   "forecast_date": "2026-08-25",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+1",
+   "horizon_date": "2026-08-30",
+   "observed": 2950,
+   "partial_fraction": 1.0,
+   "median": 2983.0,
+   "log_ratio": -0.011124335180883052,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-08-25_full.csv",
+   "forecast_date": "2026-08-25",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+2",
+   "horizon_date": "2026-09-06",
+   "observed": 3226,
+   "partial_fraction": 1.0,
+   "median": 3305.0,
+   "log_ratio": -0.024193493600632502,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-08-25_full.csv",
+   "forecast_date": "2026-08-25",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+3",
+   "horizon_date": "2026-09-13",
+   "observed": 3510,
+   "partial_fraction": 1.0,
+   "median": 3603.0,
+   "log_ratio": -0.026150794288181747,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-08-25_full.csv",
+   "forecast_date": "2026-08-25",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+4",
+   "horizon_date": "2026-09-20",
+   "observed": 3732,
+   "partial_fraction": 1.0,
+   "median": 3891.0,
+   "log_ratio": -0.041721911017319105,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-09-01_full.csv",
+   "forecast_date": "2026-09-01",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+1",
+   "horizon_date": "2026-09-06",
+   "observed": 586,
+   "partial_fraction": 1.0,
+   "median": 479.0,
+   "log_ratio": 0.20161919216609736,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-09-01_full.csv",
+   "forecast_date": "2026-09-01",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+2",
+   "horizon_date": "2026-09-13",
+   "observed": 572,
+   "partial_fraction": 1.0,
+   "median": 459.0,
+   "log_ratio": 0.2200887813192528,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-09-01_full.csv",
+   "forecast_date": "2026-09-01",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+3",
+   "horizon_date": "2026-09-20",
+   "observed": 475,
+   "partial_fraction": 1.0,
+   "median": 433.0,
+   "log_ratio": 0.09257707603215133,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-09-01_full.csv",
+   "forecast_date": "2026-09-01",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+4",
+   "horizon_date": "2026-09-27",
+   "observed": 383,
+   "partial_fraction": 1.0,
+   "median": 413.0,
+   "log_ratio": -0.07541260378038675,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-09-01_full.csv",
+   "forecast_date": "2026-09-01",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+1",
+   "horizon_date": "2026-09-06",
+   "observed": 6686,
+   "partial_fraction": 1.0,
+   "median": 6579.0,
+   "log_ratio": 0.016133029894046084,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-09-01_full.csv",
+   "forecast_date": "2026-09-01",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+2",
+   "horizon_date": "2026-09-13",
+   "observed": 7258,
+   "partial_fraction": 1.0,
+   "median": 7038.0,
+   "log_ratio": 0.030780269891485173,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-09-01_full.csv",
+   "forecast_date": "2026-09-01",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+3",
+   "horizon_date": "2026-09-20",
+   "observed": 7733,
+   "partial_fraction": 1.0,
+   "median": 7471.0,
+   "log_ratio": 0.03446802663323414,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-09-01_full.csv",
+   "forecast_date": "2026-09-01",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+4",
+   "horizon_date": "2026-09-27",
+   "observed": 8116,
+   "partial_fraction": 1.0,
+   "median": 7884.0,
+   "log_ratio": 0.029002032673094646,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-09-01_full.csv",
+   "forecast_date": "2026-09-01",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+1",
+   "horizon_date": "2026-09-06",
+   "observed": 276,
+   "partial_fraction": 1.0,
+   "median": 260.0,
+   "log_ratio": 0.05971923470162228,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-09-01_full.csv",
+   "forecast_date": "2026-09-01",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+2",
+   "horizon_date": "2026-09-13",
+   "observed": 284,
+   "partial_fraction": 1.0,
+   "median": 247.0,
+   "log_ratio": 0.1395859015332288,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-09-01_full.csv",
+   "forecast_date": "2026-09-01",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+3",
+   "horizon_date": "2026-09-20",
+   "observed": 222,
+   "partial_fraction": 1.0,
+   "median": 234.0,
+   "log_ratio": -0.05264373348542203,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-09-01_full.csv",
+   "forecast_date": "2026-09-01",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+4",
+   "horizon_date": "2026-09-27",
+   "observed": 192,
+   "partial_fraction": 1.0,
+   "median": 223.0,
+   "log_ratio": -0.14967639943233715,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-09-01_full.csv",
+   "forecast_date": "2026-09-01",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+1",
+   "horizon_date": "2026-09-06",
+   "observed": 3226,
+   "partial_fraction": 1.0,
+   "median": 3210.0,
+   "log_ratio": 0.004972042561092535,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-09-01_full.csv",
+   "forecast_date": "2026-09-01",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+2",
+   "horizon_date": "2026-09-13",
+   "observed": 3510,
+   "partial_fraction": 1.0,
+   "median": 3457.0,
+   "log_ratio": 0.015214876538286995,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-09-01_full.csv",
+   "forecast_date": "2026-09-01",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+3",
+   "horizon_date": "2026-09-20",
+   "observed": 3732,
+   "partial_fraction": 1.0,
+   "median": 3691.0,
+   "log_ratio": 0.011046858937235957,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-09-01_full.csv",
+   "forecast_date": "2026-09-01",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+4",
+   "horizon_date": "2026-09-27",
+   "observed": 3924,
+   "partial_fraction": 1.0,
+   "median": 3914.0,
+   "log_ratio": 0.002551672729232056,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-09-08_full.csv",
+   "forecast_date": "2026-09-08",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+1",
+   "horizon_date": "2026-09-13",
+   "observed": 654,
+   "partial_fraction": 1.0,
+   "median": 635.0,
+   "log_ratio": 0.02948235256450696,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-09-08_full.csv",
+   "forecast_date": "2026-09-08",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+2",
+   "horizon_date": "2026-09-20",
+   "observed": 475,
+   "partial_fraction": 1.0,
+   "median": 574.0,
+   "log_ratio": -0.18931459228492525,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-09-08_full.csv",
+   "forecast_date": "2026-09-08",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+3",
+   "horizon_date": "2026-09-27",
+   "observed": 383,
+   "partial_fraction": 1.0,
+   "median": 580.0,
+   "log_ratio": -0.41499311435981895,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-09-08_full.csv",
+   "forecast_date": "2026-09-08",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+4",
+   "horizon_date": "2026-10-04",
+   "observed": 487,
+   "partial_fraction": 1.0,
+   "median": 590.0,
+   "log_ratio": -0.19185841381717536,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-09-08_full.csv",
+   "forecast_date": "2026-09-08",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+1",
+   "horizon_date": "2026-09-13",
+   "observed": 7258,
+   "partial_fraction": 1.0,
+   "median": 7239.0,
+   "log_ratio": 0.002621233479874287,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-09-08_full.csv",
+   "forecast_date": "2026-09-08",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+2",
+   "horizon_date": "2026-09-20",
+   "observed": 7733,
+   "partial_fraction": 1.0,
+   "median": 7813.0,
+   "log_ratio": -0.010292127387708832,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-09-08_full.csv",
+   "forecast_date": "2026-09-08",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+3",
+   "horizon_date": "2026-09-27",
+   "observed": 8116,
+   "partial_fraction": 1.0,
+   "median": 8393.0,
+   "log_ratio": -0.03356060313712214,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-09-08_full.csv",
+   "forecast_date": "2026-09-08",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+4",
+   "horizon_date": "2026-10-04",
+   "observed": 8603,
+   "partial_fraction": 1.0,
+   "median": 8983.0,
+   "log_ratio": -0.043222922607858524,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-09-08_full.csv",
+   "forecast_date": "2026-09-08",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+1",
+   "horizon_date": "2026-09-13",
+   "observed": 335,
+   "partial_fraction": 1.0,
+   "median": 306.0,
+   "log_ratio": 0.09054542987268575,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-09-08_full.csv",
+   "forecast_date": "2026-09-08",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+2",
+   "horizon_date": "2026-09-20",
+   "observed": 222,
+   "partial_fraction": 1.0,
+   "median": 281.0,
+   "log_ratio": -0.2356772874614663,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-09-08_full.csv",
+   "forecast_date": "2026-09-08",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+3",
+   "horizon_date": "2026-09-27",
+   "observed": 192,
+   "partial_fraction": 1.0,
+   "median": 287.0,
+   "log_ratio": -0.40198684373183946,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-09-08_full.csv",
+   "forecast_date": "2026-09-08",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+4",
+   "horizon_date": "2026-10-04",
+   "observed": 224,
+   "partial_fraction": 1.0,
+   "median": 293.0,
+   "log_ratio": -0.2685265571620274,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-09-08_full.csv",
+   "forecast_date": "2026-09-08",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+1",
+   "horizon_date": "2026-09-13",
+   "observed": 3510,
+   "partial_fraction": 1.0,
+   "median": 3481.0,
+   "log_ratio": 0.00829642864847268,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-09-08_full.csv",
+   "forecast_date": "2026-09-08",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+2",
+   "horizon_date": "2026-09-20",
+   "observed": 3732,
+   "partial_fraction": 1.0,
+   "median": 3762.0,
+   "log_ratio": -0.008006447893741256,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-09-08_full.csv",
+   "forecast_date": "2026-09-08",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+3",
+   "horizon_date": "2026-09-27",
+   "observed": 3924,
+   "partial_fraction": 1.0,
+   "median": 4049.0,
+   "log_ratio": -0.03135839534690739,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-09-08_full.csv",
+   "forecast_date": "2026-09-08",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+4",
+   "horizon_date": "2026-10-04",
+   "observed": 4148,
+   "partial_fraction": 1.0,
+   "median": 4342.0,
+   "log_ratio": -0.0457087810888192,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-09-15_full.csv",
+   "forecast_date": "2026-09-15",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+1",
+   "horizon_date": "2026-09-20",
+   "observed": 533,
+   "partial_fraction": 1.0,
+   "median": 700.0,
+   "log_ratio": -0.2725589108775601,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-09-15_full.csv",
+   "forecast_date": "2026-09-15",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+2",
+   "horizon_date": "2026-09-27",
+   "observed": 383,
+   "partial_fraction": 1.0,
+   "median": 648.0,
+   "log_ratio": -0.5258557071716288,
+   "in50": false,
+   "in90": false
+  },
+  {
+   "file": "2026-09-15_full.csv",
+   "forecast_date": "2026-09-15",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+3",
+   "horizon_date": "2026-10-04",
+   "observed": 487,
+   "partial_fraction": 1.0,
+   "median": 682.0,
+   "log_ratio": -0.3367655347608723,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-09-15_full.csv",
+   "forecast_date": "2026-09-15",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+4",
+   "horizon_date": "2026-10-11",
+   "observed": 463,
+   "partial_fraction": 1.0,
+   "median": 713.0,
+   "log_ratio": -0.4317543663280619,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-09-15_full.csv",
+   "forecast_date": "2026-09-15",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+1",
+   "horizon_date": "2026-09-20",
+   "observed": 7733,
+   "partial_fraction": 1.0,
+   "median": 7900.0,
+   "log_ratio": -0.021365873846077393,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-09-15_full.csv",
+   "forecast_date": "2026-09-15",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+2",
+   "horizon_date": "2026-09-27",
+   "observed": 8116,
+   "partial_fraction": 1.0,
+   "median": 8548.0,
+   "log_ratio": -0.051859915493332895,
+   "in50": false,
+   "in90": false
+  },
+  {
+   "file": "2026-09-15_full.csv",
+   "forecast_date": "2026-09-15",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+3",
+   "horizon_date": "2026-10-04",
+   "observed": 8603,
+   "partial_fraction": 1.0,
+   "median": 9230.0,
+   "log_ratio": -0.07034806887554973,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-09-15_full.csv",
+   "forecast_date": "2026-09-15",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+4",
+   "horizon_date": "2026-10-11",
+   "observed": 9066,
+   "partial_fraction": 1.0,
+   "median": 9943.0,
+   "log_ratio": -0.09233763347927895,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-09-15_full.csv",
+   "forecast_date": "2026-09-15",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+1",
+   "horizon_date": "2026-09-20",
+   "observed": 257,
+   "partial_fraction": 1.0,
+   "median": 348.0,
+   "log_ratio": -0.3031263948792545,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-09-15_full.csv",
+   "forecast_date": "2026-09-15",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+2",
+   "horizon_date": "2026-09-27",
+   "observed": 192,
+   "partial_fraction": 1.0,
+   "median": 333.0,
+   "log_ratio": -0.5506471179526623,
+   "in50": false,
+   "in90": false
+  },
+  {
+   "file": "2026-09-15_full.csv",
+   "forecast_date": "2026-09-15",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+3",
+   "horizon_date": "2026-10-04",
+   "observed": 224,
+   "partial_fraction": 1.0,
+   "median": 358.0,
+   "log_ratio": -0.46888693454566044,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-09-15_full.csv",
+   "forecast_date": "2026-09-15",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+4",
+   "horizon_date": "2026-10-11",
+   "observed": 233,
+   "partial_fraction": 1.0,
+   "median": 380.0,
+   "log_ratio": -0.48913279915473085,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-09-15_full.csv",
+   "forecast_date": "2026-09-15",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+1",
+   "horizon_date": "2026-09-20",
+   "observed": 3732,
+   "partial_fraction": 1.0,
+   "median": 3823.0,
+   "log_ratio": -0.02409117172917839,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-09-15_full.csv",
+   "forecast_date": "2026-09-15",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+2",
+   "horizon_date": "2026-09-27",
+   "observed": 3924,
+   "partial_fraction": 1.0,
+   "median": 4156.0,
+   "log_ratio": -0.057441531533864325,
+   "in50": false,
+   "in90": false
+  },
+  {
+   "file": "2026-09-15_full.csv",
+   "forecast_date": "2026-09-15",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+3",
+   "horizon_date": "2026-10-04",
+   "observed": 4148,
+   "partial_fraction": 1.0,
+   "median": 4514.0,
+   "log_ratio": -0.084557388028063,
+   "in50": false,
+   "in90": false
+  },
+  {
+   "file": "2026-09-15_full.csv",
+   "forecast_date": "2026-09-15",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+4",
+   "horizon_date": "2026-10-11",
+   "observed": 4381,
+   "partial_fraction": 1.0,
+   "median": 4894.0,
+   "log_ratio": -0.1107329561887185,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-09-22_full.csv",
+   "forecast_date": "2026-09-22",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+1",
+   "horizon_date": "2026-09-27",
+   "observed": 444,
+   "partial_fraction": 1.0,
+   "median": 536.0,
+   "log_ratio": -0.1883095986385773,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-09-22_full.csv",
+   "forecast_date": "2026-09-22",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+2",
+   "horizon_date": "2026-10-04",
+   "observed": 487,
+   "partial_fraction": 1.0,
+   "median": 464.0,
+   "log_ratio": 0.04837957085633447,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-09-22_full.csv",
+   "forecast_date": "2026-09-22",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+3",
+   "horizon_date": "2026-10-11",
+   "observed": 463,
+   "partial_fraction": 1.0,
+   "median": 459.0,
+   "log_ratio": 0.008676844025688815,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-09-22_full.csv",
+   "forecast_date": "2026-09-22",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+4",
+   "horizon_date": "2026-10-18",
+   "observed": 486,
+   "partial_fraction": 1.0,
+   "median": 455.0,
+   "log_ratio": 0.06591120494954333,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-09-22_full.csv",
+   "forecast_date": "2026-09-22",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+1",
+   "horizon_date": "2026-09-27",
+   "observed": 8116,
+   "partial_fraction": 1.0,
+   "median": 8208.0,
+   "log_ratio": -0.011271866464845395,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-09-22_full.csv",
+   "forecast_date": "2026-09-22",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+2",
+   "horizon_date": "2026-10-04",
+   "observed": 8603,
+   "partial_fraction": 1.0,
+   "median": 8672.0,
+   "log_ratio": -0.007988465058079318,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-09-22_full.csv",
+   "forecast_date": "2026-09-22",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+3",
+   "horizon_date": "2026-10-11",
+   "observed": 9066,
+   "partial_fraction": 1.0,
+   "median": 9131.0,
+   "log_ratio": -0.007144065115545574,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-09-22_full.csv",
+   "forecast_date": "2026-09-22",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+4",
+   "horizon_date": "2026-10-18",
+   "observed": 9552,
+   "partial_fraction": 1.0,
+   "median": 9586.0,
+   "log_ratio": -0.003553144087193258,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-09-22_full.csv",
+   "forecast_date": "2026-09-22",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+1",
+   "horizon_date": "2026-09-27",
+   "observed": 225,
+   "partial_fraction": 1.0,
+   "median": 256.0,
+   "log_ratio": -0.12907704227514236,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-09-22_full.csv",
+   "forecast_date": "2026-09-22",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+2",
+   "horizon_date": "2026-10-04",
+   "observed": 224,
+   "partial_fraction": 1.0,
+   "median": 222.0,
+   "log_ratio": 0.008968669982760316,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-09-22_full.csv",
+   "forecast_date": "2026-09-22",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+3",
+   "horizon_date": "2026-10-11",
+   "observed": 233,
+   "partial_fraction": 1.0,
+   "median": 220.0,
+   "log_ratio": 0.05741090721333902,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-09-22_full.csv",
+   "forecast_date": "2026-09-22",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+4",
+   "horizon_date": "2026-10-18",
+   "observed": 221,
+   "partial_fraction": 1.0,
+   "median": 219.0,
+   "log_ratio": 0.009090971701252105,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-09-22_full.csv",
+   "forecast_date": "2026-09-22",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+1",
+   "horizon_date": "2026-09-27",
+   "observed": 3924,
+   "partial_fraction": 1.0,
+   "median": 3955.0,
+   "log_ratio": -0.00786905951650052,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-09-22_full.csv",
+   "forecast_date": "2026-09-22",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+2",
+   "horizon_date": "2026-10-04",
+   "observed": 4148,
+   "partial_fraction": 1.0,
+   "median": 4177.0,
+   "log_ratio": -0.0069669951477574045,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-09-22_full.csv",
+   "forecast_date": "2026-09-22",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+3",
+   "horizon_date": "2026-10-11",
+   "observed": 4381,
+   "partial_fraction": 1.0,
+   "median": 4397.0,
+   "log_ratio": -0.003645481366911671,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-09-22_full.csv",
+   "forecast_date": "2026-09-22",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+4",
+   "horizon_date": "2026-10-18",
+   "observed": 4602,
+   "partial_fraction": 1.0,
+   "median": 4616.0,
+   "log_ratio": -0.003037537592624277,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-09-29_full.csv",
+   "forecast_date": "2026-09-29",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+1",
+   "horizon_date": "2026-10-04",
+   "observed": 536,
+   "partial_fraction": 1.0,
+   "median": 412.0,
+   "log_ratio": 0.26311081172127565,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-09-29_full.csv",
+   "forecast_date": "2026-09-29",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+2",
+   "horizon_date": "2026-10-11",
+   "observed": 463,
+   "partial_fraction": 1.0,
+   "median": 332.0,
+   "log_ratio": 0.33259208516974553,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-09-29_full.csv",
+   "forecast_date": "2026-09-29",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+3",
+   "horizon_date": "2026-10-18",
+   "observed": 486,
+   "partial_fraction": 1.0,
+   "median": 309.0,
+   "log_ratio": 0.4528673470027483,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-09-29_full.csv",
+   "forecast_date": "2026-09-29",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+4",
+   "horizon_date": "2026-10-25",
+   "observed": 508,
+   "partial_fraction": 1.0,
+   "median": 291.0,
+   "log_ratio": 0.5571581804069894,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-09-29_full.csv",
+   "forecast_date": "2026-09-29",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+1",
+   "horizon_date": "2026-10-04",
+   "observed": 8603,
+   "partial_fraction": 1.0,
+   "median": 8479.0,
+   "log_ratio": 0.014518461317345134,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-09-29_full.csv",
+   "forecast_date": "2026-09-29",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+2",
+   "horizon_date": "2026-10-11",
+   "observed": 9066,
+   "partial_fraction": 1.0,
+   "median": 8819.0,
+   "log_ratio": 0.027622667612613745,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-09-29_full.csv",
+   "forecast_date": "2026-09-29",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+3",
+   "horizon_date": "2026-10-18",
+   "observed": 9552,
+   "partial_fraction": 1.0,
+   "median": 9135.0,
+   "log_ratio": 0.04463736682027616,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-09-29_full.csv",
+   "forecast_date": "2026-09-29",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+4",
+   "horizon_date": "2026-10-25",
+   "observed": 10060,
+   "partial_fraction": 1.0,
+   "median": 9432.0,
+   "log_ratio": 0.0644590014365233,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-09-29_full.csv",
+   "forecast_date": "2026-09-29",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+1",
+   "horizon_date": "2026-10-04",
+   "observed": 247,
+   "partial_fraction": 1.0,
+   "median": 205.0,
+   "log_ratio": 0.186378357489569,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-09-29_full.csv",
+   "forecast_date": "2026-09-29",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+2",
+   "horizon_date": "2026-10-11",
+   "observed": 233,
+   "partial_fraction": 1.0,
+   "median": 165.0,
+   "log_ratio": 0.3450929796651199,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-09-29_full.csv",
+   "forecast_date": "2026-09-29",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+3",
+   "horizon_date": "2026-10-18",
+   "observed": 221,
+   "partial_fraction": 1.0,
+   "median": 153.0,
+   "log_ratio": 0.36772478012531734,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-09-29_full.csv",
+   "forecast_date": "2026-09-29",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+4",
+   "horizon_date": "2026-10-25",
+   "observed": 285,
+   "partial_fraction": 1.0,
+   "median": 144.0,
+   "log_ratio": 0.68267588069265,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-09-29_full.csv",
+   "forecast_date": "2026-09-29",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+1",
+   "horizon_date": "2026-10-04",
+   "observed": 4148,
+   "partial_fraction": 1.0,
+   "median": 4106.0,
+   "log_ratio": 0.010176971770539148,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-09-29_full.csv",
+   "forecast_date": "2026-09-29",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+2",
+   "horizon_date": "2026-10-11",
+   "observed": 4381,
+   "partial_fraction": 1.0,
+   "median": 4275.0,
+   "log_ratio": 0.024492906443037785,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-09-29_full.csv",
+   "forecast_date": "2026-09-29",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+3",
+   "horizon_date": "2026-10-18",
+   "observed": 4602,
+   "partial_fraction": 1.0,
+   "median": 4433.0,
+   "log_ratio": 0.03741443585025763,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-09-29_full.csv",
+   "forecast_date": "2026-09-29",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+4",
+   "horizon_date": "2026-10-25",
+   "observed": 4887,
+   "partial_fraction": 1.0,
+   "median": 4579.0,
+   "log_ratio": 0.06509798461305934,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-10-06_full.csv",
+   "forecast_date": "2026-10-06",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+1",
+   "horizon_date": "2026-10-11",
+   "observed": 624,
+   "partial_fraction": 1.0,
+   "median": 531.0,
+   "log_ratio": 0.16138834712748887,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-10-06_full.csv",
+   "forecast_date": "2026-10-06",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+2",
+   "horizon_date": "2026-10-18",
+   "observed": 486,
+   "partial_fraction": 1.0,
+   "median": 397.0,
+   "log_ratio": 0.20227234321330329,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-06_full.csv",
+   "forecast_date": "2026-10-06",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+3",
+   "horizon_date": "2026-10-25",
+   "observed": 508,
+   "partial_fraction": 1.0,
+   "median": 385.0,
+   "log_ratio": 0.27723811329069764,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-06_full.csv",
+   "forecast_date": "2026-10-06",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+4",
+   "horizon_date": "2026-11-01",
+   "observed": 472,
+   "partial_fraction": 1.0,
+   "median": 375.0,
+   "log_ratio": 0.23005295961514452,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-06_full.csv",
+   "forecast_date": "2026-10-06",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+1",
+   "horizon_date": "2026-10-11",
+   "observed": 9066,
+   "partial_fraction": 1.0,
+   "median": 8973.0,
+   "log_ratio": 0.010311084202736834,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-10-06_full.csv",
+   "forecast_date": "2026-10-06",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+2",
+   "horizon_date": "2026-10-18",
+   "observed": 9552,
+   "partial_fraction": 1.0,
+   "median": 9377.0,
+   "log_ratio": 0.01849067421275805,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-10-06_full.csv",
+   "forecast_date": "2026-10-06",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+3",
+   "horizon_date": "2026-10-25",
+   "observed": 10060,
+   "partial_fraction": 1.0,
+   "median": 9768.0,
+   "log_ratio": 0.02945542786318959,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-10-06_full.csv",
+   "forecast_date": "2026-10-06",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+4",
+   "horizon_date": "2026-11-01",
+   "observed": 10532,
+   "partial_fraction": 1.0,
+   "median": 10147.0,
+   "log_ratio": 0.0372401463371172,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-06_full.csv",
+   "forecast_date": "2026-10-06",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+1",
+   "horizon_date": "2026-10-11",
+   "observed": 301,
+   "partial_fraction": 1.0,
+   "median": 272.0,
+   "log_ratio": 0.10130819845287847,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-06_full.csv",
+   "forecast_date": "2026-10-06",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+2",
+   "horizon_date": "2026-10-18",
+   "observed": 221,
+   "partial_fraction": 1.0,
+   "median": 202.0,
+   "log_ratio": 0.08989500411654813,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-06_full.csv",
+   "forecast_date": "2026-10-06",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+3",
+   "horizon_date": "2026-10-25",
+   "observed": 285,
+   "partial_fraction": 1.0,
+   "median": 195.0,
+   "log_ratio": 0.3794896217049037,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-10-06_full.csv",
+   "forecast_date": "2026-10-06",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+4",
+   "horizon_date": "2026-11-01",
+   "observed": 239,
+   "partial_fraction": 1.0,
+   "median": 190.0,
+   "log_ratio": 0.22943947977102444,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-06_full.csv",
+   "forecast_date": "2026-10-06",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+1",
+   "horizon_date": "2026-10-11",
+   "observed": 4381,
+   "partial_fraction": 1.0,
+   "median": 4352.0,
+   "log_ratio": 0.00664149927811984,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-06_full.csv",
+   "forecast_date": "2026-10-06",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+2",
+   "horizon_date": "2026-10-18",
+   "observed": 4602,
+   "partial_fraction": 1.0,
+   "median": 4556.0,
+   "log_ratio": 0.010045946028238373,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-06_full.csv",
+   "forecast_date": "2026-10-06",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+3",
+   "horizon_date": "2026-10-25",
+   "observed": 4887,
+   "partial_fraction": 1.0,
+   "median": 4754.0,
+   "log_ratio": 0.027592249350015627,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-06_full.csv",
+   "forecast_date": "2026-10-06",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+4",
+   "horizon_date": "2026-11-01",
+   "observed": 5126,
+   "partial_fraction": 1.0,
+   "median": 4946.0,
+   "log_ratio": 0.03574645884265491,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-06_full_v2.csv",
+   "forecast_date": "2026-10-06",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+1",
+   "horizon_date": "2026-10-11",
+   "observed": 624,
+   "partial_fraction": 1.0,
+   "median": 536.0,
+   "log_ratio": 0.1520162072986257,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-10-06_full_v2.csv",
+   "forecast_date": "2026-10-06",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+2",
+   "horizon_date": "2026-10-18",
+   "observed": 486,
+   "partial_fraction": 1.0,
+   "median": 392.0,
+   "log_ratio": 0.21494678411003132,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-10-06_full_v2.csv",
+   "forecast_date": "2026-10-06",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+3",
+   "horizon_date": "2026-10-25",
+   "observed": 508,
+   "partial_fraction": 1.0,
+   "median": 374.0,
+   "log_ratio": 0.30622565016395004,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-10-06_full_v2.csv",
+   "forecast_date": "2026-10-06",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+4",
+   "horizon_date": "2026-11-01",
+   "observed": 472,
+   "partial_fraction": 1.0,
+   "median": 359.0,
+   "log_ratio": 0.2736565970972764,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-06_full_v2.csv",
+   "forecast_date": "2026-10-06",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+1",
+   "horizon_date": "2026-10-11",
+   "observed": 9066,
+   "partial_fraction": 1.0,
+   "median": 8978.0,
+   "log_ratio": 0.009754012158917058,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-10-06_full_v2.csv",
+   "forecast_date": "2026-10-06",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+2",
+   "horizon_date": "2026-10-18",
+   "observed": 9552,
+   "partial_fraction": 1.0,
+   "median": 9377.0,
+   "log_ratio": 0.01849067421275805,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-10-06_full_v2.csv",
+   "forecast_date": "2026-10-06",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+3",
+   "horizon_date": "2026-10-25",
+   "observed": 10060,
+   "partial_fraction": 1.0,
+   "median": 9758.0,
+   "log_ratio": 0.03047970327794772,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-10-06_full_v2.csv",
+   "forecast_date": "2026-10-06",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+4",
+   "horizon_date": "2026-11-01",
+   "observed": 10532,
+   "partial_fraction": 1.0,
+   "median": 10122.0,
+   "log_ratio": 0.039706968842176796,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-10-06_full_v2.csv",
+   "forecast_date": "2026-10-06",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+1",
+   "horizon_date": "2026-10-11",
+   "observed": 301,
+   "partial_fraction": 1.0,
+   "median": 261.0,
+   "log_ratio": 0.1425898574261823,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-06_full_v2.csv",
+   "forecast_date": "2026-10-06",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+2",
+   "horizon_date": "2026-10-18",
+   "observed": 221,
+   "partial_fraction": 1.0,
+   "median": 190.0,
+   "log_ratio": 0.1511386293572667,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-06_full_v2.csv",
+   "forecast_date": "2026-10-06",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+3",
+   "horizon_date": "2026-10-25",
+   "observed": 285,
+   "partial_fraction": 1.0,
+   "median": 180.0,
+   "log_ratio": 0.45953232937844013,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-10-06_full_v2.csv",
+   "forecast_date": "2026-10-06",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+4",
+   "horizon_date": "2026-11-01",
+   "observed": 239,
+   "partial_fraction": 1.0,
+   "median": 172.0,
+   "log_ratio": 0.3289690751180576,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-06_full_v2.csv",
+   "forecast_date": "2026-10-06",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+1",
+   "horizon_date": "2026-10-11",
+   "observed": 4381,
+   "partial_fraction": 1.0,
+   "median": 4341.0,
+   "log_ratio": 0.009172272514304863,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-06_full_v2.csv",
+   "forecast_date": "2026-10-06",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+2",
+   "horizon_date": "2026-10-18",
+   "observed": 4602,
+   "partial_fraction": 1.0,
+   "median": 4536.0,
+   "log_ratio": 0.014445425187723283,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-06_full_v2.csv",
+   "forecast_date": "2026-10-06",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+3",
+   "horizon_date": "2026-10-25",
+   "observed": 4887,
+   "partial_fraction": 1.0,
+   "median": 4720.0,
+   "log_ratio": 0.03476981869055374,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-10-06_full_v2.csv",
+   "forecast_date": "2026-10-06",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+4",
+   "horizon_date": "2026-11-01",
+   "observed": 5126,
+   "partial_fraction": 1.0,
+   "median": 4895.0,
+   "log_ratio": 0.04611135195940565,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-10-13_full.csv",
+   "forecast_date": "2026-10-13",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+1",
+   "horizon_date": "2026-10-18",
+   "observed": 574,
+   "partial_fraction": 1.0,
+   "median": 498.0,
+   "log_ratio": 0.14202931929491341,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-10-13_full.csv",
+   "forecast_date": "2026-10-13",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+2",
+   "horizon_date": "2026-10-25",
+   "observed": 508,
+   "partial_fraction": 1.0,
+   "median": 438.0,
+   "log_ratio": 0.1482625372020358,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-13_full.csv",
+   "forecast_date": "2026-10-13",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+3",
+   "horizon_date": "2026-11-01",
+   "observed": 472,
+   "partial_fraction": 1.0,
+   "median": 441.0,
+   "log_ratio": 0.06793411013870938,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-13_full.csv",
+   "forecast_date": "2026-10-13",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+4",
+   "horizon_date": "2026-11-08",
+   "observed": 458,
+   "partial_fraction": 1.0,
+   "median": 444.0,
+   "log_ratio": 0.031044621681960108,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-13_full.csv",
+   "forecast_date": "2026-10-13",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+1",
+   "horizon_date": "2026-10-18",
+   "observed": 9552,
+   "partial_fraction": 1.0,
+   "median": 9476.0,
+   "log_ratio": 0.007988270353707165,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-10-13_full.csv",
+   "forecast_date": "2026-10-13",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+2",
+   "horizon_date": "2026-10-25",
+   "observed": 10060,
+   "partial_fraction": 1.0,
+   "median": 9923.0,
+   "log_ratio": 0.013711869739488595,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-13_full.csv",
+   "forecast_date": "2026-10-13",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+3",
+   "horizon_date": "2026-11-01",
+   "observed": 10532,
+   "partial_fraction": 1.0,
+   "median": 10372.0,
+   "log_ratio": 0.015308373957644932,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-13_full.csv",
+   "forecast_date": "2026-10-13",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+4",
+   "horizon_date": "2026-11-08",
+   "observed": 10990,
+   "partial_fraction": 1.0,
+   "median": 10821.0,
+   "log_ratio": 0.015497077826018354,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-13_full.csv",
+   "forecast_date": "2026-10-13",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+1",
+   "horizon_date": "2026-10-18",
+   "observed": 266,
+   "partial_fraction": 1.0,
+   "median": 245.0,
+   "log_ratio": 0.08223809823697201,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-13_full.csv",
+   "forecast_date": "2026-10-13",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+2",
+   "horizon_date": "2026-10-25",
+   "observed": 285,
+   "partial_fraction": 1.0,
+   "median": 218.0,
+   "log_ratio": 0.26799411747956153,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-10-13_full.csv",
+   "forecast_date": "2026-10-13",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+3",
+   "horizon_date": "2026-11-01",
+   "observed": 239,
+   "partial_fraction": 1.0,
+   "median": 219.0,
+   "log_ratio": 0.08739182211500984,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-13_full.csv",
+   "forecast_date": "2026-10-13",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+4",
+   "horizon_date": "2026-11-08",
+   "observed": 228,
+   "partial_fraction": 1.0,
+   "median": 221.0,
+   "log_ratio": 0.03118292743668806,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-13_full.csv",
+   "forecast_date": "2026-10-13",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+1",
+   "horizon_date": "2026-10-18",
+   "observed": 4602,
+   "partial_fraction": 1.0,
+   "median": 4581.0,
+   "log_ratio": 0.004573676708569006,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-13_full.csv",
+   "forecast_date": "2026-10-13",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+2",
+   "horizon_date": "2026-10-25",
+   "observed": 4887,
+   "partial_fraction": 1.0,
+   "median": 4804.0,
+   "log_ratio": 0.01712971407028056,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-10-13_full.csv",
+   "forecast_date": "2026-10-13",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+3",
+   "horizon_date": "2026-11-01",
+   "observed": 5126,
+   "partial_fraction": 1.0,
+   "median": 5033.0,
+   "log_ratio": 0.01830940014765634,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-13_full.csv",
+   "forecast_date": "2026-10-13",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+4",
+   "horizon_date": "2026-11-08",
+   "observed": 5354,
+   "partial_fraction": 1.0,
+   "median": 5263.0,
+   "log_ratio": 0.01714273872651881,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-20_full.csv",
+   "forecast_date": "2026-10-20",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+1",
+   "horizon_date": "2026-10-25",
+   "observed": 508,
+   "partial_fraction": 1.0,
+   "median": 469.0,
+   "log_ratio": 0.07987867913220252,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-20_full.csv",
+   "forecast_date": "2026-10-20",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+2",
+   "horizon_date": "2026-11-01",
+   "observed": 472,
+   "partial_fraction": 1.0,
+   "median": 473.0,
+   "log_ratio": -0.0021164029063776126,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-20_full.csv",
+   "forecast_date": "2026-10-20",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+3",
+   "horizon_date": "2026-11-08",
+   "observed": 458,
+   "partial_fraction": 1.0,
+   "median": 471.0,
+   "log_ratio": -0.027988909902232784,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-20_full.csv",
+   "forecast_date": "2026-10-20",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+4",
+   "horizon_date": "2026-11-15",
+   "observed": 442,
+   "partial_fraction": 1.0,
+   "median": 476.0,
+   "log_ratio": -0.07410797215372185,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-20_full.csv",
+   "forecast_date": "2026-10-20",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+1",
+   "horizon_date": "2026-10-25",
+   "observed": 10060,
+   "partial_fraction": 1.0,
+   "median": 10021.0,
+   "log_ratio": 0.003884273595401319,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-20_full.csv",
+   "forecast_date": "2026-10-20",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+2",
+   "horizon_date": "2026-11-01",
+   "observed": 10532,
+   "partial_fraction": 1.0,
+   "median": 10501.0,
+   "log_ratio": 0.002947750910206589,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-20_full.csv",
+   "forecast_date": "2026-10-20",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+3",
+   "horizon_date": "2026-11-08",
+   "observed": 10990,
+   "partial_fraction": 1.0,
+   "median": 10979.0,
+   "log_ratio": 0.0010014111629347126,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-20_full.csv",
+   "forecast_date": "2026-10-20",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+4",
+   "horizon_date": "2026-11-15",
+   "observed": 11432,
+   "partial_fraction": 1.0,
+   "median": 11460.0,
+   "log_ratio": -0.0024462706590272216,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-20_full.csv",
+   "forecast_date": "2026-10-20",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+1",
+   "horizon_date": "2026-10-25",
+   "observed": 285,
+   "partial_fraction": 1.0,
+   "median": 223.0,
+   "log_ratio": 0.2453174088085317,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-10-20_full.csv",
+   "forecast_date": "2026-10-20",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+2",
+   "horizon_date": "2026-11-01",
+   "observed": 239,
+   "partial_fraction": 1.0,
+   "median": 225.0,
+   "log_ratio": 0.0603631497270905,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-20_full.csv",
+   "forecast_date": "2026-10-20",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+3",
+   "horizon_date": "2026-11-08",
+   "observed": 228,
+   "partial_fraction": 1.0,
+   "median": 225.0,
+   "log_ratio": 0.013245226750020723,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-20_full.csv",
+   "forecast_date": "2026-10-20",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+4",
+   "horizon_date": "2026-11-15",
+   "observed": 239,
+   "partial_fraction": 1.0,
+   "median": 228.0,
+   "log_ratio": 0.04711792297706993,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-20_full.csv",
+   "forecast_date": "2026-10-20",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+1",
+   "horizon_date": "2026-10-25",
+   "observed": 4887,
+   "partial_fraction": 1.0,
+   "median": 4825.0,
+   "log_ratio": 0.012767883497068495,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-10-20_full.csv",
+   "forecast_date": "2026-10-20",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+2",
+   "horizon_date": "2026-11-01",
+   "observed": 5126,
+   "partial_fraction": 1.0,
+   "median": 5055.0,
+   "log_ratio": 0.013947775469444677,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-20_full.csv",
+   "forecast_date": "2026-10-20",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+3",
+   "horizon_date": "2026-11-08",
+   "observed": 5354,
+   "partial_fraction": 1.0,
+   "median": 5288.0,
+   "log_ratio": 0.012403842548775504,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-20_full.csv",
+   "forecast_date": "2026-10-20",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+4",
+   "horizon_date": "2026-11-15",
+   "observed": 5593,
+   "partial_fraction": 1.0,
+   "median": 5524.0,
+   "log_ratio": 0.012413580292405342,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-27_full.csv",
+   "forecast_date": "2026-10-27",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+1",
+   "horizon_date": "2026-11-01",
+   "observed": 568,
+   "partial_fraction": 1.0,
+   "median": 574.0,
+   "log_ratio": -0.010507977598415093,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-27_full.csv",
+   "forecast_date": "2026-10-27",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+2",
+   "horizon_date": "2026-11-08",
+   "observed": 458,
+   "partial_fraction": 1.0,
+   "median": 519.0,
+   "log_ratio": -0.12503469905170364,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-27_full.csv",
+   "forecast_date": "2026-10-27",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+3",
+   "horizon_date": "2026-11-15",
+   "observed": 442,
+   "partial_fraction": 1.0,
+   "median": 530.0,
+   "log_ratio": -0.18156712446846934,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-27_full.csv",
+   "forecast_date": "2026-10-27",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+4",
+   "horizon_date": "2026-11-22",
+   "observed": 462.0,
+   "partial_fraction": 0.7142857142857143,
+   "median": 548.0,
+   "log_ratio": -0.17071039586627665,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-27_full.csv",
+   "forecast_date": "2026-10-27",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+1",
+   "horizon_date": "2026-11-01",
+   "observed": 10532,
+   "partial_fraction": 1.0,
+   "median": 10538.0,
+   "log_ratio": -0.000569530153031053,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-27_full.csv",
+   "forecast_date": "2026-10-27",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+2",
+   "horizon_date": "2026-11-08",
+   "observed": 10990,
+   "partial_fraction": 1.0,
+   "median": 11065.0,
+   "log_ratio": -0.006801205087483024,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-27_full.csv",
+   "forecast_date": "2026-10-27",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+3",
+   "horizon_date": "2026-11-15",
+   "observed": 11432,
+   "partial_fraction": 1.0,
+   "median": 11603.0,
+   "log_ratio": -0.014847244737842132,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-27_full.csv",
+   "forecast_date": "2026-10-27",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+1",
+   "horizon_date": "2026-11-01",
+   "observed": 285,
+   "partial_fraction": 1.0,
+   "median": 297.0,
+   "log_ratio": -0.041242958534049134,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-27_full.csv",
+   "forecast_date": "2026-10-27",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+2",
+   "horizon_date": "2026-11-08",
+   "observed": 228,
+   "partial_fraction": 1.0,
+   "median": 269.0,
+   "log_ratio": -0.1653657506473984,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-27_full.csv",
+   "forecast_date": "2026-10-27",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+3",
+   "horizon_date": "2026-11-15",
+   "observed": 239,
+   "partial_fraction": 1.0,
+   "median": 275.0,
+   "log_ratio": -0.14030754573506057,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-27_full.csv",
+   "forecast_date": "2026-10-27",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+4",
+   "horizon_date": "2026-11-22",
+   "observed": 254.79999999999998,
+   "partial_fraction": 0.7142857142857143,
+   "median": 285.0,
+   "log_ratio": -0.11201025657064231,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-27_full.csv",
+   "forecast_date": "2026-10-27",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+1",
+   "horizon_date": "2026-11-01",
+   "observed": 5126,
+   "partial_fraction": 1.0,
+   "median": 5138.0,
+   "log_ratio": -0.002338270745812486,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-27_full.csv",
+   "forecast_date": "2026-10-27",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+2",
+   "horizon_date": "2026-11-08",
+   "observed": 5354,
+   "partial_fraction": 1.0,
+   "median": 5413.0,
+   "log_ratio": -0.010959522716680103,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-10-27_full.csv",
+   "forecast_date": "2026-10-27",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+3",
+   "horizon_date": "2026-11-15",
+   "observed": 5593,
+   "partial_fraction": 1.0,
+   "median": 5699.0,
+   "log_ratio": -0.018774905013411624,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-11-03_full.csv",
+   "forecast_date": "2026-11-03",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+1",
+   "horizon_date": "2026-11-08",
+   "observed": 523,
+   "partial_fraction": 1.0,
+   "median": 580.0,
+   "log_ratio": -0.10344663947554215,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-11-03_full.csv",
+   "forecast_date": "2026-11-03",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+2",
+   "horizon_date": "2026-11-15",
+   "observed": 442,
+   "partial_fraction": 1.0,
+   "median": 515.0,
+   "log_ratio": -0.152857018586038,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-11-03_full.csv",
+   "forecast_date": "2026-11-03",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+3",
+   "horizon_date": "2026-11-22",
+   "observed": 462.0,
+   "partial_fraction": 0.7142857142857143,
+   "median": 521.0,
+   "log_ratio": -0.1201851506716281,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-11-03_full.csv",
+   "forecast_date": "2026-11-03",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+1",
+   "horizon_date": "2026-11-08",
+   "observed": 10990,
+   "partial_fraction": 1.0,
+   "median": 11047.0,
+   "log_ratio": -0.0051731294746080875,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-11-03_full.csv",
+   "forecast_date": "2026-11-03",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+2",
+   "horizon_date": "2026-11-15",
+   "observed": 11432,
+   "partial_fraction": 1.0,
+   "median": 11570.0,
+   "log_ratio": -0.011999100578018937,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-11-03_full.csv",
+   "forecast_date": "2026-11-03",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+1",
+   "horizon_date": "2026-11-08",
+   "observed": 251,
+   "partial_fraction": 1.0,
+   "median": 303.0,
+   "log_ratio": -0.1882798663775852,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-11-03_full.csv",
+   "forecast_date": "2026-11-03",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+2",
+   "horizon_date": "2026-11-15",
+   "observed": 239,
+   "partial_fraction": 1.0,
+   "median": 272.0,
+   "log_ratio": -0.12933851436448668,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-11-03_full.csv",
+   "forecast_date": "2026-11-03",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+3",
+   "horizon_date": "2026-11-22",
+   "observed": 254.79999999999998,
+   "partial_fraction": 0.7142857142857143,
+   "median": 276.0,
+   "log_ratio": -0.0799219420191418,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-11-03_full.csv",
+   "forecast_date": "2026-11-03",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+1",
+   "horizon_date": "2026-11-08",
+   "observed": 5354,
+   "partial_fraction": 1.0,
+   "median": 5406.0,
+   "log_ratio": -0.009665502756095136,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-11-03_full.csv",
+   "forecast_date": "2026-11-03",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+2",
+   "horizon_date": "2026-11-15",
+   "observed": 5593,
+   "partial_fraction": 1.0,
+   "median": 5685.0,
+   "log_ratio": -0.01631531136304847,
+   "in50": false,
+   "in90": true
+  },
+  {
+   "file": "2026-11-10_full.csv",
+   "forecast_date": "2026-11-10",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+1",
+   "horizon_date": "2026-11-15",
+   "observed": 512,
+   "partial_fraction": 1.0,
+   "median": 518.0,
+   "log_ratio": -0.01165061721997525,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-11-10_full.csv",
+   "forecast_date": "2026-11-10",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+2",
+   "horizon_date": "2026-11-22",
+   "observed": 462.0,
+   "partial_fraction": 0.7142857142857143,
+   "median": 441.0,
+   "log_ratio": 0.04652001563489291,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-11-10_full.csv",
+   "forecast_date": "2026-11-10",
+   "metric": "cases",
+   "type": "cumulative",
+   "horizon": "+1",
+   "horizon_date": "2026-11-15",
+   "observed": 11432,
+   "partial_fraction": 1.0,
+   "median": 11438.0,
+   "log_ratio": -0.0005247048655581258,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-11-10_full.csv",
+   "forecast_date": "2026-11-10",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+1",
+   "horizon_date": "2026-11-15",
+   "observed": 270,
+   "partial_fraction": 1.0,
+   "median": 259.0,
+   "log_ratio": 0.041593897298836925,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-11-10_full.csv",
+   "forecast_date": "2026-11-10",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+2",
+   "horizon_date": "2026-11-22",
+   "observed": 254.79999999999998,
+   "partial_fraction": 0.7142857142857143,
+   "median": 223.0,
+   "log_ratio": 0.13330715223788941,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-11-10_full.csv",
+   "forecast_date": "2026-11-10",
+   "metric": "deaths",
+   "type": "cumulative",
+   "horizon": "+1",
+   "horizon_date": "2026-11-15",
+   "observed": 5593,
+   "partial_fraction": 1.0,
+   "median": 5582.0,
+   "log_ratio": 0.0019686807253205983,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-11-17_full.csv",
+   "forecast_date": "2026-11-17",
+   "metric": "cases",
+   "type": "new",
+   "horizon": "+1",
+   "horizon_date": "2026-11-22",
+   "observed": 514.6666666666666,
+   "partial_fraction": 0.75,
+   "median": 540.0,
+   "log_ratio": -0.048049697641708314,
+   "in50": true,
+   "in90": true
+  },
+  {
+   "file": "2026-11-17_full.csv",
+   "forecast_date": "2026-11-17",
+   "metric": "deaths",
+   "type": "new",
+   "horizon": "+1",
+   "horizon_date": "2026-11-22",
+   "observed": 276.0,
+   "partial_fraction": 0.75,
+   "median": 281.0,
+   "log_ratio": -0.01795380361659582,
+   "in50": true,
+   "in90": true
+  }
+ ],
+ "score_summary": {
+  "h+1": {
+   "n": 36,
+   "cov50": 0.5555555555555556,
+   "cov90": 0.9722222222222222,
+   "mean_log_ratio": 0.0008884935181810746,
+   "rms_log_ratio": 0.18441757326521066
+  },
+  "h+2": {
+   "n": 34,
+   "cov50": 0.6176470588235294,
+   "cov90": 0.9117647058823529,
+   "mean_log_ratio": -0.020802389659162042,
+   "rms_log_ratio": 0.2650588826116809
+  },
+  "h+3": {
+   "n": 32,
+   "cov50": 0.59375,
+   "cov90": 1.0,
+   "mean_log_ratio": -0.030001852261358663,
+   "rms_log_ratio": 0.27881503828717624
+  },
+  "h+4": {
+   "n": 30,
+   "cov50": 0.7333333333333333,
+   "cov90": 0.9333333333333333,
+   "mean_log_ratio": -0.05747535754355961,
+   "rms_log_ratio": 0.32642742392250845
+  },
+  "all": {
+   "n": 132,
+   "cov50": 0.6212121212121212,
+   "cov90": 0.9545454545454546,
+   "mean_log_ratio": -0.025451632427479217,
+   "rms_log_ratio": 0.26539452880590286
+  },
+  "since_2026-09-01": {
+   "n": 92,
+   "cov50": 0.6630434782608695,
+   "cov90": 0.9782608695652174,
+   "mean_log_ratio": 0.020286843120429176,
+   "rms_log_ratio": 0.2379512952360422
+  },
+  "last4rounds": {
+   "n": 20,
+   "cov50": 0.95,
+   "cov90": 1.0,
+   "mean_log_ratio": -0.07885044466365486,
+   "rms_log_ratio": 0.11632714729398476
+  },
+  "last4rounds_cases": {
+   "n": 10,
+   "cov50": 1.0,
+   "cov90": 1.0,
+   "mean_log_ratio": -0.08774893049448637,
+   "rms_log_ratio": 0.11444313936458671
+  },
+  "last4rounds_deaths": {
+   "n": 10,
+   "cov50": 0.9,
+   "cov90": 1.0,
+   "mean_log_ratio": -0.06995195883282336,
+   "rms_log_ratio": 0.1181811247513351
+  },
+  "prev_round_2026-11-17": {
+   "n": 2,
+   "cov50": 1.0,
+   "cov90": 1.0,
+   "mean_log_ratio": -0.03300175062915207,
+   "rms_log_ratio": 0.036270597649907005
+  },
+  "prev_round_2026-11-10": {
+   "n": 4,
+   "cov50": 1.0,
+   "cov90": 1.0,
+   "mean_log_ratio": 0.052442611987910996,
+   "rms_log_ratio": 0.07382529692889675
+  }
+ }
+}

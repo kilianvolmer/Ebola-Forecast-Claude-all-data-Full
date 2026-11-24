@@ -1,0 +1,272 @@
+{
+ "base_plus4": {
+  "cases": 429,
+  "deaths": 221
+ },
+ "sensitivity": [
+  {
+   "variant": "BMA_ONLY",
+   "cases_plus4": 421,
+   "deaths_plus4": 216,
+   "d_cases_pct": -1.9,
+   "d_deaths_pct": -2.3
+  },
+  {
+   "variant": "NO_EPIF",
+   "cases_plus4": 425,
+   "deaths_plus4": 219,
+   "d_cases_pct": -0.9,
+   "d_deaths_pct": -0.9
+  },
+  {
+   "variant": "EPIF_DOUBLE",
+   "cases_plus4": 433,
+   "deaths_plus4": 223,
+   "d_cases_pct": 0.9,
+   "d_deaths_pct": 0.9
+  },
+  {
+   "variant": "CALIB_POSTBLOCK",
+   "cases_plus4": 291,
+   "deaths_plus4": 150,
+   "d_cases_pct": -32.2,
+   "d_deaths_pct": -32.1
+  },
+  {
+   "variant": "SE_INFLATE_1",
+   "cases_plus4": 428,
+   "deaths_plus4": 220,
+   "d_cases_pct": -0.2,
+   "d_deaths_pct": -0.5
+  },
+  {
+   "variant": "SE_INFLATE_16",
+   "cases_plus4": 430,
+   "deaths_plus4": 221,
+   "d_cases_pct": 0.2,
+   "d_deaths_pct": 0.0
+  },
+  {
+   "variant": "LEVEL_ALL_7D",
+   "cases_plus4": 432,
+   "deaths_plus4": 222,
+   "d_cases_pct": 0.7,
+   "d_deaths_pct": 0.5
+  },
+  {
+   "variant": "LEVEL_ALL_BMA",
+   "cases_plus4": 427,
+   "deaths_plus4": 220,
+   "d_cases_pct": -0.5,
+   "d_deaths_pct": -0.5
+  },
+  {
+   "variant": "NO_CONTROL",
+   "cases_plus4": 441,
+   "deaths_plus4": 227,
+   "d_cases_pct": 2.8,
+   "d_deaths_pct": 2.7
+  },
+  {
+   "variant": "CONTROL_CERTAIN",
+   "cases_plus4": 393,
+   "deaths_plus4": 202,
+   "d_cases_pct": -8.4,
+   "d_deaths_pct": -8.6
+  },
+  {
+   "variant": "NO_RESURGENCE",
+   "cases_plus4": 419,
+   "deaths_plus4": 216,
+   "d_cases_pct": -2.3,
+   "d_deaths_pct": -2.3
+  },
+  {
+   "variant": "RESURGE_CERTAIN",
+   "cases_plus4": 471,
+   "deaths_plus4": 242,
+   "d_cases_pct": 9.8,
+   "d_deaths_pct": 9.5
+  },
+  {
+   "variant": "NO_DISRUPT",
+   "cases_plus4": 425,
+   "deaths_plus4": 219,
+   "d_cases_pct": -0.9,
+   "d_deaths_pct": -0.9
+  },
+  {
+   "variant": "DISRUPT_DEEP",
+   "cases_plus4": 437,
+   "deaths_plus4": 225,
+   "d_cases_pct": 1.9,
+   "d_deaths_pct": 1.8
+  },
+  {
+   "variant": "NO_BACKLOG",
+   "cases_plus4": 427,
+   "deaths_plus4": 220,
+   "d_cases_pct": -0.5,
+   "d_deaths_pct": -0.5
+  },
+  {
+   "variant": "BACKLOG_2X",
+   "cases_plus4": 431,
+   "deaths_plus4": 222,
+   "d_cases_pct": 0.5,
+   "d_deaths_pct": 0.5
+  },
+  {
+   "variant": "NO_HARMON",
+   "cases_plus4": 429,
+   "deaths_plus4": 219,
+   "d_cases_pct": 0.0,
+   "d_deaths_pct": -0.9
+  },
+  {
+   "variant": "HARMON_018",
+   "cases_plus4": 429,
+   "deaths_plus4": 222,
+   "d_cases_pct": 0.0,
+   "d_deaths_pct": 0.5
+  },
+  {
+   "variant": "HARMON_CERTAIN",
+   "cases_plus4": 429,
+   "deaths_plus4": 238,
+   "d_cases_pct": 0.0,
+   "d_deaths_pct": 7.7
+  },
+  {
+   "variant": "RHO_DRIFT_UP",
+   "cases_plus4": 429,
+   "deaths_plus4": 239,
+   "d_cases_pct": 0.0,
+   "d_deaths_pct": 8.1
+  },
+  {
+   "variant": "RHO_DRIFT_DOWN",
+   "cases_plus4": 429,
+   "deaths_plus4": 204,
+   "d_cases_pct": 0.0,
+   "d_deaths_pct": -7.7
+  },
+  {
+   "variant": "NO_REGIME_STEP",
+   "cases_plus4": 429,
+   "deaths_plus4": 221,
+   "d_cases_pct": 0.0,
+   "d_deaths_pct": 0.0
+  },
+  {
+   "variant": "ASCERT_SD_2X",
+   "cases_plus4": 429,
+   "deaths_plus4": 221,
+   "d_cases_pct": 0.0,
+   "d_deaths_pct": 0.0
+  },
+  {
+   "variant": "PHARMA_M2",
+   "cases_plus4": 397,
+   "deaths_plus4": 204,
+   "d_cases_pct": -7.5,
+   "d_deaths_pct": -7.7
+  },
+  {
+   "variant": "RHO_BAR_FLAT13",
+   "cases_plus4": 429,
+   "deaths_plus4": 218,
+   "d_cases_pct": 0.0,
+   "d_deaths_pct": -1.4
+  },
+  {
+   "variant": "RHO_BAR_SHORT",
+   "cases_plus4": 429,
+   "deaths_plus4": 223,
+   "d_cases_pct": 0.0,
+   "d_deaths_pct": 0.9
+  },
+  {
+   "variant": "NO_RHO_REVERSION",
+   "cases_plus4": 429,
+   "deaths_plus4": 235,
+   "d_cases_pct": 0.0,
+   "d_deaths_pct": 6.3
+  },
+  {
+   "variant": "BASE2",
+   "cases_plus4": 429,
+   "deaths_plus4": 221,
+   "d_cases_pct": 0.0,
+   "d_deaths_pct": 0.0
+  }
+ ],
+ "benchmarks": {
+  "last week persists": [
+   446,
+   243
+  ],
+  "mean of last three weeks": [
+   449.3,
+   239.0
+  ],
+  "3-week trend extrapolated": [
+   409.7,
+   240.9
+  ],
+  "4-week trend extrapolated": [
+   341.9,
+   222.7
+  ],
+  "5-week trend extrapolated": [
+   397.0,
+   214.5
+  ],
+  "6-week trend extrapolated": [
+   400.3,
+   242.5
+  ],
+  "8-week trend extrapolated": [
+   433.5,
+   250.4
+  ],
+  "10-week trend extrapolated": [
+   451.5,
+   261.3
+  ],
+  "13-week trend extrapolated": [
+   424.0,
+   237.2
+  ],
+  "epiforecasts R = 1.01 (60% CrI centre, data to 2026-11-18)": [
+   454.8,
+   247.8
+  ],
+  "epiforecasts R low 0.74 / high 1.35": [
+   247.1,
+   803.3
+  ],
+  "epiforecasts R low 0.74 / high 1.35 (deaths)": [
+   134.6,
+   437.7
+  ],
+  "epiforecasts growth rate +0.0005/day (60% CrI centre)": [
+   452.7,
+   246.7
+  ],
+  "this forecast (median)": [
+   429,
+   221
+  ],
+  "this forecast (90% band)": [
+   [
+    284,
+    652
+   ],
+   [
+    143,
+    362
+   ]
+  ]
+ }
+}

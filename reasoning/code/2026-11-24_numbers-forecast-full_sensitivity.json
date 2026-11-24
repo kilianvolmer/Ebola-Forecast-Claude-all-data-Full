@@ -1,0 +1,1430 @@
+{
+ "generated_by": "2026-11-24_numbers-forecast-full_sensitivity.py",
+ "published_central_new_cases": [
+  576.2,
+  446.5,
+  444.8,
+  443.3
+ ],
+ "published_central_new_deaths": [
+  306.2,
+  237.7,
+  236.8,
+  236.0
+ ],
+ "published_cum4": {
+  "cases": 13673,
+  "deaths": 6792
+ },
+ "central_sensitivity": [
+  {
+   "label": "published",
+   "overrides": {},
+   "central_new_cases": [
+    576.2,
+    446.5,
+    444.8,
+    443.3
+   ],
+   "central_new_deaths": [
+    306.2,
+    237.7,
+    236.8,
+    236.0
+   ],
+   "central_r": -0.00454,
+   "level": 450.99,
+   "kappa": 0.53194,
+   "cum4_cases": 13673,
+   "cum4_deaths": 6792,
+   "cum4_cases_vs_published": 0.0,
+   "cum4_deaths_vs_published": 0.0
+  },
+  {
+   "label": "RATE_SHRINK = 0.00  (the backtest's pooled optimum: no trend at all)",
+   "overrides": {
+    "RATE_SHRINK": 0.0
+   },
+   "central_new_cases": [
+    581.6,
+    452.8,
+    452.8,
+    452.8
+   ],
+   "central_new_deaths": [
+    308.3,
+    240.8,
+    240.9,
+    240.9
+   ],
+   "central_r": -0.0,
+   "level": 452.84,
+   "kappa": 0.53194,
+   "cum4_cases": 13702,
+   "cum4_deaths": 6806,
+   "cum4_cases_vs_published": 0.0021,
+   "cum4_deaths_vs_published": 0.0021
+  },
+  {
+   "label": "RATE_SHRINK = 0.30",
+   "overrides": {
+    "RATE_SHRINK": 0.3
+   },
+   "central_new_cases": [
+    570.8,
+    440.2,
+    436.8,
+    433.9
+   ],
+   "central_new_deaths": [
+    304.0,
+    234.6,
+    232.8,
+    231.2
+   ],
+   "central_r": -0.00909,
+   "level": 449.14,
+   "kappa": 0.53194,
+   "cum4_cases": 13644,
+   "cum4_deaths": 6778,
+   "cum4_cases_vs_published": -0.0021,
+   "cum4_deaths_vs_published": -0.0021
+  },
+  {
+   "label": "RATE_SHRINK = 0.45  (what the pre-2026-11-17 rounds' shrinkages amounted to)",
+   "overrides": {
+    "RATE_SHRINK": 0.45
+   },
+   "central_new_cases": [
+    565.6,
+    433.9,
+    429.1,
+    424.7
+   ],
+   "central_new_deaths": [
+    301.8,
+    231.6,
+    228.8,
+    226.5
+   ],
+   "central_r": -0.01363,
+   "level": 447.29,
+   "kappa": 0.53194,
+   "cum4_cases": 13615,
+   "cum4_deaths": 6764,
+   "cum4_cases_vs_published": -0.0042,
+   "cum4_deaths_vs_published": -0.0041
+  },
+  {
+   "label": "RATE_SHRINK = 1.00  (full trend extrapolation)",
+   "overrides": {
+    "RATE_SHRINK": 1.0
+   },
+   "central_new_cases": [
+    546.6,
+    411.9,
+    401.7,
+    392.7
+   ],
+   "central_new_deaths": [
+    294.1,
+    220.8,
+    214.9,
+    210.0
+   ],
+   "central_r": -0.0303,
+   "level": 440.6,
+   "kappa": 0.53194,
+   "cum4_cases": 13515,
+   "cum4_deaths": 6715,
+   "cum4_cases_vs_published": -0.0116,
+   "cum4_deaths_vs_published": -0.0113
+  },
+  {
+   "label": "LEVEL_BLOCKS = 1    (persistence: the anchor week alone)",
+   "overrides": {
+    "LEVEL_BLOCKS": 1
+   },
+   "central_new_cases": [
+    569.8,
+    441.5,
+    439.9,
+    438.4
+   ],
+   "central_new_deaths": [
+    303.6,
+    235.1,
+    234.2,
+    233.4
+   ],
+   "central_r": -0.00454,
+   "level": 446.0,
+   "kappa": 0.53194,
+   "cum4_cases": 13652,
+   "cum4_deaths": 6781,
+   "cum4_cases_vs_published": -0.0015,
+   "cum4_deaths_vs_published": -0.0016
+  },
+  {
+   "label": "LEVEL_BLOCKS = 4",
+   "overrides": {
+    "LEVEL_BLOCKS": 4
+   },
+   "central_new_cases": [
+    575.3,
+    445.8,
+    444.1,
+    442.6
+   ],
+   "central_new_deaths": [
+    305.8,
+    237.3,
+    236.4,
+    235.6
+   ],
+   "central_r": -0.00454,
+   "level": 450.31,
+   "kappa": 0.53194,
+   "cum4_cases": 13670,
+   "cum4_deaths": 6790,
+   "cum4_cases_vs_published": -0.0002,
+   "cum4_deaths_vs_published": -0.0003
+  },
+  {
+   "label": "LEVEL_BLOCKS = 8",
+   "overrides": {
+    "LEVEL_BLOCKS": 8
+   },
+   "central_new_cases": [
+    576.2,
+    446.5,
+    444.8,
+    443.3
+   ],
+   "central_new_deaths": [
+    306.2,
+    237.7,
+    236.8,
+    236.0
+   ],
+   "central_r": -0.00454,
+   "level": 451.0,
+   "kappa": 0.53194,
+   "cum4_cases": 13673,
+   "cum4_deaths": 6792,
+   "cum4_cases_vs_published": 0.0,
+   "cum4_deaths_vs_published": 0.0
+  },
+  {
+   "label": "LEVEL_LAMBDA = 0.35 (longer memory)",
+   "overrides": {
+    "LEVEL_LAMBDA": 0.35
+   },
+   "central_new_cases": [
+    582.8,
+    451.6,
+    449.9,
+    448.3
+   ],
+   "central_new_deaths": [
+    308.8,
+    240.4,
+    239.5,
+    238.7
+   ],
+   "central_r": -0.00454,
+   "level": 456.15,
+   "kappa": 0.53194,
+   "cum4_cases": 13695,
+   "cum4_deaths": 6802,
+   "cum4_cases_vs_published": 0.0016,
+   "cum4_deaths_vs_published": 0.0015
+  },
+  {
+   "label": "LEVEL_LAMBDA = 0.65 (shorter memory)",
+   "overrides": {
+    "LEVEL_LAMBDA": 0.65
+   },
+   "central_new_cases": [
+    571.3,
+    442.7,
+    441.0,
+    439.5
+   ],
+   "central_new_deaths": [
+    304.2,
+    235.7,
+    234.8,
+    234.0
+   ],
+   "central_r": -0.00454,
+   "level": 447.16,
+   "kappa": 0.53194,
+   "cum4_cases": 13656,
+   "cum4_deaths": 6784,
+   "cum4_cases_vs_published": -0.0012,
+   "cum4_deaths_vs_published": -0.0012
+  },
+  {
+   "label": "PHI = 1.00          (no damping of the carried rate)",
+   "overrides": {
+    "PHI": 1.0
+   },
+   "central_new_cases": [
+    576.2,
+    446.3,
+    444.3,
+    442.3
+   ],
+   "central_new_deaths": [
+    306.2,
+    237.6,
+    236.6,
+    235.5
+   ],
+   "central_r": -0.00454,
+   "level": 450.99,
+   "kappa": 0.53194,
+   "cum4_cases": 13671,
+   "cum4_deaths": 6791,
+   "cum4_cases_vs_published": -0.0001,
+   "cum4_deaths_vs_published": -0.0001
+  },
+  {
+   "label": "PHI = 0.75          (hard damping)",
+   "overrides": {
+    "PHI": 0.75
+   },
+   "central_new_cases": [
+    576.2,
+    446.6,
+    445.4,
+    444.5
+   ],
+   "central_new_deaths": [
+    306.2,
+    237.8,
+    237.1,
+    236.6
+   ],
+   "central_r": -0.00454,
+   "level": 450.99,
+   "kappa": 0.53194,
+   "cum4_cases": 13675,
+   "cum4_deaths": 6793,
+   "cum4_cases_vs_published": 0.0001,
+   "cum4_deaths_vs_published": 0.0001
+  },
+  {
+   "label": "HALFWEEK_CALIBRATION = False",
+   "overrides": {
+    "HALFWEEK_CALIBRATION": false
+   },
+   "central_new_cases": [
+    577.5,
+    447.5,
+    445.8,
+    444.3
+   ],
+   "central_new_deaths": [
+    306.7,
+    238.2,
+    237.3,
+    236.5
+   ],
+   "central_r": -0.00454,
+   "level": 450.99,
+   "kappa": 0.53194,
+   "cum4_cases": 13677,
+   "cum4_deaths": 6794,
+   "cum4_cases_vs_published": 0.0003,
+   "cum4_deaths_vs_published": 0.0003
+  },
+  {
+   "label": "DOW_SHRINK = 0.0    (no day-of-week term on the 9-day +1 block)",
+   "overrides": {
+    "DOW_SHRINK": 0.0
+   },
+   "central_new_cases": [
+    576.8,
+    446.5,
+    444.8,
+    443.3
+   ],
+   "central_new_deaths": [
+    306.4,
+    237.8,
+    236.8,
+    236.0
+   ],
+   "central_r": -0.00454,
+   "level": 450.99,
+   "kappa": 0.53194,
+   "cum4_cases": 13673,
+   "cum4_deaths": 6792,
+   "cum4_cases_vs_published": 0.0,
+   "cum4_deaths_vs_published": 0.0
+  },
+  {
+   "label": "DOW_SHRINK = 1.0    (raw, unshrunk day-of-week factors)",
+   "overrides": {
+    "DOW_SHRINK": 1.0
+   },
+   "central_new_cases": [
+    575.5,
+    446.5,
+    444.8,
+    443.3
+   ],
+   "central_new_deaths": [
+    305.9,
+    237.6,
+    236.8,
+    236.0
+   ],
+   "central_r": -0.00454,
+   "level": 450.99,
+   "kappa": 0.53194,
+   "cum4_cases": 13672,
+   "cum4_deaths": 6791,
+   "cum4_cases_vs_published": -0.0001,
+   "cum4_deaths_vs_published": -0.0001
+  },
+  {
+   "label": "kappa = 'mean4'     (lowest mean-abs-log-error estimator, 0.5174)",
+   "overrides": {
+    "KAPPA_ESTIMATOR": "mean4"
+   },
+   "central_new_cases": [
+    576.2,
+    446.5,
+    444.8,
+    443.3
+   ],
+   "central_new_deaths": [
+    297.8,
+    231.2,
+    230.4,
+    229.6
+   ],
+   "central_r": -0.00454,
+   "level": 450.99,
+   "kappa": 0.51745,
+   "cum4_cases": 13673,
+   "cum4_deaths": 6764,
+   "cum4_cases_vs_published": 0.0,
+   "cum4_deaths_vs_published": -0.0041
+  },
+  {
+   "label": "kappa = 'mean4'     -- see above; and 'all' (0.5151)",
+   "overrides": {
+    "KAPPA_ESTIMATOR": "all"
+   },
+   "central_new_cases": [
+    576.2,
+    446.5,
+    444.8,
+    443.3
+   ],
+   "central_new_deaths": [
+    296.5,
+    230.2,
+    229.3,
+    228.5
+   ],
+   "central_r": -0.00454,
+   "level": 450.99,
+   "kappa": 0.51512,
+   "cum4_cases": 13673,
+   "cum4_deaths": 6760,
+   "cum4_cases_vs_published": 0.0,
+   "cum4_deaths_vs_published": -0.0047
+  },
+  {
+   "label": "kappa = 'last'      (the anchor week alone, 0.5448)",
+   "overrides": {
+    "KAPPA_ESTIMATOR": "last"
+   },
+   "central_new_cases": [
+    576.2,
+    446.5,
+    444.8,
+    443.3
+   ],
+   "central_new_deaths": [
+    313.6,
+    243.5,
+    242.5,
+    241.7
+   ],
+   "central_r": -0.00454,
+   "level": 450.99,
+   "kappa": 0.54484,
+   "cum4_cases": 13673,
+   "cum4_deaths": 6816,
+   "cum4_cases_vs_published": 0.0,
+   "cum4_deaths_vs_published": 0.0035
+  },
+  {
+   "label": "kappa = 'published_hedge' (0.5299)",
+   "overrides": {
+    "KAPPA_ESTIMATOR": "published_hedge"
+   },
+   "central_new_cases": [
+    576.2,
+    446.5,
+    444.8,
+    443.3
+   ],
+   "central_new_deaths": [
+    305.0,
+    236.8,
+    235.9,
+    235.1
+   ],
+   "central_r": -0.00454,
+   "level": 450.99,
+   "kappa": 0.52993,
+   "cum4_cases": 13673,
+   "cum4_deaths": 6788,
+   "cum4_cases_vs_published": 0.0,
+   "cum4_deaths_vs_published": -0.0006
+  },
+  {
+   "label": "kappa = 'mean6'     (0.5150)",
+   "overrides": {
+    "KAPPA_ESTIMATOR": "mean6"
+   },
+   "central_new_cases": [
+    576.2,
+    446.5,
+    444.8,
+    443.3
+   ],
+   "central_new_deaths": [
+    296.4,
+    230.1,
+    229.3,
+    228.5
+   ],
+   "central_r": -0.00454,
+   "level": 450.99,
+   "kappa": 0.51502,
+   "cum4_cases": 13673,
+   "cum4_deaths": 6759,
+   "cum4_cases_vs_published": 0.0,
+   "cum4_deaths_vs_published": -0.0049
+  },
+  {
+   "label": "SAME_BLOCK_CENTRE_FRACTION = 0.0 (every treatment-centre death lags a block)",
+   "overrides": {
+    "SAME_BLOCK_CENTRE_FRACTION": 0.0
+   },
+   "central_new_cases": [
+    576.2,
+    446.5,
+    444.8,
+    443.3
+   ],
+   "central_new_deaths": [
+    305.9,
+    237.8,
+    236.9,
+    236.1
+   ],
+   "central_r": -0.00454,
+   "level": 450.99,
+   "kappa": 0.53194,
+   "cum4_cases": 13673,
+   "cum4_deaths": 6792,
+   "cum4_cases_vs_published": 0.0,
+   "cum4_deaths_vs_published": 0.0
+  },
+  {
+   "label": "SAME_BLOCK_CENTRE_FRACTION = 1.0 (no case->death lag at all)",
+   "overrides": {
+    "SAME_BLOCK_CENTRE_FRACTION": 1.0
+   },
+   "central_new_cases": [
+    576.2,
+    446.5,
+    444.8,
+    443.3
+   ],
+   "central_new_deaths": [
+    306.5,
+    237.5,
+    236.6,
+    235.8
+   ],
+   "central_r": -0.00454,
+   "level": 450.99,
+   "kappa": 0.53194,
+   "cum4_cases": 13673,
+   "cum4_deaths": 6791,
+   "cum4_cases_vs_published": 0.0,
+   "cum4_deaths_vs_published": -0.0001
+  },
+  {
+   "label": "ALL of the 2026-11-17 round's conventions together (kappa mean4, width de-biasing on)",
+   "overrides": {
+    "KAPPA_ESTIMATOR": "mean4",
+    "SAME_BLOCK_CENTRE_FRACTION": 0.4,
+    "WIDTH_DEBIAS_RECENT": true
+   },
+   "central_new_cases": [
+    576.2,
+    446.5,
+    444.8,
+    443.3
+   ],
+   "central_new_deaths": [
+    297.8,
+    231.2,
+    230.4,
+    229.6
+   ],
+   "central_r": -0.00454,
+   "level": 450.99,
+   "kappa": 0.51745,
+   "cum4_cases": 13673,
+   "cum4_deaths": 6764,
+   "cum4_cases_vs_published": 0.0,
+   "cum4_deaths_vs_published": -0.0041
+  }
+ ],
+ "spread_sensitivity": [
+  {
+   "label": "published (50/50 variance blend of the whole and the recent scored record)",
+   "overrides": {},
+   "logsd": [
+    0.1702,
+    0.2034,
+    0.2347,
+    0.2672
+   ],
+   "q": {
+    "5": [
+     443,
+     332,
+     315,
+     298
+    ],
+    "25": [
+     520,
+     400,
+     391,
+     381
+    ],
+    "50": [
+     581,
+     456,
+     455,
+     454
+    ],
+    "75": [
+     650,
+     523,
+     534,
+     546
+    ],
+    "95": [
+     776,
+     650,
+     684,
+     720
+    ]
+   },
+   "rate_scale": 0.4704,
+   "noise_scale": 1.1584,
+   "target": [
+    0.1619,
+    0.2123,
+    0.2373,
+    0.2623
+   ]
+  },
+  {
+   "label": "WIDTH_RECENT_WEIGHT = 0.00 (whole record only -- the previous rounds' basis)",
+   "overrides": {
+    "WIDTH_RECENT_WEIGHT": 0.0
+   },
+   "logsd": [
+    0.2021,
+    0.2438,
+    0.2882,
+    0.3338
+   ],
+   "q": {
+    "5": [
+     420,
+     309,
+     286,
+     265
+    ],
+    "25": [
+     509,
+     389,
+     377,
+     364
+    ],
+    "50": [
+     582,
+     457,
+     456,
+     455
+    ],
+    "75": [
+     667,
+     540,
+     555,
+     571
+    ],
+    "95": [
+     817,
+     691,
+     741,
+     794
+    ]
+   },
+   "rate_scale": 0.6768,
+   "noise_scale": 1.527,
+   "target": [
+    0.1844,
+    0.2651,
+    0.2901,
+    0.3264
+   ]
+  },
+  {
+   "label": "WIDTH_RECENT_WEIGHT = 0.25",
+   "overrides": {
+    "WIDTH_RECENT_WEIGHT": 0.25
+   },
+   "logsd": [
+    0.189,
+    0.2237,
+    0.2601,
+    0.2979
+   ],
+   "q": {
+    "5": [
+     429,
+     320,
+     301,
+     282
+    ],
+    "25": [
+     514,
+     395,
+     384,
+     373
+    ],
+    "50": [
+     582,
+     457,
+     456,
+     455
+    ],
+    "75": [
+     660,
+     531,
+     544,
+     557
+    ],
+    "95": [
+     800,
+     670,
+     711,
+     752
+    ]
+   },
+   "rate_scale": 0.5606,
+   "noise_scale": 1.4013,
+   "target": [
+    0.1735,
+    0.2401,
+    0.2651,
+    0.2901
+   ]
+  },
+  {
+   "label": "WIDTH_RECENT_WEIGHT = 0.75",
+   "overrides": {
+    "WIDTH_RECENT_WEIGHT": 0.75
+   },
+   "logsd": [
+    0.1495,
+    0.1806,
+    0.2057,
+    0.2315
+   ],
+   "q": {
+    "5": [
+     459,
+     346,
+     332,
+     319
+    ],
+    "25": [
+     528,
+     407,
+     399,
+     391
+    ],
+    "50": [
+     581,
+     455,
+     455,
+     454
+    ],
+    "75": [
+     639,
+     513,
+     522,
+     532
+    ],
+    "95": [
+     749,
+     626,
+     656,
+     686
+    ]
+   },
+   "rate_scale": 0.3521,
+   "noise_scale": 0.8635,
+   "target": [
+    0.1493,
+    0.1803,
+    0.2053,
+    0.2303
+   ]
+  },
+  {
+   "label": "WIDTH_RECENT_WEIGHT = 1.00 (recent plateau record only)",
+   "overrides": {
+    "WIDTH_RECENT_WEIGHT": 1.0
+   },
+   "logsd": [
+    0.1318,
+    0.1648,
+    0.1874,
+    0.2102
+   ],
+   "q": {
+    "5": [
+     472,
+     357,
+     345,
+     333
+    ],
+    "25": [
+     535,
+     412,
+     405,
+     398
+    ],
+    "50": [
+     580,
+     455,
+     454,
+     453
+    ],
+    "75": [
+     628,
+     506,
+     515,
+     523
+    ],
+    "95": [
+     725,
+     611,
+     639,
+     667
+    ]
+   },
+   "rate_scale": 0.2858,
+   "noise_scale": 0.5009,
+   "target": [
+    0.1356,
+    0.1606,
+    0.1856,
+    0.2106
+   ]
+  },
+  {
+   "label": "WIDTH_CALIBRATION = False (the model's prior dispersions, untuned)",
+   "overrides": {
+    "WIDTH_CALIBRATION": false
+   },
+   "logsd": [
+    0.1892,
+    0.2758,
+    0.35,
+    0.4221
+   ],
+   "q": {
+    "5": [
+     429,
+     293,
+     257,
+     228
+    ],
+    "25": [
+     514,
+     381,
+     361,
+     344
+    ],
+    "50": [
+     582,
+     458,
+     457,
+     456
+    ],
+    "75": [
+     660,
+     552,
+     580,
+     607
+    ],
+    "95": [
+     801,
+     725,
+     815,
+     912
+    ]
+   },
+   "rate_scale": 1.0,
+   "noise_scale": 1.0,
+   "target": [
+    0.1619,
+    0.2123,
+    0.2373,
+    0.2623
+   ]
+  },
+  {
+   "label": "RECENTRE_TO_CENTRAL_PATH = False (let the artefact skew move the median)",
+   "overrides": {
+    "RECENTRE_TO_CENTRAL_PATH": false
+   },
+   "logsd": [
+    0.1704,
+    0.203,
+    0.2345,
+    0.2677
+   ],
+   "q": {
+    "5": [
+     420,
+     334,
+     328,
+     315
+    ],
+    "25": [
+     493,
+     402,
+     407,
+     403
+    ],
+    "50": [
+     551,
+     459,
+     475,
+     481
+    ],
+    "75": [
+     616,
+     525,
+     557,
+     578
+    ],
+    "95": [
+     737,
+     652,
+     712,
+     761
+    ]
+   },
+   "rate_scale": 0.4793,
+   "noise_scale": 1.1345,
+   "target": [
+    0.1619,
+    0.2123,
+    0.2373,
+    0.2623
+   ]
+  },
+  {
+   "label": "A8_P = 0.00 (no control-degradation upside)",
+   "overrides": {
+    "A8_P": 0.0
+   },
+   "logsd": [
+    0.1697,
+    0.2036,
+    0.2343,
+    0.2673
+   ],
+   "q": {
+    "5": [
+     443,
+     331,
+     312,
+     295
+    ],
+    "25": [
+     520,
+     400,
+     390,
+     381
+    ],
+    "50": [
+     581,
+     456,
+     455,
+     454
+    ],
+    "75": [
+     650,
+     522,
+     532,
+     544
+    ],
+    "95": [
+     775,
+     648,
+     677,
+     711
+    ]
+   },
+   "rate_scale": 0.5414,
+   "noise_scale": 1.1062,
+   "target": [
+    0.1619,
+    0.2123,
+    0.2373,
+    0.2623
+   ]
+  },
+  {
+   "label": "A7 targeted at Tshopo again (1.6% share) instead of Haut-Uele (4.7%)",
+   "overrides": {
+    "A7_TARGET": "Tshopo"
+   },
+   "logsd": [
+    0.1702,
+    0.2034,
+    0.2348,
+    0.2673
+   ],
+   "q": {
+    "5": [
+     443,
+     332,
+     315,
+     298
+    ],
+    "25": [
+     520,
+     400,
+     391,
+     381
+    ],
+    "50": [
+     581,
+     456,
+     455,
+     454
+    ],
+    "75": [
+     650,
+     523,
+     534,
+     546
+    ],
+    "95": [
+     776,
+     650,
+     684,
+     720
+    ]
+   },
+   "rate_scale": 0.4704,
+   "noise_scale": 1.1603,
+   "target": [
+    0.1619,
+    0.2123,
+    0.2373,
+    0.2623
+   ]
+  },
+  {
+   "label": "A8_P = 0.50 (control degradation twice as likely)",
+   "overrides": {
+    "A8_P": 0.5
+   },
+   "logsd": [
+    0.1707,
+    0.2034,
+    0.2349,
+    0.2674
+   ],
+   "q": {
+    "5": [
+     442,
+     332,
+     314,
+     297
+    ],
+    "25": [
+     520,
+     400,
+     390,
+     380
+    ],
+    "50": [
+     581,
+     456,
+     455,
+     454
+    ],
+    "75": [
+     650,
+     523,
+     534,
+     546
+    ],
+    "95": [
+     776,
+     649,
+     682,
+     717
+    ]
+   },
+   "rate_scale": 0.4329,
+   "noise_scale": 1.1873,
+   "target": [
+    0.1619,
+    0.2123,
+    0.2373,
+    0.2623
+   ]
+  },
+  {
+   "label": "A9_P = 0.00 (no frontier re-opening)",
+   "overrides": {
+    "A9_P": 0.0
+   },
+   "logsd": [
+    0.1706,
+    0.2034,
+    0.2345,
+    0.2667
+   ],
+   "q": {
+    "5": [
+     442,
+     329,
+     312,
+     296
+    ],
+    "25": [
+     520,
+     396,
+     387,
+     378
+    ],
+    "50": [
+     581,
+     452,
+     451,
+     450
+    ],
+    "75": [
+     650,
+     517,
+     528,
+     540
+    ],
+    "95": [
+     776,
+     644,
+     678,
+     713
+    ]
+   },
+   "rate_scale": 0.4613,
+   "noise_scale": 1.1712,
+   "target": [
+    0.1619,
+    0.2123,
+    0.2373,
+    0.2623
+   ]
+  },
+  {
+   "label": "A4_P = 0.20 (treat the isolation-pool surge as a reservoir of confirmations)",
+   "overrides": {
+    "A4_P": 0.2
+   },
+   "logsd": [
+    0.1698,
+    0.2038,
+    0.2353,
+    0.2675
+   ],
+   "q": {
+    "5": [
+     444,
+     332,
+     315,
+     298
+    ],
+    "25": [
+     521,
+     400,
+     390,
+     381
+    ],
+    "50": [
+     581,
+     456,
+     455,
+     455
+    ],
+    "75": [
+     650,
+     523,
+     534,
+     546
+    ],
+    "95": [
+     777,
+     650,
+     685,
+     721
+    ]
+   },
+   "rate_scale": 0.4567,
+   "noise_scale": 1.1307,
+   "target": [
+    0.1619,
+    0.2123,
+    0.2373,
+    0.2623
+   ]
+  },
+  {
+   "label": "A6_P back to last round's 0.60, A7_P to 0.25",
+   "overrides": {
+    "A6_P": 0.6,
+    "A7_P": 0.25
+   },
+   "logsd": [
+    0.1702,
+    0.2034,
+    0.2348,
+    0.2673
+   ],
+   "q": {
+    "5": [
+     443,
+     332,
+     315,
+     298
+    ],
+    "25": [
+     520,
+     400,
+     391,
+     381
+    ],
+    "50": [
+     581,
+     456,
+     455,
+     454
+    ],
+    "75": [
+     650,
+     522,
+     534,
+     546
+    ],
+    "95": [
+     776,
+     649,
+     684,
+     720
+    ]
+   },
+   "rate_scale": 0.4704,
+   "noise_scale": 1.1603,
+   "target": [
+    0.1619,
+    0.2123,
+    0.2373,
+    0.2623
+   ]
+  },
+  {
+   "label": "WIDTH_DEBIAS_RECENT = True (last round's convention)",
+   "overrides": {
+    "WIDTH_DEBIAS_RECENT": true
+   },
+   "logsd": [
+    0.1652,
+    0.2014,
+    0.2342,
+    0.2679
+   ],
+   "q": {
+    "5": [
+     447,
+     333,
+     315,
+     298
+    ],
+    "25": [
+     522,
+     401,
+     391,
+     381
+    ],
+    "50": [
+     581,
+     456,
+     455,
+     454
+    ],
+    "75": [
+     647,
+     522,
+     534,
+     546
+    ],
+    "95": [
+     769,
+     648,
+     684,
+     721
+    ]
+   },
+   "rate_scale": 0.4837,
+   "noise_scale": 1.0672,
+   "target": [
+    0.1553,
+    0.2123,
+    0.2373,
+    0.2623
+   ]
+  },
+  {
+   "label": "WIDTH_MIN_STEP = 0.040 (a faster minimum opening of the fan)",
+   "overrides": {
+    "WIDTH_MIN_STEP": 0.04
+   },
+   "logsd": [
+    0.1639,
+    0.2111,
+    0.2523,
+    0.2939
+   ],
+   "q": {
+    "5": [
+     448,
+     328,
+     305,
+     284
+    ],
+    "25": [
+     523,
+     398,
+     386,
+     374
+    ],
+    "50": [
+     581,
+     456,
+     456,
+     455
+    ],
+    "75": [
+     647,
+     526,
+     541,
+     556
+    ],
+    "95": [
+     767,
+     657,
+     703,
+     749
+    ]
+   },
+   "rate_scale": 0.59,
+   "noise_scale": 0.9631,
+   "target": [
+    0.1619,
+    0.2123,
+    0.2523,
+    0.2923
+   ]
+  },
+  {
+   "label": "A1_P = 0.00 (no transient reporting suppression)",
+   "overrides": {
+    "A1_P": 0.0
+   },
+   "logsd": [
+    0.1702,
+    0.2022,
+    0.2345,
+    0.2679
+   ],
+   "q": {
+    "5": [
+     446,
+     334,
+     316,
+     298
+    ],
+    "25": [
+     521,
+     401,
+     391,
+     381
+    ],
+    "50": [
+     581,
+     456,
+     455,
+     454
+    ],
+    "75": [
+     651,
+     522,
+     534,
+     546
+    ],
+    "95": [
+     781,
+     651,
+     685,
+     721
+    ]
+   },
+   "rate_scale": 0.4793,
+   "noise_scale": 1.3173,
+   "target": [
+    0.1619,
+    0.2123,
+    0.2373,
+    0.2623
+   ]
+  }
+ ],
+ "sens_paths": 120000
+}
