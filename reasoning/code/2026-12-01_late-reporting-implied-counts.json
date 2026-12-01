@@ -1,0 +1,231 @@
+{
+ "note": "context only; no CSV value depends on anything in this file",
+ "window": "cohort Monday .. cohort Sunday, 7 days (COMPLETE in the series)",
+ "announced_in_reporting_week_48": {
+  "cases": 480,
+  "deaths": 250
+ },
+ "weekly_totals_from_series": {
+  "2026-10-18": {
+   "cases": 486,
+   "deaths": 221,
+   "complete": true
+  },
+  "2026-10-25": {
+   "cases": 508,
+   "deaths": 285,
+   "complete": true
+  },
+  "2026-11-01": {
+   "cases": 472,
+   "deaths": 239,
+   "complete": true
+  },
+  "2026-11-08": {
+   "cases": 458,
+   "deaths": 228,
+   "complete": true
+  },
+  "2026-11-15": {
+   "cases": 442,
+   "deaths": 239,
+   "complete": true
+  },
+  "2026-11-22": {
+   "cases": 454,
+   "deaths": 239,
+   "complete": true
+  },
+  "2026-11-29": {
+   "cases": 480,
+   "deaths": 250,
+   "complete": true
+  }
+ },
+ "splits": {
+  "model_tilt": {
+   "cases": {
+    "deflator_S": 0.960055171437351,
+    "cohort": 499.97126652769947,
+    "rho": 0.014,
+    "on_time": 52.04123361917102,
+    "+1": 200.04910484553236,
+    "+2": 117.16593607351716,
+    "+3": 55.576655503290844,
+    "+4": 27.759762406270127,
+    "after_+4": 40.20059704388744,
+    "late_total_1_to_4": 400.5514588286105
+   },
+   "deaths": {
+    "deflator_S": 0.9546195881597842,
+    "cohort": 261.8844229688643,
+    "rho": 0.014,
+    "on_time": 97.80581047480709,
+    "+1": 82.36256847328224,
+    "+2": 24.704740665526657,
+    "+3": 15.34236256143845,
+    "+4": 9.235823142121628,
+    "after_+4": 25.391681784981756,
+    "late_total_1_to_4": 131.64549484236898
+   }
+  },
+  "metric_specific_W48_vs_W47": {
+   "cases": {
+    "deflator_S": 0.8898670071781049,
+    "cohort": 539.4064462757738,
+    "rho": 0.05568890586058863,
+    "on_time": 56.145980310588804,
+    "+1": 215.82795642397176,
+    "+2": 126.40738665026655,
+    "+3": 59.960258214683165,
+    "+4": 29.949310673429295,
+    "after_+4": 43.37141480190709,
+    "late_total_1_to_4": 432.14491196235076
+   },
+   "deaths": {
+    "deflator_S": 0.9166917409534078,
+    "cohort": 272.71981281296024,
+    "rho": 0.04499736593073572,
+    "on_time": 101.8524966942402,
+    "+1": 85.77029516375117,
+    "+2": 25.72689193773156,
+    "+3": 15.97714823367529,
+    "+4": 9.61795256830712,
+    "after_+4": 26.442255040994834,
+    "late_total_1_to_4": 137.09228790346515
+   }
+  },
+  "flat": {
+   "cases": {
+    "deflator_S": 0.9856432208877091,
+    "cohort": 486.9916312798186,
+    "rho": 0.0,
+    "on_time": 50.69020351914592,
+    "+1": 194.85567757001465,
+    "+2": 114.1242190479118,
+    "+3": 54.133843155813906,
+    "+4": 27.039097810675294,
+    "after_+4": 39.15695889643845,
+    "late_total_1_to_4": 390.1528375844157
+   },
+   "deaths": {
+    "deflator_S": 0.9731124295714844,
+    "cohort": 256.9076217740728,
+    "rho": 0.0,
+    "on_time": 95.94712766767258,
+    "+1": 80.79736606629271,
+    "+2": 24.235256526426774,
+    "+3": 15.050799254766448,
+    "+4": 9.06030733584529,
+    "after_+4": 24.90914314899619,
+    "late_total_1_to_4": 129.14372918333123
+   }
+  }
+ },
+ "expost_w47_announced_projection": {
+  "realised_complete_week47": {
+   "cases": 454,
+   "deaths": 239,
+   "complete": true
+  },
+  "prev_vintage_observed_MonFri": {
+   "cases": 330,
+   "deaths": 182
+  },
+  "prev_vintage_completion_rules": {
+   "two_week_share": {
+    "cases": 0.7466666666666667,
+    "deaths": 0.7580299785867237
+   },
+   "six_week_share": {
+    "cases": 0.7104984093319194,
+    "deaths": 0.7252595155709343
+   },
+   "flat_5_over_7": {
+    "cases": 0.7142857142857143,
+    "deaths": 0.7142857142857143
+   }
+  },
+  "prev_vintage_projections": {
+   "two_week_share": {
+    "cases": 441.9642857142857,
+    "deaths": 240.09604519774012
+   },
+   "six_week_share": {
+    "cases": 464.46268656716416,
+    "deaths": 250.9446564885496
+   },
+   "flat_5_over_7": {
+    "cases": 462.0,
+    "deaths": 254.79999999999998
+   }
+  },
+  "prev_vintage_implied_cohort": {
+   "cases": 447.14740975822525,
+   "deaths": 247.0670317967832
+  },
+  "realised_MonFri_share": {
+   "cases": 0.7268722466960352,
+   "deaths": 0.7615062761506276
+  },
+  "error_pct_by_rule": {
+   "two_week_share": {
+    "cases": -2.6510383889238542,
+    "deaths": 0.4585963170460783
+   },
+   "six_week_share": {
+    "cases": 2.304556512591227,
+    "deaths": 4.997764221150458
+   },
+   "flat_5_over_7": {
+    "cases": 1.7621145374449254,
+    "deaths": 6.610878661087849
+   }
+  }
+ },
+ "queue_cross_check": {
+  "yield_measured_on_days_where_both_provinces_publish": [
+   "2026-11-27"
+  ],
+  "community_pm_confirmations_those_days": 32,
+  "bodies_swabbed_those_days_ituri_plus_north_kivu": 84,
+  "confirmation_yield_per_body_swabbed": 0.38095238095238093,
+  "ituri_queue_days": {
+   "2026-11-25": {
+    "postponed": 28,
+    "swabbed": 9,
+    "depth_days": 3.111111111111111
+   },
+   "2026-11-26": {
+    "postponed": 14,
+    "swabbed": 17,
+    "depth_days": 0.8235294117647058
+   },
+   "2026-11-27": {
+    "postponed": 14,
+    "swabbed": 5,
+    "depth_days": 2.8
+   },
+   "2026-11-28": {
+    "postponed": 14,
+    "swabbed": 56,
+    "depth_days": 0.25
+   }
+  },
+  "ituri_mean_postponed_per_day": 17.5,
+  "last_day": "2026-11-28",
+  "ituri_postponed_last_day": 14,
+  "expected_confirmed_deaths_in_ituri_queue_last_day": 5.333333333333333,
+  "expected_confirmed_deaths_in_ituri_queue_mean_day": 6.666666666666666,
+  "mean_day_as_share_of_cohort_week_deaths": 0.026666666666666665,
+  "caveat": "Ituri only, and one day's visible queue; North Kivu publishes a postponement count on a single cohort day (28 carried over on 27 November), so the national queue is larger than this."
+ },
+ "still_plus4_order_of_magnitude": {
+  "still_plus4_median_deaths": 0.09695758723305431,
+  "anchor_cumulative_deaths": 6082,
+  "weeks_elapsed_since_first_report": 28.428571428571427,
+  "implied_deaths_arriving_after_four_weeks": 589.6960455514363,
+  "withdrawn_ituri_exercise_size": 314,
+  "comment": "the one observed reconciliation exercise in the record would have delivered 314 deaths for Ituri alone, about 69% of the national burden"
+ }
+}
