@@ -5723,7 +5723,8 @@
   },
   {
     "source": [
-      "Outlook India"
+      "Outlook India",
+      "Al Jazeera (with AFP)"
     ],
     "source_history": [
       {
@@ -5734,15 +5735,24 @@
         "date_published": "2026-11-16",
         "date_accessed": "2026-11-17",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Al Jazeera (with AFP)",
+        "source_type": "news_outlet",
+        "url": "https://www.aljazeera.com/news/2026/11/28/uganda-starts-mrna-ebola-vaccine-trial-in-first-for-africa",
+        "date_published": "2026-11-28",
+        "date_accessed": "2026-12-01",
+        "language": "en"
       }
     ],
     "geography": [
       "Democratic Republic of the Congo"
     ],
     "starting_date": null,
-    "end_date": "2026-11-16",
+    "end_date": "2026-11-28",
     "topic": "post-trial access: Wellcome warns financing and procurement must be settled before vaccine trial results arrive",
-    "finding_description": "Outlook India (16 November 2026, English) reports Wellcome warning that financing and procurement must be settled before results from the Ebola vaccine trials arrive. The article gives no figures, names no spokesperson, and offers no timeline beyond the early-2027 expectation for trial results reported elsewhere in the same piece. Recorded as a forward-looking funding and procurement signal distinct from the trial science itself; single outlet.",
+    "finding_description": "Outlook India (16 November 2026, English) reports Wellcome warning that financing and procurement must be settled before results from the Ebola vaccine trials arrive. The article gives no figures, names no spokesperson, and offers no timeline beyond the early-2027 expectation for trial results reported elsewhere in the same piece. Recorded as a forward-looking funding and procurement signal distinct from the trial science itself; single outlet. UPDATE - 28 November 2026, an advance purchase commitment is now reported. Al Jazeera with AFP (28 November 2026) reports that Gavi signed a purchase commitment the previous week with the Serum Institute of India for 1.5 million doses of the ChAdOx1 BDBV candidate and plans to have hundreds of thousands of doses ready to deploy, contingent on trial success and on approval by WHO and the DR Congo government. Emanuele Capobianco, Gavi's director of global health security, is quoted hoping the ChAdOx1 trials conclude in early 2027 and saying a purchase deal could bring deployment forward by months if the trials succeed. QUALIFIER: single outlet - the 1.5 million dose commitment was not corroborated by any other journalism located on 1 December 2026, no contract value or delivery schedule is reported, and the commitment is explicitly conditional on trial results and regulatory approval.",
     "direction": null,
     "confidence": "low"
   },
@@ -5901,7 +5911,11 @@
       "Arab News (AFP)",
       "Anadolu Agency",
       "CongoQuotidien",
-      "CNBC Africa (Reuters)"
+      "CNBC Africa (Reuters)",
+      "Reuters (via Daily Maverick)",
+      "Associated Press (via The Philadelphia Inquirer)",
+      "Euronews (AFP)",
+      "Al Jazeera (with AFP)"
     ],
     "source_history": [
       {
@@ -5993,15 +6007,51 @@
         "date_published": "2026-11-23",
         "date_accessed": "2026-11-24",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Reuters (via Daily Maverick)",
+        "source_type": "news_outlet",
+        "url": "https://www.dailymaverick.co.za/article/2026-11-29-ebola-deaths-in-congo-exceed-6000-government-data-show/",
+        "date_published": "2026-11-29",
+        "date_accessed": "2026-12-01",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Associated Press (via The Philadelphia Inquirer)",
+        "source_type": "news_outlet",
+        "url": "https://inquirer.com/news/nation-world/congo-ebola-outbreak-6000-dead-attacks-health-workers-hospitals-20261130.html",
+        "date_published": "2026-11-30",
+        "date_accessed": "2026-12-01",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Euronews (AFP)",
+        "source_type": "news_outlet",
+        "url": "https://www.euronews.com/2026/11/30/ebola-outbreak-kills-more-than-6000-in-dr-congo-as-violence-slows-response",
+        "date_published": "2026-11-30",
+        "date_accessed": "2026-12-01",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Al Jazeera (with AFP)",
+        "source_type": "news_outlet",
+        "url": "https://www.aljazeera.com/news/2026/11/28/uganda-starts-mrna-ebola-vaccine-trial-in-first-for-africa",
+        "date_published": "2026-11-28",
+        "date_accessed": "2026-12-01",
+        "language": "en"
       }
     ],
     "geography": [
       "Democratic Republic of the Congo"
     ],
     "starting_date": "2026-11-18",
-    "end_date": "2026-11-23",
+    "end_date": "2026-11-30",
     "topic": "reporting discrepancy: incompatible national tolls in the second half of November 2026, including the same pair of numbers attributed to two different institutions",
-    "finding_description": "FLAGGED, NOT RESOLVED. Across six days outlets published materially different national totals with different attributions and cut-off dates. CongoQuotidien (20 November 2026, French) gave 11,197 cumulative cases and 5,471 deaths. Arab News carrying AFP (18 November 2026) gave 5,568 deaths out of 11,376 confirmed cases attributed to WHO, while Anadolu Agency the same day gave more than 11,300 cases and 5,500 deaths from a WHO press conference. Al Jazeera (23 November 2026) and Newsweek (undated, data to 17 November) both gave 11,613 cases and 5,678 deaths in the DRC attributed to WHO as of 17 November, Newsweek adding a 48 per cent fatality rate. Contagion Live (22 November 2026) gave CDC figures as of 17 November of 11,645 confirmed cases and 5,683 confirmed deaths across all countries, of which 11,613 and 5,678 in the DRC. TIME (21 November 2026) gave more than 11,700 cases and more than 5,700 deaths as of 19 November, citing an ebola-tracker.org situation report. Reuters copy on CNBC Africa (23 November 2026) gave only 'over 11,000' infected and 'over 5,500' dead from government data with no cut-off date. The sharpest attribution conflict is at the top of the range: TASS (23 November 2026) gives 11,762 confirmed cases, 5,775 deaths and a 49.1 per cent mortality rate attributed to a bulletin of the Congolese National Public Health Institute, while Oeil d'Afrique (23 November 2026) gives exactly 11,762 and 5,775 attributed instead to WHO as of 20 November. Differences in cut-off date explain part but not all of the spread of roughly 565 cases and 304 deaths, several outlets publish totals with no as-of date, and the identical pair of figures is credited to two different institutions on the same day. The raw tallies belong to the report extractors and are reproduced here only to document the divergence. Distinct episode from the separately recorded first-half-of-November discrepancy.",
+    "finding_description": "FLAGGED, NOT RESOLVED. Across six days outlets published materially different national totals with different attributions and cut-off dates. CongoQuotidien (20 November 2026, French) gave 11,197 cumulative cases and 5,471 deaths. Arab News carrying AFP (18 November 2026) gave 5,568 deaths out of 11,376 confirmed cases attributed to WHO, while Anadolu Agency the same day gave more than 11,300 cases and 5,500 deaths from a WHO press conference. Al Jazeera (23 November 2026) and Newsweek (undated, data to 17 November) both gave 11,613 cases and 5,678 deaths in the DRC attributed to WHO as of 17 November, Newsweek adding a 48 per cent fatality rate. Contagion Live (22 November 2026) gave CDC figures as of 17 November of 11,645 confirmed cases and 5,683 confirmed deaths across all countries, of which 11,613 and 5,678 in the DRC. TIME (21 November 2026) gave more than 11,700 cases and more than 5,700 deaths as of 19 November, citing an ebola-tracker.org situation report. Reuters copy on CNBC Africa (23 November 2026) gave only 'over 11,000' infected and 'over 5,500' dead from government data with no cut-off date. The sharpest attribution conflict is at the top of the range: TASS (23 November 2026) gives 11,762 confirmed cases, 5,775 deaths and a 49.1 per cent mortality rate attributed to a bulletin of the Congolese National Public Health Institute, while Oeil d'Afrique (23 November 2026) gives exactly 11,762 and 5,775 attributed instead to WHO as of 20 November. Differences in cut-off date explain part but not all of the spread of roughly 565 cases and 304 deaths, several outlets publish totals with no as-of date, and the identical pair of figures is credited to two different institutions on the same day. The raw tallies belong to the report extractors and are reproduced here only to document the divergence. Distinct episode from the separately recorded first-half-of-November discrepancy. UPDATE - 26 to 30 November 2026, the same pair of figures given two different as-of dates. Reuters copy carried by Daily Maverick (29 November 2026) gives 12,254 confirmed cases and 6,025 deaths across eight provinces with a 49 percent fatality ratio, attributed to government data as of Saturday 29 November 2026, and Associated Press copy carried by The Philadelphia Inquirer (30 November 2026) gives the identical pair attributed to health ministry figures published on Sunday 29 November. Euronews carrying AFP (30 November 2026) gives the same 12,254 cases and 6,025 deaths, plus 3,387 recoveries, but attributes them to Congolese authorities' situation report number 197 dated 27 November 2026. Al Jazeera with AFP (28 November 2026) gives 12,021 confirmed infections and 5,904 deaths attributed to DR Congo government data released on the Thursday, 26 November. The 26 November and 27 November figures are consistent as a progression, but the identical 12,254 and 6,025 pair is dated 27 November by one wire and 29 November by two others, so a consumer reading only one outlet will misdate the cut-off by two days at a moment when daily notifications are being reported around a hundred. The raw tallies belong to the report extractors and are reproduced here only to document the divergence.",
     "direction": null,
     "confidence": "high"
   },
@@ -6146,5 +6196,192 @@
     "finding_description": "Senego (23 November 2026, French), citing RFI Afrique, reports that the Congolese army and the Convention revolutionnaire populaire (CRP) have been clashing since the Sunday in Djugu territory north of Bunia, Ituri, and that the CRP, led by Thomas Lubanga, has resumed and intensified offensives against the army in recent weeks after a ceasefire announced in May. The article links these clashes to the trapping of an Ebola response team in a hospital in the nearby Mangala health zone. QUALIFIERS: single outlet relaying another broadcaster; no casualty figures, no territorial detail and no comment from the army or the CRP are reported. Recorded as a distinct armed-actor and governance development in the outbreak's original epicentre, separate from the ADF violence recorded elsewhere in this file.",
     "direction": null,
     "confidence": "low"
+  },
+  {
+    "source": [
+      "Radio Moto (community radio, Butembo-Beni)"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Radio Moto (community radio, Butembo-Beni)",
+        "source_type": "social_media",
+        "url": "https://www.radiomoto.net/2026/11/25/les-zones-de-sante-de-butembo-et-katwa-rassurent-sur-la-bonne-evolution-de-la-riposte-contre-ebola/",
+        "date_published": "2026-11-25",
+        "date_accessed": "2026-12-01",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu",
+      "Butembo",
+      "Katwa"
+    ],
+    "starting_date": null,
+    "end_date": "2026-11-25",
+    "topic": "economic disincentive in the referral pathway: private clinics say they lose their fee when a patient is transferred to an Ebola treatment centre",
+    "finding_description": "Radio Moto (25 November 2026, French) reports that at the Butembo and Katwa health zones' press briefing in Butembo that day, private health facilities were reminded to cooperate so that patients can be treated at Ebola treatment centres, and an official said private providers worry that they lose payment once a patient is transferred, and that many private providers have become infected and have died. Recorded here as an economic feature of the referral pathway - a financial reason for a provider, rather than a household, to delay or avoid transferring a patient - alongside the occupational cost borne by private providers in these zones. QUALIFIERS: single outlet; the speaker is not identified by name for this point in the available text; no figures are given for how many private facilities are affected or how many private providers have been infected or have died; and no compensation, reimbursement or contracting mechanism for transferred patients is described. The acceptance angle of the same briefing is recorded separately in the acceptance file.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Reuters (via The Business Standard)",
+      "Reuters (via Daily Maverick)"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Reuters (via The Business Standard)",
+        "source_type": "news_outlet",
+        "url": "https://www.tbsnews.net/world/fields-graves-hidden-deaths-reveal-scale-ebola-disaster-1611361",
+        "date_published": "2026-11-23",
+        "date_accessed": "2026-12-01",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Reuters (via Daily Maverick)",
+        "source_type": "news_outlet",
+        "url": "https://www.dailymaverick.co.za/article/2026-11-29-ebola-deaths-in-congo-exceed-6000-government-data-show/",
+        "date_published": "2026-11-29",
+        "date_accessed": "2026-12-01",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Bunia",
+      "Mongbwalu"
+    ],
+    "starting_date": null,
+    "end_date": "2026-11-29",
+    "topic": "reporting discrepancy: Reuters satellite cemetery analysis puts excess deaths far above official Ebola tolls in Bunia and Mongbwalu",
+    "finding_description": "Reuters copy carried by The Business Standard (23 November 2026) reports a Reuters analysis of satellite imagery of new graves, comparing 2026 with the preceding epidemic-free year at Bunia's three main cemeteries and at the main burial site in Mongbwalu, and treating the gap as excess deaths. For Bunia the wire reports the Nyamurongo cemetery averaging 2.4 new graves a day before the outbreak, rising above nine a day in June and running at 4.5 a day in early November; excess deaths exceeding 580 by late June against fewer than 200 official Ebola deaths recorded in Bunia in July, about 950 by September or roughly double the official tally, and more than 1,000 in early November, over 50 percent above the official Bunia Ebola toll of 707. For Mongbwalu, where the outbreak is believed to have begun, excess deaths at the largest cemetery alone were 25 percent above the official Ebola toll of more than 350 for the town and surrounding villages by August, with workers and officials identifying several hundred further graves across seven other cemeteries that they said held Ebola victims; a health ministry situation report for Mongbwalu is cited as recording 100 unexplained deaths in the six weeks before the outbreak was declared. Reuters copy carried by Daily Maverick (29 November 2026) refers back to the analysis, saying the official death toll may be largely underestimated in two of Congo's hardest-hit areas. RESPONSES AND CAVEATS AS REPORTED: Congo's health ministry did not respond to requests for comment; Jean-Jacques Muyembe of the National Institute for Biomedical Research called the early discrepancy logical given late detection and said excess-mortality estimates should be confirmed by inquiries into causes of death; Yap Boum of Africa CDC called the findings broadly plausible, noting excess mortality is often highest early in an outbreak; Reuters states not all excess deaths are necessarily directly caused by Ebola and that some may be indirect, that its Bunia estimate is conservative because smaller burial sites were excluded, and that it could not determine whether the undercount extends to the rest of eastern Congo. Recorded as a discrepancy between journalistic measurement and official counts, not as a tally; the raw national totals remain the report extractors' territory. This is the first independent quantitative challenge to the official toll located in this file.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "Radio Okapi"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/11/27/actualite/sante/ebola-en-ituri-50-millions-usd-de-la-banque-mondiale-pour-appuyer-les",
+        "date_published": "2026-11-27",
+        "date_accessed": "2026-12-01",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Bunia"
+    ],
+    "starting_date": "2026-11-26",
+    "end_date": "2026-11-27",
+    "topic": "funding: World Bank US$50 million launched in Ituri for economic recovery of Ebola-affected people, at US$500 per household (26 November 2026)",
+    "finding_description": "Radio Okapi (27 November 2026, French) reports that a US$50 million World Bank-funded social support project was officially launched on Thursday 26 November 2026 in Bunia by the Ituri provincial governor, implemented through the Programme for Stabilization and Recovery in Eastern DRC (STARR-RDC). The outlet says it is intended to help more than 37,000 people affected by the outbreak recover economically, and also to strengthen the social response, community mobilisation and prevention measures and to help communities accept Ebola control measures while reducing the economic and social fallout. STARR-RDC coordinator Steeve Singa is reported saying each affected family will receive a grant of US$500. Coverage is stated as the health zones of Ituri affected by the outbreak. QUALIFIER: single outlet; the 37,000 is given as individuals and no household count, selection criteria, disbursement schedule or end date is reported, and as with every other pledge logged in this file the report does not confirm money reaching recipients.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "ACP (Agence Congolaise de Presse)"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "ACP (Agence Congolaise de Presse)",
+        "source_type": "news_outlet",
+        "url": "https://acp.cd/science-sante-environnement/ebola-en-ituri-nouveau-projet-de-la-caritas-pour-relever-les-menages-touches/",
+        "date_published": "2026-11-28",
+        "date_accessed": "2026-12-01",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Bunia",
+      "Lita",
+      "Mongbwalu"
+    ],
+    "starting_date": null,
+    "end_date": "2026-11-28",
+    "topic": "livelihoods: Caritas Bunia starts an economic-recovery project for Ebola-affected households, citing lost incomes, debt, food insecurity and stigma",
+    "finding_description": "ACP (28 November 2026, French, Bunia dateline) reports that Caritas of the Diocese of Bunia has launched a project to restart income-generating activities for households hit by the Ebola outbreak in the Bunia, Lita and Mongbwalu health zones of Ituri. The reported components are cash transfers to beneficiary households, training in entrepreneurship and financial education, help starting small businesses, market gardening, small-scale livestock raising and food processing, and the creation and strengthening of village savings and credit associations. Caritas is reported saying many households lost their sources of income because of the Ebola crisis and that affected households also face food insecurity, debt and stigma, with the aim of restoring livelihoods and reducing dependence on humanitarian aid. QUALIFIER: single outlet; no funder, budget, beneficiary count, start date or duration is reported. Recorded as a reported household-level economic impact and response, distinct from the separately logged macro-level cost estimates.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Radio Okapi"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/11/29/actualite/sante/des-ong-feminines-de-goma-reclament-une-plus-grande-implication-des",
+        "date_published": "2026-11-29",
+        "date_accessed": "2026-12-01",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu",
+      "Goma"
+    ],
+    "starting_date": "2026-11-28",
+    "end_date": "2026-11-29",
+    "topic": "governance and participation: Goma women's associations say women are very under-represented in response structures and demand decision-making seats",
+    "finding_description": "Radio Okapi (29 November 2026, French) reports that women's associations in Goma, North Kivu, led by FUDEI and its president Rachel Mululu, said on Saturday 28 November 2026 that women's participation in the Ebola response is very low and called for women to be involved in planning, managing and implementing response strategies at local, provincial and national level and to hold more seats on decision-making and coordination bodies. Their stated arguments are that women are already on the front line running awareness campaigns in public squares and churches and distributing handwashing and awareness kits, that they are both victims and actors and understand women's needs, that women and girls with disabilities need specific attention, and that better representation would make prevention more effective and reach the most vulnerable. The outlet says the response still struggles to include women fully. QUALIFIER: single outlet; no figures on women's representation in response structures are given, and the effectiveness claims are the associations' own assessment with no data or external evaluation behind them.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Euronews (AFP)",
+      "Associated Press (via The Philadelphia Inquirer)"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Euronews (AFP)",
+        "source_type": "news_outlet",
+        "url": "https://www.euronews.com/2026/11/30/ebola-outbreak-kills-more-than-6000-in-dr-congo-as-violence-slows-response",
+        "date_published": "2026-11-30",
+        "date_accessed": "2026-12-01",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Associated Press (via The Philadelphia Inquirer)",
+        "source_type": "news_outlet",
+        "url": "https://inquirer.com/news/nation-world/congo-ebola-outbreak-6000-dead-attacks-health-workers-hospitals-20261130.html",
+        "date_published": "2026-11-30",
+        "date_accessed": "2026-12-01",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "North Kivu",
+      "Bunia"
+    ],
+    "starting_date": null,
+    "end_date": "2026-11-30",
+    "topic": "insecurity: more than 100 killed in late-November attacks across Ituri and North Kivu, with response teams evacuated and MONUSCO escorting health workers in Bunia",
+    "finding_description": "Euronews carrying AFP (30 November 2026, Marta Iraola Iribarren) reports that fighting by armed groups has escalated, leaving more than 100 people dead: gunmen linked to the Islamic State group are reported to have killed at least 44 civilians in Ituri, and Allied Democratic Forces raids days earlier to have killed 66 people including three health workers in North Kivu. The outlet reports WHO Director-General Tedros saying attack frequency has risen since late October and that staff were evacuated from an Ituri hospital after sheltering there for three days, and notes the army is fighting the anti-government FRN, formerly M23, in North Kivu. Associated Press copy carried by The Philadelphia Inquirer (30 November 2026) reports that fighting between the army and rebels in Ituri the previous week blocked health teams from reaching some communities and left some treatment centres short-staffed, according to residents and WHO, that health teams were evacuated to Bunia afterwards, and that MONUSCO peacekeepers patrolled Bunia over the weekend and helped health workers and aid groups with transport. QUALIFIER: the 66-death North Kivu figure is the Cantine-Aloya attack already logged separately in these files; the new elements here are the reported 44 civilian deaths in Ituri, the aggregate of more than 100, and the MONUSCO transport role. Neither outlet gives dates or locations for the Ituri killings beyond the province.",
+    "direction": null,
+    "confidence": "med"
   }
 ]
