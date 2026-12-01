@@ -1,0 +1,51 @@
+{
+ "imperial_check": {
+  "window": "2026-11-08 -> 2026-11-22",
+  "observed_new_confirmed": 896,
+  "projection_read_as_infections_x_detected": 864.8,
+  "ratio_if_infections": 1.036,
+  "projection_read_as_reported_cases": 1880.0,
+  "ratio_if_reported_cases": 0.477,
+  "band_if_infections": [
+   680.8,
+   1090.2
+  ]
+ },
+ "epiforecasts_implied_case_reporting_rate": {
+  "30": [
+   0.4483,
+   0.5345
+  ],
+  "60": [
+   0.4048,
+   0.5923
+  ],
+  "90": [
+   0.3338,
+   0.6978
+  ]
+ },
+ "epiforecasts_growth": {
+  "centre_per_day": -0.0015,
+  "centre_pct_per_week": -1.045,
+  "implied_sd_per_week_from_90pct": 0.1
+ },
+ "reuters_bunia": {
+  "official_ebola_deaths": 707,
+  "excess_deaths_lower_bound": 1000.0,
+  "implied_upper_bound_on_underascertainment_factor": 1.414,
+  "implied_lower_bound_on_death_reporting_rate_at_Bunia": 0.707
+ },
+ "previous_round_plus1": {
+  "cases": {
+   "published_median": 544,
+   "observed": 604,
+   "ratio": 1.11
+  },
+  "deaths": {
+   "published_median": 289,
+   "observed": 307,
+   "ratio": 1.062
+  }
+ }
+}
