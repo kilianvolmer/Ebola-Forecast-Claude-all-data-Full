@@ -1,0 +1,708 @@
+{
+ "n_draws": 120000,
+ "quantiles": [
+  0.05,
+  0.25,
+  0.5,
+  0.75,
+  0.95
+ ],
+ "variants": {
+  "BASE": {
+   "rho_C": [
+    0.3358,
+    0.4079,
+    0.4571,
+    0.5115,
+    0.6036
+   ],
+   "rho_D": [
+    0.5188,
+    0.5887,
+    0.6379,
+    0.6869,
+    0.7555
+   ],
+   "case_factor_median": 2.19,
+   "case_factor_90": [
+    1.66,
+    2.98
+   ],
+   "death_factor_median": 1.57,
+   "death_factor_90": [
+    1.32,
+    1.93
+   ],
+   "implied_true_cases": 27052,
+   "implied_true_deaths_ever_reported_base": 9573,
+   "implied_true_cfr": 0.3645
+  },
+  "harm_D = 1.000 (29 Oct Ituri block spurious; the series is right)": {
+   "rho_C": [
+    0.3381,
+    0.4106,
+    0.4594,
+    0.5142,
+    0.6064
+   ],
+   "rho_D": [
+    0.5177,
+    0.5877,
+    0.6368,
+    0.686,
+    0.7547
+   ],
+   "case_factor_median": 2.18,
+   "case_factor_90": [
+    1.65,
+    2.96
+   ],
+   "death_factor_median": 1.57,
+   "death_factor_90": [
+    1.33,
+    1.93
+   ],
+   "implied_true_cases": 26917,
+   "implied_true_deaths_ever_reported_base": 9551,
+   "implied_true_cfr": 0.3655
+  },
+  "harm_D = 0.994 (last round's value)": {
+   "rho_C": [
+    0.3355,
+    0.4074,
+    0.4566,
+    0.5109,
+    0.603
+   ],
+   "rho_D": [
+    0.519,
+    0.5889,
+    0.6381,
+    0.6871,
+    0.7557
+   ],
+   "case_factor_median": 2.19,
+   "case_factor_90": [
+    1.66,
+    2.98
+   ],
+   "death_factor_median": 1.57,
+   "death_factor_90": [
+    1.32,
+    1.93
+   ],
+   "implied_true_cases": 27082,
+   "implied_true_deaths_ever_reported_base": 9589,
+   "implied_true_cfr": 0.3648
+  },
+  "harm_D = 0.951 (29 Oct Ituri block wholly real)": {
+   "rho_C": [
+    0.3279,
+    0.3975,
+    0.4478,
+    0.5007,
+    0.5894
+   ],
+   "rho_D": [
+    0.5227,
+    0.5926,
+    0.6418,
+    0.6906,
+    0.7587
+   ],
+   "case_factor_median": 2.23,
+   "case_factor_90": [
+    1.7,
+    3.05
+   ],
+   "death_factor_median": 1.56,
+   "death_factor_90": [
+    1.32,
+    1.91
+   ],
+   "implied_true_cases": 27616,
+   "implied_true_deaths_ever_reported_base": 9966,
+   "implied_true_cfr": 0.3718
+  },
+  "rho_out at the FULL four-province pooled swab/alert 0.430": {
+   "rho_C": [
+    0.2992,
+    0.3624,
+    0.4153,
+    0.465,
+    0.5449
+   ],
+   "rho_D": [
+    0.4469,
+    0.5037,
+    0.5454,
+    0.5884,
+    0.6504
+   ],
+   "case_factor_median": 2.41,
+   "case_factor_90": [
+    1.84,
+    3.34
+   ],
+   "death_factor_median": 1.83,
+   "death_factor_90": [
+    1.54,
+    2.24
+   ],
+   "implied_true_cases": 29773,
+   "implied_true_deaths_ever_reported_base": 11194,
+   "implied_true_cfr": 0.3873
+  },
+  "rho_out at the national-test ROBUST pooled 0.498": {
+   "rho_C": [
+    0.3135,
+    0.3799,
+    0.4318,
+    0.483,
+    0.5678
+   ],
+   "rho_D": [
+    0.4747,
+    0.5358,
+    0.5802,
+    0.6258,
+    0.6913
+   ],
+   "case_factor_median": 2.32,
+   "case_factor_90": [
+    1.76,
+    3.19
+   ],
+   "death_factor_median": 1.72,
+   "death_factor_90": [
+    1.45,
+    2.11
+   ],
+   "implied_true_cases": 28639,
+   "implied_true_deaths_ever_reported_base": 10524,
+   "implied_true_cfr": 0.3785
+  },
+  "rho_out at the SCREEN-CONSISTENT pooled 0.692 (cross-round comparable)": {
+   "rho_C": [
+    0.3509,
+    0.4237,
+    0.4729,
+    0.5291,
+    0.6242
+   ],
+   "rho_D": [
+    0.5517,
+    0.6254,
+    0.6757,
+    0.7247,
+    0.7904
+   ],
+   "case_factor_median": 2.11,
+   "case_factor_90": [
+    1.6,
+    2.85
+   ],
+   "death_factor_median": 1.48,
+   "death_factor_90": [
+    1.27,
+    1.81
+   ],
+   "implied_true_cases": 26148,
+   "implied_true_deaths_ever_reported_base": 9037,
+   "implied_true_cfr": 0.356
+  },
+  "rho_out at last round's 0.622": {
+   "rho_C": [
+    0.3374,
+    0.4097,
+    0.4587,
+    0.5132,
+    0.6058
+   ],
+   "rho_D": [
+    0.5224,
+    0.5923,
+    0.6415,
+    0.6906,
+    0.7593
+   ],
+   "case_factor_median": 2.18,
+   "case_factor_90": [
+    1.65,
+    2.96
+   ],
+   "death_factor_median": 1.56,
+   "death_factor_90": [
+    1.32,
+    1.91
+   ],
+   "implied_true_cases": 26960,
+   "implied_true_deaths_ever_reported_base": 9519,
+   "implied_true_cfr": 0.3637
+  },
+  "rho_out at the Reuters/Bunia national-scaled 0.591": {
+   "rho_C": [
+    0.3318,
+    0.4027,
+    0.4521,
+    0.5057,
+    0.5959
+   ],
+   "rho_D": [
+    0.5117,
+    0.5787,
+    0.6261,
+    0.6735,
+    0.7406
+   ],
+   "case_factor_median": 2.21,
+   "case_factor_90": [
+    1.68,
+    3.01
+   ],
+   "death_factor_median": 1.6,
+   "death_factor_90": [
+    1.35,
+    1.95
+   ],
+   "implied_true_cases": 27350,
+   "implied_true_deaths_ever_reported_base": 9753,
+   "implied_true_cfr": 0.3673
+  },
+  "rho_out at the WHO week-46 burial COMPLETION 0.904 (carried forward)": {
+   "rho_C": [
+    0.3933,
+    0.4641,
+    0.5184,
+    0.5793,
+    0.6821
+   ],
+   "rho_D": [
+    0.6551,
+    0.7385,
+    0.7884,
+    0.8318,
+    0.8873
+   ],
+   "case_factor_median": 1.93,
+   "case_factor_90": [
+    1.47,
+    2.54
+   ],
+   "death_factor_median": 1.27,
+   "death_factor_90": [
+    1.13,
+    1.53
+   ],
+   "implied_true_cases": 23854,
+   "implied_true_deaths_ever_reported_base": 7747,
+   "implied_true_cfr": 0.3345
+  },
+  "rho_out at the Mongbwalu record review 0.559": {
+   "rho_C": [
+    0.3259,
+    0.395,
+    0.4451,
+    0.4976,
+    0.5853
+   ],
+   "rho_D": [
+    0.5007,
+    0.5645,
+    0.61,
+    0.6552,
+    0.7195
+   ],
+   "case_factor_median": 2.25,
+   "case_factor_90": [
+    1.71,
+    3.07
+   ],
+   "death_factor_median": 1.64,
+   "death_factor_90": [
+    1.39,
+    2.0
+   ],
+   "implied_true_cases": 27784,
+   "implied_true_deaths_ever_reported_base": 10010,
+   "implied_true_cfr": 0.3711
+  },
+  "resid at last round's 0.911": {
+   "rho_C": [
+    0.339,
+    0.4116,
+    0.4604,
+    0.515,
+    0.6077
+   ],
+   "rho_D": [
+    0.5261,
+    0.5963,
+    0.6452,
+    0.6943,
+    0.7624
+   ],
+   "case_factor_median": 2.17,
+   "case_factor_90": [
+    1.65,
+    2.95
+   ],
+   "death_factor_median": 1.55,
+   "death_factor_90": [
+    1.31,
+    1.9
+   ],
+   "implied_true_cases": 26860,
+   "implied_true_deaths_ever_reported_base": 9464,
+   "implied_true_cfr": 0.363
+  },
+  "resid at the test-coverage calibration 0.902": {
+   "rho_C": [
+    0.3368,
+    0.409,
+    0.4581,
+    0.5126,
+    0.605
+   ],
+   "rho_D": [
+    0.521,
+    0.591,
+    0.6402,
+    0.6892,
+    0.7579
+   ],
+   "case_factor_median": 2.18,
+   "case_factor_90": [
+    1.65,
+    2.97
+   ],
+   "death_factor_median": 1.56,
+   "death_factor_90": [
+    1.32,
+    1.92
+   ],
+   "implied_true_cases": 26993,
+   "implied_true_deaths_ever_reported_base": 9538,
+   "implied_true_cfr": 0.364
+  },
+  "resid at the contact-follow-up calibration 0.893": {
+   "rho_C": [
+    0.3347,
+    0.4066,
+    0.4559,
+    0.5102,
+    0.6019
+   ],
+   "rho_D": [
+    0.5164,
+    0.586,
+    0.6351,
+    0.6842,
+    0.753
+   ],
+   "case_factor_median": 2.19,
+   "case_factor_90": [
+    1.66,
+    2.99
+   ],
+   "death_factor_median": 1.57,
+   "death_factor_90": [
+    1.33,
+    1.94
+   ],
+   "implied_true_cases": 27122,
+   "implied_true_deaths_ever_reported_base": 9614,
+   "implied_true_cfr": 0.3652
+  },
+  "resid at the lower bound 0.795": {
+   "rho_C": [
+    0.3137,
+    0.379,
+    0.4301,
+    0.4799,
+    0.5626
+   ],
+   "rho_D": [
+    0.4785,
+    0.5364,
+    0.5769,
+    0.6175,
+    0.6721
+   ],
+   "case_factor_median": 2.33,
+   "case_factor_90": [
+    1.78,
+    3.19
+   ],
+   "death_factor_median": 1.73,
+   "death_factor_90": [
+    1.49,
+    2.09
+   ],
+   "implied_true_cases": 28754,
+   "implied_true_deaths_ever_reported_base": 10584,
+   "implied_true_cfr": 0.3792
+  },
+  "f at last round's 0.664": {
+   "rho_C": [
+    0.3359,
+    0.408,
+    0.4572,
+    0.5116,
+    0.6037
+   ],
+   "rho_D": [
+    0.5189,
+    0.5888,
+    0.638,
+    0.687,
+    0.7556
+   ],
+   "case_factor_median": 2.19,
+   "case_factor_90": [
+    1.66,
+    2.98
+   ],
+   "death_factor_median": 1.57,
+   "death_factor_90": [
+    1.32,
+    1.93
+   ],
+   "implied_true_cases": 27049,
+   "implied_true_deaths_ever_reported_base": 9571,
+   "implied_true_cfr": 0.3645
+  },
+  "c_true at the pooled BDBV meta-analysis 0.328": {
+   "rho_C": [
+    0.3212,
+    0.3803,
+    0.4253,
+    0.4667,
+    0.5321
+   ],
+   "rho_D": [
+    0.5304,
+    0.6004,
+    0.6489,
+    0.6971,
+    0.7631
+   ],
+   "case_factor_median": 2.35,
+   "case_factor_90": [
+    1.88,
+    3.11
+   ],
+   "death_factor_median": 1.54,
+   "death_factor_90": [
+    1.31,
+    1.89
+   ],
+   "implied_true_cases": 29076,
+   "implied_true_deaths_ever_reported_base": 9409,
+   "implied_true_cfr": 0.3334
+  },
+  "c_true at the EID ascertainment-adjusted 0.314": {
+   "rho_C": [
+    0.3004,
+    0.3672,
+    0.4209,
+    0.4702,
+    0.5504
+   ],
+   "rho_D": [
+    0.5293,
+    0.5995,
+    0.6484,
+    0.6974,
+    0.764
+   ],
+   "case_factor_median": 2.38,
+   "case_factor_90": [
+    1.82,
+    3.33
+   ],
+   "death_factor_median": 1.54,
+   "death_factor_90": [
+    1.31,
+    1.89
+   ],
+   "implied_true_cases": 29376,
+   "implied_true_deaths_ever_reported_base": 9416,
+   "implied_true_cfr": 0.3302
+  },
+  "external case likelihood OFF (flat)": {
+   "rho_C": [
+    0.3265,
+    0.4114,
+    0.478,
+    0.5545,
+    0.6765
+   ],
+   "rho_D": [
+    0.52,
+    0.5943,
+    0.646,
+    0.697,
+    0.766
+   ],
+   "case_factor_median": 2.09,
+   "case_factor_90": [
+    1.48,
+    3.06
+   ],
+   "death_factor_median": 1.55,
+   "death_factor_90": [
+    1.31,
+    1.92
+   ],
+   "implied_true_cases": 25871,
+   "implied_true_deaths_ever_reported_base": 9452,
+   "implied_true_cfr": 0.3764
+  },
+  "external death likelihood OFF (temper 0)": {
+   "rho_C": [
+    0.3367,
+    0.4092,
+    0.4584,
+    0.513,
+    0.6055
+   ],
+   "rho_D": [
+    0.5198,
+    0.5912,
+    0.641,
+    0.6906,
+    0.7595
+   ],
+   "case_factor_median": 2.18,
+   "case_factor_90": [
+    1.65,
+    2.97
+   ],
+   "death_factor_median": 1.56,
+   "death_factor_90": [
+    1.32,
+    1.92
+   ],
+   "implied_true_cases": 26977,
+   "implied_true_deaths_ever_reported_base": 9525,
+   "implied_true_cfr": 0.3637
+  },
+  "external death likelihood at full weight (temper 1)": {
+   "rho_C": [
+    0.3342,
+    0.4055,
+    0.4546,
+    0.5086,
+    0.5998
+   ],
+   "rho_D": [
+    0.517,
+    0.5842,
+    0.6318,
+    0.6799,
+    0.7477
+   ],
+   "case_factor_median": 2.2,
+   "case_factor_90": [
+    1.67,
+    2.99
+   ],
+   "death_factor_median": 1.58,
+   "death_factor_90": [
+    1.34,
+    1.93
+   ],
+   "implied_true_cases": 27201,
+   "implied_true_deaths_ever_reported_base": 9665,
+   "implied_true_cfr": 0.366
+  },
+  "external death likelihood at last round's temper 0.25": {
+   "rho_C": [
+    0.3361,
+    0.4083,
+    0.4574,
+    0.5118,
+    0.6041
+   ],
+   "rho_D": [
+    0.519,
+    0.5893,
+    0.6387,
+    0.6878,
+    0.7565
+   ],
+   "case_factor_median": 2.19,
+   "case_factor_90": [
+    1.66,
+    2.98
+   ],
+   "death_factor_median": 1.57,
+   "death_factor_90": [
+    1.32,
+    1.93
+   ],
+   "implied_true_cases": 27035,
+   "implied_true_deaths_ever_reported_base": 9561,
+   "implied_true_cfr": 0.3643
+  },
+  "external case median at 2.17 (Imperial/INRB 46% detected only)": {
+   "rho_C": [
+    0.4506,
+    0.4567,
+    0.461,
+    0.4692,
+    0.4809
+   ],
+   "rho_D": [
+    0.5327,
+    0.5973,
+    0.6432,
+    0.6872,
+    0.7509
+   ],
+   "case_factor_median": 2.17,
+   "case_factor_90": [
+    2.08,
+    2.22
+   ],
+   "death_factor_median": 1.55,
+   "death_factor_90": [
+    1.33,
+    1.88
+   ],
+   "implied_true_cases": 26822,
+   "implied_true_deaths_ever_reported_base": 9493,
+   "implied_true_cfr": 0.3646
+  },
+  "external case median at 2.04 (epiforecasts 27 Nov build only)": {
+   "rho_C": [
+    0.3706,
+    0.4351,
+    0.4868,
+    0.541,
+    0.6278
+   ],
+   "rho_D": [
+    0.5328,
+    0.6009,
+    0.6488,
+    0.6969,
+    0.7629
+   ],
+   "case_factor_median": 2.05,
+   "case_factor_90": [
+    1.59,
+    2.7
+   ],
+   "death_factor_median": 1.54,
+   "death_factor_90": [
+    1.31,
+    1.88
+   ],
+   "implied_true_cases": 25400,
+   "implied_true_deaths_ever_reported_base": 9410,
+   "implied_true_cfr": 0.3817
+  }
+ }
+}
