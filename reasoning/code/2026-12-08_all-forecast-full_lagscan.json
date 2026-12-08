@@ -1,0 +1,82 @@
+{
+ "anchor": "2026-12-05",
+ "lookback_days": 70,
+ "scan": {
+  "0": {
+   "n": 65,
+   "geom_mean_ratio": 0.5165,
+   "log_sd": 0.0769
+  },
+  "1": {
+   "n": 61,
+   "geom_mean_ratio": 0.52,
+   "log_sd": 0.0768
+  },
+  "2": {
+   "n": 59,
+   "geom_mean_ratio": 0.5227,
+   "log_sd": 0.0724
+  },
+  "3": {
+   "n": 59,
+   "geom_mean_ratio": 0.5234,
+   "log_sd": 0.0739
+  },
+  "4": {
+   "n": 59,
+   "geom_mean_ratio": 0.5222,
+   "log_sd": 0.0794
+  },
+  "5": {
+   "n": 59,
+   "geom_mean_ratio": 0.5216,
+   "log_sd": 0.0838
+  },
+  "6": {
+   "n": 60,
+   "geom_mean_ratio": 0.5201,
+   "log_sd": 0.0909
+  },
+  "7": {
+   "n": 62,
+   "geom_mean_ratio": 0.5184,
+   "log_sd": 0.0984
+  },
+  "8": {
+   "n": 60,
+   "geom_mean_ratio": 0.519,
+   "log_sd": 0.1059
+  },
+  "9": {
+   "n": 59,
+   "geom_mean_ratio": 0.5187,
+   "log_sd": 0.1129
+  },
+  "10": {
+   "n": 59,
+   "geom_mean_ratio": 0.5157,
+   "log_sd": 0.1163
+  },
+  "11": {
+   "n": 59,
+   "geom_mean_ratio": 0.5126,
+   "log_sd": 0.1225
+  },
+  "12": {
+   "n": 59,
+   "geom_mean_ratio": 0.5075,
+   "log_sd": 0.1316
+  },
+  "13": {
+   "n": 59,
+   "geom_mean_ratio": 0.5049,
+   "log_sd": 0.1411
+  },
+  "14": {
+   "n": 59,
+   "geom_mean_ratio": 0.5029,
+   "log_sd": 0.1499
+  }
+ },
+ "argmin_lag_days": 2
+}

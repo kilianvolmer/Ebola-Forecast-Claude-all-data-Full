@@ -1,0 +1,552 @@
+{
+ "generated_by": "2026-12-08_numbers-forecast-full_kappacheck.py",
+ "blocks": [
+  {
+   "end": "2026-05-30",
+   "cases": 181,
+   "deaths": 32,
+   "kappa": 0.17679558011049723
+  },
+  {
+   "end": "2026-06-06",
+   "cases": 233,
+   "deaths": 49,
+   "kappa": 0.21030042918454936
+  },
+  {
+   "end": "2026-06-13",
+   "cases": 267,
+   "deaths": 90,
+   "kappa": 0.33707865168539325
+  },
+  {
+   "end": "2026-06-20",
+   "cases": 221,
+   "deaths": 73,
+   "kappa": 0.33031674208144796
+  },
+  {
+   "end": "2026-06-27",
+   "cases": 271,
+   "deaths": 106,
+   "kappa": 0.39114391143911437
+  },
+  {
+   "end": "2026-07-04",
+   "cases": 287,
+   "deaths": 146,
+   "kappa": 0.5087108013937283
+  },
+  {
+   "end": "2026-07-11",
+   "cases": 365,
+   "deaths": 196,
+   "kappa": 0.536986301369863
+  },
+  {
+   "end": "2026-07-18",
+   "cases": 418,
+   "deaths": 228,
+   "kappa": 0.5454545454545454
+  },
+  {
+   "end": "2026-07-25",
+   "cases": 856,
+   "deaths": 475,
+   "kappa": 0.5549065420560748
+  },
+  {
+   "end": "2026-08-01",
+   "cases": 548,
+   "deaths": 252,
+   "kappa": 0.45985401459854014
+  },
+  {
+   "end": "2026-08-08",
+   "cases": 546,
+   "deaths": 303,
+   "kappa": 0.554945054945055
+  },
+  {
+   "end": "2026-08-15",
+   "cases": 651,
+   "deaths": 365,
+   "kappa": 0.5606758832565284
+  },
+  {
+   "end": "2026-08-22",
+   "cases": 569,
+   "deaths": 317,
+   "kappa": 0.5571177504393673
+  },
+  {
+   "end": "2026-08-29",
+   "cases": 527,
+   "deaths": 269,
+   "kappa": 0.5104364326375711
+  },
+  {
+   "end": "2026-09-05",
+   "cases": 563,
+   "deaths": 264,
+   "kappa": 0.4689165186500888
+  },
+  {
+   "end": "2026-09-12",
+   "cases": 596,
+   "deaths": 300,
+   "kappa": 0.5033557046979866
+  },
+  {
+   "end": "2026-09-19",
+   "cases": 472,
+   "deaths": 224,
+   "kappa": 0.4745762711864407
+  },
+  {
+   "end": "2026-09-26",
+   "cases": 395,
+   "deaths": 202,
+   "kappa": 0.5113924050632911
+  },
+  {
+   "end": "2026-10-03",
+   "cases": 477,
+   "deaths": 213,
+   "kappa": 0.44654088050314467
+  },
+  {
+   "end": "2026-10-10",
+   "cases": 434,
+   "deaths": 222,
+   "kappa": 0.511520737327189
+  },
+  {
+   "end": "2026-10-17",
+   "cases": 477,
+   "deaths": 225,
+   "kappa": 0.4716981132075472
+  },
+  {
+   "end": "2026-10-24",
+   "cases": 509,
+   "deaths": 280,
+   "kappa": 0.550098231827112
+  },
+  {
+   "end": "2026-10-31",
+   "cases": 503,
+   "deaths": 262,
+   "kappa": 0.5208747514910537
+  },
+  {
+   "end": "2026-11-07",
+   "cases": 453,
+   "deaths": 220,
+   "kappa": 0.4856512141280353
+  },
+  {
+   "end": "2026-11-14",
+   "cases": 456,
+   "deaths": 245,
+   "kappa": 0.5372807017543859
+  },
+  {
+   "end": "2026-11-21",
+   "cases": 445,
+   "deaths": 242,
+   "kappa": 0.5438202247191011
+  },
+  {
+   "end": "2026-11-28",
+   "cases": 497,
+   "deaths": 246,
+   "kappa": 0.4949698189134809
+  },
+  {
+   "end": "2026-12-05",
+   "cases": 440,
+   "deaths": 276,
+   "kappa": 0.6272727272727273
+  }
+ ],
+ "estimators": {
+  "last": {
+   "n_tests": 22,
+   "rms_log_error": 0.10733067701417083,
+   "mean_abs_log_error": 0.08778343322592043,
+   "mean_log_error": 0.009522806038914904,
+   "value_now": 0.6272727272727273
+  },
+  "mean2": {
+   "n_tests": 22,
+   "rms_log_error": 0.09547621895809136,
+   "mean_abs_log_error": 0.07927519135526413,
+   "mean_log_error": 0.013361826793841024,
+   "value_now": 0.5611212730931041
+  },
+  "mean3": {
+   "n_tests": 22,
+   "rms_log_error": 0.10622214906387299,
+   "mean_abs_log_error": 0.08697370701585093,
+   "mean_log_error": 0.02167957293627945,
+   "value_now": 0.5553542569684364
+  },
+  "mean4": {
+   "n_tests": 22,
+   "rms_log_error": 0.11731185113520627,
+   "mean_abs_log_error": 0.09366090908613917,
+   "mean_log_error": 0.03067132151184784,
+   "value_now": 0.5508358681649238
+  },
+  "mean6": {
+   "n_tests": 22,
+   "rms_log_error": 0.15857329599290915,
+   "mean_abs_log_error": 0.10969849511192664,
+   "mean_log_error": 0.05640075472642955,
+   "value_now": 0.5349782397131307
+  },
+  "mean8": {
+   "n_tests": 22,
+   "rms_log_error": 0.18732022521140027,
+   "mean_abs_log_error": 0.13252743646298845,
+   "mean_log_error": 0.08043511684107517,
+   "value_now": 0.5289582229141804
+  },
+  "all": {
+   "n_tests": 22,
+   "rms_log_error": 0.22294372772695684,
+   "mean_abs_log_error": 0.1792150484147172,
+   "mean_log_error": 0.1774761167490183,
+   "value_now": 0.47795324790692356
+  },
+  "ewma35": {
+   "n_tests": 22,
+   "rms_log_error": 0.12377206206444402,
+   "mean_abs_log_error": 0.09830772507641244,
+   "mean_log_error": 0.04323971315084713,
+   "value_now": 0.5540046406542313
+  },
+  "published_hedge": {
+   "n_tests": 22,
+   "rms_log_error": 0.11169029568073366,
+   "mean_abs_log_error": 0.09263997983409412,
+   "mean_log_error": 0.030478225771382886,
+   "value_now": 0.581125483492929
+  },
+  "pooled6": {
+   "n_tests": 22,
+   "rms_log_error": 0.14705036162340274,
+   "mean_abs_log_error": 0.10610657483837244,
+   "mean_log_error": 0.04599333983458547,
+   "value_now": 0.5336435218324982
+  }
+ },
+ "best_by_rms": "mean2",
+ "best_by_mae": "mean2",
+ "sd_log_one_block_ahead": 0.14958901562700852,
+ "sd_log_level_last8": 0.0840940899809764,
+ "community_death_daily": {
+  "2026-10-25": {
+   "community": 27,
+   "centre": 4
+  },
+  "2026-10-26": {
+   "community": 28,
+   "centre": 13
+  },
+  "2026-10-27": {
+   "community": 20,
+   "centre": 12
+  },
+  "2026-10-28": {
+   "community": 18,
+   "centre": 14
+  },
+  "2026-10-29": {
+   "community": 20,
+   "centre": 14
+  },
+  "2026-10-30": {
+   "community": 23,
+   "centre": 9
+  },
+  "2026-10-31": {
+   "community": 12,
+   "centre": 4
+  },
+  "2026-11-01": {
+   "community": 11,
+   "centre": 2
+  },
+  "2026-11-03": {
+   "community": 18,
+   "centre": 16
+  },
+  "2026-11-04": {
+   "community": 23,
+   "centre": 9
+  },
+  "2026-11-05": {
+   "community": 22,
+   "centre": 15,
+   "narrative_total": 37
+  },
+  "2026-11-06": {
+   "community": 22,
+   "centre": 13,
+   "narrative_total": 35
+  },
+  "2026-11-07": {
+   "community": 12,
+   "centre": 9
+  },
+  "2026-11-08": {
+   "community": 22,
+   "centre": 9
+  },
+  "2026-11-09": {
+   "community": 19,
+   "centre": 14
+  },
+  "2026-11-10": {
+   "community": 30,
+   "centre": 16
+  },
+  "2026-11-11": {
+   "community": 28,
+   "centre": 10
+  },
+  "2026-11-12": {
+   "community": 19,
+   "centre": 15
+  },
+  "2026-11-13": {
+   "community": 14,
+   "centre": 13
+  },
+  "2026-11-14": {
+   "community": 14,
+   "centre": 22
+  },
+  "2026-11-15": {
+   "community": 18,
+   "centre": 7
+  },
+  "2026-11-16": {
+   "community": 20,
+   "centre": 19
+  },
+  "2026-11-17": {
+   "community": 34,
+   "centre": 14,
+   "narrative_total": 48
+  },
+  "2026-11-18": {
+   "community": 24,
+   "centre": 13,
+   "narrative_total": 37
+  },
+  "2026-11-19": {
+   "community": 22,
+   "centre": 15,
+   "narrative_total": 37
+  },
+  "2026-11-20": {
+   "community": 17,
+   "centre": 6,
+   "narrative_total": 23
+  },
+  "2026-11-21": {
+   "community": 23,
+   "centre": 12,
+   "narrative_total": 35
+  },
+  "2026-11-22": {
+   "community": 18,
+   "centre": 4,
+   "narrative_total": 22
+  },
+  "2026-11-23": {
+   "community": 22,
+   "centre": 13,
+   "narrative_total": 35
+  },
+  "2026-11-24": {
+   "community": 18,
+   "centre": 19,
+   "narrative_total": 37
+  },
+  "2026-11-25": {
+   "community": 25,
+   "centre": 14,
+   "narrative_total": 39
+  },
+  "2026-11-26": {
+   "community": 25,
+   "centre": 10,
+   "narrative_total": 35
+  },
+  "2026-11-27": {
+   "community": 32,
+   "centre": 15,
+   "narrative_total": 47
+  },
+  "2026-11-28": {
+   "community": 21,
+   "centre": 10,
+   "narrative_total": 31
+  },
+  "2026-11-29": {
+   "community": 14,
+   "centre": 12,
+   "narrative_total": 26
+  },
+  "2026-11-30": {
+   "community": 26,
+   "centre": 14,
+   "narrative_total": 40
+  },
+  "2026-12-01": {
+   "community": 25,
+   "centre": 15,
+   "narrative_total": 40
+  },
+  "2026-12-02": {
+   "community": 27,
+   "centre": 20,
+   "narrative_total": 47
+  },
+  "2026-12-03": {
+   "community": 30,
+   "centre": 19,
+   "narrative_total": 49
+  },
+  "2026-12-04": {
+   "community": 20,
+   "centre": 11,
+   "narrative_total": 31
+  },
+  "2026-12-05": {
+   "community": 30,
+   "centre": 13,
+   "narrative_total": 43
+  }
+ },
+ "community_death_weeks": [
+  {
+   "week_ending": "2026-10-31",
+   "days": 7,
+   "community": 148,
+   "centre": 70,
+   "community_share": 0.6788990825688074
+  },
+  {
+   "week_ending": "2026-11-07",
+   "days": 6,
+   "community": 108,
+   "centre": 64,
+   "community_share": 0.627906976744186
+  },
+  {
+   "week_ending": "2026-11-14",
+   "days": 7,
+   "community": 146,
+   "centre": 99,
+   "community_share": 0.5959183673469388
+  },
+  {
+   "week_ending": "2026-11-21",
+   "days": 7,
+   "community": 158,
+   "centre": 86,
+   "community_share": 0.6475409836065574
+  },
+  {
+   "week_ending": "2026-11-28",
+   "days": 7,
+   "community": 161,
+   "centre": 85,
+   "community_share": 0.6544715447154471
+  },
+  {
+   "week_ending": "2026-12-05",
+   "days": 7,
+   "community": 172,
+   "centre": 104,
+   "community_share": 0.6231884057971014
+  }
+ ],
+ "summary": {
+  "last": {
+   "n_tests": 22,
+   "rms_log_error": 0.10733067701417083,
+   "mean_abs_log_error": 0.08778343322592043,
+   "mean_log_error": 0.009522806038914904,
+   "value_now": 0.6272727272727273
+  },
+  "mean2": {
+   "n_tests": 22,
+   "rms_log_error": 0.09547621895809136,
+   "mean_abs_log_error": 0.07927519135526413,
+   "mean_log_error": 0.013361826793841024,
+   "value_now": 0.5611212730931041
+  },
+  "mean3": {
+   "n_tests": 22,
+   "rms_log_error": 0.10622214906387299,
+   "mean_abs_log_error": 0.08697370701585093,
+   "mean_log_error": 0.02167957293627945,
+   "value_now": 0.5553542569684364
+  },
+  "mean4": {
+   "n_tests": 22,
+   "rms_log_error": 0.11731185113520627,
+   "mean_abs_log_error": 0.09366090908613917,
+   "mean_log_error": 0.03067132151184784,
+   "value_now": 0.5508358681649238
+  },
+  "mean6": {
+   "n_tests": 22,
+   "rms_log_error": 0.15857329599290915,
+   "mean_abs_log_error": 0.10969849511192664,
+   "mean_log_error": 0.05640075472642955,
+   "value_now": 0.5349782397131307
+  },
+  "mean8": {
+   "n_tests": 22,
+   "rms_log_error": 0.18732022521140027,
+   "mean_abs_log_error": 0.13252743646298845,
+   "mean_log_error": 0.08043511684107517,
+   "value_now": 0.5289582229141804
+  },
+  "all": {
+   "n_tests": 22,
+   "rms_log_error": 0.22294372772695684,
+   "mean_abs_log_error": 0.1792150484147172,
+   "mean_log_error": 0.1774761167490183,
+   "value_now": 0.47795324790692356
+  },
+  "ewma35": {
+   "n_tests": 22,
+   "rms_log_error": 0.12377206206444402,
+   "mean_abs_log_error": 0.09830772507641244,
+   "mean_log_error": 0.04323971315084713,
+   "value_now": 0.5540046406542313
+  },
+  "published_hedge": {
+   "n_tests": 22,
+   "rms_log_error": 0.11169029568073366,
+   "mean_abs_log_error": 0.09263997983409412,
+   "mean_log_error": 0.030478225771382886,
+   "value_now": 0.581125483492929
+  },
+  "pooled6": {
+   "n_tests": 22,
+   "rms_log_error": 0.14705036162340274,
+   "mean_abs_log_error": 0.10610657483837244,
+   "mean_log_error": 0.04599333983458547,
+   "value_now": 0.5336435218324982
+  }
+ }
+}

@@ -1,0 +1,243 @@
+{
+ "ecdc_province_snapshot_checks": {
+  "2026-11-16": {
+   "province_sum": [
+    11504,
+    5630
+   ],
+   "ecdc_national": [
+    11504,
+    5630
+   ],
+   "in_repo_series": [
+    11504,
+    5630
+   ],
+   "sum_matches_ecdc": true,
+   "ecdc_matches_in_repo_series": true
+  },
+  "2026-11-24": {
+   "province_sum": [
+    12021,
+    5904
+   ],
+   "ecdc_national": [
+    12021,
+    5904
+   ],
+   "in_repo_series": [
+    12021,
+    5904
+   ],
+   "sum_matches_ecdc": true,
+   "ecdc_matches_in_repo_series": true
+  },
+  "2026-12-01": {
+   "province_sum": [
+    12484,
+    6162
+   ],
+   "ecdc_national": [
+    12484,
+    6162
+   ],
+   "in_repo_series": [
+    12484,
+    6162
+   ],
+   "sum_matches_ecdc": true,
+   "ecdc_matches_in_repo_series": true
+  }
+ },
+ "province_increments": {
+  "2026-11-16_to_11-24": {
+   "Ituri": [
+    229,
+    105
+   ],
+   "Nord-Kivu": [
+    256,
+    156
+   ],
+   "Haut-Uele": [
+    29,
+    11
+   ],
+   "Tshopo": [
+    3,
+    2
+   ],
+   "Bas-Uele": [
+    0,
+    0
+   ],
+   "Nord Ubangi": [
+    0,
+    0
+   ],
+   "Sud Ubangi": [
+    0,
+    0
+   ],
+   "Sud-Kivu": [
+    0,
+    0
+   ],
+   "_days": 8,
+   "_nat": [
+    517,
+    274
+   ]
+  },
+  "2026-11-24_to_12-01": {
+   "Ituri": [
+    180,
+    89
+   ],
+   "Nord-Kivu": [
+    250,
+    162
+   ],
+   "Haut-Uele": [
+    25,
+    5
+   ],
+   "Tshopo": [
+    8,
+    2
+   ],
+   "Bas-Uele": [
+    0,
+    0
+   ],
+   "Nord Ubangi": [
+    0,
+    0
+   ],
+   "Sud Ubangi": [
+    0,
+    0
+   ],
+   "Sud-Kivu": [
+    0,
+    0
+   ],
+   "_days": 7,
+   "_nat": [
+    463,
+    258
+   ]
+  }
+ },
+ "province_case_shares_latest_week": {
+  "Ituri": 0.3888,
+  "Nord-Kivu": 0.54,
+  "Haut-Uele": 0.054,
+  "Tshopo": 0.0173,
+  "Bas-Uele": 0.0,
+  "Nord Ubangi": 0.0,
+  "Sud Ubangi": 0.0,
+  "Sud-Kivu": 0.0
+ },
+ "province_case_shares_prev_week": {
+  "Ituri": 0.4429,
+  "Nord-Kivu": 0.4952,
+  "Haut-Uele": 0.0561,
+  "Tshopo": 0.0058,
+  "Bas-Uele": 0.0,
+  "Nord Ubangi": 0.0,
+  "Sud Ubangi": 0.0,
+  "Sud-Kivu": 0.0
+ },
+ "province_death_case_ratio_pooled_2wk": {
+  "Ituri": 0.4743,
+  "Nord-Kivu": 0.6285,
+  "Haut-Uele": 0.2963,
+  "Tshopo": 0.3636,
+  "Bas-Uele": null,
+  "Nord Ubangi": null,
+  "Sud Ubangi": null,
+  "Sud-Kivu": null
+ },
+ "mix_implied_death_case_ratio": 0.546,
+ "mix_implied_death_case_ratio_prev_week": 0.54,
+ "mix_shift_log_per_week": 0.01106,
+ "observed_national_ratio_latest_ecdc_week": 0.5572,
+ "observed_national_ratio_two_ecdc_weeks": 0.5429,
+ "epiforecasts_implied_case_reporting_rate": {
+  "30": [
+   0.4483,
+   0.5345
+  ],
+  "60": [
+   0.4048,
+   0.5923
+  ],
+  "90": [
+   0.3338,
+   0.6978
+  ]
+ },
+ "epiforecasts_growth": {
+  "data_as_of": "2026-11-24",
+  "page_updated": "2026-11-27",
+  "days_stale_vs_anchor": 11,
+  "centre_per_day": -0.0015,
+  "centre_pct_per_week": -1.045,
+  "implied_sd_per_week_from_90pct": 0.1
+ },
+ "epiforecasts_R": {
+  "30": [
+   0.92,
+   1.05
+  ],
+  "90": [
+   0.72,
+   1.36
+  ]
+ },
+ "imperial_check": {
+  "window": "2026-11-08 -> 2026-11-22",
+  "observed_new_confirmed": 896,
+  "projection_read_as_infections_x_detected": 864.8,
+  "ratio_if_infections": 1.036,
+  "ratio_if_reported_cases": 0.477,
+  "band_if_infections": [
+   680.8,
+   1090.2
+  ]
+ },
+ "reuters_bunia": {
+  "official_ebola_deaths": 707,
+  "excess_deaths_lower_bound": 1000.0,
+  "implied_upper_bound_on_underascertainment_factor": 1.414,
+  "implied_lower_bound_on_death_reporting_rate_at_Bunia": 0.707
+ },
+ "previous_round_plus1_partial": {
+  "window": "2026-11-29 -> 2026-12-06 (6 of 7 days observed)",
+  "cases": {
+   "published_median_7d": 456,
+   "observed_6d": 392,
+   "published_median_scaled_to_6d": 390.9,
+   "ratio_on_6d": 1.003
+  },
+  "deaths": {
+   "published_median_7d": 237,
+   "observed_6d": 250,
+   "published_median_scaled_to_6d": 203.1,
+   "ratio_on_6d": 1.231
+  }
+ },
+ "previous_round_ratio_miss": {
+  "observed_6d_ratio": 0.6378,
+  "previous_round_implied_ratio": 0.5197,
+  "miss_pct": 22.7
+ },
+ "spillover_base": {
+  "last_neighbour_case": "2026-06-21",
+  "anchor": "2026-12-05",
+  "event_free_days": 167,
+  "event_free_weeks": 23.857,
+  "drc_mean_weekly_confirmed_over_period": 490.8
+ }
+}

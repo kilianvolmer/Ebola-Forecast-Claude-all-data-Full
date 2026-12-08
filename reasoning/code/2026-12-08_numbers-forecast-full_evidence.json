@@ -1,0 +1,143 @@
+{
+ "generated_by": "2026-12-08_numbers-forecast-full_evidence.py",
+ "december_positivity_parsed": {
+  "2026-12-01": 0.107,
+  "2026-12-02": 0.11599999999999999,
+  "2026-12-03": 0.136,
+  "2026-12-04": 0.081,
+  "2026-12-05": 0.203
+ },
+ "prev_week": {
+  "label": "Tue-Sat 24-28 Nov",
+  "n_days": 5,
+  "rows": [
+   {
+    "date": "2026-11-24",
+    "weekday": "Tue",
+    "csv_daily": 66,
+    "lab_positives": 66,
+    "positivity": 0.124,
+    "samples": 514,
+    "source": "published denominator",
+    "positives_equal_csv": true
+   },
+   {
+    "date": "2026-11-25",
+    "weekday": "Wed",
+    "csv_daily": 68,
+    "lab_positives": 68,
+    "positivity": 0.135,
+    "samples": 369,
+    "source": "published denominator",
+    "positives_equal_csv": true
+   },
+   {
+    "date": "2026-11-26",
+    "weekday": "Thu",
+    "csv_daily": 87,
+    "lab_positives": 87,
+    "positivity": 0.109,
+    "samples": 750,
+    "source": "published denominator",
+    "positives_equal_csv": true
+   },
+   {
+    "date": "2026-11-27",
+    "weekday": "Fri",
+    "csv_daily": 78,
+    "lab_positives": 78,
+    "positivity": 0.121,
+    "samples": 566,
+    "source": "published denominator",
+    "positives_equal_csv": true
+   },
+   {
+    "date": "2026-11-28",
+    "weekday": "Sat",
+    "csv_daily": 64,
+    "lab_positives": 64,
+    "positivity": 0.11699999999999999,
+    "samples": 546,
+    "source": "published denominator",
+    "positives_equal_csv": true
+   }
+  ],
+  "samples_per_day": 549.0,
+  "positives_per_day": 72.6,
+  "positivity": 0.13224043715846995
+ },
+ "curr_week": {
+  "label": "Tue-Sat 1-5 Dec",
+  "n_days": 5,
+  "rows": [
+   {
+    "date": "2026-12-01",
+    "weekday": "Tue",
+    "csv_daily": 58,
+    "lab_positives": 58,
+    "positivity": 0.107,
+    "samples": 542.0560747663551,
+    "source": "implied from positivity",
+    "positives_equal_csv": true
+   },
+   {
+    "date": "2026-12-02",
+    "weekday": "Wed",
+    "csv_daily": 66,
+    "lab_positives": 66,
+    "positivity": 0.11599999999999999,
+    "samples": 568.9655172413793,
+    "source": "implied from positivity",
+    "positives_equal_csv": true
+   },
+   {
+    "date": "2026-12-03",
+    "weekday": "Thu",
+    "csv_daily": 67,
+    "lab_positives": 67,
+    "positivity": 0.136,
+    "samples": 492.6470588235294,
+    "source": "implied from positivity",
+    "positives_equal_csv": true
+   },
+   {
+    "date": "2026-12-04",
+    "weekday": "Fri",
+    "csv_daily": 51,
+    "lab_positives": 51,
+    "positivity": 0.081,
+    "samples": 629.6296296296296,
+    "source": "implied from positivity",
+    "positives_equal_csv": true
+   },
+   {
+    "date": "2026-12-05",
+    "weekday": "Sat",
+    "csv_daily": 90,
+    "lab_positives": 90,
+    "positivity": 0.203,
+    "samples": 443.34975369458124,
+    "source": "implied from positivity",
+    "positives_equal_csv": true
+   }
+  ],
+  "samples_per_day": 535.3296068310949,
+  "positives_per_day": 66.4,
+  "positivity": 0.12403573266395158
+ },
+ "like_for_like": {
+  "weekdays": [
+   "Tue",
+   "Wed",
+   "Thu",
+   "Fri",
+   "Sat"
+  ],
+  "throughput_ratio": 0.9750994659947084,
+  "positivity_ratio": 0.9379561602274025,
+  "positives_per_day_ratio": 0.9146005509641875
+ },
+ "implied_weekly_level_from_lab_route": 454.5564738292012,
+ "ewma_level_from_case_series": 456.63,
+ "lab_route_over_ewma": 0.9954590671423279
+}
