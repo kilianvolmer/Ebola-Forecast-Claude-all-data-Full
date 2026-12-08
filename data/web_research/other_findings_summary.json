@@ -4727,7 +4727,9 @@
       "News4JAX (AP)",
       "Al Jazeera",
       "Daily Monitor",
-      "X/Twitter"
+      "X/Twitter",
+      "Arab News (AFP)",
+      "Premium Times"
     ],
     "source_history": [
       {
@@ -4774,6 +4776,24 @@
         "date_published": null,
         "date_accessed": "2026-10-27",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Arab News (AFP)",
+        "source_type": "news_outlet",
+        "url": "https://www.arabnews.com/world/nigeria-declared-ebola-free-after-no-new-cases-3015590",
+        "date_published": "2026-12-08",
+        "date_accessed": "2026-12-08",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Premium Times",
+        "source_type": "news_outlet",
+        "url": "https://www.premiumtimesng.com/health/health-news/930674-nigeria-declares-end-of-ebola-outbreak.html",
+        "date_published": "2026-12-07",
+        "date_accessed": "2026-12-08",
+        "language": "en"
       }
     ],
     "geography": [
@@ -4784,9 +4804,9 @@
       "Democratic Republic of the Congo"
     ],
     "starting_date": "2026-10-20",
-    "end_date": "2026-10-25",
+    "end_date": "2026-12-08",
     "topic": "reporting discrepancy and diplomatic friction: four incompatible accounts of where Nigeria's index patient was infected",
-    "finding_description": "Outlets report four different and partly incompatible accounts of where Nigeria's first Ebola patient was infected, and the dispute is being conducted publicly between governments. Associated Press copy carried by PBS News (20 October 2026, by Ope Adetayo) reports Nigeria confirming the case in Abuja in a woman who had arrived from Uganda, with symptom onset on 7 October and admission to a private Abuja hospital on 11 October, that it is unclear when she arrived in Nigeria, that Uganda's health ministry said she had only transited through Uganda after a business trip to eastern Congo, and that the ministry said her travel through Uganda does not establish that infection occurred there. AP copy carried by News4JAX (23 October 2026, by Evelyne Musambi) reports that, according to Switzerland's foreign ministry, she had not visited Congo at all, and that Nigerian authorities said on the Friday they had not yet verified how she was infected. Al Jazeera (25 October 2026, AFP and Reuters) reports that Swiss authorities believe she was infected in Uganda in September, that WHO said the information it received did not show she had travelled to the DRC, and that Ugandan Health Minister Chris Baryomunsi disputed the Swiss view, saying relatives who had visited the DRC met her in a Kampala suburb and asking whether that exposure route had been ruled out; the same report says Ugandan officials cite security footage showing no physical interaction between the Kenyan patient and the Nigerian woman, and that Nigerian genetic testing found closely related viruses without establishing a direct link. The Daily Monitor (25 October 2026) reports genomic sequencing linking her strain to Kenya's index case while Nigerian authorities say there is no evidence the Kenyan case travelled to Nigeria or had contact with her. AP (23 October) adds that Africa CDC said the first patients in Nigeria and Kenya both passed through Entebbe International Airport on 3 October. FLAGGED, NOT RESOLVED: the accounts differ on whether the patient was ever in the DRC, on whether exposure occurred in Uganda in September or in a Kampala suburb in October, and on what the genomic link implies. Distinct from, and later than, the earlier recorded friction over how the Kenyan case crossed Uganda undetected. SOCIAL-MEDIA UPDATE: a post on the verified X account of CGTN Africa (English, late October 2026; exact date not confirmed through the tools used) reports that WHO says it was not informed that Nigeria's first Ebola patient in more than a decade had travelled to DR Congo, where the current outbreak began, that Nigerian authorities identified the patient as a Ugandan woman who had recently travelled to Nigeria from Uganda, and that WHO says the source of her infection remains unknown while investigations continue. This adds a fifth strand to the conflicting accounts already recorded - a notification gap between national authorities and WHO - rather than resolving where the patient was infected.",
+    "finding_description": "Outlets report four different and partly incompatible accounts of where Nigeria's first Ebola patient was infected, and the dispute is being conducted publicly between governments. Associated Press copy carried by PBS News (20 October 2026, by Ope Adetayo) reports Nigeria confirming the case in Abuja in a woman who had arrived from Uganda, with symptom onset on 7 October and admission to a private Abuja hospital on 11 October, that it is unclear when she arrived in Nigeria, that Uganda's health ministry said she had only transited through Uganda after a business trip to eastern Congo, and that the ministry said her travel through Uganda does not establish that infection occurred there. AP copy carried by News4JAX (23 October 2026, by Evelyne Musambi) reports that, according to Switzerland's foreign ministry, she had not visited Congo at all, and that Nigerian authorities said on the Friday they had not yet verified how she was infected. Al Jazeera (25 October 2026, AFP and Reuters) reports that Swiss authorities believe she was infected in Uganda in September, that WHO said the information it received did not show she had travelled to the DRC, and that Ugandan Health Minister Chris Baryomunsi disputed the Swiss view, saying relatives who had visited the DRC met her in a Kampala suburb and asking whether that exposure route had been ruled out; the same report says Ugandan officials cite security footage showing no physical interaction between the Kenyan patient and the Nigerian woman, and that Nigerian genetic testing found closely related viruses without establishing a direct link. The Daily Monitor (25 October 2026) reports genomic sequencing linking her strain to Kenya's index case while Nigerian authorities say there is no evidence the Kenyan case travelled to Nigeria or had contact with her. AP (23 October) adds that Africa CDC said the first patients in Nigeria and Kenya both passed through Entebbe International Airport on 3 October. FLAGGED, NOT RESOLVED: the accounts differ on whether the patient was ever in the DRC, on whether exposure occurred in Uganda in September or in a Kampala suburb in October, and on what the genomic link implies. Distinct from, and later than, the earlier recorded friction over how the Kenyan case crossed Uganda undetected. SOCIAL-MEDIA UPDATE: a post on the verified X account of CGTN Africa (English, late October 2026; exact date not confirmed through the tools used) reports that WHO says it was not informed that Nigeria's first Ebola patient in more than a decade had travelled to DR Congo, where the current outbreak began, that Nigerian authorities identified the patient as a Ugandan woman who had recently travelled to Nigeria from Uganda, and that WHO says the source of her infection remains unknown while investigations continue. This adds a fifth strand to the conflicting accounts already recorded - a notification gap between national authorities and WHO - rather than resolving where the patient was infected. UPDATE, 7-8 December 2026 - the accounts are still not aligned at the point the outbreak was declared over. Arab News carrying AFP (8 December 2026) describes Nigeria's only case as a 42-year-old Swiss woman who contracted the strain while travelling in Uganda and was evacuated to Switzerland, where she recovered. Premium Times (7 December 2026), citing the NCDC situation report, describes a 42-year-old woman who arrived in Abuja on 3 October from Uganda via Addis Ababa, developed symptoms on 7 October, was confirmed on 20 October and was evacuated to Switzerland on 26 October, without stating her nationality or where she was infected. The two accounts are compatible on dates and outcome but still differ on nationality and on whether the place of infection is treated as settled; neither revisits the earlier Congolese, Ugandan and Swiss versions logged above.",
     "direction": null,
     "confidence": "med"
   },
@@ -5815,7 +5835,8 @@
   {
     "source": [
       "Balobaki Check (fact-check of social posts)",
-      "ACP (Congolese news agency fact-check of social-media claims)"
+      "ACP (Congolese news agency fact-check of social-media claims)",
+      "X/Twitter (via Balobaki Check fact-check)"
     ],
     "source_history": [
       {
@@ -5835,6 +5856,15 @@
         "date_published": null,
         "date_accessed": "2026-11-17",
         "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "X/Twitter (via Balobaki Check fact-check)",
+        "source_type": "social_media",
+        "url": "https://balobakicheck.com/ebola-et-guerre-de-linformation-comment-les-armees-numeriques-dans-les-grands-lacs-transforment-une-epidemie-en-arme-sur-x/",
+        "date_published": "2026-12-04",
+        "date_accessed": "2026-12-08",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -5843,7 +5873,7 @@
     "starting_date": "2026-11-01",
     "end_date": "2026-11-17",
     "topic": "data availability: Congolese fact-checkers published no Ebola-specific debunk in the first half of November 2026",
-    "finding_description": "Observation on source availability made while screening the two Congolese fact-checking outlets this file has drawn on since July 2026, both re-read on 17 November 2026. On the first outlet's front page the items listed for November 2026 were dated 2, 3, 4, 5, 9 and 13 November and concerned, respectively, an EU denial about humanitarian offices, a media-watchdog annual report on how fragile media make Ebola disinformation harder to fight, an army denial about captured soldiers, a fabricated Obama post, a false village-chief claim, and the Francophonie secretary-general vote; only the 3 November item touches Ebola, and it is a report summary rather than a debunk of a circulating Ebola claim. The second outlet's debunk index carried items dated 1, 5, 8 and 16 November 2026, all on political or personality claims, and none on Ebola. FORECAST-RELEVANT POINT: the absence of Ebola fact-checks in this window is a gap in the monitoring pipeline, not evidence that Ebola misinformation has stopped - over the same fortnight this file records a petrol-disinfects-corpses belief in Ituri, payment and contamination rumours denied by the health ministry on X, and a treatment-centre siting dispute that turned violent in Beni. It should be read alongside the earlier finding that dedicated Ebola social-media monitoring was discontinued, and it means that misinformation signal for early-to-mid November rests disproportionately on field reporting rather than on platform-level verification. Both outlets' pages give no explicit publication dates in the index beyond the day-level dates recorded above.",
+    "finding_description": "Observation on source availability made while screening the two Congolese fact-checking outlets this file has drawn on since July 2026, both re-read on 17 November 2026. On the first outlet's front page the items listed for November 2026 were dated 2, 3, 4, 5, 9 and 13 November and concerned, respectively, an EU denial about humanitarian offices, a media-watchdog annual report on how fragile media make Ebola disinformation harder to fight, an army denial about captured soldiers, a fabricated Obama post, a false village-chief claim, and the Francophonie secretary-general vote; only the 3 November item touches Ebola, and it is a report summary rather than a debunk of a circulating Ebola claim. The second outlet's debunk index carried items dated 1, 5, 8 and 16 November 2026, all on political or personality claims, and none on Ebola. FORECAST-RELEVANT POINT: the absence of Ebola fact-checks in this window is a gap in the monitoring pipeline, not evidence that Ebola misinformation has stopped - over the same fortnight this file records a petrol-disinfects-corpses belief in Ituri, payment and contamination rumours denied by the health ministry on X, and a treatment-centre siting dispute that turned violent in Beni. It should be read alongside the earlier finding that dedicated Ebola social-media monitoring was discontinued, and it means that misinformation signal for early-to-mid November rests disproportionately on field reporting rather than on platform-level verification. Both outlets' pages give no explicit publication dates in the index beyond the day-level dates recorded above. GAP CLOSED (re-screened 8 December 2026): the first outlet's Ebola index now shows a substantial Ebola-specific item published on 4 December 2026 - a six-author investigation into coordinated accounts on X that use the outbreak as a political weapon - alongside the 3 November media-watchdog summary previously noted. Between those two dates the outlet still published no debunk of a specific circulating Ebola claim, so the platform-level verification pipeline resumed Ebola output in early December in the form of network analysis rather than claim-by-claim debunking. The substance of the 4 December investigation is recorded separately in this file and in acceptance_summary.json.",
     "direction": null,
     "confidence": "med"
   },
@@ -6381,6 +6411,328 @@
     "end_date": "2026-11-30",
     "topic": "insecurity: more than 100 killed in late-November attacks across Ituri and North Kivu, with response teams evacuated and MONUSCO escorting health workers in Bunia",
     "finding_description": "Euronews carrying AFP (30 November 2026, Marta Iraola Iribarren) reports that fighting by armed groups has escalated, leaving more than 100 people dead: gunmen linked to the Islamic State group are reported to have killed at least 44 civilians in Ituri, and Allied Democratic Forces raids days earlier to have killed 66 people including three health workers in North Kivu. The outlet reports WHO Director-General Tedros saying attack frequency has risen since late October and that staff were evacuated from an Ituri hospital after sheltering there for three days, and notes the army is fighting the anti-government FRN, formerly M23, in North Kivu. Associated Press copy carried by The Philadelphia Inquirer (30 November 2026) reports that fighting between the army and rebels in Ituri the previous week blocked health teams from reaching some communities and left some treatment centres short-staffed, according to residents and WHO, that health teams were evacuated to Bunia afterwards, and that MONUSCO peacekeepers patrolled Bunia over the weekend and helped health workers and aid groups with transport. QUALIFIER: the 66-death North Kivu figure is the Cantine-Aloya attack already logged separately in these files; the new elements here are the reported 44 civilian deaths in Ituri, the aggregate of more than 100, and the MONUSCO transport role. Neither outlet gives dates or locations for the Ituri killings beyond the province.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "Actualite.cd",
+      "TRT Afrika (Anadolu Agency)",
+      "ABC News",
+      "The Spokesman-Review (Bloomberg)",
+      "ACP (Agence Congolaise de Presse)",
+      "X/Twitter"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Actualite.cd",
+        "source_type": "news_outlet",
+        "url": "https://actualite.cd/2026/12/07/ebola-en-rdc-deux-chauffeurs-travaillant-pour-loms-tues-dans-une-attaque-armee",
+        "date_published": "2026-12-07",
+        "date_accessed": "2026-12-08",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "TRT Afrika (Anadolu Agency)",
+        "source_type": "news_outlet",
+        "url": "https://trtafrika.com/english/article/d93fa0d7ca75",
+        "date_published": null,
+        "date_accessed": "2026-12-08",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "ABC News",
+        "source_type": "news_outlet",
+        "url": "https://abcnews.com/Health/drc-ebola-outbreak-risk-becoming-impossible-chief-warns/story?id=138719658",
+        "date_published": "2026-12-07",
+        "date_accessed": "2026-12-08",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "The Spokesman-Review (Bloomberg)",
+        "source_type": "news_outlet",
+        "url": "https://www.spokesman.com/stories/2026/dec/07/ebola-deaths-reach-three-month-high-as-violence-th/",
+        "date_published": "2026-12-07",
+        "date_accessed": "2026-12-08",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "ACP (Agence Congolaise de Presse)",
+        "source_type": "news_outlet",
+        "url": "https://acp.cd/science-sante-environnement/ebola-en-rdc-la-protection-des-acteurs-de-la-riposte-est-un-imperatif-absolu-insp/",
+        "date_published": "2026-12-08",
+        "date_accessed": "2026-12-08",
+        "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "X/Twitter",
+        "source_type": "social_media",
+        "url": "https://x.com/DrTedros/status/2129501070065828112",
+        "date_published": "2026-12-06",
+        "date_accessed": "2026-12-08",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu",
+      "Ituri"
+    ],
+    "starting_date": "2026-12-05",
+    "end_date": "2026-12-08",
+    "topic": "discrete incident: two drivers carrying Ebola response supplies killed in an armed attack on the night of 5-6 December",
+    "finding_description": "Actualite.cd (7 December 2026, by Clement Muamba) reports that two drivers working for a company contracted to transport supplies for the Ebola response were killed in an armed attack late on Saturday 5 December 2026, that the WHO Director-General announced the deaths on Sunday 6 December and called insecurity the main obstacle to controlling the epidemic, that WHO's regional director for Africa said he was saddened and outraged at the killing of a driver and his assistant in eastern DR Congo and that health must never be a target, and that WHO's representative in the DRC called for an immediate ceasefire to protect response, health and humanitarian workers and let aid reach affected communities. The Spokesman-Review carrying Bloomberg (7 December 2026) reports the same killings and that the drivers worked for a company contracted by WHO. ABC News (7 December 2026) reports the Director-General addressing the deaths of two drivers working for a company WHO uses to transport outbreak supplies. TRT Afrika, carrying Anadolu Agency (undated page, reporting the Sunday announcement), adds that he called the men young, offered condolences to their families and friends, and called the killings the latest tragic example of insecurity being the main barrier to controlling the epidemic; it gives no location, no attacker identity and no names. ACP (8 December 2026) reports the director-general of the Congolese national public health institute condemning the killing of two logistics support agents of the response in an armed attack in the east, sending condolences to the families and to WHO as a response partner, and saying attacking response workers jeopardises the health security of an entire population. QUALIFIERS: no outlet here names the attackers or attributes responsibility; the location is given only as eastern DR Congo in these accounts, and separate search summaries attributing a North Kivu-Ituri border checkpoint and a water, sanitation and hygiene cargo to an internal document seen by Reuters could not be confirmed from a retrievable Reuters article and are not relied on. The operational consequences for the response are recorded separately. PRIMARY-SOURCE CORROBORATION (social pass, 8 December 2026): the WHO Director-General's verified post on X of 6 December 2026 was read in full, in a verbatim republication that labels it 'Posted on X' and links to the original status. In his own words the post says two drivers working for a company that transports WHO supplies for the Ebola response were killed in an armed attack the previous night; that he offers condolences and considers insecurity the largest obstacle to controlling the epidemic; that fighting is disrupting the response in Ituri, Haut-Uele and North Kivu, with North Kivu the epicentre reporting over 95 percent of new cases; that attacks at Cantine three weeks earlier killed 94 people and displaced 34,000 including five confirmed patients and more than 1,000 high-risk contacts, with about 80 percent since returned, while fresh clashes displaced another 74,000 in North Kivu and 40,000 in Ituri; that contact tracing, patient care, decontamination and safe burials are being disrupted; that WHO evacuated or moved 31 staff cut off from seven Ituri health zones and carried out further evacuations in Wamba and Uvira; and that containing the Bundibugyo strain will be nearly impossible if the violence continues, closing with the line that peace is a prerequisite for health. This confirms that the content relayed by the outlets recorded above matches the post itself; it adds no new facts about the attack and still gives no location, perpetrator or victim names.",
+    "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": [
+      "The Spokesman-Review (Bloomberg)"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "The Spokesman-Review (Bloomberg)",
+        "source_type": "news_outlet",
+        "url": "https://www.spokesman.com/stories/2026/dec/07/ebola-deaths-reach-three-month-high-as-violence-th/",
+        "date_published": "2026-12-07",
+        "date_accessed": "2026-12-08",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": "2026-12-05",
+    "end_date": "2026-12-07",
+    "topic": "diplomacy: International Contact Group for the Great Lakes calls for an immediate halt to hostilities and humanitarian corridors",
+    "finding_description": "The Spokesman-Review carrying Bloomberg (7 December 2026, by Jason Gale) reports that on the Saturday the United States, the United Kingdom, the European Union and other members of the International Contact Group for the Great Lakes called for an immediate halt to hostilities and for the establishment of humanitarian corridors, warning that displacement and disrupted health services are undermining detection, treatment and contact tracing within Congo and across its borders. QUALIFIERS: single outlet; the report names no signatory list beyond those three, gives no text of the statement, no mechanism or deadline, and no response from the Congolese government or from the armed actors concerned.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Radio Moto (community radio, Butembo-Beni)"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Radio Moto (community radio, Butembo-Beni)",
+        "source_type": "news_outlet",
+        "url": "https://www.radiomoto.net/2026/12/05/butembo-un-faible-engouement-au-centre-ville-avant-les-festivites-de-fin-dannee/",
+        "date_published": "2026-12-05",
+        "date_accessed": "2026-12-08",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu",
+      "Butembo",
+      "Goma",
+      "Bunia",
+      "Kisangani",
+      "Bukavu"
+    ],
+    "starting_date": null,
+    "end_date": "2026-12-05",
+    "topic": "economic impact: Butembo traders report a weak year-end season, blaming insecurity, looting, transport and banking barriers and the Ebola situation",
+    "finding_description": "Radio Moto (5 December 2026, French, by Georges Lomba and the Butembo-Beni newsroom) reports that year-end commerce in Butembo, North Kivu, is starting slowly, with goods plentiful at the market but buyers scarce, and attributes the weak turnout to health and security problems as described by traders interviewed on Saturday 5 December. Per the outlet, a clothing trader at the commercial centre says sales have dropped sharply against the usual seasonal rush and that some customers' merchandise was looted, leaving them without money; buyers from rural areas where farming is under way have stopped coming, as have traders from Goma, Bunia, Kisangani and Bukavu who normally restock in Butembo for the holidays; a shopkeeper in the Ngwanzu gallery says distant customers struggle to find transport and some cannot quickly access funds at banks, especially those coming from areas held by the FRN armed group, and links the downturn to Ebola, saying the disease is setting records in Butembo. Traders are reported blaming widespread insecurity and attacks by the FRN and ADF together with the Ebola situation for disrupting movement across the east, and urging the government to restore order. QUALIFIERS: single outlet, based on a small number of trader interviews with no sales data, no comparison figures for previous years and no separation of the Ebola effect from the insecurity effect.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "The Spokesman-Review (Bloomberg)"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "The Spokesman-Review (Bloomberg)",
+        "source_type": "news_outlet",
+        "url": "https://www.spokesman.com/stories/2026/dec/07/ebola-deaths-reach-three-month-high-as-violence-th/",
+        "date_published": "2026-12-07",
+        "date_accessed": "2026-12-08",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Australia",
+      "New South Wales",
+      "Sydney",
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": "2026-12-07",
+    "end_date": "2026-12-07",
+    "topic": "discrete incident: unconfirmed assessment of a traveller returned from Congo in New South Wales, Australia",
+    "finding_description": "The Spokesman-Review carrying Bloomberg (7 December 2026, by Jason Gale) reports that on the Monday health authorities in Australia's New South Wales said they were assessing a traveller recently returned from Congo who had symptoms consistent with Ebola and several other diseases, that the infection is not confirmed, that officials said the person was not infectious during the journey, and that the patient is being assessed at Westmead Hospital in Sydney. QUALIFIERS: single outlet; explicitly unconfirmed, with no test result reported, no travel itinerary, no contact-tracing detail and no follow-up available at the time of this run. Recorded only as a reported incident, not as a case.",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Radio Okapi",
+      "CongoQuotidien",
+      "MediaCongo",
+      "ABC News",
+      "The Spokesman-Review (Bloomberg)",
+      "KT Press",
+      "Arab News (AFP)"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Radio Okapi",
+        "source_type": "news_outlet",
+        "url": "https://www.radiookapi.net/2026/12/02/actualite/sante/ebola-en-rdc-la-barre-des-6-000-morts-ete-franchie",
+        "date_published": "2026-12-02",
+        "date_accessed": "2026-12-08",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "CongoQuotidien",
+        "source_type": "news_outlet",
+        "url": "https://www.congoquotidien.com/2026/12/06/ebola-riposte-freinee-attaques/",
+        "date_published": "2026-12-06",
+        "date_accessed": "2026-12-08",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "MediaCongo",
+        "source_type": "news_outlet",
+        "url": "https://www.mediacongo.net/article-actualite-170231_ebola_en_ituri_onze_nouvelles_guerisons_enregistrees_au_cte_de_biakato.html",
+        "date_published": "2026-12-04",
+        "date_accessed": "2026-12-08",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "ABC News",
+        "source_type": "news_outlet",
+        "url": "https://abcnews.com/Health/drc-ebola-outbreak-risk-becoming-impossible-chief-warns/story?id=138719658",
+        "date_published": "2026-12-07",
+        "date_accessed": "2026-12-08",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "The Spokesman-Review (Bloomberg)",
+        "source_type": "news_outlet",
+        "url": "https://www.spokesman.com/stories/2026/dec/07/ebola-deaths-reach-three-month-high-as-violence-th/",
+        "date_published": "2026-12-07",
+        "date_accessed": "2026-12-08",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "KT Press",
+        "source_type": "news_outlet",
+        "url": "https://www.ktpress.rw/2026/12/dr-congo-has-traced-only-27-of-750000-suspected-ebola-contacts/",
+        "date_published": "2026-12-06",
+        "date_accessed": "2026-12-08",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Arab News (AFP)",
+        "source_type": "news_outlet",
+        "url": "https://www.arabnews.com/world/nigeria-declared-ebola-free-after-no-new-cases-3015590",
+        "date_published": "2026-12-08",
+        "date_accessed": "2026-12-08",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo"
+    ],
+    "starting_date": "2026-12-02",
+    "end_date": "2026-12-08",
+    "topic": "reporting discrepancy: national tolls circulating simultaneously in the first week of December span roughly two weeks of reporting lag, mostly unflagged",
+    "finding_description": "In the first eight days of December 2026, outlets published materially different national tolls on the same days without, in most cases, flagging that the figures had different cut-off dates. Radio Okapi (2 December 2026, citing ONU Info and WHO figures published the previous day) gives 12,254 cases, 6,025 deaths and 3,387 recoveries with a case-fatality rate close to 50 percent; CongoQuotidien (6 December 2026) still carries the same 12,254 and 6,025 four days later, attributed to Congolese health authorities as relayed by WHO; MediaCongo (4 December 2026) gives 12,484 confirmed cases, 6,162 deaths and 3,474 recoveries as of 1 December; KT Press (6 December 2026), relaying an Africa CDC briefing of 3 December, gives about 12,400 cases and more than 6,100 deaths; ABC News (7 December 2026) gives 12,617 confirmed cases and 6,258 deaths as of 3 December attributed to the Congolese ministry of communication and media, with at least 1,117 patients in isolation or hospitalised; The Spokesman-Review carrying Bloomberg (7 December 2026) gives 12,668 confirmed infections and 6,289 deaths across 69 health zones in eight provinces from the situation report published on the Saturday; and Arab News carrying AFP (8 December 2026) still cites more than 6,000 deaths out of 12,254 cases. FLAGGED, NOT RESOLVED: the spread between the lowest and highest cumulative death figure in simultaneous early-December coverage is more than 260, almost entirely explained by stale republication of a late-November cut-off rather than by genuine disagreement, but readers and downstream users are generally not told which cut-off applies. This record covers the discrepancy only; the raw tallies themselves belong to the situation-report extractors. A separate, materially different discrepancy for the second half of November is recorded above.",
+    "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": [
+      "KT Press",
+      "The Spokesman-Review (Bloomberg)",
+      "Actualite.cd"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "KT Press",
+        "source_type": "news_outlet",
+        "url": "https://www.ktpress.rw/2026/12/dr-congo-has-traced-only-27-of-750000-suspected-ebola-contacts/",
+        "date_published": "2026-12-06",
+        "date_accessed": "2026-12-08",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "The Spokesman-Review (Bloomberg)",
+        "source_type": "news_outlet",
+        "url": "https://www.spokesman.com/stories/2026/dec/07/ebola-deaths-reach-three-month-high-as-violence-th/",
+        "date_published": "2026-12-07",
+        "date_accessed": "2026-12-08",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Actualite.cd",
+        "source_type": "news_outlet",
+        "url": "https://actualite.cd/2026/12/08/rdc-ebola-les-rumeurs-reculent-mais-les-resistances-communautaires-persistent-apres-six",
+        "date_published": "2026-12-08",
+        "date_accessed": "2026-12-08",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu"
+    ],
+    "starting_date": "2026-12-03",
+    "end_date": "2026-12-08",
+    "topic": "reporting discrepancy: contact-tracing performance published on three incompatible denominators within four days",
+    "finding_description": "Within four days in early December 2026, three outlets published contact-tracing performance figures that are not comparable and that point to very different impressions of the same system. KT Press (6 December 2026), relaying Africa CDC's Dr Wessam Mankoula at a briefing on 3 December, reports that about 200,000 contacts have been identified against roughly 750,000 that should have been reached on an assumption of about 60 contacts per confirmed case, that is 27 percent, and that only 11 percent of newly detected cases came from people already on contact lists. The Spokesman-Review carrying Bloomberg (7 December 2026), citing the latest government situation report, reports that health workers reached 77.7 percent of identified contacts in North Kivu against a 95 percent target. Actualite.cd (8 December 2026) reports WHO saying follow-up remains insufficient against the same 95 percent target but publishes no rate. FLAGGED, NOT RESOLVED: 27 percent is a share of contacts ever listed against an expected total, 77.7 percent is a share of already-listed contacts actually visited in one province, and 11 percent is a share of new cases traceable to the list; a high figure on the narrowest denominator is compatible with near-total failure on the widest one, and no outlet reconciles them or states which measure the 95 percent target applies to. The 60-contacts-per-case basis is an Africa CDC planning assumption, not an observed average.",
+    "direction": null,
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "X/Twitter (via Balobaki Check fact-check)"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "X/Twitter (via Balobaki Check fact-check)",
+        "source_type": "social_media",
+        "url": "https://balobakicheck.com/ebola-et-guerre-de-linformation-comment-les-armees-numeriques-dans-les-grands-lacs-transforment-une-epidemie-en-arme-sur-x/",
+        "date_published": "2026-12-04",
+        "date_accessed": "2026-12-08",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu",
+      "South Kivu",
+      "Ituri",
+      "Kinshasa",
+      "Rwanda"
+    ],
+    "starting_date": null,
+    "end_date": "2026-12-04",
+    "topic": "information operations: Great Lakes 'digital armies' documented using the outbreak as a political weapon on X",
+    "finding_description": "Political and information-environment development, distinct from the acceptance effect of the individual claims. Balobaki Check (4 December 2026, French, the fact-checking project of Centre Koyekola, by-lined to six journalists) publishes an investigation concluding that six public accounts on X, which it describes as coordinated and mostly aligned with pro-AFC/M23 or pro-Kigali positions, are systematically using the 17th Ebola outbreak to attack the Congolese government's legitimacy and competence and, in at least one case, to present AFC/M23's management of the areas it occupies as superior. The outlet situates this in the eastern security crisis, in which it says AFC/M23 rebels hold towns with Rwandan support, and argues the campaigns exploit pre-existing institutional weaknesses and the conflict to advance political agendas, with local rumours picked up, reformulated and amplified on X until they go viral. One account is described as carrying a Rwandan flag on its profile and another as a pro-Kigali account created in July 2022. Balobaki Check says it contacted the accounts about their motives and received no reply. The piece also cites a researcher at a Congolese think tank arguing that community resistance has social, security and political roots, and an analyst warning that the resulting distrust could translate into violence against health workers. FORECAST-RELEVANT POINT: this is the first documentation in this file of the outbreak being folded into the conflict's information war as an organised activity rather than as diffuse rumour, which means misinformation volume in this outbreak is partly a function of the armed conflict's political cycle and need not fall when health communication improves. QUALIFIERS: a single fact-checking outlet; the attribution of coordination rests on the outlet's own analysis; no follower, view or engagement figures are given, so reach is not established; the specific posts examined date from mid-to-late May 2026, so the December publication documents the structure of the campaign rather than current activity levels. Accounts are not named here. The circulating claims themselves and their acceptance effect are recorded separately in acceptance_summary.json.",
     "direction": null,
     "confidence": "med"
   }

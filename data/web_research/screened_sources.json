@@ -6182,5 +6182,373 @@
     "url": "https://www.pbs.org/newshour/world/ebola-outbreak-remains-out-of-control-in-congo-6-months-into-response",
     "date_published": "2026-11-15",
     "date_accessed": "2026-12-01"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/12/07/actualite/sante/ebola-en-rdc-quatre-provinces-sans-nouveau-cas-depuis-plus-de-42-jours",
+    "date_published": "2026-12-07",
+    "date_accessed": "2026-12-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/12/04/actualite/sante/la-societe-civile-alerte-sur-la-progression-debola-dans-la-zone-de-sante",
+    "date_published": "2026-12-04",
+    "date_accessed": "2026-12-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/12/07/actualite/securite/est-de-la-rdc-la-poursuite-des-combats-entrave-la-lutte-contre-ebola",
+    "date_published": "2026-12-07",
+    "date_accessed": "2026-12-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/12/05/actualite/sante/beni-huit-nouveaux-patients-gueris-debola-oicha-le-bilan-passe-58",
+    "date_published": "2026-12-05",
+    "date_accessed": "2026-12-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/12/03/emissions/les-faits-sont-sacres/ebola-les-hopitaux-ne-sont-pas-des-mouroirs-selon-un",
+    "date_published": "2026-12-03",
+    "date_accessed": "2026-12-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Okapi",
+    "url": "https://www.radiookapi.net/2026/12/02/actualite/sante/ebola-en-rdc-la-barre-des-6-000-morts-ete-franchie",
+    "date_published": "2026-12-02",
+    "date_accessed": "2026-12-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "ABC News",
+    "url": "https://abcnews.com/Health/drc-ebola-outbreak-risk-becoming-impossible-chief-warns/story?id=138719658",
+    "date_published": "2026-12-07",
+    "date_accessed": "2026-12-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "TRT Afrika (Anadolu Agency)",
+    "url": "https://trtafrika.com/english/article/d93fa0d7ca75",
+    "date_published": null,
+    "date_accessed": "2026-12-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "France 24",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261204-ebola-en-rdc-la-r%C3%A9sistance-communautaire-envers-la-riposte-reste-forte-%C3%A0-beni",
+    "date_published": "2026-12-04",
+    "date_accessed": "2026-12-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Premium Times (via allAfrica, with AFP)",
+    "url": "https://allafrica.com/stories/202612020190.html",
+    "date_published": "2026-12-02",
+    "date_accessed": "2026-12-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "CNBC Africa (Reuters)",
+    "url": "https://www.cnbcafrica.com/2026/treatment-trials-for-ebola-strain-behind-congo-outbreak-show-promise-who-says",
+    "date_published": "2026-08-04",
+    "date_accessed": "2026-12-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Moto (community radio, Butembo-Beni)",
+    "url": "https://www.radiomoto.net/2026/12/01/beni-17-aires-de-sante-sur-les-22-que-compte-la-zone-de-sante-de-mutwanga-touchees-par-ebola/",
+    "date_published": "2026-12-01",
+    "date_accessed": "2026-12-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Moto (community radio, Butembo-Beni)",
+    "url": "https://www.radiomoto.net/2026/12/02/nord-kivu-a-butembo-le-commissaire-provincial-de-la-police-appelle-ses-elements-a-la-discipline-au-patriotisme-et-a-la-riposte-contre-ebola/",
+    "date_published": "2026-12-02",
+    "date_accessed": "2026-12-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Radio Moto (community radio, Butembo-Beni)",
+    "url": "https://www.radiomoto.net/2026/12/05/butembo-un-faible-engouement-au-centre-ville-avant-les-festivites-de-fin-dannee/",
+    "date_published": "2026-12-05",
+    "date_accessed": "2026-12-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "CongoQuotidien",
+    "url": "https://www.congoquotidien.com/2026/12/06/ebola-riposte-freinee-attaques/",
+    "date_published": "2026-12-06",
+    "date_accessed": "2026-12-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "ACP (Agence Congolaise de Presse)",
+    "url": "https://acp.cd/science-sante-environnement/ebola-en-rdc-la-protection-des-acteurs-de-la-riposte-est-un-imperatif-absolu-insp/",
+    "date_published": "2026-12-08",
+    "date_accessed": "2026-12-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "ACP (Agence Congolaise de Presse)",
+    "url": "https://acp.cd/science-sante-environnement/tshopo-un-medecin-recommande-le-signalement-precoce-des-cas-suspects-debola/",
+    "date_published": "2026-12-08",
+    "date_accessed": "2026-12-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "ACP (Agence Congolaise de Presse)",
+    "url": "https://acp.cd/science-sante-environnement/ebola-a-kisangani-reprise-des-activites-scolaires-dans-un-etablissement-scolaire/",
+    "date_published": "2026-12-08",
+    "date_accessed": "2026-12-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Actualite.cd",
+    "url": "https://actualite.cd/2026/12/08/rdc-ebola-les-rumeurs-reculent-mais-les-resistances-communautaires-persistent-apres-six",
+    "date_published": "2026-12-08",
+    "date_accessed": "2026-12-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Actualite.cd",
+    "url": "https://actualite.cd/2026/12/07/ebola-en-rdc-deux-chauffeurs-travaillant-pour-loms-tues-dans-une-attaque-armee",
+    "date_published": "2026-12-07",
+    "date_accessed": "2026-12-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "The Spokesman-Review (Bloomberg)",
+    "url": "https://www.spokesman.com/stories/2026/dec/07/ebola-deaths-reach-three-month-high-as-violence-th/",
+    "date_published": "2026-12-07",
+    "date_accessed": "2026-12-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "MediaCongo",
+    "url": "https://www.mediacongo.net/article-actualite-170231_ebola_en_ituri_onze_nouvelles_guerisons_enregistrees_au_cte_de_biakato.html",
+    "date_published": "2026-12-04",
+    "date_accessed": "2026-12-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "KT Press",
+    "url": "https://www.ktpress.rw/2026/12/dr-congo-has-traced-only-27-of-750000-suspected-ebola-contacts/",
+    "date_published": "2026-12-06",
+    "date_accessed": "2026-12-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Yahoo News (Blavity)",
+    "url": "https://www.yahoo.com/news/world/articles/congo-ebola-outbreak-surpasses-12-123000877.html",
+    "date_published": "2026-12-04",
+    "date_accessed": "2026-12-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Arab News (AFP)",
+    "url": "https://www.arabnews.com/world/nigeria-declared-ebola-free-after-no-new-cases-3015590",
+    "date_published": "2026-12-08",
+    "date_accessed": "2026-12-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Premium Times",
+    "url": "https://www.premiumtimesng.com/health/health-news/930674-nigeria-declares-end-of-ebola-outbreak.html",
+    "date_published": "2026-12-07",
+    "date_accessed": "2026-12-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Daily Monitor",
+    "url": "https://www.monitor.co.ug/uganda/news/national/how-uganda-dr-congo-border-districts-are-guarding-against-ebola-re-entry-5546106",
+    "date_published": "2026-08-04",
+    "date_accessed": "2026-12-08"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Balobaki Check (fact-check of X/Twitter posts)",
+    "url": "https://balobakicheck.com/ebola-et-guerre-de-linformation-comment-les-armees-numeriques-dans-les-grands-lacs-transforment-une-epidemie-en-arme-sur-x/",
+    "date_published": "2026-12-04",
+    "date_accessed": "2026-12-08"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "allAfrica (republishing Radio Okapi)",
+    "url": "https://fr.allafrica.com/stories/202612040463.html",
+    "date_published": "2026-12-04",
+    "date_accessed": "2026-12-08"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "allAfrica (verbatim republication of a WHO Director-General post on X)",
+    "url": "https://allafrica.com/stories/202612060167.html",
+    "date_published": "2026-12-06",
+    "date_accessed": "2026-12-08"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Africanews",
+    "url": "https://www.africanews.com/amp/2026/11/26/ebola-fight-runs-up-against-customs-rites-in-remote-dr-congo/",
+    "date_published": "2026-11-26",
+    "date_accessed": "2026-12-08"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Africanews",
+    "url": "https://www.africanews.com/amp/2026/11/18/ebola-burial-teams-in-drc-work-through-health-risks-and-prejudice/",
+    "date_published": "2026-11-18",
+    "date_accessed": "2026-12-08"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "ACP (Agence Congolaise de Presse)",
+    "url": "https://acp.cd/science-sante-environnement/",
+    "date_published": null,
+    "date_accessed": "2026-12-08"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "ACP (Agence Congolaise de Presse)",
+    "url": "https://acp.cd/science-sante-environnement/ebola-en-rdc-linsecurite-freine-la-riposte-24-membres-dafrica-cdc-evacues/",
+    "date_published": "2026-12-04",
+    "date_accessed": "2026-12-08"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "ACP (Agence Congolaise de Presse)",
+    "url": "https://acp.cd/science-sante-environnement/ebola-a-beni-les-survivants-brisent-la-peur-et-redonnent-espoir-a-la-communaute/",
+    "date_published": "2026-12-01",
+    "date_accessed": "2026-12-08"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "ACP (Agence Congolaise de Presse)",
+    "url": "https://acp.cd/science-sante-environnement/ebola-a-beni-la-resistance-contre-les-equipes-de-riposte-decriee-dans-trois-aires-de-sante/",
+    "date_published": "2026-06-30",
+    "date_accessed": "2026-12-08"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "RTNC (Radio Television Nationale Congolaise)",
+    "url": "https://rtnc.cd/?s=Ebola",
+    "date_published": null,
+    "date_accessed": "2026-12-08"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "RTNC (Radio Television Nationale Congolaise)",
+    "url": "https://rtnc.cd/un-patient-gueri-debola-temoigne-en-ituri-ebola-existe-vraiment-nen-doutez-pas/",
+    "date_published": "2026-12-08",
+    "date_accessed": "2026-12-08"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "RTNC (Radio Television Nationale Congolaise)",
+    "url": "https://rtnc.cd/ituri-gratuite-de-soins-dans-14-zones-de-sante-face-a-ebola/",
+    "date_published": "2026-11-29",
+    "date_accessed": "2026-12-08"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "RTNC (Radio Television Nationale Congolaise)",
+    "url": "https://rtnc.cd/ituri-gratuite-des-soins-lancee-face-a-la-17%E1%B5%89-epidemie-debola/",
+    "date_published": "2026-12-01",
+    "date_accessed": "2026-12-08"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "RTNC (Radio Television Nationale Congolaise)",
+    "url": "https://rtnc.cd/bunia-sensibilisation-contre-ebola-a-salongo/",
+    "date_published": "2026-12-03",
+    "date_accessed": "2026-12-08"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "RTNC (Radio Television Nationale Congolaise)",
+    "url": "https://rtnc.cd/riposte-contre-ebola-a-bunia-la-croix-rouge-salue-lengagement-de-ses-volontaires/",
+    "date_published": "2026-12-07",
+    "date_accessed": "2026-12-08"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Radio Moto (community radio, Butembo-Beni)",
+    "url": "https://www.radiomoto.net/2026/12/",
+    "date_published": null,
+    "date_accessed": "2026-12-08"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Telegram (RFI public channel)",
+    "url": "https://t.me/s/RFI_Fr",
+    "date_published": null,
+    "date_accessed": "2026-12-08"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "AFREEQUE",
+    "url": "https://afreeque.com/fr/news/ebola-cinq-gueris-sortent-du-centre-de-beni-au-nord-kivu",
+    "date_published": "2026-11-30",
+    "date_accessed": "2026-12-08"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "WHO AFRO AIRA reports index (social-listening publications)",
+    "url": "https://www.afro.who.int/aira/reports",
+    "date_published": null,
+    "date_accessed": "2026-12-08"
   }
 ]
