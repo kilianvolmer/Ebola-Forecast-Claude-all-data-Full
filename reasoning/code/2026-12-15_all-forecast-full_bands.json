@@ -1,0 +1,154 @@
+{
+ "Rt_proxy": {
+  "central": 0.9910917341933719,
+  "3wk_cases": 0.9014770288426006,
+  "4wk_cases": 0.9837425793612188,
+  "5wk_cases": 0.993698673389783,
+  "6wk_cases": 0.9995199929888691,
+  "8wk_cases": 0.9680792942614841,
+  "10wk_cases": 0.9910367199402865,
+  "13wk_cases": 1.0037593208264288
+ },
+ "halving_weeks": {
+  "central": 169.31056566381997
+ },
+ "bands": {
+  "cases": [
+   {
+    "k": 1,
+    "mu": -0.0044,
+    "b": 0.127,
+    "theta": 0.142,
+    "continued": [
+     -12.3,
+     13.0
+    ],
+    "peak_below": -13.2,
+    "reacc_above": 15.3,
+    "plateau_lower_side_empty": false,
+    "U_floor_binds": false
+   },
+   {
+    "k": 2,
+    "mu": -0.0088,
+    "b": 0.149,
+    "theta": 0.169,
+    "continued": [
+     -14.6,
+     15.1
+    ],
+    "peak_below": -15.5,
+    "reacc_above": 18.4,
+    "plateau_lower_side_empty": false,
+    "U_floor_binds": false
+   },
+   {
+    "k": 3,
+    "mu": -0.0129,
+    "b": 0.171,
+    "theta": 0.196,
+    "continued": [
+     -16.8,
+     17.1
+    ],
+    "peak_below": -17.8,
+    "reacc_above": 21.7,
+    "plateau_lower_side_empty": false,
+    "U_floor_binds": false
+   },
+   {
+    "k": 4,
+    "mu": -0.017,
+    "b": 0.193,
+    "theta": 0.223,
+    "continued": [
+     -18.9,
+     19.2
+    ],
+    "peak_below": -20.0,
+    "reacc_above": 25.0,
+    "plateau_lower_side_empty": false,
+    "U_floor_binds": false
+   }
+  ],
+  "deaths": [
+   {
+    "k": 1,
+    "mu": -0.0341,
+    "b": 0.127,
+    "theta": 0.142,
+    "continued": [
+     -14.9,
+     9.7
+    ],
+    "peak_below": -14.9,
+    "reacc_above": 15.3,
+    "plateau_lower_side_empty": true,
+    "U_floor_binds": false
+   },
+   {
+    "k": 2,
+    "mu": -0.0457,
+    "b": 0.149,
+    "theta": 0.169,
+    "continued": [
+     -17.7,
+     10.9
+    ],
+    "peak_below": -17.7,
+    "reacc_above": 18.4,
+    "plateau_lower_side_empty": true,
+    "U_floor_binds": false
+   },
+   {
+    "k": 3,
+    "mu": -0.0488,
+    "b": 0.171,
+    "theta": 0.196,
+    "continued": [
+     -19.7,
+     13.0
+    ],
+    "peak_below": -19.7,
+    "reacc_above": 21.7,
+    "plateau_lower_side_empty": true,
+    "U_floor_binds": false
+   },
+   {
+    "k": 4,
+    "mu": -0.0488,
+    "b": 0.193,
+    "theta": 0.223,
+    "continued": [
+     -21.5,
+     15.5
+    ],
+    "peak_below": -21.5,
+    "reacc_above": 25.0,
+    "plateau_lower_side_empty": true,
+    "U_floor_binds": false
+   }
+  ]
+ },
+ "width90_over_median": {
+  "cases": [
+   0.3838383838383838,
+   0.49311926605504586,
+   0.6205357142857143,
+   0.799554565701559
+  ],
+  "deaths": [
+   0.4334470989761092,
+   0.5826771653543307,
+   0.7318007662835249,
+   0.9239543726235742
+  ]
+ },
+ "reporting_multiplier_mean": [
+  0.97103778176645,
+  0.9806849316349867,
+  1.011943617110426,
+  1.0184462022087652
+ ],
+ "doubling_weeks_3wk_cases": -14.606741335778588
+}
