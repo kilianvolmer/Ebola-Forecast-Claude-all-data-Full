@@ -888,7 +888,7 @@ giving **μ_cases = −0.0044, −0.0088, −0.0129, −0.0170**. The deaths off
 reversion from ρ₀ = 0.5996 toward ρ̄ = 0.5655 at the mean OU rate φ̄ = 0.90/wk with the
 +0.614 %/wk drift. Because ρ̄ is estimated from the deaths series and the province mix, a deaths
 curve that falls by that much *relative to cases* is the current regime **continuing**, not a
-turning point. The offsets are −0.0300, −0.0369, −0.0359, −0.0318, giving
+turning point. The offsets are −0.0297, −0.0369, −0.0359, −0.0318, giving
 **μ_deaths = −0.0341, −0.0457, −0.0488, −0.0488** — much closer to flat than last round's
 −0.065 … −0.106, because ρ₀ and ρ̄ have converged.
 
@@ -952,8 +952,8 @@ the continuing regime and is absorbed by `continued_trend`.
 |---|---|---|---|---|---|---|---|---|---|
 | +1 | −0.034 | 0.127 | 0.952 | 0.34 | **0.69** | 0.31 | 0.06 | 0.18 | 0.07 |
 | +2 | −0.046 | 0.149 | 0.943 | 0.36 | **0.64** | 0.36 | 0.07 | 0.20 | 0.09 |
-| +3 | −0.049 | 0.171 | 0.969 | 0.44 | **0.60** | 0.40 | 0.09 | 0.17 | 0.13 |
-| +4 | −0.049 | 0.193 | 0.976 | 0.46 | **0.56** | 0.44 | 0.08 | 0.19 | 0.16 |
+| +3 | −0.049 | 0.171 | 0.969 | 0.44 | **0.60** | 0.40 | 0.09 | 0.17 | 0.14 |
+| +4 | −0.049 | 0.193 | 0.976 | 0.46 | **0.56** | 0.44 | 0.08 | 0.19 | 0.17 |
 
 **Reading it.** For cases, `continued_trend` — "the flat-to-barely-declining plateau persists" —
 erodes 0.71 → 0.60 across the horizons, the ordinary decay of a point-in-time regime call.
@@ -974,14 +974,14 @@ For deaths, `continued_trend` starts a shade lower (0.69) and falls to 0.56. The
 spread more evenly than last round: `peak_decline` 0.17–0.20 (deaths carry the same reporting
 suppression plus the ratio reversion), `plateau` 0.06–0.09 (the "deaths hold above the reverting
 ratio" branch, narrower than last round because ρ₀ and ρ̄ have converged), and `reacceleration`
-0.07 → 0.16, now as high as the cases' because a deaths rate 15 % above today's needs a ratio of
-only ~0.66 on a flat case curve, which is inside North Kivu's own 0.630 if its share keeps
-rising. P(deaths rate > now) runs 0.34 → 0.46.
+0.07 → 0.17, now slightly higher than the cases' because a deaths rate 15 % above today's needs
+a ratio of only ~0.66 on a flat case curve, which is within reach of North Kivu's own 0.630 if
+its share keeps rising. P(deaths rate > now) runs 0.34 → 0.46.
 
 **The reconciliation counterfactual.** `_sim.json` records the deaths regimes on the 91 % of
 paths with no reconciliation step: `continued_trend` 0.708 / 0.655 / 0.613 / 0.565 and
 `reacceleration` 0.046 / 0.069 / 0.119 / 0.152, against the published 0.69 / 0.64 / 0.60 / 0.56
-and 0.07 / 0.09 / 0.13 / 0.16. So about **0.01–0.02 of the published deaths `reacceleration` is
+and 0.07 / 0.09 / 0.14 / 0.17. So about **0.02 of the published deaths `reacceleration` is
 the reporting artefact** and the rest is epidemiological. The transmission-only read is
 published alongside for a reader who wants it.
 
@@ -1607,7 +1607,7 @@ three explicit places:
    axis, which is why Uganda's share of κ rose again.
 
 Finally, §7's underreporting feeds §6 through the province under-ascertainment multipliers
-(Ituri and North Kivu 1.15 up to Nord-Ubangi 2.80), whose province-weighted average is **1.17** —
+(Ituri and North Kivu 1.15 up to Nord-Ubangi 2.80), whose province-weighted average is **1.18** —
 higher than last round's 1.09, in the same direction as §7's national reporting rate falling
 from 0.372 to 0.360, and deliberately highest where §7's own evidence of ascertainment failure
 is strongest (Haut-Uélé's 3-of-13 laboratories and 29.4 % point-of-entry completeness, Tshopo's
@@ -1634,11 +1634,12 @@ one-valid-result week, the cut-off Ituri zones).
 | `DISRUPT` | 0.57 × 4.5 % | **0.62 × 5.5 %** | seven Ituri health zones cut off; Haut-Uélé PoE 29.4 %; Tshopo one valid result in five days |
 | new `HOLIDAY` term | — | **0.30 × 3 %** in `+2`/`+3` | 25 Dec and 1 Jan fall inside the window |
 | `P_HARMON_STEP` | 0.07 | **0.09** | Ituri/Tshopo database reconciliation under way; 493 Ituri deaths unattributed |
-| `+4` new cases median | 446 (to 01-03) | **449 (to 01-10)**; 448 at 01-03 | −0.2 % for the same week |
-| `+4` new deaths median | 250 (to 01-03) | **263 (to 01-10)**; 261 at 01-03 | +3.6 % for the same week, on the higher ρ̄ |
+| `+4` new cases median | 446 (to 01-03) | **449 (to 01-10)**; 448 at 01-03 | +0.4 % for the same week |
+| `+4` new deaths median | 250 (to 01-03) | **263 (to 01-10)**; 261 at 01-03 | +4.4 % for the same week, on the higher ρ̄ |
 | `U_cases` / `U_deaths` | 0.048 / 0.081 | **0.048 / 0.059** | the two metrics converged |
 | `continued_trend`, cases `+1` | 0.72 | **0.71** | |
 | `reacceleration`, cases `+4` | 0.15 | **0.16** | the effect pair and a larger regime step |
+| `reacceleration`, deaths `+4` | 0.12 | **0.17** | ρ₀ and ρ̄ converged, so a rebound is nearer |
 | ANY_NEIGHBOUR imported `+4` | 0.184 | **0.190** | κ uplift 1.10 → 1.15 on the border-surveillance collapse |
 | Uganda share of κ | 74.9 % | **76.1 %** | the mix moved further onto North Kivu |
 | South Sudan imported `+4` | 0.011 | **0.010** | Haut-Uélé's incidence share halved despite its border gaps |

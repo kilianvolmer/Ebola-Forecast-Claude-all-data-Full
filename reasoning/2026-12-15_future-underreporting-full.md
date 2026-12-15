@@ -64,7 +64,7 @@
 > never-reported ones** — and must **not** be read as a permanent undercount. The distinction does
 > real work again this week: Reuters' finding that seven Ituri health zones were cut off from
 > testing and safe burials for about two weeks is **partly** a never-reported phenomenon, which is
-> why it moves `q_cases` by far less than its face value (§5.4 item 13).
+> why it moves `q_cases` by far less than its face value (§5.4 item 14).
 >
 > **What this is not.** Not a four-week count forecast. The counts in §7 are context only.
 
@@ -162,7 +162,7 @@ hours for a result — with no procedural content taken.
   outcome lengthened from about 20 days to about 41 days between August and mid-November 2026**.
   That is a *different* delay from the one modelled here, so it sets no routine-delay parameter; it
   is used as direct evidence that this system's **administrative** closure of records is slow, which
-  is why `H_deaths` still keeps 0.34 of its mass beyond +4 (§5.4 item 16).
+  is why `H_deaths` still keeps 0.34 of its mass beyond +4 (§5.4 item 17).
 - **Reporting-delay / nowcasting method literature** (no outbreak figures taken): Höhle & an der
   Heiden (2014) right-truncated-delay formulation; McGough, Johansson, Lipsitch & Menzies (2020)
   occurrence-intensity × delay-PMF decomposition; van de Kassteele, Eilers & Wallinga (2019) shape
@@ -425,7 +425,7 @@ The 2026-12-08 vintage measured the Mon-Sat→complete correction on W48 (`w_pm`
 +0.0104) and applied it to its cohort reading. Complete W49 is now observable and the realised
 corrections are **+0.0062** and **−0.0104** — **opposite in sign on both shares**
 (`frame.composition.derivation.expost_correction_test`). Treating it as half signal and half noise
-is the minimal response; the Beta concentrations are also loosened (§5.4 items 8 and 12).
+is the minimal response; the Beta concentrations are also loosened (§5.4 items 8 and 13).
 
 **External check on `w_cte`.** WHO's Director-General told the UN Security Council on 9 December
 2026 that **six in ten** Ebola deaths occurred outside treatment centres, i.e. `w_cte` ≈ **0.40**.
@@ -458,7 +458,7 @@ This is the `q` channel in INSP's own words, and the first announced reconciliat
 as a committed addition**: much of what it would deliver is re-attribution of deaths already counted
 nationally to health zones, and the one previous exercise was withdrawn within a day. It is treated
 as a **live delivery mechanism**, which is what `q` and `H` price — raising both `q` means and moving
-both `H` vectors earlier, with the concentrations left wide (§5.4 items 13–16).
+both `H` vectors earlier, with the concentrations left wide (§5.4 items 14–17).
 
 ### 3.11 The reporting environment — alerts, contacts, stoppage
 
