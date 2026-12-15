@@ -1,0 +1,546 @@
+{
+ "meta": {
+  "n_draws": 400000,
+  "seed": 20261215,
+  "frame": "reasoning/code/2026-12-15_future-underreporting-full_frame.json",
+  "csv": "forecasts/future_underreporting/2026-12-15_full.csv",
+  "numpy": "2.5.3",
+  "scipy": "absent on this image"
+ },
+ "cut0_mixture": {
+  "base": 5,
+  "plus1_prob_target": 0.15,
+  "plus1_prob_realised": 0.150245,
+  "cuts_days_after_cohort_monday_base": {
+   "0": 5,
+   "1": 12,
+   "2": 19,
+   "3": 26,
+   "4": 33
+  }
+ },
+ "p_k_medians": {
+  "cases": [
+   0.09841007814904745,
+   0.5014537221220525,
+   0.7446391630637748,
+   0.861694702870768,
+   0.9218827019370814
+  ],
+  "deaths": [
+   0.37655487669280885,
+   0.7026887644369832,
+   0.8031644906607194,
+   0.8692071757363472,
+   0.9115653714355871
+  ]
+ },
+ "conditional_weekly_delay_pmf_medians": {
+  "cases": {
+   "lag0": 0.09841007814904745,
+   "+1": 0.39879128919471774,
+   "+2": 0.23881749724782725,
+   "+3": 0.1139683661072487,
+   "+4": 0.05723357625171588,
+   ">+4": 0.07811729806291856
+  },
+  "deaths": {
+   "lag0": 0.37655487669280885,
+   "+1": 0.3201427913319759,
+   "+2": 0.09354588323446822,
+   "+3": 0.058642690579101875,
+   "+4": 0.035605593266233415,
+   ">+4": 0.08843462856441286
+  }
+ },
+ "headline": {
+  "cases": {
+   "unreported_this_week_median": 0.9015899218509525,
+   "unreported_this_week_90pct": [
+    0.8216389149760865,
+    0.9511622846993409
+   ],
+   "still_plus4_median": 0.07811729806291856,
+   "still_plus4_90pct": [
+    0.03538330371224072,
+    0.14151458320499677
+   ]
+  },
+  "deaths": {
+   "unreported_this_week_median": 0.6234451233071912,
+   "unreported_this_week_90pct": [
+    0.47262032254258957,
+    0.7522764664350717
+   ],
+   "still_plus4_median": 0.08843462856441286,
+   "still_plus4_90pct": [
+    0.03392310948101974,
+    0.186891345803968
+   ]
+  }
+ },
+ "median_identity_residuals": {
+  "cases": {
+   "sum_late_plus_still4_minus_unreported": -0.01466189498652437
+  },
+  "deaths": {
+   "sum_late_plus_still4_minus_unreported": -0.02707353633099885
+  }
+ },
+ "regime_multiplier": {
+  "median": 1.0214860831026396,
+  "p05": 0.7850760465082574,
+  "p95": 1.3284151662660773
+ },
+ "calibration": {
+  "living_channel_onset_to_specimen_median_days": 4.493876554602512,
+  "nejm_onset_to_sample_median_point_and_cri": [
+   4.8,
+   3.5,
+   7.8
+  ],
+  "case_marginal_delay_median_days": 8.455292140978704,
+  "death_marginal_delay_median_days": 1.8617857860515632,
+  "ebengo_gamma_mean_days": 8.60483870967742,
+  "ebengo_gamma_cdf_on_grid": [
+   6.945218522681587e-06,
+   0.0014573621755292134,
+   0.01339959128011481,
+   0.049037529290457196,
+   0.11506010390757561,
+   0.20827954608749566,
+   0.3188232679076014,
+   0.43493362117169965,
+   0.5464882781140508,
+   0.7317141198185149,
+   0.8553946646036589,
+   0.9275854674577567,
+   0.9769421292607958,
+   0.9956810368554666,
+   0.9998256038665261,
+   0.9999944178917765
+  ],
+  "case_cdf_minus_ebengo_on_grid": [
+   0.0008889510857726018,
+   0.024905739179720183,
+   0.07232475684494338,
+   0.11176984153593157,
+   0.12368539272817063,
+   0.10522949800745629,
+   0.06391277760946695,
+   0.010802325214207265,
+   -0.04394870979266019,
+   -0.13270712047195976,
+   -0.17962584984911112,
+   -0.19100543527509173,
+   -0.17200341741653402,
+   -0.1294134627175031,
+   -0.07346472956085948,
+   -0.04363032568056857
+  ],
+  "external_delay_range_days": {
+   "epiforecasts_isiro_implied_mean": 4.0,
+   "akhmetzhanov_north_kivu_mean": 11.6,
+   "tariq_terminal_mean": 11.9
+  }
+ },
+ "params": {
+  "cut0_offset_days": {
+   "value": 5,
+   "unit": "days after the cohort Monday (2026-12-07)",
+   "prev_vintage": 5,
+   "why": "HELD at 5, on exactly the same three repository facts as last vintage, all of which still hold. The cohort week is Mon 2026-12-07 - Sun 2026-12-13. The publication-based rule used in every vintage of this note - 'everything PUBLISHED up to and including horizon_week_ending', INSP publishing data day D on D+1 - puts the cut at data day SATURDAY 2026-12-12, published Sunday 2026-12-13, which is day 5 after the cohort Monday. (i) The INSP publication lag is 1 day on 80 of the 81 data days since 2026-09-20, the sole exception being data day 2026-10-11 published 2026-10-13 (frame.insp_publication_lag). (ii) The pharma summary states the convention in INSP's own words on all six cohort days - 'INSP reported for D (reported D+1)' (frame.publication_convention_pharma, 6/6 at lag 1). (iii) The LAST INSP report ingested anywhere in this repository is the one published 2026-12-13 for data day 2026-12-12, so the corpus boundary IS the cut (frame.insp_publication_lag.corpus_boundary_equals_week_end = true). The cut data day is also exactly anchor_date (2026-12-12, 13 210 / 6 598), so nothing about the cut has to be assumed."
+  },
+  "cut0_plus1_prob": {
+   "value": 0.15,
+   "unit": "probability that cut_0 is the data-day reading 6 rather than 5",
+   "prev_vintage": 0.15,
+   "why": "UNCHANGED, because the observational situation is identical to last vintage's: the series ends at Saturday 2026-12-12 and the cohort Sunday row 2026-12-13 is absent (frame.insp_publication_lag.dataday_reading_row_observed = false), while the publication reading is exactly what the repository holds. The weight is not taken to zero because the question - does 'reported by current_week_ending' mean published by that date or as of that date - remains a definition rather than a fact, the Sunday row certainly exists at INSP, and the task's own anchor definition is framed on data days. Each draw carries ONE cut sequence, so the coherence identities are untouched; the mixture widens the LOWER tail of unreported_this_week. Both pure readings are published as the cut0_5 and cut0_6 scenarios, and cut0_5_pure is the like-for-like comparison with every earlier vintage."
+  },
+  "occurrence_tilt_r_mean": {
+   "value": 0.001,
+   "unit": "log per day",
+   "prev_vintage": 0.003,
+   "why": "Trimmed 0.002, an effect smaller than Monte-Carlo noise on every published number. The cohort week has six of its seven days, so the week-over-week readings are taken on MATCHED Mon-Sat windows: W50 370 cases against W49's 392 = log -0.00825/day, and 214 deaths against 250 = -0.02221/day; the preceding complete-week pair W49/W48 gives -0.00180/day for cases and +0.02699/day for deaths (frame.occurrence_tilt_readings). The four readings now span -0.022 to +0.027 with a mean of -0.00132/day, where a week ago the mean was +0.00405. The external anchor has NOT moved and is now a week stale: epiforecasts' development build was re-fetched at this vintage's cut-off and is unchanged (data as of 4 December 2026, page last updated 8 December 2026), still giving a latest growth rate of -0.002 to +0.009 per day at 30% (-0.019 to +0.031 at 90%), midpoint +0.0035. +0.001 is roughly the midpoint of the two anchors and sits inside both."
+  },
+  "occurrence_tilt_r_sd": {
+   "value": 0.024,
+   "unit": "log per day",
+   "prev_vintage": 0.024,
+   "why": "Unchanged. The four report-date readings now span -0.022 to +0.027/day, the cohort's own daily confirmation line swings 48, 68, 81, 68, 53, 52 and its daily death line 32, 29, 50, 50, 30, 23, and epiforecasts' 90% interval on the latest growth rate alone spans -0.019 to +0.031. The sd keeps every reading inside about one standard deviation."
+  },
+  "regime_log_mean": {
+   "value": 0.021,
+   "unit": "log multiplier on reporting-side medians",
+   "prev_vintage": 0.018,
+   "scorecard": {
+    "testing_throughput_and_positivity": -0.002,
+    "measured_specimen_pending_at_the_cut": -0.006,
+    "laboratory_and_sampling_network": 0.004,
+    "alert_table_and_investigation": 0.002,
+    "contact_followup": 0.003,
+    "publication_and_observability": 0.004,
+    "security_and_stoppage": 0.016
+   },
+   "why": "Nudged up 0.003, to exp(0.021) = 1.021, i.e. reporting-side medians about 2.1% slower than their anchored component medians - about an eighth of one standard deviation of the regime factor itself. The scorecard sums exactly to the value (asserted in the check script) and every comparison is matched Mon-Sat, because the cohort week has six observed days. NOTE: the burial queue's own deterioration is NOT in this scorecard - it is carried, as in every vintage, by death_to_pm_result_median - so there is no double counting. (a) TESTING -0.002, held. The national 'of N samples analysed, M (x%) were positive' line is NOT published for any cohort data day, so the national reading every previous vintage used does not exist; the like-for-like replacement is the two-province (Ituri + North Kivu, ~94% of confirmations) receipt total on the days both provinces published: 499.0 -> 506.8 samples received a day (+1.55%) with the pooled positivity proxy 12.98% -> 12.33% (-0.64 pt) (frame.provincial_testing.change). Flat throughput at a falling yield is more screening per confirmation, the same small credit as last week. (b) MEASURED SPECIMEN-SIDE PENDING -0.006, a smaller credit than last week's -0.009. At the cut North Kivu had 6 of 306 samples still under analysis (2.0%) and Ituri published nothing; across the cohort week North Kivu ran 0.0, 0.0, 0.66, 3.23, 11.60, 1.96% pending and Ituri 0% on each of the four days it published (frame.provincial_testing.pending_pct_by_day). That is clear, but it is less well observed than last week, when BOTH provinces published at the cut: Ituri's laboratory line is MISSING on 2026-12-10 and on the cut day itself (frame.provincial_testing.provinces_missing_a_published_lab_line_in_cohort). (c) LABORATORY AND SAMPLING NETWORK +0.004, up from +0.002. Haut-Uele remained at three of 13 laboratories (23%) on 8 and 9 December with a point-of-entry report completeness of 23.5% on 9 December attributed to connectivity and mobility; Tshopo collected and received 46 samples over 7-11 December for ONE sample analysed with a valid result; Bas-Uele carried 36 samples in report between its health-zone offices and its laboratory, analysing none on 11 December; and Haut-Uele's own provincial health chief publicly asked on 14 December for round-the-clock laboratory staffing because samples arriving at night wait hours for a result (ACP, 14 December 2026). (d) ALERT TABLE AND INVESTIGATION +0.002, down from +0.004. Seven provinces transmitted alert data on ALL SIX cohort days, alert volume ran 4 400-5 944 a day, and the transfer share of investigated suspects recovered sharply to 52.5% and 68.0% on the two days the table states it, against a falling 51.5-45.3% line a week ago (frame.alert_table). The charge is not zero because a NEW gap opened one step earlier: only 370 of 439 validated alerts were investigated on 10 December (84.3%), 439 of 510 on 11 December (86.1%) and 374 of 447 on 12 December (83.7%), where a week ago every validated alert was recorded as investigated. (e) CONTACT FOLLOW-UP +0.003, down from +0.005. The collapse stopped and partly reversed: the national denominator ran 31 581, 30 215, 30 309, 30 877, 31 420, 31 353 across the cohort days against a fall from 39 496 to 28 319 in the four days before, and the rate ran 81.2, 81.6, 83.8, 80.0, 82.8, 82.0% (mean 81.9% against 81.5%) (frame.contact_followup_series). It is still a charge because the rate is far below the 95% threshold, Haut-Uele stood at 63.9% and North Kivu at 76.5% on 10 December, three provinces have no contact under follow-up at all, and Africa CDC's framing is unchanged - about 27% of expected contacts identified and only 11% of new cases coming from people already on contact lists. (f) PUBLICATION AND OBSERVABILITY +0.004, up from +0.002. The cut data day is observed and was published at a one-day lag, so p_0 is unaffected; but the cohort SUNDAY (2026-12-13) is absent from both the series and the SitRep record, two INSP reports published by the information cut-off (data days 2026-12-13 and 2026-12-14) are not in the corpus, and - new this vintage - the national laboratory IDENTITY CHECK that has pinned the case channel in every previous vintage (series increment == published national positives) cannot be run at all, because INSP's national positives line is not published for any cohort day. Losing a check is not the same as failing it, which is why the charge is small; the weaker substitutes - INSP's own stated cumulative totals reconciling to the series with a gap of zero 6/6, and the community/treatment-centre death split closing against the stated day total and the series increment 6/6 - both hold. (g) SECURITY AND STOPPAGE +0.016, held at last week's level but now carried by stoppage as much as by violence. Reuters and Al Jazeera (10-11 December 2026) report that fighting cut SEVEN Ituri health zones off from humanitarian aid for about two weeks, that health workers could not monitor 1 000 contacts there and that TESTING AND SAFE BURIALS were prevented; WHO's Catherine Smallwood (8 December) reports 18 of Nizi's 20 health facilities closed and about 80% of the population displaced, with more than 30 responders relocated or evacuated. INSP names strike movements of health personnel among its coordination challenges on ALL SIX cohort days and, on 12 December, gives them an explicit operational effect on the functioning of the health areas and facilities; the Bunia safe-burial teams and their drivers struck on 7-9 December over more than two months of unpaid wages, leaving seven bodies unburied (TV5MONDE Afrique via Tchadinfos, 9 December; an AP photograph dates the protest to 7 December); the Beni safe-and-dignified-burial pillar was on strike over three months of arrears until 14 December (ACP); a pay commission was sequestered at the Ganga health-zone office in Bas-Uele on 11-12 December; the Butuhe point of control remains closed; and security constraints kept community relays out of villages in the Pawa and Boma Mangbetu health zones on 12 December. Against all that, no new mass-displacement event is recorded INSIDE the cohort week, Bafwasende's health and response activities restarted on 7 December after about six weeks, and North Kivu's ambulances completed all 38 and all 40 journeys requested on 11 and 12 December. On balance the level is held. Sum = +0.021."
+  },
+  "regime_log_sd": {
+   "value": 0.16,
+   "unit": "log",
+   "prev_vintage": 0.155,
+   "why": "WIDENED a second notch. The indicators still point in OPPOSITE directions - the laboratory, the alert table and contact follow-up all improved while the burial channel, the stoppages and the cut-off zones all worsened - and this vintage ALSO loses an observable: the national laboratory identity check cannot be run, and Ituri published no laboratory line on two of six cohort days including the cut day. A regime read off fewer and more discordant indicators deserves more spread. 0.160 spans roughly 0.79x-1.33x on the reporting-side medians at 90%."
+  },
+  "regime_clip": {
+   "value": [
+    0.68,
+    1.5
+   ],
+   "unit": "multiplier",
+   "prev_vintage": [
+    0.68,
+    1.5
+   ],
+   "why": "Unchanged; keeps the regime multiplier inside a physically sensible range, so that no draw can make reporting faster than a third again or slower than half again relative to the anchored component medians."
+  },
+  "w_pm_mean": {
+   "value": 0.361,
+   "unit": "share of confirmations that are community post-mortem",
+   "prev_vintage": 0.371,
+   "why": "Trimmed 0.010, a FASTER setting for cases, because a post-mortem confirmation carries the whole onset-to-death interval before any swab is taken. Last week's spike has largely unwound: the cohort's six observed days give 121 community post-mortem confirmations among 370 cases = 0.3270, against complete W49 0.4093, complete W48 0.3271, complete W47 (three parsed days) 0.3112 and complete W46 0.3213 (frame.composition). The daily ratio runs 0.313, 0.221, 0.432, 0.397, 0.283, 0.269 - volatile, and below 0.33 on four of six days. The missing-Sunday correction measured on complete W49 is +0.0062, but it is applied at HALF strength (+0.0031, giving a corrected cohort reading of 0.3301) because that correction has just failed its first ex-post test in both shares: the 2026-12-08 vintage measured -0.0039 on W48 and the realised W49 correction is +0.0062, opposite in sign (frame.composition.derivation.expost_correction_test). Pooling complete W49 with the corrected cohort gives 0.3746 on 844 cases, and the same 70/30 rule gives 0.3613 (frame.composition.derivation). The direction is corroborated by the week's own death split: deaths inside treatment centres rose to 43.5% of the day total, so proportionally fewer deaths - and so fewer case confirmations - are arriving by the post-mortem route."
+  },
+  "w_pm_conc": {
+   "value": 20,
+   "unit": "Beta concentration",
+   "prev_vintage": 22,
+   "why": "LOOSENED again, from 22 to 20, for a reason the data has now supplied rather than a reason of principle: the partial-window correction this estimator depends on was shown to be wrong in sign when complete W49 became observable, and the weekly readings now swing 0.3212, 0.3112, 0.3271, 0.4093, 0.3270 across five weeks - a +0.08 jump followed by a -0.08 fall. A share that moves like that should be drawn from a wider prior."
+  },
+  "case_onset_to_specimen_median_logmean": {
+   "value": 1.4816045409242156,
+   "unit": "log days",
+   "prev_vintage": 1.4816045409242156,
+   "why": "Unchanged. Anchored on the NEJM correspondence's onset-to-sample median of 4.8 d (95% CrI 3.5-7.8, n = 129) and on Ebengo et al.'s onset-to-sample Weibull (shape 1.157, scale 4.859, mean 4.6 d, n = 249) for this outbreak, shaded a little below the NEJM point because both anchors are early-phase. Nothing in the cohort week moves these anchors; the week's reporting environment is carried by the regime factor and by the composition shares instead. WHO's Member State briefing deck of 20 October 2026 still titles its surveillance-timeliness slide 'No improvement in delay between symptom onset and notification'."
+  },
+  "case_onset_to_specimen_median_logsd": {
+   "value": 0.19,
+   "unit": "log days",
+   "prev_vintage": 0.19,
+   "why": "Unchanged: the spread of the onset-to-specimen MEDIAN across draws, set so that the drawn median stays inside the NEJM 95% credible interval most of the time before the clip bites."
+  },
+  "case_onset_to_specimen_median_clip": {
+   "value": [
+    3.0,
+    7.8
+   ],
+   "unit": "days",
+   "prev_vintage": [
+    3.0,
+    7.8
+   ],
+   "why": "Unchanged: the NEJM 95% credible interval on the median."
+  },
+  "case_onset_to_specimen_sdlog": {
+   "value": [
+    0.72,
+    1.05
+   ],
+   "unit": "log, Uniform",
+   "prev_vintage": [
+    0.72,
+    1.05
+   ],
+   "why": "Unchanged; places the component mean near the NEJM onset-to-sample mean of 7.4 d given the median above."
+  },
+  "case_specimen_to_count_median": {
+   "value": [
+    0.55,
+    1.8
+   ],
+   "unit": "days, Uniform",
+   "prev_vintage": [
+    0.55,
+    1.8
+   ],
+   "why": "Unchanged in LEVEL, deliberately, although the check that pinned it is gone. Every previous vintage justified this level by the national laboratory identity - the rise in the cumulative confirmed total equalling that day's published national positives - which cannot be run this week because INSP's national positives line is not published for any cohort day (frame.lab_identity_check is empty for the cohort). What does still hold is the weaker aggregation check: INSP's own stated cumulative totals reconcile to the series with a gap of ZERO on all six cohort days (frame.cum_stated_vs_series, 6/6), which rules out a lag between INSP's narrative and the series but not between the laboratory and INSP. Moving the level with no positive evidence in either direction would be guessing, so the loss of the check is priced in the DISPERSION instead (see case_specimen_to_count_sdlog) and in the regime scorecard's line (f)."
+  },
+  "case_specimen_to_count_sdlog": {
+   "value": [
+    0.55,
+    1.15
+   ],
+   "unit": "log, Uniform",
+   "prev_vintage": [
+    0.55,
+    1.05
+   ],
+   "why": "WIDENED at the top, from 1.05 to 1.15, and this is where the lost identity check is priced. For eight vintages the specimen->count step has been held narrow because a daily identity tied the national count to the day's laboratory positives; this week that identity is unobservable. The provincial evidence that replaces it is good but incomplete - North Kivu 2.0% pending at the cut, Ituri silent at the cut and on 10 December, North Kivu at 11.6% pending on 11 December, Bas-Uele carrying 36 samples between its health zones and its laboratory and Tshopo returning one valid result from 46 samples over five days. A step that can no longer be verified daily, and whose provincial readings range from 0% to 11.6% carry-over inside one week, needs more dispersion, not a different centre."
+  },
+  "onset_to_death_median": {
+   "value": [
+    7.2,
+    9.6
+   ],
+   "unit": "days, Uniform",
+   "prev_vintage": [
+    7.2,
+    9.6
+   ],
+   "why": "Unchanged, and this is the one component NOT scaled by the regime factor because it is biology, not reporting. Spans the pooled EVD onset-to-death estimate of 9.3 d (95% CI 8.5-10.1) carried in data/web_research/flexible_summary.json."
+  },
+  "onset_to_death_sdlog": {
+   "value": [
+    0.45,
+    0.75
+   ],
+   "unit": "log, Uniform",
+   "prev_vintage": [
+    0.45,
+    0.75
+   ],
+   "why": "Unchanged, and like its median this is biology rather than reporting, so it is not scaled by the regime factor and no week's surveillance indicators should move it."
+  },
+  "death_to_pm_result_median": {
+   "value": [
+    2.12,
+    6.12
+   ],
+   "unit": "days, Uniform",
+   "prev_vintage": [
+    2.05,
+    5.65
+   ],
+   "why": "SLOWED by 0.271 d on the central anchor, 3.850 -> 4.121, more than unwinding last week's -0.250 and putting the channel slower than at any vintage since 2026-11-24. The move is the MEDIAN of the three defensible like-for-like readings of the burial queue's Little's-law depth (frame.burial_queue_summary), which is the same rule the 2026-12-08 vintage applied, with ONE change of definition: that vintage's 'two-province-cohort-against-Ituri-only-previous' reading is dropped, because North Kivu now has qualifying readings in BOTH weeks and that comparison is no longer like for like. The three readings are: (i) ITURI ONLY, same augmented rule on both weeks: W49 57 postponed / 308 swabbed = 0.185 d on six days against W50 65/286 = 0.227 d on five days, a change of +0.042 d. (ii) TWO PROVINCES, STRICT parse only on both weeks: 0.573 -> 0.972 d, +0.399 d. (iii) TWO PROVINCES, AUGMENTED on both weeks (adding the days on which INSP states the queue from the other side, as the NEXT day's 'including N postponed from the previous day'): 0.635 -> 0.907 d, +0.271 d. The median is +0.271 and 0.271 is applied as an ABSOLUTE move, because that is what Little's law delivers. The deterioration is driven by North Kivu, whose augmented depth went 1.101 -> 1.470 d: it swabbed only TWO bodies on 8 December against 69 burials carried out, with eight swab failures, and ended five of six cohort days with 76-99 alerts postponed. Removing that one extreme day still leaves the two-province change at +0.163 d (frame.burial_queue_summary.two_province_change_excl_NK_8Dec), so the direction does not depend on it. The qualitative record says the same thing: the Bunia safe-burial teams struck on 7-9 December over unpaid wages leaving seven bodies unburied, the Beni burial pillar was on strike until 14 December over three months of arrears, and Reuters reports safe burials prevented outright in seven cut-off Ituri health zones. Note the cross-current that keeps the move from being larger: swab THROUGHPUT rose 21.3% on matched Mon-Sat windows (86.7 -> 105.2 bodies a day across the two provinces, frame.swab_throughput_matched_mon_sat) - the teams are swabbing more bodies than last week, but the alert inflow rose faster still."
+  },
+  "death_to_pm_result_sdlog": {
+   "value": [
+    0.8,
+    1.38
+   ],
+   "unit": "log, Uniform",
+   "prev_vintage": [
+    0.8,
+    1.38
+   ],
+   "why": "Unchanged in level of dispersion on the component; the vintage's extra uncertainty about this channel is placed in the HALF-WIDTH of the median's uniform instead (1.80 -> 2.00 d), because what the ex-post record now shows is instability of the LEVEL, not of the within-week spread. The case for width remains overwhelming: Ituri and North Kivu differ by a factor of six in queue depth in the same week (0.227 d against 1.470 d), North Kivu's own daily swab count ran 77, 2, 83, 57, 68, 58, and Tshopo swabbed 1, 1, 1, 0, 1 and 3 bodies against 11, 12, 8, 13, 17 and 12 death alerts."
+  },
+  "w_cte_mean": {
+   "value": 0.4,
+   "unit": "share of deaths occurring inside a treatment centre",
+   "prev_vintage": 0.376,
+   "why": "RAISED 0.024, the largest move this parameter has made, and a FASTER setting for deaths because it routes more of them through the same-day treatment-centre channel. Cohort reading 93 of 214 = 0.4346 on six days; the missing-Sunday correction measured on complete W49 is -0.0104 but is applied at HALF strength (-0.0052, giving 0.4294) for the same ex-post reason as w_pm - the 2026-12-08 vintage measured +0.0104 on W48 and the realised W49 correction is -0.0104, opposite in sign. Pooling complete W49 (0.3576 on 302 deaths) with the corrected cohort gives 0.3874 on 516 deaths, and the same 70/30 rule gives 0.4000 (frame.composition.derivation). The daily readings remain volatile - 0.531, 0.483, 0.300, 0.460, 0.500, 0.391 - but for the first time the external picture AGREES with INSP's own split rather than sitting below it: the WHO Director-General told the UN Security Council on 9 December 2026 that six in ten Ebola deaths occurred outside treatment centres, i.e. w_cte about 0.40, where WHO's November framing had been two thirds outside (w_cte about 0.33). That agreement is why the parameter is allowed to move this far in one week."
+  },
+  "w_cte_conc": {
+   "value": 15,
+   "unit": "Beta concentration",
+   "prev_vintage": 16,
+   "why": "Loosened one notch, from 16 to 15, for the same reason as w_pm_conc: the partial-window correction has been shown unreliable in sign, the cohort week is six days rather than seven, and the weekly readings now span 0.3576-0.4346 across two consecutive weeks. A single-week move of +0.024 in a composition share should widen the band, not narrow it."
+  },
+  "cte_death_to_report_median": {
+   "value": [
+    0.35,
+    1.0
+   ],
+   "unit": "days, Uniform",
+   "prev_vintage": [
+    0.35,
+    1.0
+   ],
+   "why": "Unchanged: same-day to next-day. The community / intra-treatment-centre split closes EXACTLY against INSP's own stated day total on all six observed cohort days, and that stated day total equals the series increment on all six (frame.death_split_check, 6/6 and 6/6). A treatment-centre death is in the same day's national table. This is now the ONLY daily identity the cohort week supplies, the national laboratory one having gone, which is a further reason not to disturb it."
+  },
+  "cte_death_to_report_sdlog": {
+   "value": [
+    0.5,
+    0.95
+   ],
+   "unit": "log, Uniform",
+   "prev_vintage": [
+    0.5,
+    0.95
+   ],
+   "why": "Unchanged. The width still has to allow the occasional treatment-centre death that misses its own day's table and lands in the next one, which a split that closes only at the level of the day total cannot rule out."
+  },
+  "q_cases_mean": {
+   "value": 0.175,
+   "unit": "share of the eventually-reported cohort arriving by batch",
+   "prev_vintage": 0.165,
+   "why": "Raised 0.010, and for the first time in this series the reason is a batch exercise INSP has ANNOUNCED rather than an inference from disruption. From 6 December 2026 and on every cohort data day to 12 December, INSP reports among the day's highlights that a work of HARMONISATION AND RECONCILIATION of the data is under way between the Data Management pillar and the provinces of ITURI and TSHOPO, that a harmonisation meeting with stakeholders will be held for validation, that it is consolidating the national MVE-17 database and identifying discordances and missing data requiring correction or validation by the provincial teams, and - explicitly - that THE FIGURES CURRENTLY PUBLISHED FOR ITURI AND TSHOPO MAY STILL BE REVISED (frame.data_harmonisation_exercise, 7/7 days). This is the first announced reconciliation since the Ituri exercise of 29 October 2026 that was published and withdrawn the next day. It is worth +0.012. AGAINST, worth -0.002: no new or reactivated health zone on any cohort day - the national count stands unchanged at 69 of 178 zones and 249 of 3 104 areas on all six (frame.health_zone_events); the stated cumulative reconciling to the series with a gap of zero 6/6; no backlog-dump exceedance in either metric (the cohort's largest case increment, 81 on 9 December, sits below the screen's 104.1, and the largest death increment, 50, below 56.0); the alert table complete at seven provinces on all six days; and Bafwasende's health and response activities restarting on 7 December after about six weeks, which RECONNECTS a zone rather than losing one. The move is held to +0.010 net because much of what the reconciliation would deliver is re-attribution of deaths already counted nationally to health zones, not new national totals, and because an unknown and probably large part of the loss in the seven cut-off Ituri health zones is NEVER-reported rather than late-reported, and never-reported cases belong to the separate under-reporting task. Upper anchor unchanged: WHO's 26 July reconciliation added 272 of 839 cases = 32.4%."
+  },
+  "q_cases_conc": {
+   "value": 26,
+   "unit": "Beta concentration",
+   "prev_vintage": 26,
+   "why": "Unchanged. The case-side batch channel still has only a handful of directly observed instances in the whole record - Yakoma entering with three pre-accumulated cases on 28 October, the one-day publication outage of 2 November, the Watsa entry and Kambala reactivation of week 46, North Kivu's one-day alert-table absence in week 48 - all small. The newly announced Ituri/Tshopo reconciliation is a reason to move the MEAN, not yet a reason to narrow or widen the spread: nothing has been delivered."
+  },
+  "q_deaths_mean": {
+   "value": 0.23,
+   "unit": "same, for deaths",
+   "prev_vintage": 0.214,
+   "why": "Raised 0.016, reversing last week's trim and then some, on both of this parameter's legs at once. On SIZE, the stock of deaths that can only ever be attributed retrospectively grew: the two-province burial queue deepened from 0.635 d to 0.907 d; North Kivu swabbed two bodies on 8 December against 69 burials carried out; the Bunia safe-burial teams struck on 7-9 December leaving seven bodies unburied and several at the morgue; Reuters reports safe burials prevented in seven cut-off Ituri health zones; and bodies escaping post-mortem ascertainment are recorded on four separate cohort days - two bodies linked to an attack in Mandima on 7 December, five bodies intercepted at Ituri points of control without any swab on 8 December, a Haut-Uele body taken away before the burial team arrived on 11 December, and on 12 December a Tshopo body that could not be intercepted because the taxi drivers refused to collaborate plus three bodies at Musienene and Kalunguta not secured because the body bag was refused. On DELIVERY, which has been frozen for six weeks, something has finally moved: INSP reports on every cohort day that the national database is being reconciled with the Ituri and Tshopo provincial bases with a validation meeting pending, and that 493 confirmed deaths in Ituri are still carried on a separate 'to be allocated' line (frame.data_harmonisation_exercise). AGAINST: swab throughput rose 21.3% on matched Mon-Sat windows, and w_cte rose to 0.400, so proportionally more deaths are occurring where they are counted the same day. Those are why the move is +0.016 and not larger. Upper anchor unchanged - WHO's 26 July reconciliation added 174 of 470 deaths = 37.0%."
+  },
+  "q_deaths_conc": {
+   "value": 17,
+   "unit": "Beta concentration",
+   "prev_vintage": 17,
+   "why": "Unchanged and still wide. Six weeks of follow-up have shown this channel publish a large jump, withdraw it, do nothing for forty-four days and then announce a fresh reconciliation whose output nobody has seen. A distribution that must cover both 'nothing at all' and 'a 314-death exercise' belongs wide."
+  },
+  "H_cases": {
+   "value": [
+    0.28,
+    0.27,
+    0.17,
+    0.11,
+    0.17
+   ],
+   "scale": 13,
+   "prev_vintage": [
+    0.27,
+    0.27,
+    0.17,
+    0.1,
+    0.19
+   ],
+   "unit": "Dirichlet mean over (+1, +2, +3, +4, >+4); H_0 = 0 by construction",
+   "why": "0.02 moved out of >+4 into +1 and +4. The reason is the announced Ituri/Tshopo reconciliation with a validation meeting PENDING: a batch exercise that has been announced and is being worked on daily is far more likely to land inside four weeks than the dormant channel of the last six weeks. The move is only 0.02 because the same week supplies the opposite argument - seven Ituri health zones were cut off from testing for about two weeks, Haut-Uele is still at three of 13 laboratories with 23.5% point-of-entry reporting completeness, Bas-Uele carried 36 samples between its health zones and its laboratory, and Tshopo returned one valid result from 46 samples over five days. Cases occurring where no sample can be taken do not arrive on a laboratory's timetable at all."
+  },
+  "H_deaths": {
+   "value": [
+    0.15,
+    0.18,
+    0.19,
+    0.14,
+    0.34
+   ],
+   "scale": 12,
+   "prev_vintage": [
+    0.13,
+    0.17,
+    0.19,
+    0.14,
+    0.37
+   ],
+   "unit": "same, for deaths",
+   "why": "0.03 moved out of >+4 into +1 and +2. The announced reconciliation is specifically about DEATHS - 493 Ituri deaths sit on a 'to be allocated' line and INSP says the published provincial figures may still be revised - and it has a validation meeting pending, which is the first dated delivery prospect this channel has had since 29 October. Swabbing throughput also rose 21.3%, and a body that is swabbed is confirmed on a laboratory's timetable rather than an administrator's. The mass stays heavily beyond +4 - 0.34 against 0.17 for cases - because a death that is never swabbed can only ever enter by administrative reconciliation, because the one previous exercise was withdrawn within a day, and because the one quantified finding about this system's administrative lags still says they are lengthening (confirmation to recorded outcome, about 20 days to about 41 days, August to mid-November 2026)."
+  }
+ },
+ "marginal_delay_cdf": {
+  "t_days": [
+   0.5,
+   1.5,
+   2.5,
+   3.5,
+   4.5,
+   5.5,
+   6.5,
+   7.5,
+   8.5,
+   10.5,
+   12.5,
+   14.5,
+   17.5,
+   21.5,
+   28.5,
+   35.5
+  ],
+  "cases": [
+   0.0008958963042952834,
+   0.026363101355249396,
+   0.08572434812505819,
+   0.16080737082638877,
+   0.23874549663574623,
+   0.31350904409495195,
+   0.38273604551706836,
+   0.4457359463859069,
+   0.5025395683213906,
+   0.5990069993465551,
+   0.6757688147545478,
+   0.736580032182665,
+   0.8049387118442618,
+   0.8662675741379635,
+   0.9263608743056666,
+   0.9563640922112079
+  ],
+  "deaths": [
+   0.16550710566223722,
+   0.4539783077341598,
+   0.581185329237434,
+   0.6613376303821856,
+   0.7190945064547762,
+   0.7629888000885144,
+   0.7973517990241483,
+   0.8248189905029889,
+   0.8471376012604426,
+   0.8808472601701899,
+   0.9047206295380992,
+   0.922229474545131,
+   0.94085331410272,
+   0.9570578224521852,
+   0.973205843454055,
+   0.9819120036338802
+  ]
+ },
+ "pure_cut_runs": {
+  "cut0_5": {
+   "cases": {
+    "p_k_medians": [
+     0.09340278024776874,
+     0.4961928646297086,
+     0.7420990864931016,
+     0.860582357000472,
+     0.9213163828651576
+    ],
+    "unreported_this_week_median": 0.9065972197522313,
+    "unreported_this_week_90pct": [
+     0.8392511746070984,
+     0.9527694575428207
+    ],
+    "still_plus4_median": 0.0786836171348424
+   },
+   "deaths": {
+    "p_k_medians": [
+     0.36528326669679856,
+     0.70003928763676,
+     0.8021509544197016,
+     0.8683197021680071,
+     0.9111016577314768
+    ],
+    "unreported_this_week_median": 0.6347167333032014,
+    "unreported_this_week_90pct": [
+     0.5029754375251143,
+     0.7578257733598629
+    ],
+    "still_plus4_median": 0.08889834226852322
+   }
+  },
+  "cut0_6": {
+   "cases": {
+    "p_k_medians": [
+     0.13809910613132564,
+     0.5353319008788914,
+     0.7594495671521895,
+     0.8685641980297387,
+     0.9252307325710352
+    ],
+    "unreported_this_week_median": 0.8619008938686744,
+    "unreported_this_week_90pct": [
+     0.7755160407345342,
+     0.9247562762432086
+    ],
+    "still_plus4_median": 0.07476926742896489
+   },
+   "deaths": {
+    "p_k_medians": [
+     0.453686921129669,
+     0.7137737134428541,
+     0.8068809747436612,
+     0.8704495288076739,
+     0.9122478373677606
+    ],
+    "unreported_this_week_median": 0.546313078870331,
+    "unreported_this_week_90pct": [
+     0.39415725613423475,
+     0.6927703820149251
+    ],
+    "still_plus4_median": 0.0877521626322394
+   }
+  }
+ }
+}

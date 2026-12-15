@@ -1,0 +1,193 @@
+{
+ "cutoff": "2026-12-15T01:07Z",
+ "anchor_date": "2026-12-12",
+ "ecdc_assertions": [
+  {
+   "date": "2026-11-24",
+   "ecdc": [
+    12021,
+    5904
+   ],
+   "in_repo": [
+    12021,
+    5904
+   ],
+   "match": true
+  },
+  {
+   "date": "2026-12-01",
+   "ecdc": [
+    12484,
+    6162
+   ],
+   "in_repo": [
+    12484,
+    6162
+   ],
+   "match": true
+  },
+  {
+   "date": "2026-12-08",
+   "ecdc": [
+    12956,
+    6445
+   ],
+   "in_repo": [
+    12956,
+    6445
+   ],
+   "match": true
+  }
+ ],
+ "ecdc_week_2026-12-02_to_12-08": {
+  "national": [
+   472,
+   283
+  ],
+  "provinces": {
+   "Ituri": {
+    "w2_cases": 171,
+    "w2_deaths": 100
+   },
+   "Nord-Kivu": {
+    "w2_cases": 285,
+    "w2_deaths": 175
+   }
+  },
+  "residual_cases": 16,
+  "residual_deaths": 8
+ },
+ "ecdc_week_2026-11-25_to_12-01": {
+  "Nord-Kivu": [
+   250,
+   162
+  ],
+  "Ituri": [
+   180,
+   89
+  ],
+  "Haut-Uele": [
+   25,
+   5
+  ],
+  "Tshopo": [
+   8,
+   2
+  ]
+ },
+ "share_ecdc_latest": {
+  "Nord-Kivu": 0.6038135593220338,
+  "Ituri": 0.3622881355932203,
+  "Haut-Uele": 0.03389830508474576,
+  "Tshopo": 0.0
+ },
+ "share_ecdc_prev": {
+  "Nord-Kivu": 0.5399568034557235,
+  "Ituri": 0.38876889848812096,
+  "Haut-Uele": 0.05399568034557235,
+  "Tshopo": 0.017278617710583154
+ },
+ "lab_line_anchor_week": {
+  "by_province": {
+   "Nord-Kivu": 245,
+   "Ituri": 181,
+   "Haut-Uele": 10,
+   "Tshopo": 2
+  },
+  "total_positives": 438,
+  "series_week_cases": 452,
+  "series_week_deaths": 266,
+  "lab_over_series": 0.9690265486725663,
+  "shares": {
+   "Nord-Kivu": 0.5593607305936074,
+   "Ituri": 0.4132420091324201,
+   "Haut-Uele": 0.0228310502283105,
+   "Tshopo": 0.0045662100456621
+  }
+ },
+ "share_blend_weights": {
+  "ecdc_latest": 0.45,
+  "lab_line": 0.4,
+  "ecdc_prev": 0.15
+ },
+ "province_shares_blended": {
+  "Nord-Kivu": 0.5764539144507167,
+  "Ituri": 0.38664179944313537,
+  "Haut-Uele": 0.03248600943129565,
+  "Tshopo": 0.004418276674852313
+ },
+ "province_pooled_2wk": {
+  "Nord-Kivu": [
+   535,
+   337
+  ],
+  "Ituri": [
+   351,
+   189
+  ],
+  "Haut-Uele": [
+   41,
+   13
+  ],
+  "Tshopo": [
+   8,
+   2
+  ]
+ },
+ "province_death_case_ratio": {
+  "Nord-Kivu": 0.6299065420560748,
+  "Ituri": 0.5384615384615384,
+  "Haut-Uele": 0.3170731707317073,
+  "Tshopo": 0.25
+ },
+ "mix_implied_death_case_ratio": 0.5827088412515417,
+ "mix_implied_previous_week": 0.5708996581109899,
+ "mix_shift_log_per_week": 0.02047418282825362,
+ "epiforecasts": {
+  "data_as_of": "2026-11-24",
+  "page_last_updated": "2026-11-27",
+  "staleness_days_vs_anchor": 18,
+  "R_30pct": [
+   0.92,
+   1.05
+  ],
+  "R_90pct": [
+   0.72,
+   1.36
+  ],
+  "growth_rate_per_day_30pct": [
+   -0.006,
+   0.003
+  ],
+  "growth_rate_per_day_90pct": [
+   -0.023,
+   0.024
+  ],
+  "cum_infections_90pct": [
+   17228,
+   36013
+  ],
+  "cum_infections_30pct": [
+   22492,
+   26813
+  ],
+  "confirmed_at_cutoff": 12021,
+  "CFR_30pct": [
+   0.49,
+   0.55
+  ],
+  "growth_rate_per_week_30pct_centre": -0.0105,
+  "implied_reporting_rate_box_90pct": [
+   0.3337961291755755,
+   0.6977594613420014
+  ]
+ },
+ "spillover_base": {
+  "uganda_last_case": "2026-06-21",
+  "event_free_days": 174,
+  "event_free_weeks": 24.857142857142858,
+  "drc_cum_at_uganda_last_case": 1048,
+  "drc_mean_cases_per_week_since": 489.2758620689656,
+  "anchor_week_cases": 452
+ }
+}

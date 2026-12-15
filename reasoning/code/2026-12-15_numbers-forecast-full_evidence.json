@@ -1,0 +1,302 @@
+{
+ "generated_by": "2026-12-15_numbers-forecast-full_evidence.py",
+ "anchor": "2026-12-12",
+ "national_route": {
+  "published_denominator_days": [
+   "2026-09-19",
+   "2026-09-27",
+   "2026-09-28",
+   "2026-09-30",
+   "2026-10-02",
+   "2026-10-04",
+   "2026-10-05",
+   "2026-10-06",
+   "2026-10-13",
+   "2026-10-14",
+   "2026-10-15",
+   "2026-10-16",
+   "2026-10-17",
+   "2026-10-18",
+   "2026-10-19",
+   "2026-10-23",
+   "2026-10-24",
+   "2026-10-25",
+   "2026-10-26",
+   "2026-10-27",
+   "2026-10-28",
+   "2026-10-29",
+   "2026-10-30",
+   "2026-11-01",
+   "2026-11-03",
+   "2026-11-05",
+   "2026-11-06",
+   "2026-11-10",
+   "2026-11-11",
+   "2026-11-12",
+   "2026-11-13",
+   "2026-11-14",
+   "2026-11-15",
+   "2026-11-16",
+   "2026-11-19",
+   "2026-11-24",
+   "2026-11-25",
+   "2026-11-26",
+   "2026-11-27",
+   "2026-11-28",
+   "2026-11-29",
+   "2026-11-30"
+  ],
+  "last_published_denominator_day": "2026-11-30",
+  "positivity_run_days": {
+   "2026-12-01": 0.107,
+   "2026-12-02": 0.11599999999999999,
+   "2026-12-03": 0.136,
+   "2026-12-04": 0.081,
+   "2026-12-05": 0.203
+  },
+  "last_positivity_day": "2026-12-05",
+  "days_of_anchor_week_covered": []
+ },
+ "epicentre_daily": {
+  "2026-11-19": {
+   "North Kivu": {
+    "positives": 3.1,
+    "new_samples": 113,
+    "positivity": 0.027,
+    "source_form": "form9"
+   }
+  },
+  "2026-11-20": {
+   "North Kivu": {
+    "positives": 5.1,
+    "new_samples": 128,
+    "positivity": 0.04,
+    "source_form": "form7"
+   }
+  },
+  "2026-11-26": {
+   "Ituri": {
+    "positives": 23,
+    "new_samples": 127,
+    "positivity": 0.18110236220472442,
+    "source_form": "form5"
+   }
+  },
+  "2026-11-29": {
+   "Ituri": {
+    "positives": 15,
+    "new_samples": 84,
+    "positivity": 0.17857142857142858,
+    "source_form": "form5"
+   }
+  },
+  "2026-11-30": {
+   "North Kivu": {
+    "positives": 13.9,
+    "new_samples": 139,
+    "positivity": 0.1,
+    "source_form": "form7"
+   }
+  },
+  "2026-12-01": {
+   "Ituri": {
+    "positives": 29.1,
+    "new_samples": 108,
+    "positivity": 0.26899999999999996,
+    "source_form": "form8"
+   }
+  },
+  "2026-12-06": {
+   "Ituri": {
+    "positives": 19,
+    "new_samples": 107,
+    "positivity": 0.17757009345794392,
+    "source_form": "form0"
+   },
+   "North Kivu": {
+    "positives": 26,
+    "new_samples": 134,
+    "positivity": 0.19402985074626866,
+    "source_form": "form0"
+   }
+  },
+  "2026-12-10": {
+   "Ituri": {
+    "positives": 14,
+    "new_samples": 58,
+    "positivity": 0.2413793103448276,
+    "source_form": "form0"
+   },
+   "North Kivu": {
+    "positives": 15,
+    "new_samples": 98,
+    "positivity": 0.15306122448979592,
+    "source_form": "form2"
+   }
+  },
+  "2026-12-11": {
+   "Ituri": {
+    "positives": 15,
+    "new_samples": 116,
+    "positivity": 0.12931034482758622,
+    "source_form": "form0"
+   },
+   "North Kivu": {
+    "positives": 16,
+    "new_samples": 169,
+    "positivity": 0.09467455621301775,
+    "source_form": "form1"
+   }
+  },
+  "2026-12-12": {
+   "Ituri": {
+    "positives": 13,
+    "new_samples": 102,
+    "positivity": 0.12745098039215685,
+    "source_form": "form3"
+   },
+   "North Kivu": {
+    "positives": 13.0,
+    "new_samples": 194,
+    "positivity": 0.067,
+    "source_form": "form4"
+   }
+  }
+ },
+ "epicentre_weeks": [
+  {
+   "week_ending": "2026-11-07",
+   "n_days_both_provinces": 0,
+   "rows": []
+  },
+  {
+   "week_ending": "2026-11-14",
+   "n_days_both_provinces": 0,
+   "rows": []
+  },
+  {
+   "week_ending": "2026-11-21",
+   "n_days_both_provinces": 0,
+   "rows": []
+  },
+  {
+   "week_ending": "2026-11-28",
+   "n_days_both_provinces": 0,
+   "rows": []
+  },
+  {
+   "week_ending": "2026-12-05",
+   "n_days_both_provinces": 0,
+   "rows": []
+  },
+  {
+   "week_ending": "2026-12-12",
+   "n_days_both_provinces": 4,
+   "rows": [
+    {
+     "date": "2026-12-06",
+     "weekday": "Sun",
+     "new_samples": 241,
+     "positives": 45,
+     "positivity": 0.18672199170124482,
+     "csv_daily": 82
+    },
+    {
+     "date": "2026-12-10",
+     "weekday": "Thu",
+     "new_samples": 156,
+     "positives": 29,
+     "positivity": 0.1858974358974359,
+     "csv_daily": 68
+    },
+    {
+     "date": "2026-12-11",
+     "weekday": "Fri",
+     "new_samples": 285,
+     "positives": 31,
+     "positivity": 0.10877192982456141,
+     "csv_daily": 53
+    },
+    {
+     "date": "2026-12-12",
+     "weekday": "Sat",
+     "new_samples": 296,
+     "positives": 26.0,
+     "positivity": 0.08783108108108109,
+     "csv_daily": 52
+    }
+   ],
+   "new_samples_per_day": 244.5,
+   "positives_per_day": 32.75,
+   "positivity": 0.13394683026584867,
+   "weekdays": [
+    "Sun",
+    "Thu",
+    "Fri",
+    "Sat"
+   ]
+  }
+ ],
+ "north_kivu_weeks": [
+  {
+   "week_ending": "2026-11-07",
+   "n_days": 0
+  },
+  {
+   "week_ending": "2026-11-14",
+   "n_days": 0
+  },
+  {
+   "week_ending": "2026-11-21",
+   "n_days": 2,
+   "days": [
+    "2026-11-19",
+    "2026-11-20"
+   ],
+   "new_samples_per_day": 120.5,
+   "positives_per_day": 4.0855,
+   "positivity": 0.033904564315352693
+  },
+  {
+   "week_ending": "2026-11-28",
+   "n_days": 0
+  },
+  {
+   "week_ending": "2026-12-05",
+   "n_days": 1,
+   "days": [
+    "2026-11-30"
+   ],
+   "new_samples_per_day": 139.0,
+   "positives_per_day": 13.9,
+   "positivity": 0.1
+  },
+  {
+   "week_ending": "2026-12-12",
+   "n_days": 4,
+   "days": [
+    "2026-12-06",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12"
+   ],
+   "new_samples_per_day": 148.75,
+   "positives_per_day": 17.4995,
+   "positivity": 0.1176436974789916
+  }
+ ],
+ "direction_epicentre": {
+  "usable": false
+ },
+ "direction_north_kivu": {
+  "usable": true,
+  "current_week": "2026-12-12",
+  "current_days": 4,
+  "previous_week": "2026-11-21",
+  "previous_days": 2,
+  "throughput_ratio": 1.2344398340248963,
+  "positivity_ratio": 3.469848377485862,
+  "positives_per_day_ratio": 4.283319055195203
+ },
+ "verdict": "DIRECTION CHECK ONLY. The national positivity run stops on 5 December 2026 and no national denominator has been published since 30 November, so the anchor week cannot be measured the way the two previous rounds measured theirs. The epicentre new-sample route covers only 4 of the anchor week's seven days with BOTH provinces present, on heterogeneous sentence forms. NO NUMBER FROM THIS SCRIPT ENTERS THE MODEL."
+}

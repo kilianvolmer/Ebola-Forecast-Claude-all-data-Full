@@ -1,0 +1,185 @@
+{
+ "note": "context only; no CSV value depends on anything in this file",
+ "window": "cohort Mon 2026-12-07 .. Sun 2026-12-13; SIX of seven data days observed",
+ "announced_observed_mon_sat": {
+  "cases": 370,
+  "deaths": 214
+ },
+ "sunday_share_completion_rule": {
+  "cases": {
+   "weeks_used": [
+    "W48",
+    "W49"
+   ],
+   "shares": [
+    0.1,
+    0.1729957805907173
+   ],
+   "mean": 0.13649789029535864
+  },
+  "deaths": {
+   "weeks_used": [
+    "W48",
+    "W49"
+   ],
+   "shares": [
+    0.104,
+    0.17218543046357615
+   ],
+   "mean": 0.13809271523178807
+  }
+ },
+ "announced_7day_completed": {
+  "cases": 428.48766186171514,
+  "deaths": 248.2865660632511
+ },
+ "weekly_totals_from_series": {
+  "W46": {
+   "week_ending": "2026-11-15",
+   "cases": 442,
+   "deaths": 239,
+   "n_days_observed": 7
+  },
+  "W47": {
+   "week_ending": "2026-11-22",
+   "cases": 454,
+   "deaths": 239,
+   "n_days_observed": 7
+  },
+  "W48": {
+   "week_ending": "2026-11-29",
+   "cases": 480,
+   "deaths": 250,
+   "n_days_observed": 7
+  },
+  "W49": {
+   "week_ending": "2026-12-06",
+   "cases": 474,
+   "deaths": 302,
+   "n_days_observed": 7
+  },
+  "W50": {
+   "week_ending": "2026-12-13",
+   "cases": 370,
+   "deaths": 214,
+   "n_days_observed": 6
+  }
+ },
+ "conditional_weekly_delay_pmf_medians": {
+  "cases": {
+   "lag0": 0.09841007814904745,
+   "+1": 0.39879128919471774,
+   "+2": 0.23881749724782725,
+   "+3": 0.1139683661072487,
+   "+4": 0.05723357625171588,
+   ">+4": 0.07811729806291856
+  },
+  "deaths": {
+   "lag0": 0.37655487669280885,
+   "+1": 0.3201427913319759,
+   "+2": 0.09354588323446822,
+   "+3": 0.058642690579101875,
+   "+4": 0.035605593266233415,
+   ">+4": 0.08843462856441286
+  }
+ },
+ "splits": {
+  "model_tilt": {
+   "cases": {
+    "deflator_S": 0.986805552976773,
+    "cohort": 434.2169139291423,
+    "rho": 0.007,
+    "pmf_marginal_median_sum_before_renormalisation": 0.9853381050134755,
+    "in_week": 43.36716525625558,
+    "+1": 175.73858355309045,
+    "+2": 105.24163849911682,
+    "+3": 50.2233618743075,
+    "+4": 25.221583055299018,
+    "after_+4": 34.424581691073016,
+    "late_total_1_to_4": 356.42516698181373
+   },
+   "deaths": {
+    "deflator_S": 0.9906719554611694,
+    "cohort": 250.62440164430697,
+    "rho": 0.007,
+    "pmf_marginal_median_sum_before_renormalisation": 0.9729264636690012,
+    "in_week": 96.99997294912507,
+    "+1": 82.46830414678861,
+    "+2": 24.09727958628431,
+    "+3": 15.106269369809025,
+    "+4": 9.171947563116362,
+    "after_+4": 22.780628029183585,
+    "late_total_1_to_4": 130.84380066599832
+   }
+  },
+  "metric_specific_W50_vs_W49_mon_sat": {
+   "cases": {
+    "deflator_S": 1.1203686633526186,
+    "cohort": 382.4523800759459,
+    "rho": -0.05775883415219242,
+    "pmf_marginal_median_sum_before_renormalisation": 0.9853381050134755,
+    "in_week": 38.19721212451061,
+    "+1": 154.78816553429525,
+    "+2": 92.69541060219433,
+    "+3": 44.23605729780228,
+    "+4": 22.214828946889774,
+    "after_+4": 30.32070557025367,
+    "late_total_1_to_4": 313.9344623811816
+   },
+   "deaths": {
+    "deflator_S": 1.2806829265753559,
+    "cohort": 193.87044280131724,
+    "rho": -0.15548490284039498,
+    "pmf_marginal_median_sum_before_renormalisation": 0.9729264636690012,
+    "in_week": 75.03430465662258,
+    "+1": 63.79333591268763,
+    "+2": 18.64044455787014,
+    "+3": 11.685450868256973,
+    "+4": 7.094957728559324,
+    "after_+4": 17.621949077320593,
+    "late_total_1_to_4": 101.21418906737405
+   }
+  },
+  "flat": {
+   "cases": {
+    "deflator_S": 1.0,
+    "cohort": 428.48766186171514,
+    "rho": 0.0,
+    "pmf_marginal_median_sum_before_renormalisation": 0.9853381050134755,
+    "in_week": 42.79495949173439,
+    "+1": 173.41981012246222,
+    "+2": 103.85303327530261,
+    "+3": 49.5606923867286,
+    "+4": 24.888798213833955,
+    "after_+4": 33.9703683716534,
+    "late_total_1_to_4": 351.7223339983274
+   },
+   "deaths": {
+    "deflator_S": 1.0,
+    "cohort": 248.2865660632511,
+    "rho": 0.0,
+    "pmf_marginal_median_sum_before_renormalisation": 0.9729264636690012,
+    "in_week": 96.09515288119024,
+    "+1": 81.69903613266554,
+    "+2": 23.872499089038794,
+    "+3": 14.965357416311873,
+    "+4": 9.086391227739794,
+    "after_+4": 22.568129316304827,
+    "late_total_1_to_4": 129.62328386575598
+   }
+  }
+ },
+ "queue_cross_check": {
+  "community_pm_confirmations_in_cohort_week": 121,
+  "bodies_swabbed_ituri_plus_north_kivu_cohort_week": 631,
+  "confirmations_per_body_swabbed": 0.19175911251980982,
+  "postponed_at_the_cut_day_by_province": {
+   "ituri": 8,
+   "north_kivu": 78
+  },
+  "postponed_at_the_cut_day_two_provinces": 86,
+  "note": "the yield is computed on the cohort week's own numbers; both postponement counts at the cut are end-of-day statements by INSP for data day 2026-12-12",
+  "expected_confirmed_deaths_in_the_visible_queue": 16.491283676703645,
+  "as_share_of_the_week_s_announced_deaths": 0.06642036231836436
+ }
+}
