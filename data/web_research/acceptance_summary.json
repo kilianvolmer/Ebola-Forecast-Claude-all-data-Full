@@ -2399,7 +2399,8 @@
       "GeoPoll (nationwide mobile survey)",
       "Balobaki Check (fact-check of social posts)",
       "IFRC (DRC Red Cross community feedback)",
-      "WHO AFRO AIRA infodemic listening (public/social-media conversation analysis)"
+      "WHO AFRO AIRA infodemic listening (public/social-media conversation analysis)",
+      "DataCheck (fact-check of TikTok posts)"
     ],
     "source_history": [
       {
@@ -2446,6 +2447,15 @@
         "date_published": null,
         "date_accessed": "2026-10-13",
         "language": "en"
+      },
+      {
+        "agent": "social",
+        "source": "DataCheck (fact-check of TikTok posts)",
+        "source_type": "social_media",
+        "url": "https://data-check.org/rdc-comment-la-desinformation-freine-la-riposte-contre-ebola/",
+        "date_published": "2026-07-01",
+        "date_accessed": "2026-12-15",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -2454,7 +2464,7 @@
     "starting_date": null,
     "end_date": "2026-08-16",
     "topic": "fake cures and 'natural vaccines' (MISINFORMATION)",
-    "acceptance_description": "MISINFORMATION - the remedies below do not prevent or cure Ebola and are recorded because they are circulating, not because they work. A debunking piece by the Congolese news agency ACP (23 May 2026, French) says social media are saturated with sensationalist Ebola posts and lists specific 'miracle cure' claims circulating: consuming large quantities of lemon or vinegar, taking high doses of salt, and using particular plants as a 'natural vaccine', all described as scientifically unproven and potentially dangerous. The same piece debunks a claim that simply passing an infected person in the street transmits the virus. The GeoPoll national survey published 19 August 2026 quantifies the persistence of this belief cluster: about one fifth of respondents think salt water or herbal mixtures prevent infection, and the study notes that large shares answer 'don't know' on the rumours tested, which it reads as a persuadable rather than hardened population. Belief in home remedies is directly relevant to late presentation, because it substitutes for early referral to a treatment centre. Corroborated with a platform-level example: a Congolese fact-checking outlet published on 15 July 2026 a check of a TikTok video posted on 16 June 2026 (over 1,300 views) instructing viewers to crush eucalyptus leaves, apply them to the body, inhale the vapour and swallow a spoonful, including for children, so that 'Ebola will stay away'. The outlet rates this FALSE and quotes an epidemiologist that the recipe has not been shown to treat Ebola of the Bundibugyo strain, contrasting it with the antiviral trials actually under way. The same outlet separately checked, and rated false, a claim that inhaling petrol for three weeks treats Ebola. These are named-platform instances of the fake-cure pattern recorded here, and they matter because a home remedy substitutes for presentation at a treatment centre. Further social-listening corroboration: the IFRC's 18 June 2026 community-feedback report records social-media posts claiming that herbal remedies can prevent Ebola, and WHO AFRO's AIRA infodemic report for 16-31 May 2026 lists rumours about tablets or traditional remedies among the DRC narrative clusters it identified, alongside concerns about free treatment and isolation.",
+    "acceptance_description": "MISINFORMATION - the remedies below do not prevent or cure Ebola and are recorded because they are circulating, not because they work. A debunking piece by the Congolese news agency ACP (23 May 2026, French) says social media are saturated with sensationalist Ebola posts and lists specific 'miracle cure' claims circulating: consuming large quantities of lemon or vinegar, taking high doses of salt, and using particular plants as a 'natural vaccine', all described as scientifically unproven and potentially dangerous. The same piece debunks a claim that simply passing an infected person in the street transmits the virus. The GeoPoll national survey published 19 August 2026 quantifies the persistence of this belief cluster: about one fifth of respondents think salt water or herbal mixtures prevent infection, and the study notes that large shares answer 'don't know' on the rumours tested, which it reads as a persuadable rather than hardened population. Belief in home remedies is directly relevant to late presentation, because it substitutes for early referral to a treatment centre. Corroborated with a platform-level example: a Congolese fact-checking outlet published on 15 July 2026 a check of a TikTok video posted on 16 June 2026 (over 1,300 views) instructing viewers to crush eucalyptus leaves, apply them to the body, inhale the vapour and swallow a spoonful, including for children, so that 'Ebola will stay away'. The outlet rates this FALSE and quotes an epidemiologist that the recipe has not been shown to treat Ebola of the Bundibugyo strain, contrasting it with the antiviral trials actually under way. The same outlet separately checked, and rated false, a claim that inhaling petrol for three weeks treats Ebola. These are named-platform instances of the fake-cure pattern recorded here, and they matter because a home remedy substitutes for presentation at a treatment centre. Further social-listening corroboration: the IFRC's 18 June 2026 community-feedback report records social-media posts claiming that herbal remedies can prevent Ebola, and WHO AFRO's AIRA infodemic report for 16-31 May 2026 lists rumours about tablets or traditional remedies among the DRC narrative clusters it identified, alongside concerns about free treatment and isolation. ADDITIONAL PLATFORM EVIDENCE (DataCheck, published 1 July 2026 and updated 3 July 2026, French, by Joel Muyisa in DRC; screened 15 December 2026): the fake-cure cluster is documented on TikTok with dated examples and one reach figure. A video of 17 May 2026 from an account posing as a traditional healer recommended a drink of guava leaves, cinnamon, bissap and cloves, urged viewers to share it widely and suggested giving it to infants; a video of 13 June 2026, which DataCheck says had been viewed by nearly 60,000 people, claimed tobacco or cannabis mixed with tea was an effective treatment and urged parents to give it to children each morning before school. None of these preparations prevent or cure Ebola; they are recorded because they circulate, and the paediatric framing is what makes them harmful. The same piece reports a Lingala sermon of 17 May 2026 shared on TikTok claiming the disease was invented by the European Union to harm Congolese people, which belongs to the separate denial-narrative record.",
     "direction": "falling_acceptance",
     "confidence": "med"
   },
@@ -8104,7 +8114,8 @@
   },
   {
     "source": [
-      "Radio Okapi"
+      "Radio Okapi",
+      "ACP (Agence Congolaise de Presse)"
     ],
     "source_history": [
       {
@@ -8115,6 +8126,15 @@
         "date_published": "2026-11-28",
         "date_accessed": "2026-12-01",
         "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "ACP (Agence Congolaise de Presse)",
+        "source_type": "social_media",
+        "url": "https://acp.cd/science-sante-environnement/bafwasende-reprise-des-activites-sanitaires-et-de-la-riposte-contre-ebola-2/",
+        "date_published": "2026-12-08",
+        "date_accessed": "2026-12-15",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -8123,9 +8143,9 @@
       "Bafwasende"
     ],
     "starting_date": "2026-11-18",
-    "end_date": "2026-11-28",
+    "end_date": "2026-12-07",
     "topic": "Bafwasende residents still question whether Ebola exists locally, as provincial ministers tour to rebuild trust before activities restart",
-    "acceptance_description": "Radio Okapi (28 November 2026, French) reports that response activities in Bafwasende territory, Tshopo, have been suspended since the end of October 2026 following violence against health teams that local authorities say killed two people involved in the response, and that a provincial government delegation including the provincial interior and health ministers has been in the area for close to ten days, continuing awareness work on 25 November to restore public confidence in health workers. Interior Minister Michel Bakay is reported telling a rally in Bafwasende centre the previous Wednesday to trust health staff and response agents, to treat them as partners, to seek care quickly when symptoms appear and to avoid self-medication, and insisting the disease is real. The outlet says some residents still question whether the disease exists in their area and that the campaign aims to dispel those doubts, but does not report whether acceptance has improved. Figures given as of 19 November 2026: 20 confirmed cases including 10 deaths at Bafwasende, and 109 confirmed cases in Tshopo, with Bafwasende the province's second most affected zone after Kisangani. Single outlet.",
+    "acceptance_description": "Radio Okapi (28 November 2026, French) reports that response activities in Bafwasende territory, Tshopo, have been suspended since the end of October 2026 following violence against health teams that local authorities say killed two people involved in the response, and that a provincial government delegation including the provincial interior and health ministers has been in the area for close to ten days, continuing awareness work on 25 November to restore public confidence in health workers. Interior Minister Michel Bakay is reported telling a rally in Bafwasende centre the previous Wednesday to trust health staff and response agents, to treat them as partners, to seek care quickly when symptoms appear and to avoid self-medication, and insisting the disease is real. The outlet says some residents still question whether the disease exists in their area and that the campaign aims to dispel those doubts, but does not report whether acceptance has improved. Figures given as of 19 November 2026: 20 confirmed cases including 10 deaths at Bafwasende, and 109 confirmed cases in Tshopo, with Bafwasende the province's second most affected zone after Kisangani. Single outlet. UPDATE (ACP, 8 December 2026, French, Kisangani dateline, credited 'ACP/DL'): health services and the Ebola response officially restarted in the Bafwasende health zone on Monday 7 December 2026, after about six weeks of suspension. ACP gives the reason for the suspension as hostility from residents that killed two response workers - the first killing on 24 October 2026 - plus vandalism of the Ebola treatment centre and of the teams' logistics equipment, after which response teams, several health facilities and partners gradually left the territory; it says some residents believed the response was a scheme to enrich those involved. The relaunch followed the 20-26 November provincial mission led by the provincial interior minister with the health minister, WHO and WFP, and a meeting with community actors, local notables, civil society and young people. Merveille Malazi Awala, administrator-assistant for economy, finance and development in Bafwasende, publicly stated that 'the Ebola virus disease exists', told people to go to a health facility as soon as suspicious symptoms appear, said partners are there to help and not to harm, and asked residents to refrain from violence against frontline staff and partners; government-supplied medicines were handed over. The outlet reports no security guarantees or formal conditions attached to the restart, and no measurement of whether residents' doubts have changed, so acceptance in Bafwasende remains unverified rather than demonstrated.",
     "direction": "mixed",
     "confidence": "low"
   },
@@ -8216,7 +8236,8 @@
   {
     "source": [
       "Radio Moto (community radio, Butembo-Beni)",
-      "Actualite.cd"
+      "Actualite.cd",
+      "ACP (Agence Congolaise de Presse)"
     ],
     "source_history": [
       {
@@ -8236,6 +8257,15 @@
         "date_published": "2026-11-28",
         "date_accessed": "2026-12-01",
         "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "ACP (Agence Congolaise de Presse)",
+        "source_type": "news_outlet",
+        "url": "https://acp.cd/province/beni-les-cadres-de-base-appeles-a-renforcer-la-vigilance-communautaire-contre-ebola/",
+        "date_published": "2026-12-09",
+        "date_accessed": "2026-12-15",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -8245,9 +8275,9 @@
       "Butembo"
     ],
     "starting_date": "2026-11-26",
-    "end_date": null,
+    "end_date": "2026-12-09",
     "topic": "North Kivu suspends wakes, requiem masses and memorial services and caps burial attendance at 20 relatives (26 November 2026)",
-    "acceptance_description": "Two sources report the same new provincial order aimed directly at funeral behaviour. Radio Moto (26 November 2026, French) reports a communique signed that day by Prisca Luanda Kamala, health adviser to the North Kivu governor, suspending mourning wakes (veillees mortuaires), requiem masses and memorial services for the dead; burials may take place only through dignified and secure burial teams with no more than 20 family members present; existing Ebola barrier measures remain mandatory; and response teams are to carry out decontamination, contact listing and isolation around confirmed cases with support from the security services and the community. The governor is quoted calling the disease real, dangerous and deadly and saying the risk of contamination is increasing. Actualite.cd (28 November 2026, French, by Dieubon Mughenze from Beni) reports the same measures as ordered on Thursday 26 November 2026 by Governor Somo Evariste across all North Kivu health zones, and adds that he asked the response coordination, local and religious authorities and the security services to enforce the rules strictly, saying they 'must have no gaps', and urged residents to stand united against Ebola. As stated rationale, Actualite.cd reports that as of 25 November 2026 453 of 725 deaths in the province - 62.6 percent - occurred outside treatment centres, either before isolation or in the community. QUALIFIERS: the two accounts differ on scope, Radio Moto's headline saying the whole province while the communique text it quotes limits the suspension to 'health zones of North Kivu affected by this disease', whereas Actualite.cd states all health zones; neither reports any penalty for non-compliance; and crucially neither reports any community reaction, criticism or compliance data, so at this point this is a measure announced, not an observed acceptance outcome. It is a broader and later episode than the North Kivu gathering and transport restrictions logged earlier in the autumn, and it touches the mourning practices that have repeatedly been the flashpoint for resistance in this outbreak.",
+    "acceptance_description": "Two sources report the same new provincial order aimed directly at funeral behaviour. Radio Moto (26 November 2026, French) reports a communique signed that day by Prisca Luanda Kamala, health adviser to the North Kivu governor, suspending mourning wakes (veillees mortuaires), requiem masses and memorial services for the dead; burials may take place only through dignified and secure burial teams with no more than 20 family members present; existing Ebola barrier measures remain mandatory; and response teams are to carry out decontamination, contact listing and isolation around confirmed cases with support from the security services and the community. The governor is quoted calling the disease real, dangerous and deadly and saying the risk of contamination is increasing. Actualite.cd (28 November 2026, French, by Dieubon Mughenze from Beni) reports the same measures as ordered on Thursday 26 November 2026 by Governor Somo Evariste across all North Kivu health zones, and adds that he asked the response coordination, local and religious authorities and the security services to enforce the rules strictly, saying they 'must have no gaps', and urged residents to stand united against Ebola. As stated rationale, Actualite.cd reports that as of 25 November 2026 453 of 725 deaths in the province - 62.6 percent - occurred outside treatment centres, either before isolation or in the community. QUALIFIERS: the two accounts differ on scope, Radio Moto's headline saying the whole province while the communique text it quotes limits the suspension to 'health zones of North Kivu affected by this disease', whereas Actualite.cd states all health zones; neither reports any penalty for non-compliance; and crucially neither reports any community reaction, criticism or compliance data, so at this point this is a measure announced, not an observed acceptance outcome. It is a broader and later episode than the North Kivu gathering and transport restrictions logged earlier in the autumn, and it touches the mourning practices that have repeatedly been the flashpoint for resistance in this outbreak. IMPLEMENTATION UPDATE, Beni, 8-9 December 2026. ACP (9 December 2026, French, Beni dateline) reports that during a tour of four communes, beginning in Beu and ending in Ruwenzori, Beni city hall - through Claude Nzimoto, speaking for the mayor - called on grassroots leaders (cadres de base), including heads of ten houses, of avenues and of cells, to strengthen community vigilance against Ebola and to report any gathering or funeral ceremony, to raise public awareness, to follow preventive measures strictly and to report suspected cases quickly, citing the North Kivu governor's decree banning mourning-related gatherings and limiting burials to at most twenty members of the deceased's family. This is the first located report of how the November order is being enforced on the ground, and the enforcement mechanism is denunciation by neighbourhood-level leaders. ACP reports a positive reception - local leaders welcomed the mayor's first visit since taking office - and mentions no community resistance. QUALIFIERS: single outlet reporting an official tour; no compliance or enforcement data, no penalties described, no reaction from bereaved families, and no indication whether denunciation of funerals is producing concealment instead.",
     "direction": "mixed",
     "confidence": "med"
   },
@@ -8524,6 +8554,15 @@
         "date_published": "2026-12-08",
         "date_accessed": "2026-12-08",
         "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "ACP (Agence Congolaise de Presse)",
+        "source_type": "social_media",
+        "url": "https://acp.cd/province/tshopo-les-rumeurs-et-la-desinformation-entravent-la-prise-en-charge-debola-medecin/",
+        "date_published": "2026-12-08",
+        "date_accessed": "2026-12-15",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -8534,7 +8573,7 @@
     "starting_date": null,
     "end_date": "2026-12-08",
     "topic": "Kisangani care pathway: early symptoms mistaken for malaria, self-medication and unlicensed clinics chosen for cost, exposure not disclosed, some refusing isolation",
-    "acceptance_description": "ACP (8 December 2026, French, Kisangani dateline) reports Dr Gilbert Omba, treating physician at the Meteo Ebola treatment centre in Kisangani, Tshopo province, urging early reporting of anyone with symptoms compatible with Ebola, and saying survival chances rise when action is taken early. Per the outlet, many families mistake early signs - fever, vomiting, diarrhoea, intense fatigue - for common illnesses such as malaria or typhoid, and self-medicate or buy medicines from vendors before seeking specialised care; if the patient does not improve, some turn to unlicensed health facilities partly because consultations cost less, and often do not disclose a possible Ebola exposure, which the outlet says puts health workers at risk of infection. ACP adds that delays in reporting and referral give the patient more contact with family and others and raise the risk of community spread, and that reports from the incident management system for the 17th epidemic list difficulties managing community alerts, validating suspected cases, and some reported individuals refusing isolation in Tshopo. QUALIFIERS: single outlet; the account is qualitative, with no proportions, no number of isolation refusals and no trend over time, and the economic motive for choosing unlicensed facilities is attributed by the outlet rather than measured.",
+    "acceptance_description": "ACP (8 December 2026, French, Kisangani dateline) reports Dr Gilbert Omba, treating physician at the Meteo Ebola treatment centre in Kisangani, Tshopo province, urging early reporting of anyone with symptoms compatible with Ebola, and saying survival chances rise when action is taken early. Per the outlet, many families mistake early signs - fever, vomiting, diarrhoea, intense fatigue - for common illnesses such as malaria or typhoid, and self-medicate or buy medicines from vendors before seeking specialised care; if the patient does not improve, some turn to unlicensed health facilities partly because consultations cost less, and often do not disclose a possible Ebola exposure, which the outlet says puts health workers at risk of infection. ACP adds that delays in reporting and referral give the patient more contact with family and others and raise the risk of community spread, and that reports from the incident management system for the 17th epidemic list difficulties managing community alerts, validating suspected cases, and some reported individuals refusing isolation in Tshopo. QUALIFIERS: single outlet; the account is qualitative, with no proportions, no number of isolation refusals and no trend over time, and the economic motive for choosing unlicensed facilities is attributed by the outlet rather than measured. CORROBORATION (ACP, second interview with the same physician published 8 December 2026, French): Dr Omba separately describes the same care pathway in stronger terms - patients turning to self-medication, traditional healers and home care, medicine sellers delaying referral to specialised facilities, and families giving medicines without medical advice or visiting several unapproved facilities before a suspected case is reported. The same piece adds a physical constraint on the referral pathway outside Kisangani: Bafwasende is more than 250 km from the city, which hampers ambulance transfers, and poor roads and communication difficulties in the neighbouring Nia-Nia health zone (Ituri) can delay referrals. The specific rumours he blames are recorded separately in this file.",
     "direction": "falling_acceptance",
     "confidence": "low"
   },
@@ -8749,6 +8788,259 @@
     "topic": "Red Cross neighbourhood awareness in Bunia with explicit 'reject rumours' messaging, and volunteers told that discipline is what preserves community trust",
     "acceptance_description": "Two RTNC reports (French) cover Ituri Red Cross community work in Bunia in early December 2026. On 3 December RTNC reports Red Cross volunteers running an awareness campaign in the Salongo neighbourhood of Bunia, held on a Thursday, with messages to wash hands regularly, avoid contact with sick people, not handle bodies without protection, report suspected symptoms - sudden fever, vomiting, bleeding - quickly to health authorities, and to stay calm and reject rumours; the inclusion of that last instruction implies rumours are circulating locally, though the article gives no detail on them. On 7 December RTNC reports the president of the Red Cross in Ituri, Serge Tabayi Lemi, praising the courage of his volunteers and the support of the Congolese state, commending the unity of his teams, and urging volunteers to act with discipline and follow the Red Cross's seven fundamental principles specifically so that they keep everyone's trust, while stepping up hygiene and prevention campaigns. SIGNAL VALUE: the explicit framing of volunteer discipline as the condition for retaining community trust comes from the organisation whose burial and response volunteers have been attacked repeatedly during this outbreak, including in Bunia. QUALIFIERS: single outlet, the state broadcaster; neither report gives volunteer or household numbers, neither reports resistance, reluctance or any community reaction, and neither mentions safe and dignified burials, threats or attacks on volunteers, or stigma. Activity and institutional framing, not measured acceptance.",
     "direction": "stable",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "ACP (Agence Congolaise de Presse)"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "ACP (Agence Congolaise de Presse)",
+        "source_type": "news_outlet",
+        "url": "https://acp.cd/province/ebola-a-bunia-limplication-des-chefs-de-quartier-dans-la-riposte-sollicitee/",
+        "date_published": "2026-12-09",
+        "date_accessed": "2026-12-15",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Bunia"
+    ],
+    "starting_date": null,
+    "end_date": "2026-12-09",
+    "topic": "Bunia enlists neighbourhood and avenue chiefs as Ebola focal points under a 'village approach' aimed at deaths at home",
+    "acceptance_description": "ACP (9 December 2026, French, Bunia dateline) reports Dr Eric Jombu of the Ituri provincial health division saying on the Wednesday that neighbourhood chiefs should take part in community Ebola awareness under a 'village' approach intended to build trust between residents and response teams, with each avenue chief acting as the Ebola response contact point for their area. He is reported saying that the community still trusts its leaders, asking residents in turn to trust health teams, urging people in Bunia to go to the nearest health facility as soon as suspicious symptoms appear rather than staying at home while their condition worsens, stressing that care is free, and saying it is unacceptable for someone to die at home when free hospital care is available; the stated objective is to reduce community deaths. QUALIFIERS: single outlet reporting an official appeal; no figures for community deaths in Bunia, no reported reaction from the chiefs or residents, no indication of how many chiefs are involved or whether the approach is already running, and no mention of concealment of patients. The free-care element matches the Ituri free-healthcare programme recorded separately; that officials are still publicly arguing against dying at home implies the behaviour persists.",
+    "direction": "mixed",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "ACP (Agence Congolaise de Presse)"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "ACP (Agence Congolaise de Presse)",
+        "source_type": "news_outlet",
+        "url": "https://acp.cd/province/ebola-a-kisangani-la-population-de-mangobo-appelee-a-soutenir-la-riposte/",
+        "date_published": "2026-12-09",
+        "date_accessed": "2026-12-15",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Tshopo",
+      "Kisangani",
+      "Mangobo"
+    ],
+    "starting_date": null,
+    "end_date": "2026-12-09",
+    "topic": "Mangobo (Kisangani): health-zone chief says part of the community still does not believe the epidemic exists and many believe false information (MISINFORMATION)",
+    "acceptance_description": "ACP (9 December 2026, French, Kisangani dateline) reports Dr Etienne Bolonge, chief medical officer of the Mangobo health zone in Kisangani, Tshopo province, saying the main difficulty is communication because part of the community struggles to believe the epidemic exists and a large share of the population believes incorrect information, which complicates the response. He calls on residents to trust the provincial health division's response teams working in the commune, to collaborate with them, to respect barrier measures and to follow health staff guidance, and says much remains to be done with partners' support. The outlet reports 12 confirmed cases and seven deaths across five of the zone's 18 health areas, with the most recent case at Betsaida more than two weeks earlier, and separately notes a provincial report of 29 November 2026 giving 13 confirmed cases and seven deaths, a one-case difference it does not explain. QUALIFIERS: single outlet, and an official's characterisation rather than survey data; no estimate of how many residents hold these beliefs, no specific rumour content, and no report of open resistance, refusals or burial incidents in Mangobo. This is the Tshopo counterpart to the disbelief recorded in Bafwasende and elsewhere, in a zone whose last case predates the report by more than two weeks.",
+    "direction": "mixed",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "MediaCongo (public comment-enabled news page)"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "MediaCongo (public comment-enabled news page)",
+        "source_type": "social_media",
+        "url": "https://www.mediacongo.net/article-actualite-170588_ebola_des_organisations_de_jeunes_decretent_une_journee_ville_morte_a_beni_pour_denoncer_la_gestion_de_la_riposte.html",
+        "date_published": "2026-12-13",
+        "date_accessed": "2026-12-15",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu",
+      "Beni",
+      "Butembo"
+    ],
+    "starting_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "topic": "'ville morte' called for 16 December 2026 against the management of the Ebola response (Beni, reported also for Butembo)",
+    "acceptance_description": "A general shutdown ('ville morte') was announced for Wednesday 16 December 2026 in protest at how the Ebola response is run. MediaCongo (13 December 2026, French, credited to Diddy Mastaki and Africa-info.cd/MCP) reports that two youth organisations in Beni, North Kivu - 'Mazungumuzo RDC' and the Club des amis de 'Lundi mechant' - called the shutdown and demand the replacement of several health officials, an audit of the resources mobilised for the response, and the departure of the provincial government's response coordinator. Their stated grievances are dysfunctions in the response, a lack of transparency in how resources are managed, and doubts about the response's credibility and the quality of care given to patients; the outlet notes these are the organisers' assertions and still need clarification from the officials concerned. ACP (14 December 2026, French), reporting from Butembo on a separate MSF-convened meeting, states that a citizen movement had declared a 'ville morte' for Wednesday 16 December to protest poor management of the response and, in that outlet's wording, the use of ineffective drugs on Ebola patients; the claim about drugs is the movement's allegation and is not verified in the article. IMPORTANT QUALIFIERS: this is a protest against the governance of the response, not denial that the disease exists; the two outlets locate the call in Beni and in Butembo respectively and it is unclear whether this is one action across the Beni-Butembo axis or two parallel calls; as of this run (15 December 2026) no report was found of whether the shutdown actually took place or how widely it was observed. Comparable precedent in this file: the 19 October 2026 'Stop Ebola' shutdown day in North Kivu was widely observed but drew openly divided public reaction.",
+    "direction": "falling_acceptance",
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "ACP (Agence Congolaise de Presse)"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "ACP (Agence Congolaise de Presse)",
+        "source_type": "social_media",
+        "url": "https://acp.cd/province/butembo-les-mouvements-citoyens-sengagent-a-promouvoir-une-communication-positive-sur-ebola/",
+        "date_published": "2026-12-14",
+        "date_accessed": "2026-12-15",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu",
+      "Butembo"
+    ],
+    "starting_date": null,
+    "end_date": "2026-12-14",
+    "topic": "Butembo citizen movements and pressure groups pledge 'positive communication' on Ebola after an MSF-convened meeting (14 December 2026)",
+    "acceptance_description": "ACP (14 December 2026, French, no individual byline) reports that members of citizen movements in Butembo, North Kivu, committed to communicating positively about Ebola after a meeting with health authorities and response partners held on the Monday. The meeting was organised by Medecins Sans Frontieres and aimed to inform citizen movements and pressure groups about how the response is managed and how patients are cared for. Jean-Louis Mbusa, a national official of the Reseau national des elites (RENADEL), said they would continue awareness work begun long before and that such meetings give 'a new fire' (renewed motivation). The movements' recommendations to the response were to be more flexible, to get closer to the population by listening to it, and to use community input to address problems including resistance. Mbusa's own diagnosis of resistance is that some people resist because they do not understand the disease while others have been misled by people acting in bad faith. QUALIFIERS: single outlet; this is a stated commitment by organised pressure groups, not measured behaviour change, and the same article reports a citizen movement calling a shutdown for 16 December, so the Butembo pressure-group landscape is pulling in both directions at the same time.",
+    "direction": "rising_acceptance",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "ACP (Agence Congolaise de Presse)"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "ACP (Agence Congolaise de Presse)",
+        "source_type": "social_media",
+        "url": "https://acp.cd/province/ebola-a-mandima-plus-de-500-deces-enregistres-sur-781-cas-confirmes/",
+        "date_published": "2026-12-14",
+        "date_accessed": "2026-12-15",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Mambasa",
+      "Mandima"
+    ],
+    "starting_date": "2026-06-05",
+    "end_date": "2026-12-14",
+    "topic": "Mandima (Ituri): more than 300 of 511 Ebola deaths estimated to have occurred in the community, away from health facilities and treatment centres",
+    "acceptance_description": "ACP (14 December 2026, French, Mandima dateline, no individual byline) reports Dr Job Bakwata, chief medical officer of the Mandima health zone in Mambasa territory, Ituri, describing the epidemiological situation as 'still alarming': 781 confirmed cases since the first notification on 5 June 2026, 511 deaths and 270 patients alive. Per the outlet, more than 300 of those deaths are estimated to have occurred in the community, away from health structures and Ebola treatment centres, with only a few deaths recorded inside health facilities or treatment centres. Bakwata called for greater vigilance and for faster recourse to health facilities in order to reduce deaths and break transmission chains. FORECAST-RELEVANT READING: a majority of deaths occurring outside the care system is a care-seeking and acceptance indicator, consistent with this file's November record for the same zone (only 8 of 34 live suspected cases transferred; four villages named as resisting). QUALIFIERS: single outlet; the >300 figure is presented as an estimate; the article itself makes no statement about hiding patients, late presentation, burial practices, denial or resistance, so the behavioural interpretation is an inference from the location of deaths, not a reported finding. Case and death counts themselves are report-extractor material and are given here only as context.",
+    "direction": "falling_acceptance",
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "ACP (Agence Congolaise de Presse)"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "ACP (Agence Congolaise de Presse)",
+        "source_type": "social_media",
+        "url": "https://acp.cd/province/ebola-plus-de-vingt-deces-communautaires-objet-dune-reunion-durgence-a-kisangani/",
+        "date_published": "2026-12-14",
+        "date_accessed": "2026-12-15",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Tshopo",
+      "Kisangani",
+      "Makiso",
+      "Kisanga 1"
+    ],
+    "starting_date": null,
+    "end_date": "2026-12-14",
+    "topic": "more than twenty community deaths in one Kisangani health area trigger an emergency meeting (14 December 2026)",
+    "acceptance_description": "ACP (14 December 2026, French, no individual byline) reports an emergency meeting in the Makiso zone of Kisangani, Tshopo, prompted by more than twenty community deaths recorded in a single health area - Kisanga 1, in the Saint Pierre health area of the Makiso-Kisangani health zone. Arnold Matabaro, of the community-based surveillance pillar at the provincial health division, is quoted saying the scale of community deaths implies many high-risk contacts. The article also reports newly confirmed cases, two confirmed Ebola deaths in Kisanga 1 in the same family as a pastor who had died earlier, and two sick children in that family needing urgent care. Measures listed are public-health interventions, vaccination of eligible contacts, decontamination of affected households and a strengthened operational response. FORECAST-RELEVANT READING: deaths occurring in the community rather than in care, clustered in one family and one health area, are a late-detection and care-seeking signal for a provincial capital that had previously been reported as containing its cluster. QUALIFIERS: single outlet; the article does not state whether the deaths were Ebola-confirmed, nor does it report concealment, late presentation, burial disputes or resistance; 'community death' is used here in the response's technical sense of a death outside a health facility.",
+    "direction": "falling_acceptance",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "ACP (Agence Congolaise de Presse)"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "ACP (Agence Congolaise de Presse)",
+        "source_type": "social_media",
+        "url": "https://acp.cd/province/tshopo-les-rumeurs-et-la-desinformation-entravent-la-prise-en-charge-debola-medecin/",
+        "date_published": "2026-12-08",
+        "date_accessed": "2026-12-15",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Tshopo",
+      "Kisangani",
+      "Bafwasende",
+      "Ituri",
+      "Nia-Nia"
+    ],
+    "starting_date": null,
+    "end_date": "2026-12-08",
+    "topic": "named Tshopo rumours: organ harvesting and a per-patient bounty of 2,000-5,000 US dollars for transfers to the treatment centre (MISINFORMATION)",
+    "acceptance_description": "MISINFORMATION - the claims below are false or unsupported and are recorded because they are circulating, not because they are true. ACP (8 December 2026, French, Kisangani dateline, credited 'ACP/DL') interviews Dr Gilbert Omba, attending physician at the CTE Meteo Ebola treatment centre in Kisangani, Tshopo, who names the specific rumours he says obstruct the response: that medical teams harvest and sell the organs of Ebola patients; that bodies are buried without respect for the families; that teams come to kill patients or to make money; and that responders are paid '2,000 or 5,000 dollars' for each patient transferred to the treatment centre, which he says makes Ebola look like a business. He calls this misinformation a major obstacle to epidemiological surveillance and says communities that believe it distrust response teams and read their work as commercial. NEW DETAIL relative to earlier 'Ebola-business' records in this file: a named per-transfer dollar figure is now circulating, which is a more operationally specific and more easily repeated claim than the generic profit narrative. QUALIFIERS: single outlet; the rumours are reported by a clinician rather than measured in social-listening data, with no reach, platform or frequency given, so this is a rumour-level observation of which claims are current in Tshopo in December, not a measured trend.",
+    "direction": "falling_acceptance",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Radio Moto (community radio, Butembo-Beni)"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Radio Moto (community radio, Butembo-Beni)",
+        "source_type": "social_media",
+        "url": "https://www.radiomoto.net/2026/12/11/butembo-ebola-demeure-present-en-depit-de-la-diminution-des-cas/",
+        "date_published": "2026-12-11",
+        "date_accessed": "2026-12-15",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu",
+      "Butembo",
+      "Katwa"
+    ],
+    "starting_date": null,
+    "end_date": "2026-12-11",
+    "topic": "Butembo and Katwa officials say patients are still being hidden rather than taken to facilities, and warn that resistance is slowing the response (11 December 2026)",
+    "acceptance_description": "Radio Moto Butembo-Beni (11 December 2026, French, by Joelle Mwengevalwahi) reports a press briefing held that Friday at the UNICEF office in Butembo. Dr Kasereka Muyisa, delegate of the Katwa health zone chief physician, says some patients have been hidden instead of being taken to health facilities, urges sick people to go to an appropriate facility such as the treatment centre, and says that while movement is not banned, sick people should not travel while ill. Kakule Kaghoma Leonard, nurse supervisor representing the Butembo health zone chief physician, calls for community ownership of the response, saying the outbreak cannot end unless the population engages properly, and warns against 'resistance' that slows the response. Context figures given for epidemiological week 49: Katwa 26 confirmed cases and 9 deaths, of which 11 cases imported from elsewhere including Bunia, Mandima and Mabalako; Butembo 7 new confirmed cases, all alive; cumulative to 10 December, Katwa 846 confirmed cases with 346 recovered and Butembo 424 confirmed with 220 recovered. Officials describe the outbreak as still active and, despite the headline framing of falling cases, the Butembo representative says his zone's curve is still rising. QUALIFIERS: single outlet; the concealment claim is a health official's assertion with no count of hidden patients and no trend; counts are report-extractor material and are given only as context.",
+    "direction": "falling_acceptance",
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "Radio Moto (community radio, Butembo-Beni)"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Radio Moto (community radio, Butembo-Beni)",
+        "source_type": "social_media",
+        "url": "https://www.radiomoto.net/2026/12/14/beni-3-clubs-sportifs-de-kyondo-reclament-la-reprise-des-matchs-amicaux-suspendus-a-cause-debola/",
+        "date_published": "2026-12-14",
+        "date_accessed": "2026-12-15",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu",
+      "Beni",
+      "Kyondo"
+    ],
+    "starting_date": null,
+    "end_date": "2026-12-14",
+    "topic": "Kyondo sports clubs ask for Ebola-suspended friendly matches to resume, arguing the ban is inconsistent with open schools, churches and markets",
+    "acceptance_description": "Radio Moto Butembo-Beni (14 December 2026, French, newsroom copy with reporting by its Kyondo correspondent Joseph Bakwanamaha) reports that the leaders of three major sports clubs in Kyondo commune, Beni territory, North Kivu, are asking the provincial authorities to let friendly matches resume. The matches were suspended as part of the measures against Ebola transmission. The clubs say they would play under supervision and with strict observance of barrier measures, and they question why the suspension continues while schools, churches and markets remain open. The article describes the clubs as disorganised by the suspension and names no individual spokesperson. FORECAST-RELEVANT READING: this is restriction fatigue and a perceived-inconsistency argument rather than denial - the clubs accept the health precautions and contest only their selective application - and it is the kind of equity-of-burden grievance that erodes compliance with gathering bans if unanswered. QUALIFIERS: single outlet; one commune; the article reports no evidence that matches are being played in defiance of the ban and does not quantify public support for the clubs' demand.",
+    "direction": "falling_acceptance",
     "confidence": "low"
   }
 ]

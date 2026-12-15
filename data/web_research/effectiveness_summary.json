@@ -5635,7 +5635,8 @@
     "source": [
       "RSF / Congo Check (reporting on TikTok misinformation)",
       "Telegram",
-      "Congo Quotidien (relaying ACP)"
+      "Congo Quotidien (relaying ACP)",
+      "Radio Moto (community radio, Butembo-Beni)"
     ],
     "source_history": [
       {
@@ -5664,6 +5665,15 @@
         "date_published": "2026-11-23",
         "date_accessed": "2026-11-24",
         "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "Radio Moto (community radio, Butembo-Beni)",
+        "source_type": "social_media",
+        "url": "https://www.radiomoto.net/2026/12/12/ebola-au-nord-kivu-la-fondation-hirondelle-renforce-la-capacite-des-journalistes-et-leaders-communautaires-de-beni-et-environs/",
+        "date_published": "2026-12-12",
+        "date_accessed": "2026-12-15",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -5678,7 +5688,7 @@
     "starting_date": "2026-07-03",
     "end_date": "2026-10-08",
     "topic": "training journalists against Ebola disinformation (Ituri in July, Beni in October)",
-    "effectiveness_description": "Two efforts aimed at the information environment are documented. Reporters Without Borders reported on 21 July 2026 that it and its Congolese partner Congo Check trained about 60 journalists in Bunia, Mongbwalu and Nyakunde from 3 to 9 July 2026 in field safety, equipment disinfection, fact-checking technique and stress management, after participants said the outbreak was new to many of them and that they lacked guidance on protection and on the terminology of health disinformation; follow-up awareness content (podcasts, infographics and short videos) was to be broadcast in local languages on partner radios. A public Telegram channel relaying Congolese health news posted on 8 October 2026 that more than 50 journalists had been equipped against disinformation on the 17th Ebola epidemic in Beni, extending the same approach to the province that had by then become the main driver of transmission. Neither source reports any evaluation of effect on rumour circulation, care-seeking or acceptance, so the measure is recorded as too early to assess. UPDATE - a third training episode, Bunia, November 2026. Congo Quotidien, relaying ACP (23 November 2026, French), reports that Save the Children, with funding from the Swiss Agency for Development and Cooperation, trained 25 journalists (six of them women) in Bunia at a two-day workshop beginning 18 November 2026, covering how the disease spreads, prevention measures, verification of sources before publication, and how to spot and dismantle rumours that could hamper the response in Ituri; organisers also stressed respecting the dignity of affected people and avoiding coverage that stigmatises them. The outlet names no channel on which the rumours circulate and reports no evaluation of effect, so the measure remains too early to assess; the recurrence of the same intervention in the same province in July and November 2026 is itself a signal that the information environment had not been stabilised by the earlier round.",
+    "effectiveness_description": "Two efforts aimed at the information environment are documented. Reporters Without Borders reported on 21 July 2026 that it and its Congolese partner Congo Check trained about 60 journalists in Bunia, Mongbwalu and Nyakunde from 3 to 9 July 2026 in field safety, equipment disinfection, fact-checking technique and stress management, after participants said the outbreak was new to many of them and that they lacked guidance on protection and on the terminology of health disinformation; follow-up awareness content (podcasts, infographics and short videos) was to be broadcast in local languages on partner radios. A public Telegram channel relaying Congolese health news posted on 8 October 2026 that more than 50 journalists had been equipped against disinformation on the 17th Ebola epidemic in Beni, extending the same approach to the province that had by then become the main driver of transmission. Neither source reports any evaluation of effect on rumour circulation, care-seeking or acceptance, so the measure is recorded as too early to assess. UPDATE - a third training episode, Bunia, November 2026. Congo Quotidien, relaying ACP (23 November 2026, French), reports that Save the Children, with funding from the Swiss Agency for Development and Cooperation, trained 25 journalists (six of them women) in Bunia at a two-day workshop beginning 18 November 2026, covering how the disease spreads, prevention measures, verification of sources before publication, and how to spot and dismantle rumours that could hamper the response in Ituri; organisers also stressed respecting the dignity of affected people and avoiding coverage that stigmatises them. The outlet names no channel on which the rumours circulate and reports no evaluation of effect, so the measure remains too early to assess; the recurrence of the same intervention in the same province in July and November 2026 is itself a signal that the information environment had not been stabilised by the earlier round. THIRD INSTANCE (Radio Moto Butembo-Beni, published 12 December 2026, French, by Jean-Claude Mbafumoja): the Fondation Hirondelle, with support from Africa CDC and BBC Media Action, ran a two-day workshop in Beni, North Kivu, for journalists and community actors. Day one covered Ebola transmission and prevention, the media's role in a health crisis, journalist safety, audience needs, interviewing and interactive programming; day two covered rumours and disinformation, including the distinction between misinformation, disinformation and malinformation, how to recognise and address them, collaboration between media and community actors, and practical production of content for community mobilisation. Joseph Sabuni, president of civil society in Mulekera commune, said community leaders and journalists must work with the response team and reach people who still do not understand the disease; a Radio Moto journalist, Patrick Kalungwana, said the two groups must fight rumours and disinformation together; and Innocent Bulambembe of the Fondation Hirondelle noted that Ebola continues to spread in Beni and its surroundings. DATE CAVEAT: the article text gives the workshop dates as Friday 11 and Saturday 12 'November' 2026 while the item is published on 12 December 2026; December is the more likely reading but the outlet does not confirm it, so the workshop date is treated as uncertain. As with the July and October instances, no outcome measure is reported, so this remains an input rather than demonstrated effect.",
     "direction": "too_early",
     "confidence": "med"
   },
@@ -7953,7 +7963,8 @@
     "source": [
       "Radio Moto (Ituri community radio, public page)",
       "MediaCongo (public comment-enabled news page)",
-      "Radio Okapi"
+      "Radio Okapi",
+      "ACP (Agence Congolaise de Presse)"
     ],
     "source_history": [
       {
@@ -7982,6 +7993,15 @@
         "date_published": "2026-11-28",
         "date_accessed": "2026-12-01",
         "language": "fr"
+      },
+      {
+        "agent": "social",
+        "source": "ACP (Agence Congolaise de Presse)",
+        "source_type": "social_media",
+        "url": "https://acp.cd/science-sante-environnement/bafwasende-reprise-des-activites-sanitaires-et-de-la-riposte-contre-ebola-2/",
+        "date_published": "2026-12-08",
+        "date_accessed": "2026-12-15",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -7993,9 +8013,9 @@
       "Bafwasende"
     ],
     "starting_date": null,
-    "end_date": "2026-11-28",
+    "end_date": "2026-12-07",
     "topic": "November cluster of total health-facility shutdowns driven by threats and violence, not by capacity (Lwemba and Bafwasende)",
-    "effectiveness_description": "Two Ituri and Tshopo localities are reported to have no functioning formal health services in November 2026 because providers withdrew under threat. Radio Moto (17 November 2026, French) reports that providers in the Lwemba health area (Mambasa territory, Ituri) suspended consultations, laboratory services, maternity and other activities after anonymous death and arson threats; dating differs between Congolese outlets between Monday 16 and Thursday 19 November. The same body of reporting states that care activities at Bafwasende (Tshopo) had already been interrupted for more than three weeks, following the killing of a nurse and an attack on the Ebola treatment centre, with the territorial administrator reported on 9 November to be seeking the resumption of nursing activities and the return of humanitarian actors; Bafwasende had recorded about 20 confirmed cases and 10 deaths as of 3 November. EFFECTIVENESS READ: in these areas the binding constraint is not beds, staff numbers or supplies but responder security and community hostility, so isolation, surveillance and alert-response cannot operate at all; the shutdowns also remove non-Ebola care, which is the mechanism by which outbreak response generates excess indirect mortality. QUALIFIER: no outlet reports a resumption of services in either locality as of 23 November 2026. UPDATE - 28 November 2026, first reported move toward resumption at Bafwasende. Radio Okapi (28 November 2026, French) reports that Ebola response activities in Bafwasende territory, Tshopo, have been suspended since the end of October 2026 after violence against health teams that local authorities say killed two people involved in the response, and that a provincial government delegation including the provincial interior and health ministers has been in the area for nearly ten days, continuing awareness activities on 25 November to restore trust in health workers ahead of a restart. No resumption date is given. Figures as of 19 November 2026: Bafwasende 20 confirmed cases and 10 deaths; Tshopo province 109 confirmed cases. QUALIFIER: preparation is not resumption, and no outlet reports services restored at Bafwasende or at Lwemba as of 1 December 2026, so the shutdown is still recorded as ongoing.",
+    "effectiveness_description": "Two Ituri and Tshopo localities are reported to have no functioning formal health services in November 2026 because providers withdrew under threat. Radio Moto (17 November 2026, French) reports that providers in the Lwemba health area (Mambasa territory, Ituri) suspended consultations, laboratory services, maternity and other activities after anonymous death and arson threats; dating differs between Congolese outlets between Monday 16 and Thursday 19 November. The same body of reporting states that care activities at Bafwasende (Tshopo) had already been interrupted for more than three weeks, following the killing of a nurse and an attack on the Ebola treatment centre, with the territorial administrator reported on 9 November to be seeking the resumption of nursing activities and the return of humanitarian actors; Bafwasende had recorded about 20 confirmed cases and 10 deaths as of 3 November. EFFECTIVENESS READ: in these areas the binding constraint is not beds, staff numbers or supplies but responder security and community hostility, so isolation, surveillance and alert-response cannot operate at all; the shutdowns also remove non-Ebola care, which is the mechanism by which outbreak response generates excess indirect mortality. QUALIFIER: no outlet reports a resumption of services in either locality as of 23 November 2026. UPDATE - 28 November 2026, first reported move toward resumption at Bafwasende. Radio Okapi (28 November 2026, French) reports that Ebola response activities in Bafwasende territory, Tshopo, have been suspended since the end of October 2026 after violence against health teams that local authorities say killed two people involved in the response, and that a provincial government delegation including the provincial interior and health ministers has been in the area for nearly ten days, continuing awareness activities on 25 November to restore trust in health workers ahead of a restart. No resumption date is given. Figures as of 19 November 2026: Bafwasende 20 confirmed cases and 10 deaths; Tshopo province 109 confirmed cases. QUALIFIER: preparation is not resumption, and no outlet reports services restored at Bafwasende or at Lwemba as of 1 December 2026, so the shutdown is still recorded as ongoing. UPDATE on the Bafwasende half of this record (ACP, 8 December 2026, French): health services and Ebola response activities officially restarted in the Bafwasende health zone on Monday 7 December 2026, after about six weeks without them. ACP attributes the suspension to the killing of two response workers by hostile residents - the first on 24 October 2026 - and to vandalism of the treatment centre and of logistics equipment, after which teams, several health facilities and partners left the territory. The restart followed a provincial mission of 20-26 November led by the provincial interior and health ministers with WHO and WFP, and a meeting with community actors, notables, civil society and young people; government-supplied medicines were handed over. The outlet reports no security guarantees, protection measures or formal conditions attached to the restart, so the resumption is a restored-presence signal whose durability is untested, and it says nothing about Lwemba, whose facilities are not reported as reopened.",
     "direction": "not_working",
     "confidence": "med"
   },
@@ -8649,7 +8669,9 @@
       "Radio Okapi",
       "ABC News",
       "KT Press",
-      "Telegram (RFI public channel)"
+      "Telegram (RFI public channel)",
+      "WSB-TV (Associated Press)",
+      "Al Jazeera"
     ],
     "source_history": [
       {
@@ -8687,6 +8709,24 @@
         "date_published": null,
         "date_accessed": "2026-12-08",
         "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "WSB-TV (Associated Press)",
+        "source_type": "news_outlet",
+        "url": "https://www.wsbtv.com/news/world/un-health-chief/WNAMV65NLY3O3HECU7VZD7RNWM/",
+        "date_published": "2026-12-09",
+        "date_accessed": "2026-12-15",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Al Jazeera",
+        "source_type": "news_outlet",
+        "url": "https://aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak",
+        "date_published": "2026-12-10",
+        "date_accessed": "2026-12-15",
+        "language": "en"
       }
     ],
     "geography": [
@@ -8699,9 +8739,9 @@
       "North Kivu"
     ],
     "starting_date": null,
-    "end_date": "2026-12-07",
+    "end_date": "2026-12-10",
     "topic": "four provinces pass 42 days without a new case while transmission concentrates in two: first clear geographic contraction signal",
-    "effectiveness_description": "Radio Okapi (7 December 2026, French) reports the health ministry saying in a post on X that four provinces - South Kivu, Sud-Ubangi, Bas-Uele and Nord-Ubangi - have gone more than 42 days without a new Ebola case, that those four together account for 28 cases and 7 deaths since the outbreak began or about 0.2 percent of the national total, and that the epidemiological situation there is improving; that Ituri and North Kivu still have active transmission and together account for 94.1 percent of cases reported in the last 21 days; and that of 69 health zones having recorded cases since the start, 46 are still reporting new infections, 17 have had no new case for at least 42 days and 6 have gone 21 to 42 days without a notification. The ministry is reported saying the response is being reoriented and stressing continued surveillance, awareness and community mobilisation both to curb transmission in affected zones and to prevent resurgence where cases have stopped. ABC News (7 December 2026) reports the same ministry statement, that the situation is improving in several provinces with at least four recording no new cases for more than 42 days, and that Ituri and North Kivu account for just over 94 percent of cases in the past 21 days. FLAGGED DISCREPANCY: KT Press (6 December 2026), relaying Africa CDC's 3 December briefing, gives a slightly different split of the same 69 districts - 45 still reporting active transmission, 18 past 42 days without a new case and 6 in a control phase - so the two counts conflict by one zone in each category four days apart, and the two sources use different labels for the intermediate category. QUALIFIERS: the ministry figures are a government statement relayed by two outlets, not independent verification; a 42-day silence in provinces that only ever recorded a handful of cases is weak evidence of control; and the same reporting places more than 94 percent of recent cases in the two provinces where the response is least able to operate. Direction partially_working on geography only. SOCIAL-CHANNEL UPDATE (8 December 2026): a post on RFI's public Telegram channel, read on the channel's public preview page on 8 December 2026, relays health-ministry figures that 18 of the 69 health zones affected have recorded no new case for 42 days and that transmission is therefore considered contained in those zones, while the outbreak continues to spread elsewhere. This is one zone more than the 17 reported from the ministry's 7 December statement recorded above, i.e. the case-free count appears to be ticking up day by day. QUALIFIERS: a single channel relaying an official figure, with no list of zones, no indication of when each 42-day window closed and no case or death figures attached; the Telegram preview shows the time of day but not the date, so the post's publication date is recorded as null - it sits in the channel sequence between posts referencing Monday 7 December 2026 and posts of 8 December 2026. The same channel carried a 6 December 2026 post relaying WHO's warning that escalating violence was making the fight against Ebola 'almost impossible', so the containment count and the deterioration warning are circulating side by side on the same feed.",
+    "effectiveness_description": "Radio Okapi (7 December 2026, French) reports the health ministry saying in a post on X that four provinces - South Kivu, Sud-Ubangi, Bas-Uele and Nord-Ubangi - have gone more than 42 days without a new Ebola case, that those four together account for 28 cases and 7 deaths since the outbreak began or about 0.2 percent of the national total, and that the epidemiological situation there is improving; that Ituri and North Kivu still have active transmission and together account for 94.1 percent of cases reported in the last 21 days; and that of 69 health zones having recorded cases since the start, 46 are still reporting new infections, 17 have had no new case for at least 42 days and 6 have gone 21 to 42 days without a notification. The ministry is reported saying the response is being reoriented and stressing continued surveillance, awareness and community mobilisation both to curb transmission in affected zones and to prevent resurgence where cases have stopped. ABC News (7 December 2026) reports the same ministry statement, that the situation is improving in several provinces with at least four recording no new cases for more than 42 days, and that Ituri and North Kivu account for just over 94 percent of cases in the past 21 days. FLAGGED DISCREPANCY: KT Press (6 December 2026), relaying Africa CDC's 3 December briefing, gives a slightly different split of the same 69 districts - 45 still reporting active transmission, 18 past 42 days without a new case and 6 in a control phase - so the two counts conflict by one zone in each category four days apart, and the two sources use different labels for the intermediate category. QUALIFIERS: the ministry figures are a government statement relayed by two outlets, not independent verification; a 42-day silence in provinces that only ever recorded a handful of cases is weak evidence of control; and the same reporting places more than 94 percent of recent cases in the two provinces where the response is least able to operate. Direction partially_working on geography only. SOCIAL-CHANNEL UPDATE (8 December 2026): a post on RFI's public Telegram channel, read on the channel's public preview page on 8 December 2026, relays health-ministry figures that 18 of the 69 health zones affected have recorded no new case for 42 days and that transmission is therefore considered contained in those zones, while the outbreak continues to spread elsewhere. This is one zone more than the 17 reported from the ministry's 7 December statement recorded above, i.e. the case-free count appears to be ticking up day by day. QUALIFIERS: a single channel relaying an official figure, with no list of zones, no indication of when each 42-day window closed and no case or death figures attached; the Telegram preview shows the time of day but not the date, so the post's publication date is recorded as null - it sits in the channel sequence between posts referencing Monday 7 December 2026 and posts of 8 December 2026. The same channel carried a 6 December 2026 post relaying WHO's warning that escalating violence was making the fight against Ebola 'almost impossible', so the containment count and the deterioration warning are circulating side by side on the same feed. UPDATE, 9-10 December 2026 - the contraction is now framed explicitly as a security effect. Associated Press (9 December 2026, by Edith M. Lederer, carried by WSB-TV) reports WHO Director-General Tedros telling the UN Security Council that in the four provinces without violence transmission has stopped, while in the four with ongoing violence it continues; Al Jazeera with AP (10 December 2026) carries the same statement, that transmission has stopped in the four provinces without violence and continues in the four where fighting persists. This maps onto, but is not identical to, the ministry's 42-day counts recorded above: the WHO account attributes the difference to the presence or absence of armed conflict rather than to response performance, and implies that the remaining transmission is concentrated precisely where the response cannot operate. QUALIFIERS: two outlets relaying the same speaker on the same occasion, so this is one source of evidence, not two; neither names the eight provinces or gives case figures by province, and 'transmission has stopped' is a stronger claim than the 42-day administrative threshold the ministry uses.",
     "direction": "partially_working",
     "confidence": "med"
   },
@@ -8882,5 +8922,228 @@
     "effectiveness_description": "Actualite.cd (8 December 2026, French, by Freddy Upar from Bunia) carries the first coverage-versus-impact figures this file has for risk communication and community engagement (CREC), attributed to Kakule Siku, WHO's interim CREC team lead in DR Congo. COVERAGE: CREC work has grown from 3 health zones at the start of the outbreak (Bunia, Rwampara and Mongbwalu) to 31 health zones across the affected provinces, which the outlet puts at about 56 percent of the coverage judged necessary. STATED INTERMEDIATE OUTCOME: rumours accounted for about 70 percent of collected community feedback at the start and now account for about 35-40 percent depending on the week; Siku attributes this partly to better information reaching communities and partly to what people observe for themselves, including patients who recover. WHAT IS STILL NOT WORKING, per the same report: self-medication and recourse to traditional medicine continue to delay care; reluctance to use Ebola treatment centres continues to slow patient care; dignified and safe burials still meet resistance where they conflict with local cultural practice; and contact follow-up remains below WHO's 95 percent target, with no current rate given. PLANNED EXPANSION: insecure areas around Bunia, mining sites in Ituri and Haut-Uele, and priority zones in Beni, using village-based outreach and community brigades. ASSESSMENT: a halving of the rumour share alongside a tenfold expansion of coverage is the clearest positive intermediate signal recorded for RCCE in this outbreak, but it is bounded - coverage sits at roughly half of what is judged necessary and the behaviours that actually determine transmission (early presentation, treatment-centre uptake, safe burial acceptance, contact follow-up) are all still reported as deficient, so the pillar reads as partially working rather than working. QUALIFIERS: single outlet reporting a single WHO official, no independent verification; the rumour share is a proportion of feedback received rather than a population prevalence, so a falling share could reflect a change in what people report rather than in what they believe; the 56 percent is against a target the article does not define; no link is drawn between CREC coverage and case trends. The community-sentiment reading of the same report is recorded separately in acceptance_summary.json.",
     "direction": "partially_working",
     "confidence": "med"
+  },
+  {
+    "source": [
+      "Tchadinfos (republishing TV5MONDE Afrique)",
+      "CP24 (Associated Press)",
+      "China Daily Hong Kong",
+      "Al Jazeera"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Tchadinfos (republishing TV5MONDE Afrique)",
+        "source_type": "news_outlet",
+        "url": "https://tchadinfos.com/2026/12/09/rdc-une-greve-laisse-sept-corps-de-victimes-debola-sans-etre-enterres-a-bunia/",
+        "date_published": "2026-12-09",
+        "date_accessed": "2026-12-15",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "CP24 (Associated Press)",
+        "source_type": "news_outlet",
+        "url": "https://www.cp24.com/news/world/2026/12/11/ebola-outbreak-in-congo-tops-13000-confirmed-cases/",
+        "date_published": "2026-12-11",
+        "date_accessed": "2026-12-15",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "China Daily Hong Kong",
+        "source_type": "news_outlet",
+        "url": "https://www.chinadailyhk.com/article/644102",
+        "date_published": "2026-12-11",
+        "date_accessed": "2026-12-15",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Al Jazeera",
+        "source_type": "news_outlet",
+        "url": "https://aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak",
+        "date_published": "2026-12-10",
+        "date_accessed": "2026-12-15",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Bunia"
+    ],
+    "starting_date": "2026-12-07",
+    "end_date": "2026-12-09",
+    "topic": "Bunia safe-burial teams stop work over more than two months of unpaid wages, leaving seven bodies unburied (7-9 December 2026)",
+    "effectiveness_description": "Tchadinfos (9 December 2026, French, republishing TV5MONDE Afrique) reports that the teams carrying out safe and dignified burials of Ebola victims in Bunia, Ituri, together with their drivers, have stopped work and protested outside Bunia's general referral hospital, saying they have gone more than two months without pay and demanding two months of arrears. It reports seven bodies waiting to be buried, several still at the morgue, and notes that other response workers have struck in recent weeks over delayed bonuses, which they say could disrupt the Ituri response; the outlet states that safe-burial work limits contamination risk in communities, so halting it leaves bodies unburied. An Associated Press photograph carried by CP24 (11 December 2026) and by China Daily Hong Kong (11 December 2026) independently dates a burial-team protest over unpaid salaries outside Bunia General Hospital to 7 December 2026. Al Jazeera with AP (10 December 2026) says in passing that unpaid health-worker strikes have also disrupted the response, without naming a location. SIGNIFICANCE: safe and dignified burial is the intervention most directly tied to community transmission in this outbreak, and this is the first reported stoppage by burial teams in the Ituri provincial capital; it is a distinct episode from the Butembo-Katwa and Isiro pay disputes recorded separately. QUALIFIERS: the seven-bodies figure comes from one striking worker via a single outlet; no outlet gives a start date for the stoppage, a headcount, an amount owed, how long burials were suspended, whether the bodies were subsequently buried safely, or any government response.",
+    "direction": "not_working",
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "Al Jazeera",
+      "The Star Malaysia (Reuters)",
+      "China Daily Hong Kong"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Al Jazeera",
+        "source_type": "news_outlet",
+        "url": "https://www.aljazeera.com/news/2026/12/8/ebola-outbreak-set-to-worsen-in-drc-amid-ongoing-clashes-who-warns",
+        "date_published": "2026-12-08",
+        "date_accessed": "2026-12-15",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "The Star Malaysia (Reuters)",
+        "source_type": "news_outlet",
+        "url": "https://www.thestar.com.my/news/world/2026/12/11/congo039s-ebola-cases-exceed-13000-as-insecurity-hampers-the-response",
+        "date_published": "2026-12-11",
+        "date_accessed": "2026-12-15",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Al Jazeera",
+        "source_type": "news_outlet",
+        "url": "https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas",
+        "date_published": "2026-12-11",
+        "date_accessed": "2026-12-15",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "China Daily Hong Kong",
+        "source_type": "news_outlet",
+        "url": "https://www.chinadailyhk.com/article/644102",
+        "date_published": "2026-12-11",
+        "date_accessed": "2026-12-15",
+        "language": "en"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Bunia",
+      "Nizi"
+    ],
+    "starting_date": null,
+    "end_date": "2026-12-11",
+    "topic": "seven Ituri health zones cut off for about two weeks: 18 of Nizi's 20 facilities shut, 1,000 contacts unmonitored, testing and safe burials halted",
+    "effectiveness_description": "Al Jazeera with Reuters (8 December 2026) reports WHO's Catherine Smallwood telling a press conference on the Tuesday that fighting is expected to push cases back up in Ituri areas that had previously come under control; that clashes on the main road linking Bunia to the rest of the province made medical officials flee and blocked medical supplies for two weeks; and that in the Nizi area north of Bunia violence completely closed 18 health facilities and displaced about 80 percent of the population, with the army fighting Thomas Lubanga's CRP, which halted an advance toward Bunia in late November before fighting resumed. Reuters (10 December 2026, Dakar dateline, carried by The Star of Malaysia on 11 December) reports that fighting in Ituri cut seven health zones off from humanitarian aid for about two weeks, that health workers could not monitor 1,000 contacts in those zones, and that testing and safe burials were also prevented there; Al Jazeera (11 December 2026, crediting AFP, AP and Reuters) carries the same seven-zone, two-week, 1,000-contact account. China Daily Hong Kong (11 December 2026) reports Smallwood saying only two of Nizi's 20 health facilities remain operational and that WHO has relocated or evacuated more than 30 Ebola responders; the same piece reports MSF doubling bed capacity at an Ituri treatment centre within hours after an influx of patients, MSF saying community engagement is being disrupted, patients unable to reach treatment centres for days, and MSF's Trish Newport saying transmission does not stop when humanitarian activity pauses. QUALIFIERS: the 1,000 unmonitored contacts in these seven Ituri zones are reported separately from the more than 1,000 contacts displaced by the November Cantine-Aloya attacks in North Kivu recorded elsewhere, and no outlet says whether the two overlap or double-count; the seven zones are not named; no outlet reports how many have since been reconnected; and the expected rise in cases is a WHO projection, not an observed count.",
+    "direction": "not_working",
+    "confidence": "high"
+  },
+  {
+    "source": [
+      "Benin Web TV"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "Benin Web TV",
+        "source_type": "news_outlet",
+        "url": "https://beninwebtv.bj/ebola-rdc-mabalako-contaminations-doublent-nord-kivu-decembre-2026/",
+        "date_published": "2026-12-10",
+        "date_accessed": "2026-12-15",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu",
+      "Mabalako",
+      "Beni"
+    ],
+    "starting_date": null,
+    "end_date": "2026-12-10",
+    "topic": "Mabalako (North Kivu): infections reported doubled and deaths tripled in the month after the November attacks",
+    "effectiveness_description": "Benin Web TV (published 10 December 2026, updated 11 December 2026, French, by Yves Yapo, presented as a translation of an English-language original) reports WHO Director-General Tedros telling the UN Security Council on 9 December that new infections in the Mabalako health zone doubled in the month following the November violence, with the article's subtitle saying deaths in the zone tripled. The same piece reports that the November attacks at Cantine and Mabalako displaced more than 34,000 residents, that local health teams left the area and three health facilities were looted and burned, and that about a thousand identified contacts were among the displaced, without saying whether follow-up resumed. It cites an INSP bulletin of 10 December giving Mabalako a cumulative 184 confirmed infections and 67 deaths, reports no new Mabalako case on 9 December and 26 new infections in Beni that day, and relays that WHO has verified 119 attacks on health services nationally since May and that six in ten Ebola deaths occurred outside treatment centres, which Tedros attributed to difficulty finding and treating patients in time. QUALIFIERS: single outlet, and a secondary relay of a briefing rather than original reporting; the doubling and tripling are given without baseline numbers or exact comparison windows, and the cumulative Mabalako totals cannot be used to verify them. Read as a directional claim that the November attacks were followed by a sharp local deterioration, not as a measured effect.",
+    "direction": "not_working",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "ACP (Agence Congolaise de Presse)"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "ACP (Agence Congolaise de Presse)",
+        "source_type": "news_outlet",
+        "url": "https://acp.cd/science-sante-environnement/ebola-en-ituri-76-cas-confirmes-detectes-aux-points-de-controle-depuis-installation/",
+        "date_published": "2026-12-08",
+        "date_accessed": "2026-12-15",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "Bunia"
+    ],
+    "starting_date": null,
+    "end_date": "2026-12-08",
+    "topic": "Ituri entry and control points: 76 confirmed cases detected since installation, 21 of them in dead bodies",
+    "effectiveness_description": "ACP (8 December 2026, French, Bunia dateline) reports, citing the Ituri provincial health directorate's situation report relayed by an unnamed source, that 76 confirmed Ebola cases have been detected at the entry and control points set up for the response since those points began operating, of which 55 were living people and 21 were bodies, and that 729 alerts have been logged since operations began, 657 of them validated by surveillance teams. The most recent confirmed detection at a checkpoint is dated 4 December at the Mudzi Bala point in Nzere health area, Bunia health zone. QUALIFIERS: single outlet with no named spokesperson; the report gives no number of checkpoints, no number of travellers screened and no denominator, so the 76 detections cannot be turned into a detection rate or compared with cases found by other routes, and nothing is said about traveller compliance or about what happened to those detected. Read as evidence that checkpoint screening is yielding detections - including of unsafe bodies in transit - not as a measure of its overall contribution to control.",
+    "direction": "partially_working",
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "ACP (Agence Congolaise de Presse)"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "ACP (Agence Congolaise de Presse)",
+        "source_type": "social_media",
+        "url": "https://acp.cd/province/beni-levee-de-la-greve-des-prestataires-du-pilier-enterrements-dignes-et-securises/",
+        "date_published": "2026-12-14",
+        "date_accessed": "2026-12-15",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu",
+      "Beni"
+    ],
+    "starting_date": null,
+    "end_date": "2026-12-14",
+    "topic": "responder pay: Beni safe-and-dignified-burial pillar strike lifted on 14 December after a provincial commitment on three months of arrears (December episode)",
+    "effectiveness_description": "ACP (14 December 2026, French, credited 'ACP/JK/kms') reports that contract workers of the 'Enterrement digne et securise' (safe and dignified burial) pillar supporting the Ebola response in Beni, North Kivu, ended their strike and resumed work on the Monday. Their spokesperson Alexandre Kule says they had worked without being paid since the start of their engagement, were owed three months of pay - which he describes as more than 90 days of unpaid service - and did not know which institution was responsible for paying them. The strike was ended after an emergency meeting with provincial authorities at the governor's office at which the government agreed to pay the arrears. Kule urged colleagues to return immediately while the payment commitment is implemented, said satisfaction will be complete only once the money is actually paid and that payment is a right and not a favour, and called for better coordination between the response's leadership and field teams so that each party's responsibilities are clear. A second speaker, named only as M. Kinyamboko, praised the provincial authorities and urged residents to take greater ownership of the fight against Ebola. QUALIFIERS: single outlet; the article gives no start date or duration for the strike and no figures on burials missed or delayed while it lasted, so the operational cost to the burial pillar in Beni cannot be quantified from it; the settlement is a commitment to pay, not a confirmed payment, so the risk of a repeat episode remains. This is the sixth distinct responder-pay stoppage recorded in this file since July and the first that is specific to the burial pillar in Beni. CROSS-REFERENCE: a separate burial-pillar stoppage over unpaid wages in Bunia, Ituri on 7-9 December 2026, which left bodies unburied, is recorded separately in this file; the two episodes are distinct in geography and in the timing of their resolution, but they fall in the same fortnight and both concern the safe-and-dignified-burial workforce.",
+    "direction": "not_working",
+    "confidence": "med"
+  },
+  {
+    "source": [
+      "ACP (Agence Congolaise de Presse)"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "ACP (Agence Congolaise de Presse)",
+        "source_type": "social_media",
+        "url": "https://acp.cd/science-sante-environnement/ebola-le-fonctionnement-24-24-de-laboratoire-recommande-pour-des-analyses-en-temps-reel/",
+        "date_published": "2026-12-14",
+        "date_accessed": "2026-12-15",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Haut-Uele",
+      "Isiro"
+    ],
+    "starting_date": null,
+    "end_date": "2026-12-14",
+    "topic": "diagnostic turnaround gap in Haut-Uele: provincial health chief asks for round-the-clock laboratory staffing because night-arriving samples wait hours",
+    "effectiveness_description": "ACP (14 December 2026, French, Isiro dateline, no individual byline) reports Dr Patrick Banza, head of the provincial health division of Haut-Uele, recommending that the laboratory operate 24 hours a day with a permanent team on rotating shifts so that response teams get sample results in real time. His stated reason is that samples sometimes arrive at night and cannot be processed quickly, so results can be delayed for several hours, while speed is needed for effective patient care and the province is in an outbreak. At the same meeting a joint team of the city hall and the infection prevention and control pillar was announced to survey public places in Isiro so they can be supplied with handwashing kits. QUALIFIERS: single outlet; no measured turnaround times, sample volumes or counts of delayed results are given, and the 24/7 arrangement is a recommendation rather than a decision taken, so this records an acknowledged diagnostic bottleneck rather than its resolution.",
+    "direction": "partially_working",
+    "confidence": "low"
   }
 ]

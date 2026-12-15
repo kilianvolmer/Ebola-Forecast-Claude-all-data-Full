@@ -6550,5 +6550,301 @@
     "url": "https://www.afro.who.int/aira/reports",
     "date_published": null,
     "date_accessed": "2026-12-08"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas",
+    "date_published": "2026-12-11",
+    "date_accessed": "2026-12-15"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Al Jazeera",
+    "url": "https://aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak",
+    "date_published": "2026-12-10",
+    "date_accessed": "2026-12-15"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/8/ebola-outbreak-set-to-worsen-in-drc-amid-ongoing-clashes-who-warns",
+    "date_published": "2026-12-08",
+    "date_accessed": "2026-12-15"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "WSB-TV (Associated Press)",
+    "url": "https://www.wsbtv.com/news/world/un-health-chief/WNAMV65NLY3O3HECU7VZD7RNWM/",
+    "date_published": "2026-12-09",
+    "date_accessed": "2026-12-15"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "CP24 (Associated Press)",
+    "url": "https://www.cp24.com/news/world/2026/12/11/ebola-outbreak-in-congo-tops-13000-confirmed-cases/",
+    "date_published": "2026-12-11",
+    "date_accessed": "2026-12-15"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "The Star Malaysia (Reuters)",
+    "url": "https://www.thestar.com.my/news/world/2026/12/11/congo039s-ebola-cases-exceed-13000-as-insecurity-hampers-the-response",
+    "date_published": "2026-12-11",
+    "date_accessed": "2026-12-15"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "China Daily Hong Kong",
+    "url": "https://www.chinadailyhk.com/article/644102",
+    "date_published": "2026-12-11",
+    "date_accessed": "2026-12-15"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "MediaCongo",
+    "url": "https://www.mediacongo.net/article-actualite-170547_l_epidemie_d_ebola_depasse_les_13_000_cas_confirmes.html",
+    "date_published": "2026-12-12",
+    "date_accessed": "2026-12-15"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Times of Oman (Xinhua)",
+    "url": "https://timesofoman.com/article/180050-ebola-outbreak-eases-in-parts-of-dr-congo-but-insecurity-threatens-containment",
+    "date_published": "2026-12-07",
+    "date_accessed": "2026-12-15"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Tchadinfos (republishing TV5MONDE Afrique)",
+    "url": "https://tchadinfos.com/2026/12/09/rdc-une-greve-laisse-sept-corps-de-victimes-debola-sans-etre-enterres-a-bunia/",
+    "date_published": "2026-12-09",
+    "date_accessed": "2026-12-15"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Benin Web TV",
+    "url": "https://beninwebtv.bj/ebola-rdc-mabalako-contaminations-doublent-nord-kivu-decembre-2026/",
+    "date_published": "2026-12-10",
+    "date_accessed": "2026-12-15"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "ACP (Agence Congolaise de Presse)",
+    "url": "https://acp.cd/science-sante-environnement/ebola-en-ituri-76-cas-confirmes-detectes-aux-points-de-controle-depuis-installation/",
+    "date_published": "2026-12-08",
+    "date_accessed": "2026-12-15"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "ACP (Agence Congolaise de Presse)",
+    "url": "https://acp.cd/province/ebola-a-bunia-limplication-des-chefs-de-quartier-dans-la-riposte-sollicitee/",
+    "date_published": "2026-12-09",
+    "date_accessed": "2026-12-15"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "ACP (Agence Congolaise de Presse)",
+    "url": "https://acp.cd/province/ebola-a-kisangani-la-population-de-mangobo-appelee-a-soutenir-la-riposte/",
+    "date_published": "2026-12-09",
+    "date_accessed": "2026-12-15"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "ACP (Agence Congolaise de Presse)",
+    "url": "https://acp.cd/province/beni-les-cadres-de-base-appeles-a-renforcer-la-vigilance-communautaire-contre-ebola/",
+    "date_published": "2026-12-09",
+    "date_accessed": "2026-12-15"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Latin Times",
+    "url": "https://www.latintimes.com/oxford-bundibugyo-ebola-vaccine-trial-congo-602094",
+    "date_published": "2026-12-02",
+    "date_accessed": "2026-12-15"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "Anadolu Agency",
+    "url": "https://aa.com.tr/en/health/ebola-responders-protest-in-eastern-congo-over-unpaid-salaries/4000086",
+    "date_published": "2026-07-16",
+    "date_accessed": "2026-12-15"
+  },
+  {
+    "agent": "news",
+    "source_type": "news_outlet",
+    "source": "PBS NewsHour (Associated Press)",
+    "url": "https://pbs.org/newshour/health/congo-faces-health-worker-shortage-as-ebola-remains-out-of-control-who-says",
+    "date_published": "2026-09-24",
+    "date_accessed": "2026-12-15"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Radio Moto (community radio, Butembo-Beni)",
+    "url": "https://www.radiomoto.net/2026/12/page/2/",
+    "date_published": null,
+    "date_accessed": "2026-12-15"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Radio Moto (community radio, Butembo-Beni)",
+    "url": "https://www.radiomoto.net/2026/12/page/3/",
+    "date_published": null,
+    "date_accessed": "2026-12-15"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "ACP (Agence Congolaise de Presse)",
+    "url": "https://acp.cd/province/",
+    "date_published": null,
+    "date_accessed": "2026-12-15"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Actualite.cd",
+    "url": "https://actualite.cd/",
+    "date_published": null,
+    "date_accessed": "2026-12-15"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Plume du Kivu (local news page)",
+    "url": "https://plumedukivu.net/?s=Ebola",
+    "date_published": null,
+    "date_accessed": "2026-12-15"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Facebook",
+    "url": "https://www.facebook.com/brutamerica/videos/healthcare-workers-celebrate-after-discharging-last-confirmed-ebola-cases-from-c/1009587728824260/",
+    "date_published": null,
+    "date_accessed": "2026-12-15"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Radio Moto (community radio, Butembo-Beni)",
+    "url": "https://www.radiomoto.net/2026/12/14/rdc-tshisekedi-insiste-sur-le-renforcement-des-efforts-de-riposte-pour-eradiquer-ebola/",
+    "date_published": "2026-12-14",
+    "date_accessed": "2026-12-15"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Radio Moto (community radio, Butembo-Beni)",
+    "url": "https://www.radiomoto.net/2026/12/14/beni-3-clubs-sportifs-de-kyondo-reclament-la-reprise-des-matchs-amicaux-suspendus-a-cause-debola/",
+    "date_published": "2026-12-14",
+    "date_accessed": "2026-12-15"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Radio Moto (community radio, Butembo-Beni)",
+    "url": "https://www.radiomoto.net/2026/12/12/ebola-au-nord-kivu-la-fondation-hirondelle-renforce-la-capacite-des-journalistes-et-leaders-communautaires-de-beni-et-environs/",
+    "date_published": "2026-12-12",
+    "date_accessed": "2026-12-15"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "Radio Moto (community radio, Butembo-Beni)",
+    "url": "https://www.radiomoto.net/2026/12/11/butembo-ebola-demeure-present-en-depit-de-la-diminution-des-cas/",
+    "date_published": "2026-12-11",
+    "date_accessed": "2026-12-15"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "ACP (Agence Congolaise de Presse)",
+    "url": "https://acp.cd/province/beni-levee-de-la-greve-des-prestataires-du-pilier-enterrements-dignes-et-securises/",
+    "date_published": "2026-12-14",
+    "date_accessed": "2026-12-15"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "ACP (Agence Congolaise de Presse)",
+    "url": "https://acp.cd/province/butembo-les-mouvements-citoyens-sengagent-a-promouvoir-une-communication-positive-sur-ebola/",
+    "date_published": "2026-12-14",
+    "date_accessed": "2026-12-15"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "ACP (Agence Congolaise de Presse)",
+    "url": "https://acp.cd/province/ebola-plus-de-vingt-deces-communautaires-objet-dune-reunion-durgence-a-kisangani/",
+    "date_published": "2026-12-14",
+    "date_accessed": "2026-12-15"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "ACP (Agence Congolaise de Presse)",
+    "url": "https://acp.cd/province/ebola-a-mandima-plus-de-500-deces-enregistres-sur-781-cas-confirmes/",
+    "date_published": "2026-12-14",
+    "date_accessed": "2026-12-15"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "ACP (Agence Congolaise de Presse)",
+    "url": "https://acp.cd/science-sante-environnement/bafwasende-reprise-des-activites-sanitaires-et-de-la-riposte-contre-ebola-2/",
+    "date_published": "2026-12-08",
+    "date_accessed": "2026-12-15"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "ACP (Agence Congolaise de Presse)",
+    "url": "https://acp.cd/science-sante-environnement/ebola-le-fonctionnement-24-24-de-laboratoire-recommande-pour-des-analyses-en-temps-reel/",
+    "date_published": "2026-12-14",
+    "date_accessed": "2026-12-15"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "ACP (Agence Congolaise de Presse)",
+    "url": "https://acp.cd/province/tshopo-les-rumeurs-et-la-desinformation-entravent-la-prise-en-charge-debola-medecin/",
+    "date_published": "2026-12-08",
+    "date_accessed": "2026-12-15"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "MediaCongo (public comment-enabled news page)",
+    "url": "https://www.mediacongo.net/article-actualite-170588_ebola_des_organisations_de_jeunes_decretent_une_journee_ville_morte_a_beni_pour_denoncer_la_gestion_de_la_riposte.html",
+    "date_published": "2026-12-13",
+    "date_accessed": "2026-12-15"
+  },
+  {
+    "agent": "social",
+    "source_type": "social_media",
+    "source": "DataCheck (fact-check of TikTok posts)",
+    "url": "https://data-check.org/rdc-comment-la-desinformation-freine-la-riposte-contre-ebola/",
+    "date_published": "2026-07-01",
+    "date_accessed": "2026-12-15"
   }
 ]

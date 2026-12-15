@@ -1980,7 +1980,9 @@
       "Oeil d'Afrique",
       "CongoQuotidien",
       "MediaCongo",
-      "TIME"
+      "TIME",
+      "WSB-TV (Associated Press)",
+      "Benin Web TV"
     ],
     "source_history": [
       {
@@ -2117,6 +2119,33 @@
         "date_published": "2026-11-21",
         "date_accessed": "2026-11-24",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "WSB-TV (Associated Press)",
+        "source_type": "news_outlet",
+        "url": "https://www.wsbtv.com/news/world/un-health-chief/WNAMV65NLY3O3HECU7VZD7RNWM/",
+        "date_published": "2026-12-09",
+        "date_accessed": "2026-12-15",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Al Jazeera",
+        "source_type": "news_outlet",
+        "url": "https://aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak",
+        "date_published": "2026-12-10",
+        "date_accessed": "2026-12-15",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Benin Web TV",
+        "source_type": "news_outlet",
+        "url": "https://beninwebtv.bj/ebola-rdc-mabalako-contaminations-doublent-nord-kivu-decembre-2026/",
+        "date_published": "2026-12-10",
+        "date_accessed": "2026-12-15",
+        "language": "fr"
       }
     ],
     "geography": [
@@ -2126,9 +2155,9 @@
       "Haut-Uele"
     ],
     "starting_date": null,
-    "end_date": "2026-11-23",
+    "end_date": "2026-12-10",
     "topic": "reporting discrepancy: number of attacks on Ebola responders",
-    "finding_description": "Three outlets published attack tallies within four days that differ by more than a factor of two and use different scopes and windows. Al Jazeera (21 August 2026), citing UN Senior Ebola Coordinator Julien Harneis, reported more than 260 attacks on health workers in the past six months with eight health workers killed - a window longer than the 15 May 2026 outbreak declaration. Deutsche Welle via allAfrica (21 August 2026, French) quoted Africa CDC's Dr Yap Boum saying more than 100 attacks had been recorded since the start of the epidemic. Euronews (24 August 2026), reporting the Red Cross, gave 12 volunteers injured in 11 violent incidents since 15 May, which appears to count only Red Cross incidents. Earlier reporting in this dataset had UN OCHA at 76 security incidents since 15 May as of 8 July. The counts are not reconciled by any outlet and the underlying definitions of an attack are not stated. Flagged rather than resolved. A further divergence on 24 August 2026: RFI's Facebook post that day (French) reported the Red Cross saying nine of its volunteers had been injured, with ambulances attacked and intervention equipment destroyed, while Euronews on the same date reported six response workers injured in attacks 'last week'. The two figures may use different windows (cumulative versus the preceding week) or different categories of worker; neither post states the window explicitly. Further divergence, last week of August 2026. AfricaNews RDC (26 August 2026, French) reports 13 major incidents against response teams and health structures documented since May 2026, with no arrest or conviction to date - an order of magnitude below the 'more than 100' attacks Deutsche Welle reported on 21 August and the 'more than 260' attacks on health workers Al Jazeera reported on 21 August, and below UN OCHA's 76 security incidents as of 8 July. Radio Okapi (27 August 2026, French) reports Antonio Guterres saying more than 40 health professionals have lost their lives, with treatment centres and ambulances attacked; the French wording does not state whether those deaths were caused by violence or by infection, so the figure cannot be set against the eight health workers Al Jazeera reported killed on 21 August. No outlet states the definition behind its count. Flagged, not resolved. UPDATE - a further, differently scoped count. Business Today (2 November 2026, citing a BBC report) states that the Red Cross recorded 11 violent incidents involving its volunteers and an ambulance during the outbreak's first 100 days. That is an organisation-specific count over a fixed early window and is not comparable with the national or response-wide attack counts previously logged in this record, which is precisely the problem it illustrates: published attack totals differ in scope, actor and period, and no outlet states which it is using. UPDATE - two agency counts for the same six-month window, published a day apart and differing by a factor of about 2.6. Actualite.cd (14 November 2026, Freddy Upar, Bunia, French) reports Dr Marie-Roseline Belazaire of WHO Africa telling a 12 November joint press conference in Bunia that WHO has verified 81 attacks on health structures since the outbreak was declared six months earlier. Xinhua (13 November 2026, English) reports Africa CDC telling an online media briefing that it counted 31 security incidents targeting health workers and facilities over the past six months, comprising 4 armed attacks, 16 assaults on responders and 11 facilities burned or targeted. Radio Okapi (16 November 2026, French) gives a third rendering, 'more than 80 attacks on health services' verified by WHO in six months. The counts cover the same period and broadly the same subject matter but are not reconciled by any outlet: WHO's appears to count attacks on facilities, Africa CDC's to count security incidents of several types, and neither publishes its inclusion criteria. FLAGGED, NOT RESOLVED. UPDATE - the WHO facility-attack count moves again within eight days. Al Jazeera (23 November 2026, English) reports that since the outbreak was declared on 15 May the WHO has confirmed 87 attacks on healthcare workers and facilities in the DRC. That is six more than the 81 verified attacks on health structures that WHO's Dr Marie-Roseline Belazaire gave on 12 November and that a Congolese outlet relayed on X on 15 November, and it is worded to cover workers as well as facilities, which the 81 figure was not. Africa CDC's 31 security incidents for the same six-month window remains unreconciled with both. The trajectory 76 (OCHA, 8 July) - 81 (WHO, 12 November) - 87 (WHO, 23 November) is usable as a direction of travel but not as a level, because no publisher states its inclusion criteria. FLAGGED, NOT RESOLVED. FURTHER DIVERGENCE, 18-23 November 2026. Oeil d'Afrique (23 November 2026, French) reports WHO having verified more than 87 attacks on health care in the DRC since 1 January 2026. CongoQuotidien (20 November 2026, French) reports WHO recording more than 80 attacks or incidents against health facilities in six months and calling growing insecurity the main obstacle to the response. MediaCongo (20 November 2026, French) likewise gives more than 80 attacks on health services since the outbreak began. TIME (21 November 2026, English) meanwhile cites a UN count of 260 attacks on health workers in the outbreak's first six months with attacks continuing into the autumn. The 'more than 80' and 'more than 87' counts are facility- or health-care-incident counts since the outbreak declaration or since 1 January, while the 260 figure counts attacks on health workers; the three-fold gap therefore probably reflects different units and windows, but no outlet states the definitions and none reconciles them. Still flagged rather than resolved.",
+    "finding_description": "Three outlets published attack tallies within four days that differ by more than a factor of two and use different scopes and windows. Al Jazeera (21 August 2026), citing UN Senior Ebola Coordinator Julien Harneis, reported more than 260 attacks on health workers in the past six months with eight health workers killed - a window longer than the 15 May 2026 outbreak declaration. Deutsche Welle via allAfrica (21 August 2026, French) quoted Africa CDC's Dr Yap Boum saying more than 100 attacks had been recorded since the start of the epidemic. Euronews (24 August 2026), reporting the Red Cross, gave 12 volunteers injured in 11 violent incidents since 15 May, which appears to count only Red Cross incidents. Earlier reporting in this dataset had UN OCHA at 76 security incidents since 15 May as of 8 July. The counts are not reconciled by any outlet and the underlying definitions of an attack are not stated. Flagged rather than resolved. A further divergence on 24 August 2026: RFI's Facebook post that day (French) reported the Red Cross saying nine of its volunteers had been injured, with ambulances attacked and intervention equipment destroyed, while Euronews on the same date reported six response workers injured in attacks 'last week'. The two figures may use different windows (cumulative versus the preceding week) or different categories of worker; neither post states the window explicitly. Further divergence, last week of August 2026. AfricaNews RDC (26 August 2026, French) reports 13 major incidents against response teams and health structures documented since May 2026, with no arrest or conviction to date - an order of magnitude below the 'more than 100' attacks Deutsche Welle reported on 21 August and the 'more than 260' attacks on health workers Al Jazeera reported on 21 August, and below UN OCHA's 76 security incidents as of 8 July. Radio Okapi (27 August 2026, French) reports Antonio Guterres saying more than 40 health professionals have lost their lives, with treatment centres and ambulances attacked; the French wording does not state whether those deaths were caused by violence or by infection, so the figure cannot be set against the eight health workers Al Jazeera reported killed on 21 August. No outlet states the definition behind its count. Flagged, not resolved. UPDATE - a further, differently scoped count. Business Today (2 November 2026, citing a BBC report) states that the Red Cross recorded 11 violent incidents involving its volunteers and an ambulance during the outbreak's first 100 days. That is an organisation-specific count over a fixed early window and is not comparable with the national or response-wide attack counts previously logged in this record, which is precisely the problem it illustrates: published attack totals differ in scope, actor and period, and no outlet states which it is using. UPDATE - two agency counts for the same six-month window, published a day apart and differing by a factor of about 2.6. Actualite.cd (14 November 2026, Freddy Upar, Bunia, French) reports Dr Marie-Roseline Belazaire of WHO Africa telling a 12 November joint press conference in Bunia that WHO has verified 81 attacks on health structures since the outbreak was declared six months earlier. Xinhua (13 November 2026, English) reports Africa CDC telling an online media briefing that it counted 31 security incidents targeting health workers and facilities over the past six months, comprising 4 armed attacks, 16 assaults on responders and 11 facilities burned or targeted. Radio Okapi (16 November 2026, French) gives a third rendering, 'more than 80 attacks on health services' verified by WHO in six months. The counts cover the same period and broadly the same subject matter but are not reconciled by any outlet: WHO's appears to count attacks on facilities, Africa CDC's to count security incidents of several types, and neither publishes its inclusion criteria. FLAGGED, NOT RESOLVED. UPDATE - the WHO facility-attack count moves again within eight days. Al Jazeera (23 November 2026, English) reports that since the outbreak was declared on 15 May the WHO has confirmed 87 attacks on healthcare workers and facilities in the DRC. That is six more than the 81 verified attacks on health structures that WHO's Dr Marie-Roseline Belazaire gave on 12 November and that a Congolese outlet relayed on X on 15 November, and it is worded to cover workers as well as facilities, which the 81 figure was not. Africa CDC's 31 security incidents for the same six-month window remains unreconciled with both. The trajectory 76 (OCHA, 8 July) - 81 (WHO, 12 November) - 87 (WHO, 23 November) is usable as a direction of travel but not as a level, because no publisher states its inclusion criteria. FLAGGED, NOT RESOLVED. FURTHER DIVERGENCE, 18-23 November 2026. Oeil d'Afrique (23 November 2026, French) reports WHO having verified more than 87 attacks on health care in the DRC since 1 January 2026. CongoQuotidien (20 November 2026, French) reports WHO recording more than 80 attacks or incidents against health facilities in six months and calling growing insecurity the main obstacle to the response. MediaCongo (20 November 2026, French) likewise gives more than 80 attacks on health services since the outbreak began. TIME (21 November 2026, English) meanwhile cites a UN count of 260 attacks on health workers in the outbreak's first six months with attacks continuing into the autumn. The 'more than 80' and 'more than 87' counts are facility- or health-care-incident counts since the outbreak declaration or since 1 January, while the 260 figure counts attacks on health workers; the three-fold gap therefore probably reflects different units and windows, but no outlet states the definitions and none reconciles them. Still flagged rather than resolved. NEW LEVEL, 9-10 December 2026: 119. Associated Press (9 December 2026, carried by WSB-TV) reports WHO Director-General Tedros telling the UN Security Council that WHO has verified 119 attacks on health care personnel and facilities since he declared the outbreak a public health emergency of international concern in May 2026; Al Jazeera with AP (10 December 2026) gives the same 119 verified attacks on healthcare personnel and facilities, and Benin Web TV (10 December 2026, French) relays 119 verified attacks on health services nationally since May. The three are one speaker on one occasion plus relays, not independent counts. Placed in the series this extends 76 (OCHA, 8 July) - 81 (WHO, 12 November) - 87 (WHO, 23 November) - 119 (WHO, 9 December), which would imply roughly 32 further verified attacks in about a fortnight; that jump is large enough that a change of inclusion criteria cannot be excluded, since the 119 figure is explicitly dated from the May PHEIC declaration while the 87 figure was reported as since 1 January 2026, and the UN count of 260 attacks on health workers cited by TIME remains unreconciled with all of them. FLAGGED, NOT RESOLVED.",
     "direction": null,
     "confidence": "high"
   },
@@ -5578,7 +5607,9 @@
       "Actualite.cd",
       "Radio Okapi",
       "Arab News (AFP)",
-      "CongoQuotidien"
+      "CongoQuotidien",
+      "WSB-TV (Associated Press)",
+      "Benin Web TV"
     ],
     "source_history": [
       {
@@ -5652,15 +5683,33 @@
         "date_published": "2026-11-20",
         "date_accessed": "2026-11-24",
         "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "WSB-TV (Associated Press)",
+        "source_type": "news_outlet",
+        "url": "https://www.wsbtv.com/news/world/un-health-chief/WNAMV65NLY3O3HECU7VZD7RNWM/",
+        "date_published": "2026-12-09",
+        "date_accessed": "2026-12-15",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Benin Web TV",
+        "source_type": "news_outlet",
+        "url": "https://beninwebtv.bj/ebola-rdc-mabalako-contaminations-doublent-nord-kivu-decembre-2026/",
+        "date_published": "2026-12-10",
+        "date_accessed": "2026-12-15",
+        "language": "fr"
       }
     ],
     "geography": [
       "Democratic Republic of the Congo"
     ],
     "starting_date": null,
-    "end_date": "2026-11-20",
+    "end_date": "2026-12-10",
     "topic": "reporting discrepancy: what share of Ebola deaths is occurring in the community (November 2026)",
-    "finding_description": "FLAGGED, NOT RESOLVED. Associated Press copy carried by ABC News and Medical Xpress (both 15 November 2026) states that about one-third of deaths occur at home or elsewhere in the community, where burials and other procedures often happen without specialist supervision. Al Jazeera (15 November 2026) and L'Economiste Maghrebin (16 November 2026) both report, attributing the figure to Africa CDC, that over 65 percent of deaths occur in the community outside health centres. Actualite.cd (14 November 2026), reporting MSF's 12 November statement, says nearly two-thirds of Ebola deaths reported in the past month occurred in communities rather than treatment centres, while Radio Okapi (13 November 2026) renders the same MSF statement as only 'a significant share' of deaths occurring in communities without prior medical care. The AP figure is roughly half the Africa CDC and MSF figures. The MSF figure is explicitly for the preceding month; the others carry no stated period or denominator, so the gap cannot be reconciled from the reporting. This matters because the community-death share is being used across the same week's coverage as the headline indicator of whether people are reaching care. UPDATE, 18-20 November 2026: the higher figure is now the one repeated. Arab News carrying AFP (18 November 2026) reports, from the WHO press conference, that two-thirds of confirmed deaths occurred outside Ebola treatment centres, and that children account for more than a quarter of confirmed cases and a third of deaths. CongoQuotidien (20 November 2026, French) likewise reports WHO saying deaths in communities account for two-thirds of confirmed deaths, and that contact tracing is below its targets, inferring that many infections are detected too late. These two accounts align with the Africa CDC and MSF figures already recorded and against the roughly one-third figure in Associated Press copy of 15 November 2026. The AP figure has not been corrected or withdrawn in anything located here, so the discrepancy remains flagged rather than resolved; none of the sources states a denominator or a period for the two-thirds figure.",
+    "finding_description": "FLAGGED, NOT RESOLVED. Associated Press copy carried by ABC News and Medical Xpress (both 15 November 2026) states that about one-third of deaths occur at home or elsewhere in the community, where burials and other procedures often happen without specialist supervision. Al Jazeera (15 November 2026) and L'Economiste Maghrebin (16 November 2026) both report, attributing the figure to Africa CDC, that over 65 percent of deaths occur in the community outside health centres. Actualite.cd (14 November 2026), reporting MSF's 12 November statement, says nearly two-thirds of Ebola deaths reported in the past month occurred in communities rather than treatment centres, while Radio Okapi (13 November 2026) renders the same MSF statement as only 'a significant share' of deaths occurring in communities without prior medical care. The AP figure is roughly half the Africa CDC and MSF figures. The MSF figure is explicitly for the preceding month; the others carry no stated period or denominator, so the gap cannot be reconciled from the reporting. This matters because the community-death share is being used across the same week's coverage as the headline indicator of whether people are reaching care. UPDATE, 18-20 November 2026: the higher figure is now the one repeated. Arab News carrying AFP (18 November 2026) reports, from the WHO press conference, that two-thirds of confirmed deaths occurred outside Ebola treatment centres, and that children account for more than a quarter of confirmed cases and a third of deaths. CongoQuotidien (20 November 2026, French) likewise reports WHO saying deaths in communities account for two-thirds of confirmed deaths, and that contact tracing is below its targets, inferring that many infections are detected too late. These two accounts align with the Africa CDC and MSF figures already recorded and against the roughly one-third figure in Associated Press copy of 15 November 2026. The AP figure has not been corrected or withdrawn in anything located here, so the discrepancy remains flagged rather than resolved; none of the sources states a denominator or a period for the two-thirds figure. UPDATE, 9-10 December 2026: the figure settles near, but slightly below, two-thirds. Associated Press (9 December 2026, carried by WSB-TV) reports WHO Director-General Tedros telling the UN Security Council that six in ten deaths occurred outside treatment centres; Benin Web TV (10 December 2026, French) relays the same six-in-ten figure from the same briefing and reports Tedros attributing it to difficulty finding and treating patients in time. Sixty percent is consistent with the 'two-thirds' and 'nearly two-thirds' figures recorded above and remains roughly double the one-third figure in AP copy of 15 November 2026, which has still not been corrected in anything located here. As before, no source states a denominator or a period for the share, and it is not clear whether the six-in-ten figure is cumulative since May or refers to a recent window, so the series cannot be read as a trend. FLAGGED, NOT RESOLVED.",
     "direction": null,
     "confidence": "med"
   },
@@ -5744,7 +5793,8 @@
   {
     "source": [
       "Outlook India",
-      "Al Jazeera (with AFP)"
+      "Al Jazeera (with AFP)",
+      "Latin Times"
     ],
     "source_history": [
       {
@@ -5764,15 +5814,24 @@
         "date_published": "2026-11-28",
         "date_accessed": "2026-12-01",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Latin Times",
+        "source_type": "news_outlet",
+        "url": "https://www.latintimes.com/oxford-bundibugyo-ebola-vaccine-trial-congo-602094",
+        "date_published": "2026-12-02",
+        "date_accessed": "2026-12-15",
+        "language": "en"
       }
     ],
     "geography": [
       "Democratic Republic of the Congo"
     ],
     "starting_date": null,
-    "end_date": "2026-11-28",
+    "end_date": "2026-12-02",
     "topic": "post-trial access: Wellcome warns financing and procurement must be settled before vaccine trial results arrive",
-    "finding_description": "Outlook India (16 November 2026, English) reports Wellcome warning that financing and procurement must be settled before results from the Ebola vaccine trials arrive. The article gives no figures, names no spokesperson, and offers no timeline beyond the early-2027 expectation for trial results reported elsewhere in the same piece. Recorded as a forward-looking funding and procurement signal distinct from the trial science itself; single outlet. UPDATE - 28 November 2026, an advance purchase commitment is now reported. Al Jazeera with AFP (28 November 2026) reports that Gavi signed a purchase commitment the previous week with the Serum Institute of India for 1.5 million doses of the ChAdOx1 BDBV candidate and plans to have hundreds of thousands of doses ready to deploy, contingent on trial success and on approval by WHO and the DR Congo government. Emanuele Capobianco, Gavi's director of global health security, is quoted hoping the ChAdOx1 trials conclude in early 2027 and saying a purchase deal could bring deployment forward by months if the trials succeed. QUALIFIER: single outlet - the 1.5 million dose commitment was not corroborated by any other journalism located on 1 December 2026, no contract value or delivery schedule is reported, and the commitment is explicitly conditional on trial results and regulatory approval.",
+    "finding_description": "Outlook India (16 November 2026, English) reports Wellcome warning that financing and procurement must be settled before results from the Ebola vaccine trials arrive. The article gives no figures, names no spokesperson, and offers no timeline beyond the early-2027 expectation for trial results reported elsewhere in the same piece. Recorded as a forward-looking funding and procurement signal distinct from the trial science itself; single outlet. UPDATE - 28 November 2026, an advance purchase commitment is now reported. Al Jazeera with AFP (28 November 2026) reports that Gavi signed a purchase commitment the previous week with the Serum Institute of India for 1.5 million doses of the ChAdOx1 BDBV candidate and plans to have hundreds of thousands of doses ready to deploy, contingent on trial success and on approval by WHO and the DR Congo government. Emanuele Capobianco, Gavi's director of global health security, is quoted hoping the ChAdOx1 trials conclude in early 2027 and saying a purchase deal could bring deployment forward by months if the trials succeed. QUALIFIER: single outlet - the 1.5 million dose commitment was not corroborated by any other journalism located on 1 December 2026, no contract value or delivery schedule is reported, and the commitment is explicitly conditional on trial results and regulatory approval. CORROBORATION AND NEW DETAIL, 2 December 2026. Latin Times (2 December 2026, by Mateo Moreno) independently reports that Gavi plans to buy up to 1.5 million doses of the Oxford ChAdOx1 BDBV candidate only if it proves safe and effective, and adds a manufacturing detail not previously located: the Serum Institute of India has already made about 620,000 doses. The same piece reports CEPI funding the Tumaini trial and CEPI's Richard Hatchett saying the trial will show whether the new vaccines are safe and effective. This removes the single-outlet qualifier on the 1.5 million dose commitment, but the commitment remains explicitly conditional on trial results and regulatory approval, and no contract value or delivery schedule is reported by either outlet.",
     "direction": null,
     "confidence": "low"
   },
@@ -6583,7 +6642,12 @@
       "ABC News",
       "The Spokesman-Review (Bloomberg)",
       "KT Press",
-      "Arab News (AFP)"
+      "Arab News (AFP)",
+      "The Star Malaysia (Reuters)",
+      "CP24 (Associated Press)",
+      "Al Jazeera",
+      "Times of Oman (Xinhua)",
+      "WSB-TV (Associated Press)"
     ],
     "source_history": [
       {
@@ -6648,15 +6712,78 @@
         "date_published": "2026-12-08",
         "date_accessed": "2026-12-08",
         "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "The Star Malaysia (Reuters)",
+        "source_type": "news_outlet",
+        "url": "https://www.thestar.com.my/news/world/2026/12/11/congo039s-ebola-cases-exceed-13000-as-insecurity-hampers-the-response",
+        "date_published": "2026-12-11",
+        "date_accessed": "2026-12-15",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "CP24 (Associated Press)",
+        "source_type": "news_outlet",
+        "url": "https://www.cp24.com/news/world/2026/12/11/ebola-outbreak-in-congo-tops-13000-confirmed-cases/",
+        "date_published": "2026-12-11",
+        "date_accessed": "2026-12-15",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Al Jazeera",
+        "source_type": "news_outlet",
+        "url": "https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas",
+        "date_published": "2026-12-11",
+        "date_accessed": "2026-12-15",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "MediaCongo",
+        "source_type": "news_outlet",
+        "url": "https://www.mediacongo.net/article-actualite-170547_l_epidemie_d_ebola_depasse_les_13_000_cas_confirmes.html",
+        "date_published": "2026-12-12",
+        "date_accessed": "2026-12-15",
+        "language": "fr"
+      },
+      {
+        "agent": "news",
+        "source": "Times of Oman (Xinhua)",
+        "source_type": "news_outlet",
+        "url": "https://timesofoman.com/article/180050-ebola-outbreak-eases-in-parts-of-dr-congo-but-insecurity-threatens-containment",
+        "date_published": "2026-12-07",
+        "date_accessed": "2026-12-15",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Al Jazeera",
+        "source_type": "news_outlet",
+        "url": "https://www.aljazeera.com/news/2026/12/8/ebola-outbreak-set-to-worsen-in-drc-amid-ongoing-clashes-who-warns",
+        "date_published": "2026-12-08",
+        "date_accessed": "2026-12-15",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "WSB-TV (Associated Press)",
+        "source_type": "news_outlet",
+        "url": "https://www.wsbtv.com/news/world/un-health-chief/WNAMV65NLY3O3HECU7VZD7RNWM/",
+        "date_published": "2026-12-09",
+        "date_accessed": "2026-12-15",
+        "language": "en"
       }
     ],
     "geography": [
       "Democratic Republic of the Congo"
     ],
     "starting_date": "2026-12-02",
-    "end_date": "2026-12-08",
+    "end_date": "2026-12-12",
     "topic": "reporting discrepancy: national tolls circulating simultaneously in the first week of December span roughly two weeks of reporting lag, mostly unflagged",
-    "finding_description": "In the first eight days of December 2026, outlets published materially different national tolls on the same days without, in most cases, flagging that the figures had different cut-off dates. Radio Okapi (2 December 2026, citing ONU Info and WHO figures published the previous day) gives 12,254 cases, 6,025 deaths and 3,387 recoveries with a case-fatality rate close to 50 percent; CongoQuotidien (6 December 2026) still carries the same 12,254 and 6,025 four days later, attributed to Congolese health authorities as relayed by WHO; MediaCongo (4 December 2026) gives 12,484 confirmed cases, 6,162 deaths and 3,474 recoveries as of 1 December; KT Press (6 December 2026), relaying an Africa CDC briefing of 3 December, gives about 12,400 cases and more than 6,100 deaths; ABC News (7 December 2026) gives 12,617 confirmed cases and 6,258 deaths as of 3 December attributed to the Congolese ministry of communication and media, with at least 1,117 patients in isolation or hospitalised; The Spokesman-Review carrying Bloomberg (7 December 2026) gives 12,668 confirmed infections and 6,289 deaths across 69 health zones in eight provinces from the situation report published on the Saturday; and Arab News carrying AFP (8 December 2026) still cites more than 6,000 deaths out of 12,254 cases. FLAGGED, NOT RESOLVED: the spread between the lowest and highest cumulative death figure in simultaneous early-December coverage is more than 260, almost entirely explained by stale republication of a late-November cut-off rather than by genuine disagreement, but readers and downstream users are generally not told which cut-off applies. This record covers the discrepancy only; the raw tallies themselves belong to the situation-report extractors. A separate, materially different discrepancy for the second half of November is recorded above.",
+    "finding_description": "In the first eight days of December 2026, outlets published materially different national tolls on the same days without, in most cases, flagging that the figures had different cut-off dates. Radio Okapi (2 December 2026, citing ONU Info and WHO figures published the previous day) gives 12,254 cases, 6,025 deaths and 3,387 recoveries with a case-fatality rate close to 50 percent; CongoQuotidien (6 December 2026) still carries the same 12,254 and 6,025 four days later, attributed to Congolese health authorities as relayed by WHO; MediaCongo (4 December 2026) gives 12,484 confirmed cases, 6,162 deaths and 3,474 recoveries as of 1 December; KT Press (6 December 2026), relaying an Africa CDC briefing of 3 December, gives about 12,400 cases and more than 6,100 deaths; ABC News (7 December 2026) gives 12,617 confirmed cases and 6,258 deaths as of 3 December attributed to the Congolese ministry of communication and media, with at least 1,117 patients in isolation or hospitalised; The Spokesman-Review carrying Bloomberg (7 December 2026) gives 12,668 confirmed infections and 6,289 deaths across 69 health zones in eight provinces from the situation report published on the Saturday; and Arab News carrying AFP (8 December 2026) still cites more than 6,000 deaths out of 12,254 cases. FLAGGED, NOT RESOLVED: the spread between the lowest and highest cumulative death figure in simultaneous early-December coverage is more than 260, almost entirely explained by stale republication of a late-November cut-off rather than by genuine disagreement, but readers and downstream users are generally not told which cut-off applies. This record covers the discrepancy only; the raw tallies themselves belong to the situation-report extractors. A separate, materially different discrepancy for the second half of November is recorded above. SECOND WEEK OF DECEMBER 2026 - convergence on one tally, but still with inconsistent cut-off attribution and an official speaker several days behind. Reuters (10 December 2026, Dakar dateline, carried by The Star of Malaysia on 11 December), Associated Press (via CP24, 11 December 2026), Al Jazeera (11 December 2026) and MediaCongo (12 December 2026, French) all carry the same pair of numbers, 13,037 confirmed cases and 6,495 deaths, but attribute them to different releases: Reuters to government data of Thursday 10 December, AP to government data released Friday 11 December, Al Jazeera to data released overnight on the Friday, MediaCongo to data reported overnight from Thursday to Friday. Behind that, three different cut-offs were circulating in the same week: Al Jazeera with Reuters (8 December) gives 12,550 cases and 6,209 deaths as of 2 December with a crude case-fatality rate of 49.5 percent; Times of Oman carrying Xinhua (7 December) gives 12,668 confirmed cases and 6,289 deaths as of Friday 4 December with a case-fatality rate of 49.6 percent; and Associated Press (9 December) reports the WHO Director-General telling the UN Security Council that Congo had more than 12,700 confirmed cases, over 6,300 deaths and about 3,600 recoveries across eight provinces - a tally roughly 300 cases and 190 deaths below the ministry figure published 24 to 48 hours later. FLAGGED, NOT RESOLVED: the headline numbers now agree across the wires, so the remaining discrepancy is one of dating and of institutional lag rather than of substance, but a reader comparing the WHO chief's Security Council figures with the ministry tally two days later would see an apparent jump that is an artefact of the cut-off. This record covers the discrepancy only; the raw tallies belong to the situation-report extractors.",
     "direction": null,
     "confidence": "high"
   },
@@ -6735,5 +6862,107 @@
     "finding_description": "Political and information-environment development, distinct from the acceptance effect of the individual claims. Balobaki Check (4 December 2026, French, the fact-checking project of Centre Koyekola, by-lined to six journalists) publishes an investigation concluding that six public accounts on X, which it describes as coordinated and mostly aligned with pro-AFC/M23 or pro-Kigali positions, are systematically using the 17th Ebola outbreak to attack the Congolese government's legitimacy and competence and, in at least one case, to present AFC/M23's management of the areas it occupies as superior. The outlet situates this in the eastern security crisis, in which it says AFC/M23 rebels hold towns with Rwandan support, and argues the campaigns exploit pre-existing institutional weaknesses and the conflict to advance political agendas, with local rumours picked up, reformulated and amplified on X until they go viral. One account is described as carrying a Rwandan flag on its profile and another as a pro-Kigali account created in July 2022. Balobaki Check says it contacted the accounts about their motives and received no reply. The piece also cites a researcher at a Congolese think tank arguing that community resistance has social, security and political roots, and an analyst warning that the resulting distrust could translate into violence against health workers. FORECAST-RELEVANT POINT: this is the first documentation in this file of the outbreak being folded into the conflict's information war as an organised activity rather than as diffuse rumour, which means misinformation volume in this outbreak is partly a function of the armed conflict's political cycle and need not fall when health communication improves. QUALIFIERS: a single fact-checking outlet; the attribution of coordination rests on the outlet's own analysis; no follower, view or engagement figures are given, so reach is not established; the specific posts examined date from mid-to-late May 2026, so the December publication documents the structure of the campaign rather than current activity levels. Accounts are not named here. The circulating claims themselves and their acceptance effect are recorded separately in acceptance_summary.json.",
     "direction": null,
     "confidence": "med"
+  },
+  {
+    "source": [
+      "WSB-TV (Associated Press)",
+      "Al Jazeera",
+      "MediaCongo"
+    ],
+    "source_history": [
+      {
+        "agent": "news",
+        "source": "WSB-TV (Associated Press)",
+        "source_type": "news_outlet",
+        "url": "https://www.wsbtv.com/news/world/un-health-chief/WNAMV65NLY3O3HECU7VZD7RNWM/",
+        "date_published": "2026-12-09",
+        "date_accessed": "2026-12-15",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "Al Jazeera",
+        "source_type": "news_outlet",
+        "url": "https://aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak",
+        "date_published": "2026-12-10",
+        "date_accessed": "2026-12-15",
+        "language": "en"
+      },
+      {
+        "agent": "news",
+        "source": "MediaCongo",
+        "source_type": "news_outlet",
+        "url": "https://www.mediacongo.net/article-actualite-170547_l_epidemie_d_ebola_depasse_les_13_000_cas_confirmes.html",
+        "date_published": "2026-12-12",
+        "date_accessed": "2026-12-15",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "North Kivu"
+    ],
+    "starting_date": "2026-12-09",
+    "end_date": "2026-12-12",
+    "topic": "diplomacy: WHO chief asks the UN Security Council for a humanitarian truce of at least six months, with the MONUSCO mandate expiring 20 December 2026",
+    "finding_description": "Associated Press (9 December 2026, by Edith M. Lederer, carried by WSB-TV) reports that WHO Director-General Tedros Adhanom Ghebreyesus urged the UN Security Council that day to demand a truce of at least six months among all parties in all provinces of eastern DR Congo, so that health and humanitarian workers have safe access; he said the greatest obstacle is insecurity rather than money or vaccines, and cited the Council's 2020 COVID-19 resolution demanding a 90-day humanitarian pause while adding that 90 days is nowhere near enough. Per AP, the mandate of the UN peacekeeping mission MONUSCO expires on 20 December 2026 and a renewal resolution could include a demand for a truce of at least six months if the Council's 15 members agree; UN special envoy James Swan called the situation deeply concerning, said military activity is worsening humanitarian suffering, urged a cessation of hostilities, and said diplomatic efforts by the African Union, Qatar and the United States have not yet produced one. Al Jazeera with AP (10 December 2026) reports the same request, describing a virtual briefing from Geneva and a proposed six-month 'humanitarian truce' to let medical supplies through and protect health workers, and notes a UN human rights body warning on the Monday about displacement from renewed fighting between Congolese forces and M23, aligned with the Front for the Reformation of the Nation. MediaCongo (12 December 2026, French) separately reports the WHO chief calling for a six-month humanitarian truce. QUALIFIERS: as reported this is a request, not a decision - no outlet reports that the Council has voted, that any text containing a truce demand has been tabled, or that any armed party has responded; the 20 December mandate deadline is the near-term test. Recorded as diplomacy; the underlying violence, displacement and attack counts are recorded separately.",
+    "direction": null,
+    "confidence": "high"
+  },
+  {
+    "source": [
+      "MediaCongo (public comment-enabled news page)"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "MediaCongo (public comment-enabled news page)",
+        "source_type": "social_media",
+        "url": "https://www.mediacongo.net/article-actualite-170588_ebola_des_organisations_de_jeunes_decretent_une_journee_ville_morte_a_beni_pour_denoncer_la_gestion_de_la_riposte.html",
+        "date_published": "2026-12-13",
+        "date_accessed": "2026-12-15",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "North Kivu",
+      "Beni"
+    ],
+    "starting_date": null,
+    "end_date": "2026-12-13",
+    "topic": "governance: Beni youth organisations demand an audit of response funds and the removal of the provincial response coordinator, and raise an equity grievance over a foreign doctor's medical evacuation",
+    "finding_description": "Political and accountability development, distinct from the acceptance effect of the protest itself. MediaCongo (13 December 2026, French, credited to Diddy Mastaki and Africa-info.cd/MCP) reports that two youth organisations in Beni, North Kivu - 'Mazungumuzo RDC' and the Club des amis de 'Lundi mechant' - set out three demands alongside their call for a shutdown on 16 December: the replacement of several health officials, an audit of the resources mobilised for the Ebola response, and the departure of Prisca Lwanda, the official in charge of the response at the provincial government level. Their stated grievances are dysfunctions in the response and a lack of transparency in the management of its resources. They also raise an access-equity argument, contrasting the urgent evacuation of an infected foreign doctor to a Western country for treatment with the difficulties they say local people face in obtaining care. The outlet states that these remain the organisers' assertions and require clarification from the officials concerned. QUALIFIERS: single outlet; the evacuation referred to is not dated, located or otherwise detailed in the article and is not independently corroborated here; no response from the named official or from the provincial government is reported. This is the second demand for an audit of Ebola response funds recorded in this file (an earlier dispute concerned awareness envelopes paid to MPs' caucuses).",
+    "direction": null,
+    "confidence": "low"
+  },
+  {
+    "source": [
+      "Radio Moto (community radio, Butembo-Beni)"
+    ],
+    "source_history": [
+      {
+        "agent": "social",
+        "source": "Radio Moto (community radio, Butembo-Beni)",
+        "source_type": "social_media",
+        "url": "https://www.radiomoto.net/2026/12/14/rdc-tshisekedi-insiste-sur-le-renforcement-des-efforts-de-riposte-pour-eradiquer-ebola/",
+        "date_published": "2026-12-14",
+        "date_accessed": "2026-12-15",
+        "language": "fr"
+      }
+    ],
+    "geography": [
+      "Democratic Republic of the Congo",
+      "Ituri",
+      "North Kivu",
+      "Bunia"
+    ],
+    "starting_date": "2026-12-14",
+    "end_date": "2026-12-14",
+    "topic": "governance: the president puts Ebola in his state-of-the-nation address to Congress and calls for intensified response (14 December 2026)",
+    "finding_description": "Radio Moto Butembo-Beni (14 December 2026, French, newsroom copy credited to Elvine Malimbo) reports that President Felix-Antoine Tshisekedi devoted part of his state-of-the-nation address before Parliament meeting in Congress on Monday 14 December 2026 to the Bundibugyo Ebola outbreak, saying the response must 'maintain heightened vigilance and intensify response efforts'. Per the outlet he said Ituri and North Kivu account for over 94% of recorded cases, described as encouraging the fact that 19 health zones have recorded no new confirmed case for at least 42 days, said 272 frontline health workers have been infected, and noted that clinical trials of candidate vaccines against the Bundibugyo virus have been launched in Bunia. He paid tribute to health workers and expressed sympathy for affected families, and said the government and partners are strengthening surveillance, diagnosis and patient care. No funding amounts or new commitments are reported. QUALIFIERS: single outlet; the epidemiological and trial figures are the president's own statements as relayed, are report-extractor material, and are recorded here only as part of the political event; the address contains no new operational measure and says nothing about community acceptance or engagement. Forecast relevance is as a signal of national political attention, coming two days before a shutdown protest against response management was called in Beni.",
+    "direction": null,
+    "confidence": "low"
   }
 ]
