@@ -1,0 +1,1824 @@
+{
+ "anchor": "2026-12-18",
+ "n_scored": 84,
+ "summary": [
+  {
+   "label": "all",
+   "n": 84,
+   "mean_pct": 64.7,
+   "median_pct": 70.6,
+   "cov90": 0.94,
+   "median_ratio": 1.108
+  },
+  {
+   "label": "cases",
+   "n": 42,
+   "mean_pct": 62.5,
+   "median_pct": 71.2,
+   "cov90": 1.0,
+   "median_ratio": 1.093
+  },
+  {
+   "label": "deaths",
+   "n": 42,
+   "mean_pct": 67.0,
+   "median_pct": 70.6,
+   "cov90": 0.881,
+   "median_ratio": 1.111
+  },
+  {
+   "label": "+1",
+   "n": 24,
+   "mean_pct": 66.3,
+   "median_pct": 70.0,
+   "cov90": 0.917,
+   "median_ratio": 1.063
+  },
+  {
+   "label": "+2",
+   "n": 22,
+   "mean_pct": 63.4,
+   "median_pct": 69.2,
+   "cov90": 0.955,
+   "median_ratio": 1.105
+  },
+  {
+   "label": "+3",
+   "n": 20,
+   "mean_pct": 65.1,
+   "median_pct": 75.4,
+   "cov90": 0.95,
+   "median_ratio": 1.14
+  },
+  {
+   "label": "+4",
+   "n": 18,
+   "mean_pct": 63.8,
+   "median_pct": 70.6,
+   "cov90": 0.944,
+   "median_ratio": 1.156
+  }
+ ],
+ "by_round": [
+  {
+   "label": "2026-09-29",
+   "n": 8,
+   "mean_pct": 90.0,
+   "median_pct": 91.2,
+   "cov90": 0.875,
+   "median_ratio": 1.348
+  },
+  {
+   "label": "2026-10-06",
+   "n": 16,
+   "mean_pct": 81.7,
+   "median_pct": 82.1,
+   "cov90": 0.938,
+   "median_ratio": 1.272
+  },
+  {
+   "label": "2026-10-13",
+   "n": 8,
+   "mean_pct": 78.4,
+   "median_pct": 77.2,
+   "cov90": 0.875,
+   "median_ratio": 1.164
+  },
+  {
+   "label": "2026-10-20",
+   "n": 8,
+   "mean_pct": 59.0,
+   "median_pct": 65.0,
+   "cov90": 0.875,
+   "median_ratio": 1.063
+  },
+  {
+   "label": "2026-10-27",
+   "n": 8,
+   "mean_pct": 25.6,
+   "median_pct": 20.9,
+   "cov90": 1.0,
+   "median_ratio": 0.851
+  },
+  {
+   "label": "2026-11-03",
+   "n": 8,
+   "mean_pct": 23.6,
+   "median_pct": 23.6,
+   "cov90": 1.0,
+   "median_ratio": 0.892
+  },
+  {
+   "label": "2026-11-10",
+   "n": 8,
+   "mean_pct": 69.8,
+   "median_pct": 74.7,
+   "cov90": 1.0,
+   "median_ratio": 1.132
+  },
+  {
+   "label": "2026-11-17",
+   "n": 8,
+   "mean_pct": 66.5,
+   "median_pct": 69.4,
+   "cov90": 1.0,
+   "median_ratio": 1.093
+  },
+  {
+   "label": "2026-11-24",
+   "n": 6,
+   "mean_pct": 74.0,
+   "median_pct": 75.4,
+   "cov90": 1.0,
+   "median_ratio": 1.113
+  },
+  {
+   "label": "2026-12-01",
+   "n": 4,
+   "mean_pct": 64.8,
+   "median_pct": 65.0,
+   "cov90": 0.75,
+   "median_ratio": 1.059
+  },
+  {
+   "label": "2026-12-08",
+   "n": 2,
+   "mean_pct": 62.0,
+   "median_pct": 62.0,
+   "cov90": 1.0,
+   "median_ratio": 1.038
+  }
+ ],
+ "calibration_all": {
+  "cases": {
+   "rounds": [
+    "2026-09-29",
+    "2026-10-06",
+    "2026-10-13",
+    "2026-10-20",
+    "2026-10-27",
+    "2026-11-03",
+    "2026-11-10",
+    "2026-11-17",
+    "2026-11-24",
+    "2026-12-01",
+    "2026-12-08"
+   ],
+   "intercepts": [
+    0.2963,
+    0.2083,
+    0.137,
+    -0.0387,
+    -0.1309,
+    -0.1113,
+    0.0685,
+    0.038,
+    0.0645,
+    -0.0109,
+    0.0324
+   ],
+   "b_per_week": 0.00498
+  },
+  "deaths": {
+   "rounds": [
+    "2026-09-29",
+    "2026-10-06",
+    "2026-10-13",
+    "2026-10-20",
+    "2026-10-27",
+    "2026-11-03",
+    "2026-11-10",
+    "2026-11-17",
+    "2026-11-24",
+    "2026-12-01",
+    "2026-12-08"
+   ],
+   "intercepts": [
+    0.2528,
+    0.1276,
+    0.1078,
+    0.0462,
+    -0.218,
+    -0.2201,
+    0.074,
+    0.0494,
+    0.0962,
+    0.114,
+    0.0149
+   ],
+   "b_per_week": 0.03868
+  }
+ },
+ "calibration_post_1027": {
+  "cases": {
+   "rounds": [
+    "2026-10-27",
+    "2026-11-03",
+    "2026-11-10",
+    "2026-11-17",
+    "2026-11-24",
+    "2026-12-01",
+    "2026-12-08"
+   ],
+   "intercepts": [
+    -0.0951,
+    -0.0755,
+    0.1043,
+    0.0738,
+    0.0932,
+    0.0052,
+    0.0423
+   ],
+   "b_per_week": -0.01229
+  },
+  "deaths": {
+   "rounds": [
+    "2026-10-27",
+    "2026-11-03",
+    "2026-11-10",
+    "2026-11-17",
+    "2026-11-24",
+    "2026-12-01",
+    "2026-12-08"
+   ],
+   "intercepts": [
+    -0.1976,
+    -0.1996,
+    0.0944,
+    0.0698,
+    0.1126,
+    0.1231,
+    0.0205
+   ],
+   "b_per_week": 0.02882
+  }
+ },
+ "scored": [
+  {
+   "round": "2026-09-29",
+   "metric": "cases",
+   "horizon": 1,
+   "window": [
+    "2026-09-26",
+    "2026-10-04"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 536.0,
+   "anchor_date": "2026-09-26",
+   "observed_scaled": 536.0,
+   "median": 440.0,
+   "ratio": 1.218,
+   "pct": 89.3,
+   "in90": true
+  },
+  {
+   "round": "2026-09-29",
+   "metric": "cases",
+   "horizon": 2,
+   "window": [
+    "2026-10-04",
+    "2026-10-11"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 463.0,
+   "anchor_date": "2026-09-26",
+   "observed_scaled": 463.0,
+   "median": 362.0,
+   "ratio": 1.279,
+   "pct": 88.6,
+   "in90": true
+  },
+  {
+   "round": "2026-09-29",
+   "metric": "cases",
+   "horizon": 3,
+   "window": [
+    "2026-10-11",
+    "2026-10-18"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 486.0,
+   "anchor_date": "2026-09-26",
+   "observed_scaled": 486.0,
+   "median": 344.0,
+   "ratio": 1.413,
+   "pct": 92.2,
+   "in90": true
+  },
+  {
+   "round": "2026-09-29",
+   "metric": "cases",
+   "horizon": 4,
+   "window": [
+    "2026-10-18",
+    "2026-10-25"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 508.0,
+   "anchor_date": "2026-09-26",
+   "observed_scaled": 508.0,
+   "median": 328.0,
+   "ratio": 1.549,
+   "pct": 93.9,
+   "in90": true
+  },
+  {
+   "round": "2026-09-29",
+   "metric": "deaths",
+   "horizon": 1,
+   "window": [
+    "2026-09-26",
+    "2026-10-04"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 247.0,
+   "anchor_date": "2026-09-26",
+   "observed_scaled": 247.0,
+   "median": 215.0,
+   "ratio": 1.149,
+   "pct": 78.6,
+   "in90": true
+  },
+  {
+   "round": "2026-09-29",
+   "metric": "deaths",
+   "horizon": 2,
+   "window": [
+    "2026-10-04",
+    "2026-10-11"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 233.0,
+   "anchor_date": "2026-09-26",
+   "observed_scaled": 233.0,
+   "median": 174.0,
+   "ratio": 1.339,
+   "pct": 91.2,
+   "in90": true
+  },
+  {
+   "round": "2026-09-29",
+   "metric": "deaths",
+   "horizon": 3,
+   "window": [
+    "2026-10-11",
+    "2026-10-18"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 221.0,
+   "anchor_date": "2026-09-26",
+   "observed_scaled": 221.0,
+   "median": 164.0,
+   "ratio": 1.348,
+   "pct": 88.1,
+   "in90": true
+  },
+  {
+   "round": "2026-09-29",
+   "metric": "deaths",
+   "horizon": 4,
+   "window": [
+    "2026-10-18",
+    "2026-10-25"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 285.0,
+   "anchor_date": "2026-09-26",
+   "observed_scaled": 285.0,
+   "median": 156.0,
+   "ratio": 1.827,
+   "pct": 97.9,
+   "in90": false
+  },
+  {
+   "round": "2026-10-06",
+   "metric": "cases",
+   "horizon": 1,
+   "window": [
+    "2026-10-02",
+    "2026-10-11"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 624.0,
+   "anchor_date": "2026-10-02",
+   "observed_scaled": 624.0,
+   "median": 540.0,
+   "ratio": 1.156,
+   "pct": 82.1,
+   "in90": true
+  },
+  {
+   "round": "2026-10-06",
+   "metric": "cases",
+   "horizon": 2,
+   "window": [
+    "2026-10-11",
+    "2026-10-18"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 486.0,
+   "anchor_date": "2026-10-02",
+   "observed_scaled": 486.0,
+   "median": 398.0,
+   "ratio": 1.221,
+   "pct": 84.4,
+   "in90": true
+  },
+  {
+   "round": "2026-10-06",
+   "metric": "cases",
+   "horizon": 3,
+   "window": [
+    "2026-10-18",
+    "2026-10-25"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 508.0,
+   "anchor_date": "2026-10-02",
+   "observed_scaled": 508.0,
+   "median": 380.0,
+   "ratio": 1.337,
+   "pct": 88.8,
+   "in90": true
+  },
+  {
+   "round": "2026-10-06",
+   "metric": "cases",
+   "horizon": 4,
+   "window": [
+    "2026-10-25",
+    "2026-11-01"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 472.0,
+   "anchor_date": "2026-10-02",
+   "observed_scaled": 472.0,
+   "median": 366.0,
+   "ratio": 1.29,
+   "pct": 81.6,
+   "in90": true
+  },
+  {
+   "round": "2026-10-06",
+   "metric": "deaths",
+   "horizon": 1,
+   "window": [
+    "2026-10-02",
+    "2026-10-11"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 301.0,
+   "anchor_date": "2026-10-02",
+   "observed_scaled": 301.0,
+   "median": 279.0,
+   "ratio": 1.079,
+   "pct": 70.0,
+   "in90": true
+  },
+  {
+   "round": "2026-10-06",
+   "metric": "deaths",
+   "horizon": 2,
+   "window": [
+    "2026-10-11",
+    "2026-10-18"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 221.0,
+   "anchor_date": "2026-10-02",
+   "observed_scaled": 221.0,
+   "median": 200.0,
+   "ratio": 1.105,
+   "pct": 67.9,
+   "in90": true
+  },
+  {
+   "round": "2026-10-06",
+   "metric": "deaths",
+   "horizon": 3,
+   "window": [
+    "2026-10-18",
+    "2026-10-25"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 285.0,
+   "anchor_date": "2026-10-02",
+   "observed_scaled": 285.0,
+   "median": 192.0,
+   "ratio": 1.484,
+   "pct": 95.1,
+   "in90": false
+  },
+  {
+   "round": "2026-10-06",
+   "metric": "deaths",
+   "horizon": 4,
+   "window": [
+    "2026-10-25",
+    "2026-11-01"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 239.0,
+   "anchor_date": "2026-10-02",
+   "observed_scaled": 239.0,
+   "median": 184.0,
+   "ratio": 1.299,
+   "pct": 81.9,
+   "in90": true
+  },
+  {
+   "round": "2026-10-06",
+   "metric": "cases",
+   "horizon": 1,
+   "window": [
+    "2026-10-02",
+    "2026-10-11"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 624.0,
+   "anchor_date": "2026-10-02",
+   "observed_scaled": 624.0,
+   "median": 539.0,
+   "ratio": 1.158,
+   "pct": 83.3,
+   "in90": true
+  },
+  {
+   "round": "2026-10-06",
+   "metric": "cases",
+   "horizon": 2,
+   "window": [
+    "2026-10-11",
+    "2026-10-18"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 486.0,
+   "anchor_date": "2026-10-02",
+   "observed_scaled": 486.0,
+   "median": 399.0,
+   "ratio": 1.218,
+   "pct": 84.2,
+   "in90": true
+  },
+  {
+   "round": "2026-10-06",
+   "metric": "cases",
+   "horizon": 3,
+   "window": [
+    "2026-10-18",
+    "2026-10-25"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 508.0,
+   "anchor_date": "2026-10-02",
+   "observed_scaled": 508.0,
+   "median": 384.0,
+   "ratio": 1.323,
+   "pct": 88.0,
+   "in90": true
+  },
+  {
+   "round": "2026-10-06",
+   "metric": "cases",
+   "horizon": 4,
+   "window": [
+    "2026-10-25",
+    "2026-11-01"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 472.0,
+   "anchor_date": "2026-10-02",
+   "observed_scaled": 472.0,
+   "median": 371.0,
+   "ratio": 1.272,
+   "pct": 80.7,
+   "in90": true
+  },
+  {
+   "round": "2026-10-06",
+   "metric": "deaths",
+   "horizon": 1,
+   "window": [
+    "2026-10-02",
+    "2026-10-11"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 301.0,
+   "anchor_date": "2026-10-02",
+   "observed_scaled": 301.0,
+   "median": 269.0,
+   "ratio": 1.119,
+   "pct": 75.6,
+   "in90": true
+  },
+  {
+   "round": "2026-10-06",
+   "metric": "deaths",
+   "horizon": 2,
+   "window": [
+    "2026-10-11",
+    "2026-10-18"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 221.0,
+   "anchor_date": "2026-10-02",
+   "observed_scaled": 221.0,
+   "median": 199.0,
+   "ratio": 1.111,
+   "pct": 69.2,
+   "in90": true
+  },
+  {
+   "round": "2026-10-06",
+   "metric": "deaths",
+   "horizon": 3,
+   "window": [
+    "2026-10-18",
+    "2026-10-25"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 285.0,
+   "anchor_date": "2026-10-02",
+   "observed_scaled": 285.0,
+   "median": 192.0,
+   "ratio": 1.484,
+   "pct": 94.4,
+   "in90": true
+  },
+  {
+   "round": "2026-10-06",
+   "metric": "deaths",
+   "horizon": 4,
+   "window": [
+    "2026-10-25",
+    "2026-11-01"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 239.0,
+   "anchor_date": "2026-10-02",
+   "observed_scaled": 239.0,
+   "median": 186.0,
+   "ratio": 1.285,
+   "pct": 80.7,
+   "in90": true
+  },
+  {
+   "round": "2026-10-13",
+   "metric": "cases",
+   "horizon": 1,
+   "window": [
+    "2026-10-10",
+    "2026-10-18"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 574.0,
+   "anchor_date": "2026-10-10",
+   "observed_scaled": 574.0,
+   "median": 493.0,
+   "ratio": 1.164,
+   "pct": 84.7,
+   "in90": true
+  },
+  {
+   "round": "2026-10-13",
+   "metric": "cases",
+   "horizon": 2,
+   "window": [
+    "2026-10-18",
+    "2026-10-25"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 508.0,
+   "anchor_date": "2026-10-10",
+   "observed_scaled": 508.0,
+   "median": 423.0,
+   "ratio": 1.201,
+   "pct": 83.2,
+   "in90": true
+  },
+  {
+   "round": "2026-10-13",
+   "metric": "cases",
+   "horizon": 3,
+   "window": [
+    "2026-10-25",
+    "2026-11-01"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 472.0,
+   "anchor_date": "2026-10-10",
+   "observed_scaled": 472.0,
+   "median": 414.0,
+   "ratio": 1.14,
+   "pct": 72.1,
+   "in90": true
+  },
+  {
+   "round": "2026-10-13",
+   "metric": "cases",
+   "horizon": 4,
+   "window": [
+    "2026-11-01",
+    "2026-11-08"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 458.0,
+   "anchor_date": "2026-10-10",
+   "observed_scaled": 458.0,
+   "median": 405.0,
+   "ratio": 1.131,
+   "pct": 67.6,
+   "in90": true
+  },
+  {
+   "round": "2026-10-13",
+   "metric": "deaths",
+   "horizon": 1,
+   "window": [
+    "2026-10-10",
+    "2026-10-18"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 266.0,
+   "anchor_date": "2026-10-10",
+   "observed_scaled": 266.0,
+   "median": 240.0,
+   "ratio": 1.108,
+   "pct": 76.7,
+   "in90": true
+  },
+  {
+   "round": "2026-10-13",
+   "metric": "deaths",
+   "horizon": 2,
+   "window": [
+    "2026-10-18",
+    "2026-10-25"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 285.0,
+   "anchor_date": "2026-10-10",
+   "observed_scaled": 285.0,
+   "median": 205.0,
+   "ratio": 1.39,
+   "pct": 95.1,
+   "in90": false
+  },
+  {
+   "round": "2026-10-13",
+   "metric": "deaths",
+   "horizon": 3,
+   "window": [
+    "2026-10-25",
+    "2026-11-01"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 239.0,
+   "anchor_date": "2026-10-10",
+   "observed_scaled": 239.0,
+   "median": 201.0,
+   "ratio": 1.189,
+   "pct": 77.2,
+   "in90": true
+  },
+  {
+   "round": "2026-10-13",
+   "metric": "deaths",
+   "horizon": 4,
+   "window": [
+    "2026-11-01",
+    "2026-11-08"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 228.0,
+   "anchor_date": "2026-10-10",
+   "observed_scaled": 228.0,
+   "median": 197.0,
+   "ratio": 1.157,
+   "pct": 70.6,
+   "in90": true
+  },
+  {
+   "round": "2026-10-20",
+   "metric": "cases",
+   "horizon": 1,
+   "window": [
+    "2026-10-18",
+    "2026-10-25"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 508.0,
+   "anchor_date": "2026-10-18",
+   "observed_scaled": 508.0,
+   "median": 478.0,
+   "ratio": 1.063,
+   "pct": 71.2,
+   "in90": true
+  },
+  {
+   "round": "2026-10-20",
+   "metric": "cases",
+   "horizon": 2,
+   "window": [
+    "2026-10-25",
+    "2026-11-01"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 472.0,
+   "anchor_date": "2026-10-18",
+   "observed_scaled": 472.0,
+   "median": 490.0,
+   "ratio": 0.963,
+   "pct": 39.4,
+   "in90": true
+  },
+  {
+   "round": "2026-10-20",
+   "metric": "cases",
+   "horizon": 3,
+   "window": [
+    "2026-11-01",
+    "2026-11-08"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 458.0,
+   "anchor_date": "2026-10-18",
+   "observed_scaled": 458.0,
+   "median": 482.0,
+   "ratio": 0.95,
+   "pct": 38.5,
+   "in90": true
+  },
+  {
+   "round": "2026-10-20",
+   "metric": "cases",
+   "horizon": 4,
+   "window": [
+    "2026-11-08",
+    "2026-11-15"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 442.0,
+   "anchor_date": "2026-10-18",
+   "observed_scaled": 442.0,
+   "median": 483.0,
+   "ratio": 0.915,
+   "pct": 34.6,
+   "in90": true
+  },
+  {
+   "round": "2026-10-20",
+   "metric": "deaths",
+   "horizon": 1,
+   "window": [
+    "2026-10-18",
+    "2026-10-25"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 285.0,
+   "anchor_date": "2026-10-18",
+   "observed_scaled": 285.0,
+   "median": 218.0,
+   "ratio": 1.307,
+   "pct": 96.4,
+   "in90": false
+  },
+  {
+   "round": "2026-10-20",
+   "metric": "deaths",
+   "horizon": 2,
+   "window": [
+    "2026-10-25",
+    "2026-11-01"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 239.0,
+   "anchor_date": "2026-10-18",
+   "observed_scaled": 239.0,
+   "median": 222.0,
+   "ratio": 1.077,
+   "pct": 68.0,
+   "in90": true
+  },
+  {
+   "round": "2026-10-20",
+   "metric": "deaths",
+   "horizon": 3,
+   "window": [
+    "2026-11-01",
+    "2026-11-08"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 228.0,
+   "anchor_date": "2026-10-18",
+   "observed_scaled": 228.0,
+   "median": 218.0,
+   "ratio": 1.046,
+   "pct": 59.2,
+   "in90": true
+  },
+  {
+   "round": "2026-10-20",
+   "metric": "deaths",
+   "horizon": 4,
+   "window": [
+    "2026-11-08",
+    "2026-11-15"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 239.0,
+   "anchor_date": "2026-10-18",
+   "observed_scaled": 239.0,
+   "median": 217.0,
+   "ratio": 1.101,
+   "pct": 65.0,
+   "in90": true
+  },
+  {
+   "round": "2026-10-27",
+   "metric": "cases",
+   "horizon": 1,
+   "window": [
+    "2026-10-24",
+    "2026-11-01"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 568.0,
+   "anchor_date": "2026-10-24",
+   "observed_scaled": 568.0,
+   "median": 556.0,
+   "ratio": 1.022,
+   "pct": 58.1,
+   "in90": true
+  },
+  {
+   "round": "2026-10-27",
+   "metric": "cases",
+   "horizon": 2,
+   "window": [
+    "2026-11-01",
+    "2026-11-08"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 458.0,
+   "anchor_date": "2026-10-24",
+   "observed_scaled": 458.0,
+   "median": 514.0,
+   "ratio": 0.891,
+   "pct": 20.9,
+   "in90": true
+  },
+  {
+   "round": "2026-10-27",
+   "metric": "cases",
+   "horizon": 3,
+   "window": [
+    "2026-11-08",
+    "2026-11-15"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 442.0,
+   "anchor_date": "2026-10-24",
+   "observed_scaled": 442.0,
+   "median": 540.0,
+   "ratio": 0.819,
+   "pct": 12.9,
+   "in90": true
+  },
+  {
+   "round": "2026-10-27",
+   "metric": "cases",
+   "horizon": 4,
+   "window": [
+    "2026-11-15",
+    "2026-11-22"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 454.0,
+   "anchor_date": "2026-10-24",
+   "observed_scaled": 454.0,
+   "median": 548.0,
+   "ratio": 0.828,
+   "pct": 18.7,
+   "in90": true
+  },
+  {
+   "round": "2026-10-27",
+   "metric": "deaths",
+   "horizon": 1,
+   "window": [
+    "2026-10-24",
+    "2026-11-01"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 285.0,
+   "anchor_date": "2026-10-24",
+   "observed_scaled": 285.0,
+   "median": 296.0,
+   "ratio": 0.963,
+   "pct": 38.0,
+   "in90": true
+  },
+  {
+   "round": "2026-10-27",
+   "metric": "deaths",
+   "horizon": 2,
+   "window": [
+    "2026-11-01",
+    "2026-11-08"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 228.0,
+   "anchor_date": "2026-10-24",
+   "observed_scaled": 228.0,
+   "median": 268.0,
+   "ratio": 0.851,
+   "pct": 15.7,
+   "in90": true
+  },
+  {
+   "round": "2026-10-27",
+   "metric": "deaths",
+   "horizon": 3,
+   "window": [
+    "2026-11-08",
+    "2026-11-15"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 239.0,
+   "anchor_date": "2026-10-24",
+   "observed_scaled": 239.0,
+   "median": 282.0,
+   "ratio": 0.848,
+   "pct": 19.4,
+   "in90": true
+  },
+  {
+   "round": "2026-10-27",
+   "metric": "deaths",
+   "horizon": 4,
+   "window": [
+    "2026-11-15",
+    "2026-11-22"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 239.0,
+   "anchor_date": "2026-10-24",
+   "observed_scaled": 239.0,
+   "median": 288.0,
+   "ratio": 0.83,
+   "pct": 21.0,
+   "in90": true
+  },
+  {
+   "round": "2026-11-03",
+   "metric": "cases",
+   "horizon": 1,
+   "window": [
+    "2026-10-31",
+    "2026-11-08"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 523.0,
+   "anchor_date": "2026-10-31",
+   "observed_scaled": 523.0,
+   "median": 560.0,
+   "ratio": 0.934,
+   "pct": 26.9,
+   "in90": true
+  },
+  {
+   "round": "2026-11-03",
+   "metric": "cases",
+   "horizon": 2,
+   "window": [
+    "2026-11-08",
+    "2026-11-15"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 442.0,
+   "anchor_date": "2026-10-31",
+   "observed_scaled": 442.0,
+   "median": 503.0,
+   "ratio": 0.879,
+   "pct": 18.1,
+   "in90": true
+  },
+  {
+   "round": "2026-11-03",
+   "metric": "cases",
+   "horizon": 3,
+   "window": [
+    "2026-11-15",
+    "2026-11-22"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 454.0,
+   "anchor_date": "2026-10-31",
+   "observed_scaled": 454.0,
+   "median": 516.0,
+   "ratio": 0.88,
+   "pct": 23.1,
+   "in90": true
+  },
+  {
+   "round": "2026-11-03",
+   "metric": "cases",
+   "horizon": 4,
+   "window": [
+    "2026-11-22",
+    "2026-11-29"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 480.0,
+   "anchor_date": "2026-10-31",
+   "observed_scaled": 480.0,
+   "median": 519.0,
+   "ratio": 0.925,
+   "pct": 35.4,
+   "in90": true
+  },
+  {
+   "round": "2026-11-03",
+   "metric": "deaths",
+   "horizon": 1,
+   "window": [
+    "2026-10-31",
+    "2026-11-08"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 251.0,
+   "anchor_date": "2026-10-31",
+   "observed_scaled": 251.0,
+   "median": 304.0,
+   "ratio": 0.826,
+   "pct": 7.1,
+   "in90": true
+  },
+  {
+   "round": "2026-11-03",
+   "metric": "deaths",
+   "horizon": 2,
+   "window": [
+    "2026-11-08",
+    "2026-11-15"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 239.0,
+   "anchor_date": "2026-10-31",
+   "observed_scaled": 239.0,
+   "median": 268.0,
+   "ratio": 0.892,
+   "pct": 23.6,
+   "in90": true
+  },
+  {
+   "round": "2026-11-03",
+   "metric": "deaths",
+   "horizon": 3,
+   "window": [
+    "2026-11-15",
+    "2026-11-22"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 239.0,
+   "anchor_date": "2026-10-31",
+   "observed_scaled": 239.0,
+   "median": 276.0,
+   "ratio": 0.866,
+   "pct": 23.1,
+   "in90": true
+  },
+  {
+   "round": "2026-11-03",
+   "metric": "deaths",
+   "horizon": 4,
+   "window": [
+    "2026-11-22",
+    "2026-11-29"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 250.0,
+   "anchor_date": "2026-10-31",
+   "observed_scaled": 250.0,
+   "median": 279.0,
+   "ratio": 0.896,
+   "pct": 31.9,
+   "in90": true
+  },
+  {
+   "round": "2026-11-10",
+   "metric": "cases",
+   "horizon": 1,
+   "window": [
+    "2026-11-07",
+    "2026-11-15"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 512.0,
+   "anchor_date": "2026-11-07",
+   "observed_scaled": 512.0,
+   "median": 509.0,
+   "ratio": 1.006,
+   "pct": 52.1,
+   "in90": true
+  },
+  {
+   "round": "2026-11-10",
+   "metric": "cases",
+   "horizon": 2,
+   "window": [
+    "2026-11-15",
+    "2026-11-22"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 454.0,
+   "anchor_date": "2026-11-07",
+   "observed_scaled": 454.0,
+   "median": 436.0,
+   "ratio": 1.041,
+   "pct": 60.6,
+   "in90": true
+  },
+  {
+   "round": "2026-11-10",
+   "metric": "cases",
+   "horizon": 3,
+   "window": [
+    "2026-11-22",
+    "2026-11-29"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 480.0,
+   "anchor_date": "2026-11-07",
+   "observed_scaled": 480.0,
+   "median": 424.0,
+   "ratio": 1.132,
+   "pct": 75.4,
+   "in90": true
+  },
+  {
+   "round": "2026-11-10",
+   "metric": "cases",
+   "horizon": 4,
+   "window": [
+    "2026-11-29",
+    "2026-12-06"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 474.0,
+   "anchor_date": "2026-11-07",
+   "observed_scaled": 474.0,
+   "median": 410.0,
+   "ratio": 1.156,
+   "pct": 74.7,
+   "in90": true
+  },
+  {
+   "round": "2026-11-10",
+   "metric": "deaths",
+   "horizon": 1,
+   "window": [
+    "2026-11-07",
+    "2026-11-15"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 270.0,
+   "anchor_date": "2026-11-07",
+   "observed_scaled": 270.0,
+   "median": 260.0,
+   "ratio": 1.038,
+   "pct": 62.0,
+   "in90": true
+  },
+  {
+   "round": "2026-11-10",
+   "metric": "deaths",
+   "horizon": 2,
+   "window": [
+    "2026-11-15",
+    "2026-11-22"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 239.0,
+   "anchor_date": "2026-11-07",
+   "observed_scaled": 239.0,
+   "median": 222.0,
+   "ratio": 1.077,
+   "pct": 66.7,
+   "in90": true
+  },
+  {
+   "round": "2026-11-10",
+   "metric": "deaths",
+   "horizon": 3,
+   "window": [
+    "2026-11-22",
+    "2026-11-29"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 250.0,
+   "anchor_date": "2026-11-07",
+   "observed_scaled": 250.0,
+   "median": 217.0,
+   "ratio": 1.152,
+   "pct": 75.6,
+   "in90": true
+  },
+  {
+   "round": "2026-11-10",
+   "metric": "deaths",
+   "horizon": 4,
+   "window": [
+    "2026-11-29",
+    "2026-12-06"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 302.0,
+   "anchor_date": "2026-11-07",
+   "observed_scaled": 302.0,
+   "median": 210.0,
+   "ratio": 1.438,
+   "pct": 91.3,
+   "in90": true
+  },
+  {
+   "round": "2026-11-17",
+   "metric": "cases",
+   "horizon": 1,
+   "window": [
+    "2026-11-14",
+    "2026-11-22"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 510.0,
+   "anchor_date": "2026-11-14",
+   "observed_scaled": 510.0,
+   "median": 502.0,
+   "ratio": 1.016,
+   "pct": 55.7,
+   "in90": true
+  },
+  {
+   "round": "2026-11-17",
+   "metric": "cases",
+   "horizon": 2,
+   "window": [
+    "2026-11-22",
+    "2026-11-29"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 480.0,
+   "anchor_date": "2026-11-14",
+   "observed_scaled": 480.0,
+   "median": 439.0,
+   "ratio": 1.093,
+   "pct": 74.0,
+   "in90": true
+  },
+  {
+   "round": "2026-11-17",
+   "metric": "cases",
+   "horizon": 3,
+   "window": [
+    "2026-11-29",
+    "2026-12-06"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 474.0,
+   "anchor_date": "2026-11-14",
+   "observed_scaled": 474.0,
+   "median": 439.0,
+   "ratio": 1.08,
+   "pct": 66.7,
+   "in90": true
+  },
+  {
+   "round": "2026-11-17",
+   "metric": "cases",
+   "horizon": 4,
+   "window": [
+    "2026-12-06",
+    "2026-12-13"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 438.0,
+   "anchor_date": "2026-11-14",
+   "observed_scaled": 438.0,
+   "median": 433.0,
+   "ratio": 1.012,
+   "pct": 52.1,
+   "in90": true
+  },
+  {
+   "round": "2026-11-17",
+   "metric": "deaths",
+   "horizon": 1,
+   "window": [
+    "2026-11-14",
+    "2026-11-22"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 264.0,
+   "anchor_date": "2026-11-14",
+   "observed_scaled": 264.0,
+   "median": 264.0,
+   "ratio": 1.0,
+   "pct": 50.0,
+   "in90": true
+  },
+  {
+   "round": "2026-11-17",
+   "metric": "deaths",
+   "horizon": 2,
+   "window": [
+    "2026-11-22",
+    "2026-11-29"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 250.0,
+   "anchor_date": "2026-11-14",
+   "observed_scaled": 250.0,
+   "median": 226.0,
+   "ratio": 1.106,
+   "pct": 73.3,
+   "in90": true
+  },
+  {
+   "round": "2026-11-17",
+   "metric": "deaths",
+   "horizon": 3,
+   "window": [
+    "2026-11-29",
+    "2026-12-06"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 302.0,
+   "anchor_date": "2026-11-14",
+   "observed_scaled": 302.0,
+   "median": 225.0,
+   "ratio": 1.342,
+   "pct": 90.8,
+   "in90": true
+  },
+  {
+   "round": "2026-11-17",
+   "metric": "deaths",
+   "horizon": 4,
+   "window": [
+    "2026-12-06",
+    "2026-12-13"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 251.0,
+   "anchor_date": "2026-11-14",
+   "observed_scaled": 251.0,
+   "median": 222.0,
+   "ratio": 1.131,
+   "pct": 69.4,
+   "in90": true
+  },
+  {
+   "round": "2026-11-24",
+   "metric": "cases",
+   "horizon": 1,
+   "window": [
+    "2026-11-20",
+    "2026-11-29"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 604.0,
+   "anchor_date": "2026-11-20",
+   "observed_scaled": 604.0,
+   "median": 544.0,
+   "ratio": 1.11,
+   "pct": 81.9,
+   "in90": true
+  },
+  {
+   "round": "2026-11-24",
+   "metric": "cases",
+   "horizon": 2,
+   "window": [
+    "2026-11-29",
+    "2026-12-06"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 474.0,
+   "anchor_date": "2026-11-20",
+   "observed_scaled": 474.0,
+   "median": 426.0,
+   "ratio": 1.113,
+   "pct": 75.4,
+   "in90": true
+  },
+  {
+   "round": "2026-11-24",
+   "metric": "cases",
+   "horizon": 3,
+   "window": [
+    "2026-12-06",
+    "2026-12-13"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 438.0,
+   "anchor_date": "2026-11-20",
+   "observed_scaled": 438.0,
+   "median": 435.0,
+   "ratio": 1.007,
+   "pct": 51.4,
+   "in90": true
+  },
+  {
+   "round": "2026-11-24",
+   "metric": "deaths",
+   "horizon": 1,
+   "window": [
+    "2026-11-20",
+    "2026-11-29"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 307.0,
+   "anchor_date": "2026-11-20",
+   "observed_scaled": 307.0,
+   "median": 289.0,
+   "ratio": 1.062,
+   "pct": 70.0,
+   "in90": true
+  },
+  {
+   "round": "2026-11-24",
+   "metric": "deaths",
+   "horizon": 2,
+   "window": [
+    "2026-11-29",
+    "2026-12-06"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 302.0,
+   "anchor_date": "2026-11-20",
+   "observed_scaled": 302.0,
+   "median": 221.0,
+   "ratio": 1.367,
+   "pct": 94.8,
+   "in90": true
+  },
+  {
+   "round": "2026-11-24",
+   "metric": "deaths",
+   "horizon": 3,
+   "window": [
+    "2026-12-06",
+    "2026-12-13"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 251.0,
+   "anchor_date": "2026-11-20",
+   "observed_scaled": 251.0,
+   "median": 225.0,
+   "ratio": 1.116,
+   "pct": 70.6,
+   "in90": true
+  },
+  {
+   "round": "2026-12-01",
+   "metric": "cases",
+   "horizon": 1,
+   "window": [
+    "2026-11-29",
+    "2026-12-06"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 474.0,
+   "anchor_date": "2026-11-29",
+   "observed_scaled": 474.0,
+   "median": 456.0,
+   "ratio": 1.039,
+   "pct": 62.9,
+   "in90": true
+  },
+  {
+   "round": "2026-12-01",
+   "metric": "cases",
+   "horizon": 2,
+   "window": [
+    "2026-12-06",
+    "2026-12-13"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 438.0,
+   "anchor_date": "2026-11-29",
+   "observed_scaled": 438.0,
+   "median": 461.0,
+   "ratio": 0.95,
+   "pct": 35.6,
+   "in90": true
+  },
+  {
+   "round": "2026-12-01",
+   "metric": "deaths",
+   "horizon": 1,
+   "window": [
+    "2026-11-29",
+    "2026-12-06"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 302.0,
+   "anchor_date": "2026-11-29",
+   "observed_scaled": 302.0,
+   "median": 237.0,
+   "ratio": 1.274,
+   "pct": 95.5,
+   "in90": false
+  },
+  {
+   "round": "2026-12-01",
+   "metric": "deaths",
+   "horizon": 2,
+   "window": [
+    "2026-12-06",
+    "2026-12-13"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 251.0,
+   "anchor_date": "2026-11-29",
+   "observed_scaled": 251.0,
+   "median": 237.0,
+   "ratio": 1.059,
+   "pct": 65.0,
+   "in90": true
+  },
+  {
+   "round": "2026-12-08",
+   "metric": "cases",
+   "horizon": 1,
+   "window": [
+    "2026-12-05",
+    "2026-12-13"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 520.0,
+   "anchor_date": "2026-12-05",
+   "observed_scaled": 520.0,
+   "median": 502.0,
+   "ratio": 1.036,
+   "pct": 61.9,
+   "in90": true
+  },
+  {
+   "round": "2026-12-08",
+   "metric": "deaths",
+   "horizon": 1,
+   "window": [
+    "2026-12-05",
+    "2026-12-13"
+   ],
+   "elapsed_share": 1.0,
+   "observed_raw": 303.0,
+   "anchor_date": "2026-12-05",
+   "observed_scaled": 303.0,
+   "median": 292.0,
+   "ratio": 1.038,
+   "pct": 62.0,
+   "in90": true
+  }
+ ],
+ "provisional": [
+  {
+   "round": "2026-11-24",
+   "metric": "cases",
+   "horizon": 4,
+   "window": [
+    "2026-12-13",
+    "2026-12-20"
+   ],
+   "elapsed_share": 0.714,
+   "observed_raw": 288.0,
+   "anchor_date": "2026-11-20",
+   "observed_scaled": 403.3,
+   "median": 429.0,
+   "ratio": 0.94,
+   "pct": 39.7,
+   "in90": true
+  },
+  {
+   "round": "2026-11-24",
+   "metric": "deaths",
+   "horizon": 4,
+   "window": [
+    "2026-12-13",
+    "2026-12-20"
+   ],
+   "elapsed_share": 0.715,
+   "observed_raw": 165.0,
+   "anchor_date": "2026-11-20",
+   "observed_scaled": 230.9,
+   "median": 221.0,
+   "ratio": 1.045,
+   "pct": 56.8,
+   "in90": true
+  },
+  {
+   "round": "2026-12-01",
+   "metric": "cases",
+   "horizon": 3,
+   "window": [
+    "2026-12-13",
+    "2026-12-20"
+   ],
+   "elapsed_share": 0.714,
+   "observed_raw": 288.0,
+   "anchor_date": "2026-11-29",
+   "observed_scaled": 403.3,
+   "median": 469.0,
+   "ratio": 0.86,
+   "pct": 19.8,
+   "in90": true
+  },
+  {
+   "round": "2026-12-01",
+   "metric": "deaths",
+   "horizon": 3,
+   "window": [
+    "2026-12-13",
+    "2026-12-20"
+   ],
+   "elapsed_share": 0.715,
+   "observed_raw": 165.0,
+   "anchor_date": "2026-11-29",
+   "observed_scaled": 230.9,
+   "median": 240.0,
+   "ratio": 0.962,
+   "pct": 41.6,
+   "in90": true
+  },
+  {
+   "round": "2026-12-08",
+   "metric": "cases",
+   "horizon": 2,
+   "window": [
+    "2026-12-13",
+    "2026-12-20"
+   ],
+   "elapsed_share": 0.714,
+   "observed_raw": 288.0,
+   "anchor_date": "2026-12-05",
+   "observed_scaled": 403.3,
+   "median": 443.0,
+   "ratio": 0.91,
+   "pct": 26.3,
+   "in90": true
+  },
+  {
+   "round": "2026-12-08",
+   "metric": "deaths",
+   "horizon": 2,
+   "window": [
+    "2026-12-13",
+    "2026-12-20"
+   ],
+   "elapsed_share": 0.715,
+   "observed_raw": 165.0,
+   "anchor_date": "2026-12-05",
+   "observed_scaled": 230.9,
+   "median": 251.0,
+   "ratio": 0.92,
+   "pct": 30.8,
+   "in90": true
+  },
+  {
+   "round": "2026-12-15",
+   "metric": "cases",
+   "horizon": 1,
+   "window": [
+    "2026-12-12",
+    "2026-12-20"
+   ],
+   "elapsed_share": 0.75,
+   "observed_raw": 356.0,
+   "anchor_date": "2026-12-12",
+   "observed_scaled": 474.8,
+   "median": 495.0,
+   "ratio": 0.959,
+   "pct": 35.6,
+   "in90": true
+  },
+  {
+   "round": "2026-12-15",
+   "metric": "deaths",
+   "horizon": 1,
+   "window": [
+    "2026-12-12",
+    "2026-12-20"
+   ],
+   "elapsed_share": 0.75,
+   "observed_raw": 202.0,
+   "anchor_date": "2026-12-12",
+   "observed_scaled": 269.2,
+   "median": 293.0,
+   "ratio": 0.919,
+   "pct": 24.2,
+   "in90": true
+  }
+ ]
+}
