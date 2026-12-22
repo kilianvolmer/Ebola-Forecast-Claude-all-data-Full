@@ -6198,5 +6198,329 @@
   "url": "https://doi.org/10.1126/sciadv.aej0992",
   "date_published": "2026-12-04",
   "date_accessed": "2026-12-15"
+ },
+ {
+  "agent": "flexible",
+  "source": "PLOS Neglected Tropical Diseases",
+  "source_type": "literature",
+  "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014928",
+  "date_published": "2026-12-17",
+  "date_accessed": "2026-12-22",
+  "language": "en"
+ },
+ {
+  "agent": "flexible",
+  "source": "PLOS Neglected Tropical Diseases",
+  "source_type": "literature",
+  "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014931",
+  "date_published": "2026-12-18",
+  "date_accessed": "2026-12-22",
+  "language": "en"
+ },
+ {
+  "agent": "flexible",
+  "source": "WHO Disease Outbreak News",
+  "source_type": "institutional",
+  "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636",
+  "date_published": "2026-12-18",
+  "date_accessed": "2026-12-22",
+  "language": "en"
+ },
+ {
+  "agent": "flexible",
+  "source": "ECDC (public health event page, update of 17 December 2026)",
+  "source_type": "institutional",
+  "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17",
+  "date_published": "2026-12-17",
+  "date_accessed": "2026-12-22",
+  "language": "en"
+ },
+ {
+  "agent": "flexible",
+  "source": "Flowminder Foundation (via ReliefWeb)",
+  "source_type": "institutional",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/end-year-mobility-health-zones-affected-ebola-what-last-two-end-year-periods-show-guide-year-based-privacy-secure-analysis-mobile-operator-data-vodacom-congo-drc-december-2026",
+  "date_published": "2026-12-18",
+  "date_accessed": "2026-12-22",
+  "language": "en"
+ },
+ {
+  "agent": "flexible",
+  "source": "Crisis Analysis Team (via ReliefWeb)",
+  "source_type": "institutional",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/crisis-analysis-team-monthly-displacement-report-eastern-drc-november-2026",
+  "date_published": "2026-12-18",
+  "date_accessed": "2026-12-22",
+  "language": "en"
+ },
+ {
+  "agent": "flexible",
+  "source": "Insecurity Insight (via ReliefWeb)",
+  "source_type": "institutional",
+  "url": "https://reliefweb.int/report/world/attacks-health-care-bi-monthly-news-brief-16-30-november-2026",
+  "date_published": "2026-12-18",
+  "date_accessed": "2026-12-22",
+  "language": "en"
+ },
+ {
+  "agent": "flexible",
+  "source": "European Commission DG ECHO (via ReliefWeb)",
+  "source_type": "institutional",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/commission-provides-additional-eur34-million-world-health-organization-tackle-ebola-and-strengthen-preparedness-future-outbreaks",
+  "date_published": "2026-12-17",
+  "date_accessed": "2026-12-22",
+  "language": "en"
+ },
+ {
+  "agent": "flexible",
+  "source": "IOM (via ReliefWeb)",
+  "source_type": "institutional",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/multi-country-bundibugyo-ebola-virus-disease-outbreak-situation-report-no-31-7-december-13-december-2026",
+  "date_published": "2026-12-18",
+  "date_accessed": "2026-12-22",
+  "language": "en"
+ },
+ {
+  "agent": "flexible",
+  "source": "OCHA (via ReliefWeb)",
+  "source_type": "dataset",
+  "url": "https://reliefweb.int/map/democratic-republic-congo/republique-democratique-du-congo-personnes-deplacees-internes-dans-les-zones-affectees-par-la-maladie-virus-ebola-au-13-decembre-2026",
+  "date_published": "2026-12-18",
+  "date_accessed": "2026-12-22",
+  "language": "fr"
+ },
+ {
+  "agent": "flexible",
+  "source": "OCHA (via ReliefWeb)",
+  "source_type": "dataset",
+  "url": "https://reliefweb.int/map/democratic-republic-congo/republique-democratique-du-congo-sites-de-personnes-deplacees-dans-les-zones-affectees-par-la-maladie-virus-ebola-au-13-decembre-2026",
+  "date_published": "2026-12-18",
+  "date_accessed": "2026-12-22",
+  "language": "fr"
+ },
+ {
+  "agent": "flexible",
+  "source": "OCHA / GRID3 (map PDF)",
+  "source_type": "dataset",
+  "url": "https://reliefweb.int/attachments/749646f2-2ee1-4aca-bcda-a665ba55c723/OCHA_DRC_Personnes%20d%C3%A9plac%C3%A9s%20internes%20dans%20les%20zones%20EVD_20261218.pdf",
+  "date_published": "2026-12-18",
+  "date_accessed": "2026-12-22",
+  "language": "fr"
+ },
+ {
+  "agent": "flexible",
+  "source": "OCHA / GRID3 (map PDF)",
+  "source_type": "dataset",
+  "url": "https://reliefweb.int/attachments/a4a015f0-636e-4dc1-9dd3-283e3d66fff3/OCHA_DRC_Sites%20IDP%20dans%20les%20zones%20EVD_20261218.pdf",
+  "date_published": "2026-12-18",
+  "date_accessed": "2026-12-22",
+  "language": "fr"
+ },
+ {
+  "agent": "flexible",
+  "source": "Mercy Corps / RESET consortium (via ReliefWeb)",
+  "source_type": "dataset",
+  "url": "https://reliefweb.int/report/democratic-republic-congo/beni-why-trust-proving-so-hard-rebuild-community-perceptions-rumours-and-expectations",
+  "date_published": "2026-12-21",
+  "date_accessed": "2026-12-22",
+  "language": "en"
+ },
+ {
+  "agent": "flexible",
+  "source": "ICRC (via ReliefWeb)",
+  "source_type": "institutional",
+  "url": "https://reliefweb.int/report/world/icrc-and-africa-cdc-highlight-widening-gap-between-law-and-reality-healthcare-conflict",
+  "date_published": "2026-12-21",
+  "date_accessed": "2026-12-22",
+  "language": "en"
+ },
+ {
+  "agent": "flexible",
+  "source": "WHO Member State information session briefing deck",
+  "source_type": "institutional",
+  "url": "https://apps.who.int/gb/MSPI/pdf_files/2026/12/Item1_11-12.pdf",
+  "date_published": "2026-12-11",
+  "date_accessed": "2026-12-22",
+  "language": "en"
+ },
+ {
+  "agent": "flexible",
+  "source": "WHO Member State information session briefing deck",
+  "source_type": "institutional",
+  "url": "https://apps.who.int/gb/MSPI/pdf_files/2026/12/Item1_15-12.pdf",
+  "date_published": "2026-12-15",
+  "date_accessed": "2026-12-22",
+  "language": "en"
+ },
+ {
+  "agent": "flexible",
+  "source": "epiforecasts (BVDOutbreakSize rendered report)",
+  "source_type": "dataset",
+  "url": "https://epiforecasts.io/BVDOutbreakSize/dev/estimates/summary?flexrun=20261222",
+  "date_published": null,
+  "date_accessed": "2026-12-22",
+  "language": "en"
+ },
+ {
+  "agent": "flexible",
+  "source": "epiforecasts (BVDOutbreakSize rendered report)",
+  "source_type": "dataset",
+  "url": "https://epiforecasts.io/BVDOutbreakSize/stable/estimates/summary?flexrun=20261222",
+  "date_published": null,
+  "date_accessed": "2026-12-22",
+  "language": "en"
+ },
+ {
+  "agent": "flexible",
+  "source": "Virological.org (INRB / Simon Fraser University / University of Edinburgh)",
+  "source_type": "literature",
+  "url": "https://virological.org/t/1054.json",
+  "date_published": "2026-12-17",
+  "date_accessed": "2026-12-22",
+  "language": "en"
+ },
+ {
+  "agent": "flexible",
+  "source": "Epidemiological.org (topic index)",
+  "source_type": "other",
+  "url": "https://www.epidemiological.org/latest.json?order=created",
+  "date_published": null,
+  "date_accessed": "2026-12-22",
+  "language": "en"
+ },
+ {
+  "agent": "flexible",
+  "source": "bioRxiv (abstract via bioRxiv details API)",
+  "source_type": "literature",
+  "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.12.13.773706",
+  "date_published": "2026-12-15",
+  "date_accessed": "2026-12-22",
+  "language": "en"
+ },
+ {
+  "agent": "flexible",
+  "source": "medRxiv",
+  "source_type": "literature",
+  "url": "https://www.medrxiv.org/content/10.64898/2026.12.14.26369932v1",
+  "date_published": "2026-12-15",
+  "date_accessed": "2026-12-22",
+  "language": "en"
+ },
+ {
+  "agent": "flexible",
+  "source": "Annals of Medicine (abstract via Europe PMC)",
+  "source_type": "literature",
+  "url": "https://doi.org/10.1080/07853890.2026.2779511",
+  "date_published": "2026-12-16",
+  "date_accessed": "2026-12-22",
+  "language": "en"
+ },
+ {
+  "agent": "flexible",
+  "source": "Global Health Action (abstract via Europe PMC)",
+  "source_type": "literature",
+  "url": "https://doi.org/10.1080/16549716.2026.2773967",
+  "date_published": "2026-12-15",
+  "date_accessed": "2026-12-22",
+  "language": "en"
+ },
+ {
+  "agent": "flexible",
+  "source": "Tropical Medicine and Health (abstract via Europe PMC)",
+  "source_type": "literature",
+  "url": "https://doi.org/10.1186/s41182-026-01136-w",
+  "date_published": "2026-12-15",
+  "date_accessed": "2026-12-22",
+  "language": "en"
+ },
+ {
+  "agent": "flexible",
+  "source": "Research Square (abstract via Europe PMC)",
+  "source_type": "literature",
+  "url": "https://doi.org/10.21203/rs.3.rs-11875903/v1",
+  "date_published": "2026-12-14",
+  "date_accessed": "2026-12-22",
+  "language": "en"
+ },
+ {
+  "agent": "flexible",
+  "source": "Research Square (abstract via Europe PMC)",
+  "source_type": "literature",
+  "url": "https://doi.org/10.21203/rs.3.rs-11755877/v1",
+  "date_published": "2026-12-20",
+  "date_accessed": "2026-12-22",
+  "language": "en"
+ },
+ {
+  "agent": "flexible",
+  "source": "Research Square (abstract via Europe PMC)",
+  "source_type": "literature",
+  "url": "https://doi.org/10.21203/rs.3.rs-11972061/v1",
+  "date_published": "2026-12-17",
+  "date_accessed": "2026-12-22",
+  "language": "en"
+ },
+ {
+  "agent": "flexible",
+  "source": "Europe PMC (search API)",
+  "source_type": "other",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22Bundibugyo%22%20AND%20%28FIRST_PDATE%3A%5B2026-12-10%20TO%202026-12-23%5D%29&resultType=lite&pageSize=100&format=json",
+  "date_published": null,
+  "date_accessed": "2026-12-22",
+  "language": "en"
+ },
+ {
+  "agent": "flexible",
+  "source": "Europe PMC (search API)",
+  "source_type": "other",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28filovirus+OR+ebolavirus+OR+%22Ebola%22%29+AND+%28reservoir+OR+bats+OR+ecology+OR+%22land+use%22+OR+deforestation+OR+climate%29+AND+%28FIRST_PDATE%3A%5B2026-12-01+TO+2026-12-23%5D%29&resultType=lite&pageSize=60&format=json",
+  "date_published": null,
+  "date_accessed": "2026-12-22",
+  "language": "en"
+ },
+ {
+  "agent": "flexible",
+  "source": "ClinicalTrials.gov (registry query)",
+  "source_type": "dataset",
+  "url": "https://clinicaltrials.gov/api/v2/studies?query.term=Bundibugyo&pageSize=50&countTotal=true&fields=NCTId%7CBriefTitle%7COverallStatus%7CLastUpdatePostDate%7CStartDate%7CEnrollmentCount%7CLocationCountry",
+  "date_published": null,
+  "date_accessed": "2026-12-22",
+  "language": "en"
+ },
+ {
+  "agent": "flexible",
+  "source": "ReliefWeb (RSS discovery feed)",
+  "source_type": "other",
+  "url": "https://reliefweb.int/updates/rss.xml?search=ebola%20OR%20bundibugyo",
+  "date_published": null,
+  "date_accessed": "2026-12-22",
+  "language": "en"
+ },
+ {
+  "agent": "flexible",
+  "source": "Pathoplexus (LAPIS API)",
+  "source_type": "dataset",
+  "url": "https://lapis.pathoplexus.org/ebola-bdbv/sample/aggregated?outbreak=Bdbv-2026&fields=sampleCollectionDate&orderBy=sampleCollectionDate&limit=400",
+  "date_published": null,
+  "date_accessed": "2026-12-22",
+  "language": "en"
+ },
+ {
+  "agent": "flexible",
+  "source": "Pathoplexus (LAPIS API)",
+  "source_type": "dataset",
+  "url": "https://lapis.pathoplexus.org/ebola-bdbv/sample/aggregated?outbreak=Bdbv-2026&fields=geoLocCountry&fields=geoLocAdmin1&orderBy=count&limit=50",
+  "date_published": null,
+  "date_accessed": "2026-12-22",
+  "language": "en"
+ },
+ {
+  "agent": "flexible",
+  "source": "Pathoplexus (LAPIS API)",
+  "source_type": "dataset",
+  "url": "https://lapis.pathoplexus.org/ebola-bdbv/sample/aggregated?outbreak=Bdbv-2026&fields=dataUseTerms&fields=geoLocCountry&orderBy=count&limit=50",
+  "date_published": null,
+  "date_accessed": "2026-12-22",
+  "language": "en"
  }
 ]
