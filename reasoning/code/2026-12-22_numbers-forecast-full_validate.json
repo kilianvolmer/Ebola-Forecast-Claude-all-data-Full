@@ -1,0 +1,89 @@
+{
+ "all_pass": true,
+ "checks": {
+  "anchor re-derived from the series": {
+   "pass": true,
+   "detail": "2026-12-18 cases=13566 deaths=6800"
+  },
+  "header matches the specification exactly": {
+   "pass": true,
+   "detail": "forecast_date,anchor_date,days_from_anchor,country,metric,type,horizon,horizon_date,lo90,lo80,lo70,lo60,lo50,lo40,lo30,lo20,lo10,median,hi10,hi20,hi30,hi40,hi50,hi60,hi70,hi80,hi90"
+  },
+  "16 rows": {
+   "pass": true,
+   "detail": "16"
+  },
+  "horizon dates are the first four Sundays after forecast_date": {
+   "pass": true,
+   "detail": "[datetime.date(2026, 12, 27), datetime.date(2027, 1, 3), datetime.date(2027, 1, 10), datetime.date(2027, 1, 17)]"
+  },
+  "row key set is metric x type x horizon (16 distinct)": {
+   "pass": true,
+   "detail": "16"
+  },
+  "field values, integrality, non-negativity and ascending order": {
+   "pass": true,
+   "detail": ""
+  },
+  "days_from_anchor = 9, 16, 23, 30": {
+   "pass": true,
+   "detail": "[9, 16, 23, 30]"
+  },
+  "+1 cumulative = anchor + +1 new at all 19 levels; cumulative >= anchor and non-decreasing across horizons": {
+   "pass": true,
+   "detail": ""
+  }
+ },
+ "summary": {
+  "anchor_date": "2026-12-18",
+  "anchor": {
+   "cases": 13566,
+   "deaths": 6800
+  },
+  "medians": {
+   "cases_new": [
+    558,
+    425,
+    425,
+    424
+   ],
+   "cases_cumulative": [
+    14124,
+    14554,
+    14989,
+    15423
+   ],
+   "deaths_new": [
+    318,
+    243,
+    242,
+    242
+   ],
+   "deaths_cumulative": [
+    7118,
+    7365,
+    7612,
+    7859
+   ]
+  },
+  "implied_weekly_equivalent_cases": [
+   434.0,
+   425,
+   425,
+   424
+  ],
+  "implied_weekly_equivalent_deaths": [
+   247.3,
+   243,
+   242,
+   242
+  ],
+  "implied_cumulative_cfr": [
+   0.504,
+   0.506,
+   0.5078,
+   0.5096
+  ],
+  "anchor_cumulative_cfr": 0.5013
+ }
+}

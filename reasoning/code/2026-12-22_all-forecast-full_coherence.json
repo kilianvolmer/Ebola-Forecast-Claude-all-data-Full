@@ -1,0 +1,128 @@
+{
+ "reported_cumulative_cfr": {
+  "anchor": 0.5013,
+  "by_horizon": [
+   0.5043,
+   0.5065,
+   0.5086,
+   0.5108
+  ]
+ },
+ "implied_true_cumulative_stable_ascertainment": {
+  "anchor": {
+   "cases": 37631,
+   "deaths": 13762,
+   "cfr": 0.3657
+  },
+  "plus4": {
+   "cases": 42696,
+   "deaths": 15914,
+   "cfr": 0.3727
+  }
+ },
+ "current_week_ascertainment_gap": {
+  "forecast_reported_death_case_plus1": 0.5798,
+  "cfr_true_median": 0.3889,
+  "lag_adjustment": 1.0148,
+  "implied_current_rD_over_rC": 1.4691,
+  "cumulative_rD_over_rC": 1.3706
+ },
+ "implied_true_weekly": {
+  "reported_weekly_cases_plus1": 418.3,
+  "true_weekly_cases_plus1": 1160,
+  "reported_weekly_deaths_plus1": 242.7,
+  "true_weekly_deaths_plus1": 491,
+  "cfr_true_x_true_cases": 451,
+  "note": "in a steady state the reported weekly flow equals true x reporting rate whatever the delay distribution, so 3.1 and 3.4 pin a true weekly incidence directly"
+ },
+ "cohort_bridge": {
+  "cases": {
+   "reporting_rate_median": 0.36,
+   "still_unreported_median": [
+    0.418,
+    0.168,
+    0.072,
+    0.033
+   ],
+   "share_of_TRUE_cohort_reported_by_k": [
+    0.21,
+    0.3,
+    0.335,
+    0.349
+   ],
+   "share_of_the_eventual_total_in_by_+4": 0.967
+  },
+  "deaths": {
+   "reporting_rate_median": 0.494,
+   "still_unreported_median": [
+    0.15,
+    0.054,
+    0.029,
+    0.017
+   ],
+   "share_of_TRUE_cohort_reported_by_k": [
+    0.42,
+    0.467,
+    0.48,
+    0.486
+   ],
+   "share_of_the_eventual_total_in_by_+4": 0.983
+  }
+ },
+ "backfill_share_of_plus1": {
+  "weekly_reported_flow_cases": 418.3,
+  "cohort_backfill_arriving_in_week_ending_2026-12-27_cases": 191,
+  "as_share_of_the_+1_window_cases": 0.355,
+  "weekly_reported_flow_deaths": 242.7,
+  "cohort_backfill_arriving_in_week_ending_2026-12-27_deaths": 109,
+  "as_share_of_the_+1_window_deaths": 0.348
+ },
+ "spillover_links": {
+  "anchor_week_cases_used": 408,
+  "frame_anchor_week_cases": 408,
+  "province_split_source": "identical blended split used for rho_bar and for border pressure",
+  "numbers_rho_mix": 0.5977052073255885,
+  "externals_rho_mix": 0.5977052073255885,
+  "share_of_kappa": {
+   "Angola": 0.006255683849223956,
+   "Burundi": 0.01903839358106803,
+   "Central African Republic": 0.024732792216239786,
+   "Republic of the Congo": 0.014828431608003565,
+   "Rwanda": 0.10762910854902062,
+   "South Sudan": 0.03873297993070446,
+   "Tanzania": 0.009038731333164267,
+   "Uganda": 0.7720980431168571,
+   "Zambia": 0.007645835815718168
+  },
+  "kappa_per_week": 0.05454953733547601,
+  "expected_imports_by_+4": 0.2026
+ },
+ "interval_widths": {
+  "cases": [
+   0.37174721189591076,
+   0.507177033492823,
+   0.6407322654462243,
+   0.810304449648712
+  ],
+  "deaths": [
+   0.42948717948717946,
+   0.6074380165289256,
+   0.7550200803212851,
+   0.943089430894309
+  ]
+ },
+ "window_exposure_days": {
+  "cases": [
+   9.002188639916623,
+   7.000535993448969,
+   7.000535993448969,
+   7.000535993448969
+  ],
+  "deaths": [
+   8.999531967502651,
+   7.00113475803603,
+   7.00113475803603,
+   7.00113475803603
+  ]
+ }
+}
