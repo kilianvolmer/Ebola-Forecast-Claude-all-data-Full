@@ -1129,6 +1129,24 @@
     "date_published": null,
     "date_accessed": "2026-12-22",
     "language": "en"
+   },
+   {
+    "agent": "flexible",
+    "source": "epiforecasts (BVDOutbreakSize rendered report, development build)",
+    "source_type": "dataset",
+    "url": "https://epiforecasts.io/BVDOutbreakSize/dev/estimates/summary?flexrun=20261229",
+    "date_published": null,
+    "date_accessed": "2026-12-29",
+    "language": "en"
+   },
+   {
+    "agent": "flexible",
+    "source": "epiforecasts (BVDOutbreakSize rendered report, stable build)",
+    "source_type": "dataset",
+    "url": "https://epiforecasts.io/BVDOutbreakSize/stable/estimates/summary?flexrun=20261229",
+    "date_published": null,
+    "date_accessed": "2026-12-29",
+    "language": "en"
    }
   ],
   "geography": [
@@ -1136,10 +1154,10 @@
    "Uganda"
   ],
   "starting_date": null,
-  "end_date": "2026-12-12",
+  "end_date": "2026-12-18",
   "topic": "live Bayesian outbreak-size nowcast (epiforecasts)",
   "domain": "data-source",
-  "flexible_description": "BVDOutbreakSize is a live, continuously re-run Bayesian analysis maintained by Sam Abbott, Kath Sherratt, Samuel Brand and Sebastian Funk that estimates the current true size of the 2026 DRC Bundibugyo outbreak, including unreported infections. It fits a discrete-time renewal process on a daily grid, jointly fitting DRC suspected cases, deaths, laboratory-confirmed cases and cases exported to Uganda in a single posterior, and estimates latent infections, symptom onsets, deaths, case-fatality ratios and ascertainment rates for each surveillance stream, plus one-week-ahead forecasts. Inputs are INSP situation reports (DRC) and WHO situation reports and Disease Outbreak News (Uganda exportations). Outputs are CSVs, plots, thinned posterior draws and a rendered report at https://epiforecasts.io/BVDOutbreakSize/stable/, rebuilt automatically on each push with model outputs published as GitHub Releases. The README notes the model code was initially drafted by a language model and then reviewed and revised under human oversight. WHO's event page links to this as an external outbreak-size estimation report. Update (release of 23 October 2026, data cut-off 20 October 2026, read from the rendered summary dashboard): the model estimates cumulative infections to date (reported and unreported) of 19,852-23,821 (30% credible interval), 17,752-26,643 (60%) and 14,896-32,793 (90%), which the authors note is roughly 1.5-3.4 times the laboratory-confirmed cases by the cut-off, implying confirmed cases capture only a small share of the outbreak. The estimated outbreak start is 13-20 March 2026 (30% CrI), 9-23 March (60%) and 28 February-28 March (90%), an elapsed age of 206-234 days (90%). The initial growth rate is estimated at 0.055-0.067 per day (30% CrI; 0.039-0.088 at 90%), an initial doubling time of 10.3-12.5 days (30% CrI; 7.9-17.8 at 90%), while the latest growth rate is 0.001-0.011 per day (30% CrI) and spans zero at wider intervals (-0.017 to 0.031 at 90%). The initial reproduction number is estimated at 1.95-2.21 (30% CrI), 1.8-2.43 (60%) and 1.62-2.8 (90%), and the latest reproduction number at 1.01-1.15 (30%), 0.93-1.26 (60%) and 0.78-1.49 (90%); the case-fatality ratio is estimated at 0.46-0.52 (30%), 0.43-0.55 (60%) and 0.38-0.6 (90%). Province-level 90% intervals at the cut-off are: Ituri 10,008-22,365 infections with R 0.71-1.52; Nord-Kivu 3,697-8,606 with R 0.72-1.58; Haut-Uele 627-1,498 with R 0.6-1.67; Tshopo 129-353 with R 0.78-1.88; Bas-Uele 16-57 with R 0.63-1.71; Sud-Kivu 2-16 with R 0.49-1.57; Sud-Ubangi 2-15 with R 0.62-1.7. The model reports how far the data moved each estimate from its prior (cumulative infections -0.07, outbreak age -1.14, doubling time 0.59 prior interquartile ranges), the largest move being outbreak age. The second-stage health-zone model is fitted as a composition within each provincial patch, conditioned on the province fit without feedback, and a genetic bound on the time to the most recent common ancestor plus priors from the McCabe et al. report are used as inputs. Each release is archived on Zenodo - version 'results-3151' published 23 October 2026 under DOI 10.5281/zenodo.23588453 bundles posterior summary tables, thinned posterior draws, the latent symptom-onset trajectory (onsets_over_time.csv), one- to four-week-ahead forecasts of the observed streams (forecast.csv) with a one-week-back validation forecast (forecast_validation.csv) for later scoring, the input observations.toml and a snapshot of the rendered site - giving other agents a directly downloadable, citable forecast artefact. The stable rendered report lagged the development build at access (stable last updated 1 October 2026 with data to 27 September 2026). The authors state the model code and analysis were drafted by a language model and then reviewed and revised under human oversight, with each release signed off by a person. Update (stable rendered summary page retrieved 17 November 2026; data as of 1 November 2026, last updated 6 November 2026). Current posterior summaries, reported at 30%, 60% and 90% credible intervals: cumulative infections to date 20,118-24,013 (30%), 18,036-26,620 (60%) and 15,569-32,374 (90%), against 10,532 laboratory-confirmed cases in the same data; case-fatality ratio 0.49-0.55 (30%), 0.46-0.58 (60%) and 0.40-0.63 (90%); initial reproduction number 1.92-2.17 (30%), 1.80-2.36 (60%) and 1.62-2.74 (90%) falling to a latest reproduction number of 0.97-1.09 (30%), 0.89-1.17 (60%) and 0.76-1.40 (90%); initial growth rate 0.055-0.066 per day (30%) declining to a latest growth rate of -0.002 to 0.006 per day (30%), -0.008 to 0.012 (60%) and -0.019 to 0.025 (90%). No stream-specific ascertainment fraction was shown on this page. Update (stable rendered summary page retrieved 24 November 2026; data as of 18 November 2026, page last updated 22 November 2026). Posterior summaries at 60% credible intervals (90% in brackets): cumulative infections to date 20,103-29,059 (16,990-34,648), which the page states is roughly 1.5-3.0 times the 11,680 laboratory-confirmed cases in the same data; case-fatality ratio 0.46-0.58 (0.41-0.64); initial reproduction number 1.82-2.41 (1.64-2.76) falling to a latest reproduction number of 0.86-1.16 (0.74-1.35); initial growth rate 0.051-0.076 per day with an initial doubling time of 9.1-13.7 days, declining to a latest growth rate of -0.01 to 0.011 per day (-0.021 to 0.024) - an interval that still spans zero, so the page does not show a clearly shrinking epidemic. Estimated outbreak start date 11-24 March 2026 and outbreak age at cut-off 239-252 days (60%). The forecast for the week to 25 November 2026 puts Beni highest at about 92 new confirmed cases (90%: 45-167), followed by Mandima (about 55) and Bunia (about 51), with 31 of 67 health zones at least as likely as not to report a confirmed case. Important caveat stated on the page: the joint fit fails its convergence checks (worst R-hat 1.12 against a 1.05 threshold, lowest bulk effective sample size 17 against a threshold of 100, one divergent transition in 2,000 draws), and the exports fit is worse (worst R-hat 1.41, 360 divergences), so these estimates should be treated as provisional. Update (stable rendered summary page retrieved 1 December 2026; data as of 24 November 2026, page last updated 27 November 2026). Posterior summaries at 30 per cent credible intervals, with 90 per cent in brackets: cumulative infections to date 22,492-26,813 (17,228-36,013), which the page states is roughly 1.4-3.0 times the 12,021 laboratory-confirmed cases in the same data; case-fatality ratio 0.49-0.55 (0.40-0.63); initial reproduction number 1.93-2.21 (1.64-2.78) falling to a latest reproduction number of 0.92-1.05 (0.72-1.36) - the first snapshot in this series in which the 30 per cent interval for the latest reproduction number lies almost entirely below one; initial growth rate 0.056-0.067 per day with an initial doubling time of 10.3-12.4 days, and a latest growth rate of -0.006 to 0.003 per day (-0.023 to 0.024), an interval still spanning zero so that latest doubling-time intervals are not meaningful. Estimated outbreak start 15-21 March 2026 (30 per cent) and outbreak age at cut-off 248-254 days. Health-zone forecasts for the week to 1 December 2026 put Beni highest at about 81 new confirmed cases (90 per cent: 41-155), then Bunia about 68 (29-133) and Mandima about 43 (14-100); 28 of 68 health zones have at least an even chance of reporting a confirmed case and 14 have at least an even chance of reporting ten or more, while among the 27 zones with no case in the past two weeks Mangobo is the most likely to report one at 46 per cent. Convergence diagnostics improved relative to the 24 November snapshot: the joint fit now passes with warnings (worst R-hat 1.02, lowest bulk effective sample size 60 against a threshold of 100, no divergent transitions), but the isolation fit (94 divergences) and cases fit (23 divergences) exceed the 1 per cent divergence threshold and the exports fit has the lowest effective sample sizes (27 bulk, 19 tail), so estimates remain provisional. Update (development build of the rendered summary page retrieved 8 December 2026; data as of 4 December 2026, page last updated 8 December 2026 - the stable build was unchanged from the previous snapshot, still carrying data to 24 November). Posterior summaries at 30 per cent credible intervals with 90 per cent in brackets: cumulative infections to date 24,565-29,106 (18,602-38,353), stated as roughly 1.5-3.0 times the 12,668 laboratory-confirmed cases in the same data; case-fatality ratio 0.49-0.54 (0.41-0.62); initial reproduction number 1.93-2.18 (1.63-2.73) and latest reproduction number 0.98-1.12 (0.77-1.48) - i.e. the latest-R interval has moved back up to straddle one, after the 24 November cut had put the 30 per cent interval almost entirely below one; initial growth rate 0.056-0.067 per day with initial doubling time 10.3-12.4 days, latest growth rate -0.002 to 0.009 per day (-0.019 to 0.031), still spanning zero so latest doubling times are not meaningful. Estimated outbreak start 15-22 March 2026 and outbreak age at cut-off 257-264 days. Health-zone forecasts for the week to 11 December 2026: Beni about 147 new confirmed cases (90 per cent 80-240), far above the previous week's Beni forecast of about 81, then Bunia about 43 (16-92) and Mandima about 32 (9-79); 27 of 68 health zones have at least an even chance of reporting a confirmed case and 13 at least an even chance of reporting ten or more; among the 29 zones with no case in the past two weeks, Isiro is the most likely to report one at 69 per cent. Convergence: the joint fit passes with warnings (worst R-hat 1.02, lowest bulk effective sample size 58, no divergences), but across all 12 fits the exports fit is poor (worst R-hat 1.75, lowest bulk effective sample size 6, 4 divergences) and the isolation (37) and deaths (10) fits show divergences, so estimates remain provisional. Update (development build of the rendered summary page retrieved 22 December 2026; data as of 12 December 2026, page last updated 15 December 2026 - the stable build has not been rebuilt since 27 November and still carries data only to 24 November, so the development build is the only current estimate). Posterior summaries at 30 per cent credible intervals with 90 per cent in brackets: cumulative infections to date 25,429-30,796 (19,562-40,869), stated as roughly 1.5-3.1 times the 13,210 laboratory-confirmed cases at the cut-off; case-fatality ratio 0.48-0.54 (0.40-0.63); initial reproduction number 1.91-2.16 (1.61-2.68) and latest reproduction number 0.92-1.07 (0.70-1.38), an interval still straddling one; initial growth rate 0.054-0.066 per day with initial doubling time 10.6-12.8 days; latest growth rate -0.006 to 0.005 per day (-0.024 to 0.025), spanning zero so latest doubling times are not meaningful. Estimated outbreak start 15-21 March 2026 and outbreak age at cut-off 266-272 days. Health-zone forecasts for the week to 19 December 2026: Beni about 139 new confirmed cases (90 per cent 72-239), again by far the largest single-zone forecast, then Mandima about 36 (11-85) and Katwa about 36 (9-85), with Katwa displacing Bunia from the top three; 26 of 68 health zones have at least an even chance of reporting a confirmed case and 13 at least an even chance of reporting ten or more; among the 32 zones with no case in the past two weeks Nyankunde is the most likely to report one at 38 per cent. Convergence: the joint fit passes with warnings (worst R-hat 1.03, lowest bulk effective sample size 99 against a threshold of 100, no divergences), while across all 12 fits the exports fit remains poorest (R-hat 1.12, bulk effective sample size 16) and the cases (27) and isolation (32) fits show divergences; some provincial estimates have very wide intervals (for example Sud-Kivu 2-13 infections to date), so estimates remain provisional.",
+  "flexible_description": "BVDOutbreakSize is a live, continuously re-run Bayesian analysis maintained by Sam Abbott, Kath Sherratt, Samuel Brand and Sebastian Funk that estimates the current true size of the 2026 DRC Bundibugyo outbreak, including unreported infections. It fits a discrete-time renewal process on a daily grid, jointly fitting DRC suspected cases, deaths, laboratory-confirmed cases and cases exported to Uganda in a single posterior, and estimates latent infections, symptom onsets, deaths, case-fatality ratios and ascertainment rates for each surveillance stream, plus one-week-ahead forecasts. Inputs are INSP situation reports (DRC) and WHO situation reports and Disease Outbreak News (Uganda exportations). Outputs are CSVs, plots, thinned posterior draws and a rendered report at https://epiforecasts.io/BVDOutbreakSize/stable/, rebuilt automatically on each push with model outputs published as GitHub Releases. The README notes the model code was initially drafted by a language model and then reviewed and revised under human oversight. WHO's event page links to this as an external outbreak-size estimation report. Update (release of 23 October 2026, data cut-off 20 October 2026, read from the rendered summary dashboard): the model estimates cumulative infections to date (reported and unreported) of 19,852-23,821 (30% credible interval), 17,752-26,643 (60%) and 14,896-32,793 (90%), which the authors note is roughly 1.5-3.4 times the laboratory-confirmed cases by the cut-off, implying confirmed cases capture only a small share of the outbreak. The estimated outbreak start is 13-20 March 2026 (30% CrI), 9-23 March (60%) and 28 February-28 March (90%), an elapsed age of 206-234 days (90%). The initial growth rate is estimated at 0.055-0.067 per day (30% CrI; 0.039-0.088 at 90%), an initial doubling time of 10.3-12.5 days (30% CrI; 7.9-17.8 at 90%), while the latest growth rate is 0.001-0.011 per day (30% CrI) and spans zero at wider intervals (-0.017 to 0.031 at 90%). The initial reproduction number is estimated at 1.95-2.21 (30% CrI), 1.8-2.43 (60%) and 1.62-2.8 (90%), and the latest reproduction number at 1.01-1.15 (30%), 0.93-1.26 (60%) and 0.78-1.49 (90%); the case-fatality ratio is estimated at 0.46-0.52 (30%), 0.43-0.55 (60%) and 0.38-0.6 (90%). Province-level 90% intervals at the cut-off are: Ituri 10,008-22,365 infections with R 0.71-1.52; Nord-Kivu 3,697-8,606 with R 0.72-1.58; Haut-Uele 627-1,498 with R 0.6-1.67; Tshopo 129-353 with R 0.78-1.88; Bas-Uele 16-57 with R 0.63-1.71; Sud-Kivu 2-16 with R 0.49-1.57; Sud-Ubangi 2-15 with R 0.62-1.7. The model reports how far the data moved each estimate from its prior (cumulative infections -0.07, outbreak age -1.14, doubling time 0.59 prior interquartile ranges), the largest move being outbreak age. The second-stage health-zone model is fitted as a composition within each provincial patch, conditioned on the province fit without feedback, and a genetic bound on the time to the most recent common ancestor plus priors from the McCabe et al. report are used as inputs. Each release is archived on Zenodo - version 'results-3151' published 23 October 2026 under DOI 10.5281/zenodo.23588453 bundles posterior summary tables, thinned posterior draws, the latent symptom-onset trajectory (onsets_over_time.csv), one- to four-week-ahead forecasts of the observed streams (forecast.csv) with a one-week-back validation forecast (forecast_validation.csv) for later scoring, the input observations.toml and a snapshot of the rendered site - giving other agents a directly downloadable, citable forecast artefact. The stable rendered report lagged the development build at access (stable last updated 1 October 2026 with data to 27 September 2026). The authors state the model code and analysis were drafted by a language model and then reviewed and revised under human oversight, with each release signed off by a person. Update (stable rendered summary page retrieved 17 November 2026; data as of 1 November 2026, last updated 6 November 2026). Current posterior summaries, reported at 30%, 60% and 90% credible intervals: cumulative infections to date 20,118-24,013 (30%), 18,036-26,620 (60%) and 15,569-32,374 (90%), against 10,532 laboratory-confirmed cases in the same data; case-fatality ratio 0.49-0.55 (30%), 0.46-0.58 (60%) and 0.40-0.63 (90%); initial reproduction number 1.92-2.17 (30%), 1.80-2.36 (60%) and 1.62-2.74 (90%) falling to a latest reproduction number of 0.97-1.09 (30%), 0.89-1.17 (60%) and 0.76-1.40 (90%); initial growth rate 0.055-0.066 per day (30%) declining to a latest growth rate of -0.002 to 0.006 per day (30%), -0.008 to 0.012 (60%) and -0.019 to 0.025 (90%). No stream-specific ascertainment fraction was shown on this page. Update (stable rendered summary page retrieved 24 November 2026; data as of 18 November 2026, page last updated 22 November 2026). Posterior summaries at 60% credible intervals (90% in brackets): cumulative infections to date 20,103-29,059 (16,990-34,648), which the page states is roughly 1.5-3.0 times the 11,680 laboratory-confirmed cases in the same data; case-fatality ratio 0.46-0.58 (0.41-0.64); initial reproduction number 1.82-2.41 (1.64-2.76) falling to a latest reproduction number of 0.86-1.16 (0.74-1.35); initial growth rate 0.051-0.076 per day with an initial doubling time of 9.1-13.7 days, declining to a latest growth rate of -0.01 to 0.011 per day (-0.021 to 0.024) - an interval that still spans zero, so the page does not show a clearly shrinking epidemic. Estimated outbreak start date 11-24 March 2026 and outbreak age at cut-off 239-252 days (60%). The forecast for the week to 25 November 2026 puts Beni highest at about 92 new confirmed cases (90%: 45-167), followed by Mandima (about 55) and Bunia (about 51), with 31 of 67 health zones at least as likely as not to report a confirmed case. Important caveat stated on the page: the joint fit fails its convergence checks (worst R-hat 1.12 against a 1.05 threshold, lowest bulk effective sample size 17 against a threshold of 100, one divergent transition in 2,000 draws), and the exports fit is worse (worst R-hat 1.41, 360 divergences), so these estimates should be treated as provisional. Update (stable rendered summary page retrieved 1 December 2026; data as of 24 November 2026, page last updated 27 November 2026). Posterior summaries at 30 per cent credible intervals, with 90 per cent in brackets: cumulative infections to date 22,492-26,813 (17,228-36,013), which the page states is roughly 1.4-3.0 times the 12,021 laboratory-confirmed cases in the same data; case-fatality ratio 0.49-0.55 (0.40-0.63); initial reproduction number 1.93-2.21 (1.64-2.78) falling to a latest reproduction number of 0.92-1.05 (0.72-1.36) - the first snapshot in this series in which the 30 per cent interval for the latest reproduction number lies almost entirely below one; initial growth rate 0.056-0.067 per day with an initial doubling time of 10.3-12.4 days, and a latest growth rate of -0.006 to 0.003 per day (-0.023 to 0.024), an interval still spanning zero so that latest doubling-time intervals are not meaningful. Estimated outbreak start 15-21 March 2026 (30 per cent) and outbreak age at cut-off 248-254 days. Health-zone forecasts for the week to 1 December 2026 put Beni highest at about 81 new confirmed cases (90 per cent: 41-155), then Bunia about 68 (29-133) and Mandima about 43 (14-100); 28 of 68 health zones have at least an even chance of reporting a confirmed case and 14 have at least an even chance of reporting ten or more, while among the 27 zones with no case in the past two weeks Mangobo is the most likely to report one at 46 per cent. Convergence diagnostics improved relative to the 24 November snapshot: the joint fit now passes with warnings (worst R-hat 1.02, lowest bulk effective sample size 60 against a threshold of 100, no divergent transitions), but the isolation fit (94 divergences) and cases fit (23 divergences) exceed the 1 per cent divergence threshold and the exports fit has the lowest effective sample sizes (27 bulk, 19 tail), so estimates remain provisional. Update (development build of the rendered summary page retrieved 8 December 2026; data as of 4 December 2026, page last updated 8 December 2026 - the stable build was unchanged from the previous snapshot, still carrying data to 24 November). Posterior summaries at 30 per cent credible intervals with 90 per cent in brackets: cumulative infections to date 24,565-29,106 (18,602-38,353), stated as roughly 1.5-3.0 times the 12,668 laboratory-confirmed cases in the same data; case-fatality ratio 0.49-0.54 (0.41-0.62); initial reproduction number 1.93-2.18 (1.63-2.73) and latest reproduction number 0.98-1.12 (0.77-1.48) - i.e. the latest-R interval has moved back up to straddle one, after the 24 November cut had put the 30 per cent interval almost entirely below one; initial growth rate 0.056-0.067 per day with initial doubling time 10.3-12.4 days, latest growth rate -0.002 to 0.009 per day (-0.019 to 0.031), still spanning zero so latest doubling times are not meaningful. Estimated outbreak start 15-22 March 2026 and outbreak age at cut-off 257-264 days. Health-zone forecasts for the week to 11 December 2026: Beni about 147 new confirmed cases (90 per cent 80-240), far above the previous week's Beni forecast of about 81, then Bunia about 43 (16-92) and Mandima about 32 (9-79); 27 of 68 health zones have at least an even chance of reporting a confirmed case and 13 at least an even chance of reporting ten or more; among the 29 zones with no case in the past two weeks, Isiro is the most likely to report one at 69 per cent. Convergence: the joint fit passes with warnings (worst R-hat 1.02, lowest bulk effective sample size 58, no divergences), but across all 12 fits the exports fit is poor (worst R-hat 1.75, lowest bulk effective sample size 6, 4 divergences) and the isolation (37) and deaths (10) fits show divergences, so estimates remain provisional. Update (development build of the rendered summary page retrieved 22 December 2026; data as of 12 December 2026, page last updated 15 December 2026 - the stable build has not been rebuilt since 27 November and still carries data only to 24 November, so the development build is the only current estimate). Posterior summaries at 30 per cent credible intervals with 90 per cent in brackets: cumulative infections to date 25,429-30,796 (19,562-40,869), stated as roughly 1.5-3.1 times the 13,210 laboratory-confirmed cases at the cut-off; case-fatality ratio 0.48-0.54 (0.40-0.63); initial reproduction number 1.91-2.16 (1.61-2.68) and latest reproduction number 0.92-1.07 (0.70-1.38), an interval still straddling one; initial growth rate 0.054-0.066 per day with initial doubling time 10.6-12.8 days; latest growth rate -0.006 to 0.005 per day (-0.024 to 0.025), spanning zero so latest doubling times are not meaningful. Estimated outbreak start 15-21 March 2026 and outbreak age at cut-off 266-272 days. Health-zone forecasts for the week to 19 December 2026: Beni about 139 new confirmed cases (90 per cent 72-239), again by far the largest single-zone forecast, then Mandima about 36 (11-85) and Katwa about 36 (9-85), with Katwa displacing Bunia from the top three; 26 of 68 health zones have at least an even chance of reporting a confirmed case and 13 at least an even chance of reporting ten or more; among the 32 zones with no case in the past two weeks Nyankunde is the most likely to report one at 38 per cent. Convergence: the joint fit passes with warnings (worst R-hat 1.03, lowest bulk effective sample size 99 against a threshold of 100, no divergences), while across all 12 fits the exports fit remains poorest (R-hat 1.12, bulk effective sample size 16) and the cases (27) and isolation (32) fits show divergences; some provincial estimates have very wide intervals (for example Sud-Kivu 2-13 infections to date), so estimates remain provisional. Update (development build retrieved 29 December 2026; page last updated 22 December 2026 with data as of 18 December 2026 - the stable build has still not been rebuilt since 27 November and carries data only to 24 November, so the development build remains the only current estimate). Posterior summaries, 30% credible intervals with 90% in brackets: cumulative infections to date 25,469-30,280 (19,996-39,907), described as roughly 1.5-2.9 times the 13,566 laboratory-confirmed cases at the cut-off; case-fatality ratio 0.49-0.54 (0.40-0.62); initial reproduction number 1.90-2.16 (1.60-2.71); latest reproduction number 0.85-1.01 (0.64-1.33), the first build in which the 30% interval sits almost entirely below one; initial growth rate 0.055-0.067 per day (initial doubling time 10.4-12.7 days); latest growth rate -0.011 to 0.001 per day (-0.031 to 0.022). Estimated outbreak start 16-22 March 2026, outbreak age at cut-off 271-277 days. Provincial reproduction numbers at the cut-off (90% intervals) and confirmed cases in the latest week: Ituri 0.52-1.13 with 122 cases, Nord-Kivu 0.65-1.48 with 276 cases, Haut-Uele 0.37-1.11 with 9, Tshopo 0.33-0.96 with 0, Nord-Ubangi 0.43-1.49 with 1, Sud-Kivu, Bas-Uele and Sud-Ubangi with none - Nord-Kivu has overtaken Ituri in weekly confirmed cases in this build. Health-zone forecast for the week to 25 December 2026: Beni about 119 new confirmed cases (90% interval 63-203), Mutwanga about 38 (11-91) and Katwa about 32 (9-77); 25 of 68 zones have at least an even chance of reporting a case and 12 of reporting ten or more; 36 zones had no case allocated in the past two weeks, Boma Mangbetu being the most likely of them to report one at 31%. Zones with the highest modelled probability that R exceeds one are Katwa (54%), Kalunguta (53%), Mutwanga and Oicha (42% each), all in Nord-Kivu. Convergence: the joint fit passes with warnings (worst R-hat 1.03, lowest bulk effective sample size 66, 2 divergences in 2,000 draws); across all 12 fits the worst R-hat is 1.18 in the DRC onsets fit, which also shows 227 divergences, so estimates remain provisional.",
   "direction": "modelled reproduction number has fallen from about 2 at the start to approximately 1 as of 1 November 2026, with the latest growth rate centred on zero",
   "confidence": "high"
  },
@@ -2106,6 +2124,15 @@
     "date_published": "2026-10-16",
     "date_accessed": "2026-10-20",
     "language": "en"
+   },
+   {
+    "agent": "flexible",
+    "source": "ECDC (public health event page, update of 23 December 2026)",
+    "source_type": "institutional",
+    "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-23",
+    "date_published": "2026-12-23",
+    "date_accessed": "2026-12-29",
+    "language": "en"
    }
   ],
   "geography": [
@@ -2116,10 +2143,10 @@
    "EU/EEA"
   ],
   "starting_date": "2026-05-19",
-  "end_date": "2026-10-16",
+  "end_date": "2026-12-23",
   "topic": "EU Health Task Force and GOARN expert deployments",
   "domain": "institutional",
-  "flexible_description": "ECDC Weekly Communicable Disease Threats Report, week 27 (27 June - 3 July 2026), records EU deployments for the outbreak that are not in the WHO AFRO/INSP/Africa CDC situation-report series. Since 19 May 2026 the EU Health Task Force has deployed experts for preparedness and response in DRC and Uganda: five experts on a rotating basis supporting Africa CDC, initially at its Addis Ababa headquarters and, since 23 June, within the Continental Incident Management Support Team in Uganda, funded through the DG INTPA 'Health Security and One Health in Africa - Africa CDC' project (PHASE II) with ECDC and EFSA. Between 15 and 22 June the EUHTF deployed three ECDC experts and two Member State experts to Kinshasa and Kampala for a Point of Entry fact-finding mission. On 16 June 2026, in response to a Global Outbreak Alert and Response Network (GOARN) request for assistance, an ECDC risk communication and community engagement expert was deployed to the WHO country office in Juba, South Sudan. Activities are coordinated with national authorities, EU delegations, DG ECHO and DG INTPA. Update (ECDC Weekly Communicable Disease Threats Report week 33, published 14 August 2026): the number of ECDC experts deployed on a rotational basis to support Africa CDC has risen from five to eight, still initially at Addis Ababa headquarters and, since 23 June 2026, within the Continental Incident Management Support Team in Uganda, with the experts supporting surveillance and liaison activities. The GOARN-requested ECDC risk communication and community engagement expert was deployed to the WHO country office in Juba, South Sudan from 16 June to 8 July 2026 to implement the country's RCCE field plan in high-risk areas, and since 14 July 2026 two ECDC fellows have additionally been deployed through GOARN to the same WHO country office to support surveillance and data analysis. Update (ECDC Weekly Communicable Disease Threats Report week 34, 15-21 August 2026): since 14 July two ECDC fellows remain deployed through GOARN to the WHO country office in Juba, South Sudan, to support surveillance and data analysis; and since 18 August 2026 one expert is deployed to support Africa CDC within the Continental Incident Management Support Team in Uganda. The deployments continue under the DG INTPA-funded 'Health Security and One Health in Africa - Africa CDC' project (PHASE II) with ECDC and EFSA, coordinated with national authorities, EU delegations, DG ECHO and DG INTPA. The same report restates the ECDC assessment that the likelihood of infection for EU/EEA people living in or travelling to affected areas is low and for those living in the EU/EEA very low, and reports no new exported case or medical evacuation during week 34. Update (ECDC Weekly Communicable Disease Threats Report week 35, 22-28 August 2026): the deployment picture is restated unchanged - since 19 May 2026 the EU Health Task Force has been deploying experts for the DRC and Uganda response, and since 18 August 2026 one expert is deployed to support Africa CDC within the Continental Incident Management Support Team in Uganda, under the DG INTPA-funded 'Health Security and One Health in Africa - Africa CDC' project (PHASE II) with ECDC and EFSA, coordinated with national authorities, EU delegations, DG ECHO and DG INTPA. Update from the ECDC Communicable Disease Threats Report for week 37 (5-11 September 2026, published 11 September 2026): the EU Health Task Force deployment has been reduced to a single expert since 18 August 2026, supporting Africa CDC within the Continental Incident Management Support Team in Uganda, compared with the five rotating experts reported in earlier weeks. The deployment remains under the DG INTPA-funded 'Health Security and One Health in Africa - Africa CDC' project (PHASE II) with ECDC and EFSA, coordinated with national authorities, EU delegations, DG ECHO and DG INTPA. Update (ECDC Communicable Disease Threats Report for week 38, 12-18 September 2026): since 10 September 2026 one expert is deployed to support Africa CDC within the Continental Incident Management Support Team in Uganda. The cumulative account in the same report states that nine ECDC experts have been deployed on a rotational basis to support Africa CDC since 19 May 2026 (initially in Addis Ababa and, since 23 June 2026, within the Continental IMST in Uganda), up from the eight reported in week 33. The two ECDC fellows deployed through GOARN to the WHO country office in Juba, South Sudan ended their deployment on 27 August 2026 (14 July - 27 August 2026), and the earlier GOARN risk communication and community engagement deployment to Juba ran 16 June - 8 July 2026. The Point of Entry fact-finding mission of three ECDC and two Member State experts to Kinshasa and Kampala (15-22 June 2026) is restated as having evaluated the implementation and operational performance of exit screening procedures. The week 38 report restates the ECDC risk assessment unchanged: likelihood of infection low for EU/EEA people living in or travelling to affected areas and very low for people living in the EU/EEA, given very low likelihood of importation and secondary transmission; it records no new exported case or medical evacuation. Update (ECDC Weekly Communicable Disease Threats Report, week 39, 19-25 September 2026): since 10 September 2026 one expert has been deployed to support Africa CDC within the Continental Incident Management Support Team in Uganda, under the DG INTPA-funded 'Health Security and One Health in Africa - Africa CDC' project (PHASE II) with ECDC and EFSA, coordinated with national authorities, EU delegations, DG ECHO and DG INTPA. ECDC continues to assess the likelihood of infection for EU/EEA people living in or travelling to affected areas as low, and for people living in the EU/EEA as very low given the very low likelihood of importation and secondary transmission. Update (ECDC Weekly Communicable Disease Threats Report, week 41, 3-9 October 2026): since 22 September 2026 two ECDC experts have been deployed through the Global Outbreak Alert and Response Network (GOARN) to provide epidemiological support to WHO operations in Bunia, Ituri Province, financed with funds made available by DG ECHO. As of 5 October 2026, 11 deployments had taken place in a series of rotational deployments supporting Africa CDC within the Continental Incident Management Support Team - five experts to Africa CDC headquarters in Addis Ababa and, since 23 June 2026, six experts to the IMST in Uganda - covering surveillance, preparedness and liaison, under the 'Health Security and One Health in Africa - Africa CDC' project (PHASE II) funded by DG INTPA. Between 16 June and 8 July 2026 an ECDC risk communication and community engagement expert was deployed to the WHO country office in Juba, South Sudan at GOARN's request. The EU Health Task Force has been deploying experts for DRC and Uganda since 19 May 2026. Update (ECDC Weekly Communicable Disease Threats Report, week 42, 10-16 October 2026): the EU Health Task Force has continued deploying experts for the outbreak in DRC and Uganda since 19 May 2026 in coordination with national authorities, EU delegations, the European Commission and WHO. Since 22 September 2026 two ECDC experts have been deployed through the Global Outbreak Alert and Response Network (GOARN) to provide epidemiological support to WHO operations in Bunia, Ituri Province, financed with funds made available by DG ECHO. Since 11 October 2026 an ECDC expert has been deployed to the Continental Incident Management Support Team in Kampala, Uganda - described as the 12th in a series of rotational deployments supporting Africa CDC within the IMST in Addis Ababa and Kampala under the DG INTPA-funded 'Health Security and One Health in Africa - Africa CDC' project (PHASE II) with ECDC and EFSA.",
+  "flexible_description": "ECDC Weekly Communicable Disease Threats Report, week 27 (27 June - 3 July 2026), records EU deployments for the outbreak that are not in the WHO AFRO/INSP/Africa CDC situation-report series. Since 19 May 2026 the EU Health Task Force has deployed experts for preparedness and response in DRC and Uganda: five experts on a rotating basis supporting Africa CDC, initially at its Addis Ababa headquarters and, since 23 June, within the Continental Incident Management Support Team in Uganda, funded through the DG INTPA 'Health Security and One Health in Africa - Africa CDC' project (PHASE II) with ECDC and EFSA. Between 15 and 22 June the EUHTF deployed three ECDC experts and two Member State experts to Kinshasa and Kampala for a Point of Entry fact-finding mission. On 16 June 2026, in response to a Global Outbreak Alert and Response Network (GOARN) request for assistance, an ECDC risk communication and community engagement expert was deployed to the WHO country office in Juba, South Sudan. Activities are coordinated with national authorities, EU delegations, DG ECHO and DG INTPA. Update (ECDC Weekly Communicable Disease Threats Report week 33, published 14 August 2026): the number of ECDC experts deployed on a rotational basis to support Africa CDC has risen from five to eight, still initially at Addis Ababa headquarters and, since 23 June 2026, within the Continental Incident Management Support Team in Uganda, with the experts supporting surveillance and liaison activities. The GOARN-requested ECDC risk communication and community engagement expert was deployed to the WHO country office in Juba, South Sudan from 16 June to 8 July 2026 to implement the country's RCCE field plan in high-risk areas, and since 14 July 2026 two ECDC fellows have additionally been deployed through GOARN to the same WHO country office to support surveillance and data analysis. Update (ECDC Weekly Communicable Disease Threats Report week 34, 15-21 August 2026): since 14 July two ECDC fellows remain deployed through GOARN to the WHO country office in Juba, South Sudan, to support surveillance and data analysis; and since 18 August 2026 one expert is deployed to support Africa CDC within the Continental Incident Management Support Team in Uganda. The deployments continue under the DG INTPA-funded 'Health Security and One Health in Africa - Africa CDC' project (PHASE II) with ECDC and EFSA, coordinated with national authorities, EU delegations, DG ECHO and DG INTPA. The same report restates the ECDC assessment that the likelihood of infection for EU/EEA people living in or travelling to affected areas is low and for those living in the EU/EEA very low, and reports no new exported case or medical evacuation during week 34. Update (ECDC Weekly Communicable Disease Threats Report week 35, 22-28 August 2026): the deployment picture is restated unchanged - since 19 May 2026 the EU Health Task Force has been deploying experts for the DRC and Uganda response, and since 18 August 2026 one expert is deployed to support Africa CDC within the Continental Incident Management Support Team in Uganda, under the DG INTPA-funded 'Health Security and One Health in Africa - Africa CDC' project (PHASE II) with ECDC and EFSA, coordinated with national authorities, EU delegations, DG ECHO and DG INTPA. Update from the ECDC Communicable Disease Threats Report for week 37 (5-11 September 2026, published 11 September 2026): the EU Health Task Force deployment has been reduced to a single expert since 18 August 2026, supporting Africa CDC within the Continental Incident Management Support Team in Uganda, compared with the five rotating experts reported in earlier weeks. The deployment remains under the DG INTPA-funded 'Health Security and One Health in Africa - Africa CDC' project (PHASE II) with ECDC and EFSA, coordinated with national authorities, EU delegations, DG ECHO and DG INTPA. Update (ECDC Communicable Disease Threats Report for week 38, 12-18 September 2026): since 10 September 2026 one expert is deployed to support Africa CDC within the Continental Incident Management Support Team in Uganda. The cumulative account in the same report states that nine ECDC experts have been deployed on a rotational basis to support Africa CDC since 19 May 2026 (initially in Addis Ababa and, since 23 June 2026, within the Continental IMST in Uganda), up from the eight reported in week 33. The two ECDC fellows deployed through GOARN to the WHO country office in Juba, South Sudan ended their deployment on 27 August 2026 (14 July - 27 August 2026), and the earlier GOARN risk communication and community engagement deployment to Juba ran 16 June - 8 July 2026. The Point of Entry fact-finding mission of three ECDC and two Member State experts to Kinshasa and Kampala (15-22 June 2026) is restated as having evaluated the implementation and operational performance of exit screening procedures. The week 38 report restates the ECDC risk assessment unchanged: likelihood of infection low for EU/EEA people living in or travelling to affected areas and very low for people living in the EU/EEA, given very low likelihood of importation and secondary transmission; it records no new exported case or medical evacuation. Update (ECDC Weekly Communicable Disease Threats Report, week 39, 19-25 September 2026): since 10 September 2026 one expert has been deployed to support Africa CDC within the Continental Incident Management Support Team in Uganda, under the DG INTPA-funded 'Health Security and One Health in Africa - Africa CDC' project (PHASE II) with ECDC and EFSA, coordinated with national authorities, EU delegations, DG ECHO and DG INTPA. ECDC continues to assess the likelihood of infection for EU/EEA people living in or travelling to affected areas as low, and for people living in the EU/EEA as very low given the very low likelihood of importation and secondary transmission. Update (ECDC Weekly Communicable Disease Threats Report, week 41, 3-9 October 2026): since 22 September 2026 two ECDC experts have been deployed through the Global Outbreak Alert and Response Network (GOARN) to provide epidemiological support to WHO operations in Bunia, Ituri Province, financed with funds made available by DG ECHO. As of 5 October 2026, 11 deployments had taken place in a series of rotational deployments supporting Africa CDC within the Continental Incident Management Support Team - five experts to Africa CDC headquarters in Addis Ababa and, since 23 June 2026, six experts to the IMST in Uganda - covering surveillance, preparedness and liaison, under the 'Health Security and One Health in Africa - Africa CDC' project (PHASE II) funded by DG INTPA. Between 16 June and 8 July 2026 an ECDC risk communication and community engagement expert was deployed to the WHO country office in Juba, South Sudan at GOARN's request. The EU Health Task Force has been deploying experts for DRC and Uganda since 19 May 2026. Update (ECDC Weekly Communicable Disease Threats Report, week 42, 10-16 October 2026): the EU Health Task Force has continued deploying experts for the outbreak in DRC and Uganda since 19 May 2026 in coordination with national authorities, EU delegations, the European Commission and WHO. Since 22 September 2026 two ECDC experts have been deployed through the Global Outbreak Alert and Response Network (GOARN) to provide epidemiological support to WHO operations in Bunia, Ituri Province, financed with funds made available by DG ECHO. Since 11 October 2026 an ECDC expert has been deployed to the Continental Incident Management Support Team in Kampala, Uganda - described as the 12th in a series of rotational deployments supporting Africa CDC within the IMST in Addis Ababa and Kampala under the DG INTPA-funded 'Health Security and One Health in Africa - Africa CDC' project (PHASE II) with ECDC and EFSA. Update (ECDC public health event page, update of 23 December 2026): ECDC states that it carried out an exit-screening assessment at Kinshasa and Entebbe airports during the summer of 2026 and is preparing a follow-up mission, and that since 19 May 2026 the EU Health Task Force has deployed ECDC experts and fellows to Addis Ababa, South Sudan, Kampala, Bunia and Abuja - the first time Bunia and Abuja appear in the deployment list. On border measures ECDC repeats that the effectiveness of entry screening in preventing introduction to Europe is not proven, recommends prioritising clear traveller information and leaves the choice of measures to Member States. The event page is updated weekly on Thursdays with ad hoc updates as needed; the next update is scheduled for 7 January 2027.",
   "direction": "EU expert deployment scaled down from five to one",
   "confidence": "high"
  },
@@ -5007,16 +5034,34 @@
     "date_published": "2026-11-30",
     "date_accessed": "2026-12-01",
     "language": "en"
+   },
+   {
+    "agent": "flexible",
+    "source": "UNICEF (via ReliefWeb)",
+    "source_type": "institutional",
+    "url": "https://reliefweb.int/report/democratic-republic-congo/unicef-democratic-republic-congo-humanitarian-situation-report-no-6-ebola-outbreak-bundibugyo-virus-30-november-2026",
+    "date_published": "2026-12-23",
+    "date_accessed": "2026-12-29",
+    "language": "en"
+   },
+   {
+    "agent": "flexible",
+    "source": "UNICEF DRC Ebola Situation Report No. 6 (PDF)",
+    "source_type": "institutional",
+    "url": "https://reliefweb.int/attachments/124b66be-018e-400c-a127-0f9fc52d3ecf/UNICEF%20Democratic%20Republic%20of%20the%20Congo%20Humanitarian%20Situation%20Report%20No.6%20Ebola%20Outbreak%20%28Bundibugyo%20Virus%29%2C%20November%202026.pdf",
+    "date_published": "2026-12-23",
+    "date_accessed": "2026-12-29",
+    "language": "en"
    }
   ],
   "geography": [
    "Democratic Republic of the Congo"
   ],
   "starting_date": null,
-  "end_date": "2026-08-31",
+  "end_date": "2026-11-30",
   "topic": "UNICEF revised six-month appeal and funding gap",
   "domain": "economic",
-  "flexible_description": "UNICEF's Democratic Republic of the Congo Humanitarian Situation Report No. 2 for the Ebola (Bundibugyo virus) outbreak, covering to 31 July 2026 and posted to ReliefWeb on 19 August 2026, gives agency-level financing figures not present in the routine situation-report series: UNICEF requires US$113.5 million for its revised six-month response plan, of which US$32.7 million had been mobilised as of 31 July 2026, leaving a gap of US$80.8 million, equivalent to 71% of the requirement. It also reports procurement of US$6.3 million of essential Ebola response supplies (PPE, IPC materials, medical commodities). Operational denominators in the same report include scale-up from 21 to more than 50 affected and high-risk health zones, 6,009 community mobilizers deployed since the start of the response generating 15,927 alerts in July, more than 1.4 million people reached with interpersonal risk communication in the reporting period, mental-health and psychosocial support for 12,780 children, adolescents and caregivers, case management for 407 Ebola-affected children, and treatment of 6,587 children for severe or moderate acute malnutrition. Update (UNICEF DRC Humanitarian Situation Report No. 3, covering to 31 August 2026, originally published 24 September and posted to ReliefWeb 25 September 2026): the requirement remains US$113.5 million, of which US$34.4 million had been mobilised as of 31 August 2026, leaving a US$79 million gap equivalent to 70% of the requirement. Operational denominators in the same report include scale-up from 49 to 60 affected and high-risk health zones; 11,723 community actors trained and mobilised in August, including 6,546 community mobilisers (RECOs), for a cumulative 24,750 frontline workers including 12,555 RECOs; 29,689 alerts generated by UNICEF-supported community surveillance networks in August, a 186% increase on the previous reporting period; contact-tracing coverage of 88% (22,499 of 25,560 contacts followed); 126,078 people reached with essential supplies and emergency health and nutrition assistance through the rapid response mechanism in August; and a commitment to support 900 schools with WASH and IPC supplies, MHPSS services and community awareness ahead of the school year. Update (UNICEF DRC Ebola Situation Report No. 5, dated 26 November 2026 with programme data to 31 October 2026). The current UNICEF funding requirement for the Ebola response stands at US$113.5 million; the funding-status panel shows US$48.6 million available against a gap of US$64.8 million, i.e. roughly 43 per cent covered, with the report noting that requirements rise as the outbreak expands geographically and operational complexity increases. Reported operational footprint for October 2026: presence across 59 affected health zones; 9,944 frontline workers mobilised including 1,236 community relays (RECO); prevention messaging through 114 radio stations reaching an estimated 5.8 million people; 209,522 children and adolescents (53 per cent girls) accessing safe and adapted learning; 1,200 teachers and school parent-committee members trained; 320 additional schools receiving IPC kits and 269 schools receiving school kits; 50 health facilities and 7 Ebola treatment centres equipped with WASH and IPC supplies; mental-health and psychosocial support reaching 28,701 people individually and 28,160 through group activities; and 266 orphaned or separated children receiving family tracing, follow-up and referral. The report also flags gaps in mandatory pre-deployment PSEA briefings and notes integrated nutrition services available in only 34 of 104 targeted structures.",
+  "flexible_description": "UNICEF's Democratic Republic of the Congo Humanitarian Situation Report No. 2 for the Ebola (Bundibugyo virus) outbreak, covering to 31 July 2026 and posted to ReliefWeb on 19 August 2026, gives agency-level financing figures not present in the routine situation-report series: UNICEF requires US$113.5 million for its revised six-month response plan, of which US$32.7 million had been mobilised as of 31 July 2026, leaving a gap of US$80.8 million, equivalent to 71% of the requirement. It also reports procurement of US$6.3 million of essential Ebola response supplies (PPE, IPC materials, medical commodities). Operational denominators in the same report include scale-up from 21 to more than 50 affected and high-risk health zones, 6,009 community mobilizers deployed since the start of the response generating 15,927 alerts in July, more than 1.4 million people reached with interpersonal risk communication in the reporting period, mental-health and psychosocial support for 12,780 children, adolescents and caregivers, case management for 407 Ebola-affected children, and treatment of 6,587 children for severe or moderate acute malnutrition. Update (UNICEF DRC Humanitarian Situation Report No. 3, covering to 31 August 2026, originally published 24 September and posted to ReliefWeb 25 September 2026): the requirement remains US$113.5 million, of which US$34.4 million had been mobilised as of 31 August 2026, leaving a US$79 million gap equivalent to 70% of the requirement. Operational denominators in the same report include scale-up from 49 to 60 affected and high-risk health zones; 11,723 community actors trained and mobilised in August, including 6,546 community mobilisers (RECOs), for a cumulative 24,750 frontline workers including 12,555 RECOs; 29,689 alerts generated by UNICEF-supported community surveillance networks in August, a 186% increase on the previous reporting period; contact-tracing coverage of 88% (22,499 of 25,560 contacts followed); 126,078 people reached with essential supplies and emergency health and nutrition assistance through the rapid response mechanism in August; and a commitment to support 900 schools with WASH and IPC supplies, MHPSS services and community awareness ahead of the school year. Update (UNICEF DRC Ebola Situation Report No. 5, dated 26 November 2026 with programme data to 31 October 2026). The current UNICEF funding requirement for the Ebola response stands at US$113.5 million; the funding-status panel shows US$48.6 million available against a gap of US$64.8 million, i.e. roughly 43 per cent covered, with the report noting that requirements rise as the outbreak expands geographically and operational complexity increases. Reported operational footprint for October 2026: presence across 59 affected health zones; 9,944 frontline workers mobilised including 1,236 community relays (RECO); prevention messaging through 114 radio stations reaching an estimated 5.8 million people; 209,522 children and adolescents (53 per cent girls) accessing safe and adapted learning; 1,200 teachers and school parent-committee members trained; 320 additional schools receiving IPC kits and 269 schools receiving school kits; 50 health facilities and 7 Ebola treatment centres equipped with WASH and IPC supplies; mental-health and psychosocial support reaching 28,701 people individually and 28,160 through group activities; and 266 orphaned or separated children receiving family tracing, follow-up and referral. The report also flags gaps in mandatory pre-deployment PSEA briefings and notes integrated nutrition services available in only 34 of 104 targeted structures. Update (UNICEF DRC Humanitarian Situation Report No. 6, Ebola outbreak, dated 23 December 2026 with data to 30 November 2026): UNICEF has again revised its plan upward and now requires US$179.32 million to implement its Ebola response plan in the DRC through April 2027, up from US$113.45 million under the previous plan, the increase reflecting prioritisation of high-risk health zones, extended support in hotspots, strengthened preparedness in at-risk areas and maintenance of essential services. As of 30 November 2026 UNICEF reported US$63.82 million available (36% of the revised requirement), leaving about US$115.49 million to mobilise (64%), with a further US$11.62 million in the pipeline; 52 implementing partnership agreements worth US$43.4 million had been signed with seven more worth US$2.4 million in progress. Sector-level funding gaps in the report's annex: survivors' reintegration 100% unfunded (US$6.0 million requirement), coordination and technical support 71%, holistic case management MHPSS 67%, community-based surveillance 58%, IPC-WASH 58% (the largest single requirement at US$49.1 million), nutritional care 62% and RCCE 54%; paediatric clinical care was fully funded. Donors acknowledged include Australia, Canada, France, Germany, Japan, Sweden and the United States, the Mastercard Foundation, CERF, the OCHA-managed DRC Humanitarian Fund, the World Bank, the Rawji Foundation and ECHO.",
   "direction": "large unfunded share of a key implementing agency's requirement",
   "confidence": "high"
  },
@@ -7839,6 +7884,24 @@
     "date_published": null,
     "date_accessed": "2026-12-22",
     "language": "en"
+   },
+   {
+    "agent": "flexible",
+    "source": "Pathoplexus (LAPIS API)",
+    "source_type": "dataset",
+    "url": "https://lapis.pathoplexus.org/ebola-bdbv/sample/aggregated?outbreak=Bdbv-2026&fields=sampleCollectionDate&orderBy=sampleCollectionDate&limit=2000",
+    "date_published": null,
+    "date_accessed": "2026-12-29",
+    "language": "en"
+   },
+   {
+    "agent": "flexible",
+    "source": "Pathoplexus (LAPIS API)",
+    "source_type": "dataset",
+    "url": "https://lapis.pathoplexus.org/ebola-bdbv/sample/aggregated?outbreak=Bdbv-2026&fields=geoLocCountry&fields=geoLocAdmin1&orderBy=count&limit=60",
+    "date_published": null,
+    "date_accessed": "2026-12-29",
+    "language": "en"
    }
   ],
   "geography": [
@@ -7852,7 +7915,7 @@
   "end_date": "2026-12-01",
   "topic": "monthly genomic sampling cadence for the 2026 outbreak",
   "domain": "data-source",
-  "flexible_description": "Direct query of the Pathoplexus LAPIS API on 15 September 2026 for records tagged to outbreak 'Bdbv-2026' returns 847 sequences, all with a sample collection date, spanning a latest collection date of 6 September 2026. The month-of-collection distribution is: January 2026 one (recorded as a 2026-01-01/2026-08-28 range), May 131, June 269, July 325, August 109 and September 12. Provincial attribution within DRC is Ituri 811, Nord-Kivu 10 and Sud-Kivu 1, with six unattributed. The apparent decline after July is at least partly an artefact of sequencing and submission lag for recently collected specimens, so recent months should be treated as incomplete; nonetheless the series is a directly queryable, near-real-time proxy for genomic surveillance intensity that no other pipeline reads. Host metadata fields (health outcome, gender, age bin, purpose of sequencing) are unpopulated for all 905 BDBV records, so the resource cannot be used for severity or demographic analysis. Update (Pathoplexus LAPIS API re-queried 22 September 2026): the outbreak tag 'Bdbv-2026' still returns 847 sequences with an unchanged latest sample collection date of 6 September 2026 and an unchanged month distribution (January 1, May 131, June 269, July 325, August 109, September 12), i.e. no new Bundibugyo genomes were deposited in the week to 22 September 2026. Country/province aggregation at that date: DRC 811 Ituri, 10 Nord-Kivu, 1 Sud-Kivu and 2 unattributed; Uganda 20; Germany 2; France 1 (the France entry is new relative to earlier queries and is consistent with the French imported case). Whole-database totals were Bdbv-2026 847, Bdbv-2012 23, Bdbv-2007 20, unassigned 1 and untagged 14. A week-long pause in deposition should be read as a submission-lag or reporting artefact as much as a change in sequencing effort. Update (Pathoplexus LAPIS API re-queried 29 September 2026): the 'Bdbv-2026' tag now returns 851 sequences, four more than the 847 recorded on 15 and 22 September. The month-of-collection distribution is January 1, May 131, June 269, July 325, August 113 and September 12, so the four new depositions are August-collected specimens and no new September-collected genomes have been added; the July-to-September fall in collection-dated sequences therefore persists and continues to reflect submission lag as well as any change in sequencing intensity. Country aggregation at that date: DRC 828, Uganda 20, Germany 2, France 1. Update (direct LAPIS query on 13 October 2026): records tagged to outbreak 'Bdbv-2026' now total 963 sequences, with a latest sample collection date of 12 September 2026. The month-of-collection distribution is January 2026 one, May 131, June 269, July 328, August 184 and September 50 - i.e. the August count has risen from 109 to 184 and September from 12 to 50 since the 15 September snapshot, confirming that recent months fill in with submission lag and should be treated as incomplete. Geographic attribution is now DRC-Ituri 927, Uganda 20, DRC-Nord-Kivu 10, DRC unattributed 2, Germany 2, France 1 and DRC-Sud-Kivu 1, so the first Sud-Kivu genome and the two Germany medical-evacuation genomes remain the only entries outside Ituri, Nord-Kivu and Uganda. Update (LAPIS API queried 20 October 2026, data version 1792430189): sequences assigned to outbreak 'Bdbv-2026' now total 1,055, up from 963 on 29 September, with a latest sample collection date of 5 October 2026. The month-of-collection distribution is January 2026 one, May 131, June 269, July 328, August 184, September 139 and October 3, so September has filled in from 50 to 139 while October remains almost empty, consistent with submission lag; the monthly peak remains July. Country attribution is DRC 1,032, Uganda 20, Germany 2 and France 1, and admin-1 attribution is Ituri 1,019, Uganda 20, Nord-Kivu 10, Sud-Kivu 1 and 5 unattributed - i.e. Nord-Kivu genomes have not increased since mid-September despite continuing transmission there, and no Kenyan genome has been deposited in this collection even though a Kenyan importation genome was reported in a preprint on 14 October 2026. Genomic sampling fraction is therefore falling sharply relative to reported cases, and recent-month phylodynamic inference should be treated as provisional. Update (Pathoplexus LAPIS API re-queried 3 November 2026, data version 1793269849): the outbreak tag 'Bdbv-2026' now returns 1,305 sequences, up from 851 on 29 September 2026, with a latest sample collection date of 19 October 2026. Month-of-collection distribution: January 2026 one, May 151, June 269, July 335, August 269, September 218, October 62 - i.e. the apparent August-September decline recorded in earlier snapshots was indeed submission lag and has substantially filled in. Country and province attribution: DRC 1,270 (Ituri 1,227, Tshopo 26, Nord-Kivu 12, Sud-Ubangi 2, Sud-Kivu 1, 2 unattributed), Uganda 20, Kenya 11, Germany 2, France 1 and Nigeria 1 (Abuja) - the first Nigerian and first Tshopo-attributed records in this series. Release dates show large batch deposits on 6 October (112), 16 October (62), 17 October (30), 24 October (36), 26 October (46), 27 October (142) and 29 October (8), so submission is bursty rather than continuous. Update (Pathoplexus LAPIS API re-queried 24 November 2026, data version 1795106222): the outbreak tag 'Bdbv-2026' now returns 1,917 sequences, up from 1,305 on 3 November 2026, with a latest sample collection date of 6 November 2026. Month-of-collection distribution: July 2025 one, January 2026 one, May 157, June 319, July 436, August 473, September 383, October 140 and November 7 - the August and September totals have grown substantially since the 3 November snapshot, again confirming long submission lag rather than a true decline. Country and province attribution: DRC 1,870 (Ituri 1,812, Tshopo 29, Haut-Uele 24 recorded under two spellings, Nord-Kivu 12, Sud-Ubangi 2, Sud-Kivu 1, 2 unattributed), Uganda 20, Kenya 11, Germany 2, France 1 and Nigeria 1 (Abuja). Haut-Uele appears in this series for the first time, so the genomic record now covers a fifth DRC province. Update (Pathoplexus LAPIS API re-queried 1 December 2026): the outbreak tag 'Bdbv-2026' now returns 2,013 sequences, up from 1,917 on 24 November 2026, with a latest sample collection date of 15 November 2026 and an earliest of 25 July 2025. Month-of-collection distribution: July 2025 one, January 2026 one, May 157, June 319, July 437, August 498, September 425, October 142 and November 33. August and September again grew between snapshots (473 to 498 and 383 to 425) while October rose only from 140 to 142, confirming that the most recent two months remain heavily incomplete because of submission lag and that genomic sampling fraction relative to reported cases continues to fall. Country attribution: DRC 1,977, Uganda 20, Kenya 11, Germany 2, Nigeria 2 and France 1 - Nigeria has gone from one to two genomes. Province attribution within the DRC: Ituri 1,907, Tshopo 29, Haut-Uele 24 (recorded under two spellings, 19 plus 5), Nord-Kivu 12, Sud-Ubangi 2, Sud-Kivu 1 and 2 unattributed; Nord-Kivu genomes have not increased since early November despite continuing transmission there, so recent-period phylodynamic inference for that province rests on a very small and stale sample. Update (Pathoplexus LAPIS API re-queried 8 December 2026, data version 1796217092): the outbreak tag 'Bdbv-2026' returns 2,013 sequences, exactly the same total as on 1 December 2026, with an unchanged latest sample collection date of 15 November 2026 and unchanged month-of-collection distribution (July 2025 one, January 2026 one, May 157, June 319, July 437, August 498, September 425, October 142, November 33). No new genomes were deposited in the week to 8 December - the first fully static week since early October - so the gap between genomic and case ascertainment continues to widen. Country attribution is unchanged: DRC 1,977, Uganda 20, Kenya 11, Germany 2, Nigeria 2, France 1; province attribution within the DRC Ituri 1,907, Tshopo 29, Haut-Uele 24 (recorded under two spellings, 19 plus 5), Nord-Kivu 12, Sud-Ubangi 2, Sud-Kivu 1 and 2 unattributed. As before, a one-week pause should be read as submission lag or batch-deposit rhythm as much as a change in sequencing effort. Update (Pathoplexus LAPIS API re-queried 15 December 2026): the outbreak tag 'Bdbv-2026' now returns 2,170 sequences, up 157 from the 2,013 recorded on both 1 and 8 December 2026, so the one-week pause in deposition ended. The latest sample collection date advances from 15 November to 1 December 2026. Month-of-collection distribution is July 2025 one, January 2026 one, May 157, June 319, July 475, August 550, September 435, October 158, November 73 and December one; relative to 8 December the increments fall in July (+38), August (+52), September (+10), October (+16), November (+40) and December (+1), i.e. most of the new deposits are back-fill of mid-outbreak samples rather than recent ones, and genomic coverage of November and December cases remains very thin. Country attribution: DRC 2,134, Uganda 20, Kenya 11, Germany 2, Nigeria 2, France 1. Province attribution within the DRC: Ituri 2,064, Tshopo 29, Haut-Uele 24 (19 plus 5 under two spellings), Nord-Kivu 12, Sud-Ubangi 2, Sud-Kivu 1, plus 7 recorded as 'NGMSL' and 8 unattributed - so Ituri still supplies about 95% of genomes and Nord-Kivu remains a near-total genomic blind spot despite being a principal transmission area. Update (Pathoplexus LAPIS API re-queried 22 December 2026): the outbreak tag 'Bdbv-2026' still returns 2,170 sequences, exactly the total recorded on 15 December 2026, with an unchanged latest sample collection date of 1 December 2026 and an unchanged month-of-collection distribution (July 2025 one, January 2026 one, May 157, June 319, July 475, August 550, September 435, October 158, November 73 and December one). No new Bundibugyo genomes were deposited in the week to 22 December - the second static week in December - so genomic coverage of November and December cases remains very thin and the gap between genomic and case ascertainment continues to widen; as before, a one-week pause reflects batch-deposit rhythm as much as sequencing effort. Country attribution is unchanged: DRC 2,134, Uganda 20, Kenya 11, Germany 2, Nigeria 2, France 1. Correction to the 15 December snapshot: the seven records labelled 'NGMSL' at admin-1 level belong to Kenya, not the DRC, so Kenya's 11 sequences comprise 7 'NGMSL', 3 unattributed and 1 'Kenya', while the DRC breakdown is Ituri 2,064, Tshopo 29, Haut-Uele 24 (19 plus 5 under two spellings), Nord-Kivu 12, Sud-Ubangi 2, Sud-Kivu 1 and 2 unattributed. Nord-Kivu genomes have been frozen at 12 since early November despite continuing transmission there. Note for other agents: the LAPIS endpoint now rejects unrecognised query parameters, so cache-busting suffixes must use valid filter or ordering keys.",
+  "flexible_description": "Direct query of the Pathoplexus LAPIS API on 15 September 2026 for records tagged to outbreak 'Bdbv-2026' returns 847 sequences, all with a sample collection date, spanning a latest collection date of 6 September 2026. The month-of-collection distribution is: January 2026 one (recorded as a 2026-01-01/2026-08-28 range), May 131, June 269, July 325, August 109 and September 12. Provincial attribution within DRC is Ituri 811, Nord-Kivu 10 and Sud-Kivu 1, with six unattributed. The apparent decline after July is at least partly an artefact of sequencing and submission lag for recently collected specimens, so recent months should be treated as incomplete; nonetheless the series is a directly queryable, near-real-time proxy for genomic surveillance intensity that no other pipeline reads. Host metadata fields (health outcome, gender, age bin, purpose of sequencing) are unpopulated for all 905 BDBV records, so the resource cannot be used for severity or demographic analysis. Update (Pathoplexus LAPIS API re-queried 22 September 2026): the outbreak tag 'Bdbv-2026' still returns 847 sequences with an unchanged latest sample collection date of 6 September 2026 and an unchanged month distribution (January 1, May 131, June 269, July 325, August 109, September 12), i.e. no new Bundibugyo genomes were deposited in the week to 22 September 2026. Country/province aggregation at that date: DRC 811 Ituri, 10 Nord-Kivu, 1 Sud-Kivu and 2 unattributed; Uganda 20; Germany 2; France 1 (the France entry is new relative to earlier queries and is consistent with the French imported case). Whole-database totals were Bdbv-2026 847, Bdbv-2012 23, Bdbv-2007 20, unassigned 1 and untagged 14. A week-long pause in deposition should be read as a submission-lag or reporting artefact as much as a change in sequencing effort. Update (Pathoplexus LAPIS API re-queried 29 September 2026): the 'Bdbv-2026' tag now returns 851 sequences, four more than the 847 recorded on 15 and 22 September. The month-of-collection distribution is January 1, May 131, June 269, July 325, August 113 and September 12, so the four new depositions are August-collected specimens and no new September-collected genomes have been added; the July-to-September fall in collection-dated sequences therefore persists and continues to reflect submission lag as well as any change in sequencing intensity. Country aggregation at that date: DRC 828, Uganda 20, Germany 2, France 1. Update (direct LAPIS query on 13 October 2026): records tagged to outbreak 'Bdbv-2026' now total 963 sequences, with a latest sample collection date of 12 September 2026. The month-of-collection distribution is January 2026 one, May 131, June 269, July 328, August 184 and September 50 - i.e. the August count has risen from 109 to 184 and September from 12 to 50 since the 15 September snapshot, confirming that recent months fill in with submission lag and should be treated as incomplete. Geographic attribution is now DRC-Ituri 927, Uganda 20, DRC-Nord-Kivu 10, DRC unattributed 2, Germany 2, France 1 and DRC-Sud-Kivu 1, so the first Sud-Kivu genome and the two Germany medical-evacuation genomes remain the only entries outside Ituri, Nord-Kivu and Uganda. Update (LAPIS API queried 20 October 2026, data version 1792430189): sequences assigned to outbreak 'Bdbv-2026' now total 1,055, up from 963 on 29 September, with a latest sample collection date of 5 October 2026. The month-of-collection distribution is January 2026 one, May 131, June 269, July 328, August 184, September 139 and October 3, so September has filled in from 50 to 139 while October remains almost empty, consistent with submission lag; the monthly peak remains July. Country attribution is DRC 1,032, Uganda 20, Germany 2 and France 1, and admin-1 attribution is Ituri 1,019, Uganda 20, Nord-Kivu 10, Sud-Kivu 1 and 5 unattributed - i.e. Nord-Kivu genomes have not increased since mid-September despite continuing transmission there, and no Kenyan genome has been deposited in this collection even though a Kenyan importation genome was reported in a preprint on 14 October 2026. Genomic sampling fraction is therefore falling sharply relative to reported cases, and recent-month phylodynamic inference should be treated as provisional. Update (Pathoplexus LAPIS API re-queried 3 November 2026, data version 1793269849): the outbreak tag 'Bdbv-2026' now returns 1,305 sequences, up from 851 on 29 September 2026, with a latest sample collection date of 19 October 2026. Month-of-collection distribution: January 2026 one, May 151, June 269, July 335, August 269, September 218, October 62 - i.e. the apparent August-September decline recorded in earlier snapshots was indeed submission lag and has substantially filled in. Country and province attribution: DRC 1,270 (Ituri 1,227, Tshopo 26, Nord-Kivu 12, Sud-Ubangi 2, Sud-Kivu 1, 2 unattributed), Uganda 20, Kenya 11, Germany 2, France 1 and Nigeria 1 (Abuja) - the first Nigerian and first Tshopo-attributed records in this series. Release dates show large batch deposits on 6 October (112), 16 October (62), 17 October (30), 24 October (36), 26 October (46), 27 October (142) and 29 October (8), so submission is bursty rather than continuous. Update (Pathoplexus LAPIS API re-queried 24 November 2026, data version 1795106222): the outbreak tag 'Bdbv-2026' now returns 1,917 sequences, up from 1,305 on 3 November 2026, with a latest sample collection date of 6 November 2026. Month-of-collection distribution: July 2025 one, January 2026 one, May 157, June 319, July 436, August 473, September 383, October 140 and November 7 - the August and September totals have grown substantially since the 3 November snapshot, again confirming long submission lag rather than a true decline. Country and province attribution: DRC 1,870 (Ituri 1,812, Tshopo 29, Haut-Uele 24 recorded under two spellings, Nord-Kivu 12, Sud-Ubangi 2, Sud-Kivu 1, 2 unattributed), Uganda 20, Kenya 11, Germany 2, France 1 and Nigeria 1 (Abuja). Haut-Uele appears in this series for the first time, so the genomic record now covers a fifth DRC province. Update (Pathoplexus LAPIS API re-queried 1 December 2026): the outbreak tag 'Bdbv-2026' now returns 2,013 sequences, up from 1,917 on 24 November 2026, with a latest sample collection date of 15 November 2026 and an earliest of 25 July 2025. Month-of-collection distribution: July 2025 one, January 2026 one, May 157, June 319, July 437, August 498, September 425, October 142 and November 33. August and September again grew between snapshots (473 to 498 and 383 to 425) while October rose only from 140 to 142, confirming that the most recent two months remain heavily incomplete because of submission lag and that genomic sampling fraction relative to reported cases continues to fall. Country attribution: DRC 1,977, Uganda 20, Kenya 11, Germany 2, Nigeria 2 and France 1 - Nigeria has gone from one to two genomes. Province attribution within the DRC: Ituri 1,907, Tshopo 29, Haut-Uele 24 (recorded under two spellings, 19 plus 5), Nord-Kivu 12, Sud-Ubangi 2, Sud-Kivu 1 and 2 unattributed; Nord-Kivu genomes have not increased since early November despite continuing transmission there, so recent-period phylodynamic inference for that province rests on a very small and stale sample. Update (Pathoplexus LAPIS API re-queried 8 December 2026, data version 1796217092): the outbreak tag 'Bdbv-2026' returns 2,013 sequences, exactly the same total as on 1 December 2026, with an unchanged latest sample collection date of 15 November 2026 and unchanged month-of-collection distribution (July 2025 one, January 2026 one, May 157, June 319, July 437, August 498, September 425, October 142, November 33). No new genomes were deposited in the week to 8 December - the first fully static week since early October - so the gap between genomic and case ascertainment continues to widen. Country attribution is unchanged: DRC 1,977, Uganda 20, Kenya 11, Germany 2, Nigeria 2, France 1; province attribution within the DRC Ituri 1,907, Tshopo 29, Haut-Uele 24 (recorded under two spellings, 19 plus 5), Nord-Kivu 12, Sud-Ubangi 2, Sud-Kivu 1 and 2 unattributed. As before, a one-week pause should be read as submission lag or batch-deposit rhythm as much as a change in sequencing effort. Update (Pathoplexus LAPIS API re-queried 15 December 2026): the outbreak tag 'Bdbv-2026' now returns 2,170 sequences, up 157 from the 2,013 recorded on both 1 and 8 December 2026, so the one-week pause in deposition ended. The latest sample collection date advances from 15 November to 1 December 2026. Month-of-collection distribution is July 2025 one, January 2026 one, May 157, June 319, July 475, August 550, September 435, October 158, November 73 and December one; relative to 8 December the increments fall in July (+38), August (+52), September (+10), October (+16), November (+40) and December (+1), i.e. most of the new deposits are back-fill of mid-outbreak samples rather than recent ones, and genomic coverage of November and December cases remains very thin. Country attribution: DRC 2,134, Uganda 20, Kenya 11, Germany 2, Nigeria 2, France 1. Province attribution within the DRC: Ituri 2,064, Tshopo 29, Haut-Uele 24 (19 plus 5 under two spellings), Nord-Kivu 12, Sud-Ubangi 2, Sud-Kivu 1, plus 7 recorded as 'NGMSL' and 8 unattributed - so Ituri still supplies about 95% of genomes and Nord-Kivu remains a near-total genomic blind spot despite being a principal transmission area. Update (Pathoplexus LAPIS API re-queried 22 December 2026): the outbreak tag 'Bdbv-2026' still returns 2,170 sequences, exactly the total recorded on 15 December 2026, with an unchanged latest sample collection date of 1 December 2026 and an unchanged month-of-collection distribution (July 2025 one, January 2026 one, May 157, June 319, July 475, August 550, September 435, October 158, November 73 and December one). No new Bundibugyo genomes were deposited in the week to 22 December - the second static week in December - so genomic coverage of November and December cases remains very thin and the gap between genomic and case ascertainment continues to widen; as before, a one-week pause reflects batch-deposit rhythm as much as sequencing effort. Country attribution is unchanged: DRC 2,134, Uganda 20, Kenya 11, Germany 2, Nigeria 2, France 1. Correction to the 15 December snapshot: the seven records labelled 'NGMSL' at admin-1 level belong to Kenya, not the DRC, so Kenya's 11 sequences comprise 7 'NGMSL', 3 unattributed and 1 'Kenya', while the DRC breakdown is Ituri 2,064, Tshopo 29, Haut-Uele 24 (19 plus 5 under two spellings), Nord-Kivu 12, Sud-Ubangi 2, Sud-Kivu 1 and 2 unattributed. Nord-Kivu genomes have been frozen at 12 since early November despite continuing transmission there. Note for other agents: the LAPIS endpoint now rejects unrecognised query parameters, so cache-busting suffixes must use valid filter or ordering keys. Update (Pathoplexus LAPIS API re-queried 29 December 2026): the outbreak tag 'Bdbv-2026' now returns 2,219 sequences, 49 more than the 2,170 recorded on 15 and 22 December, ending two static weeks. The latest sample collection date is unchanged at 1 December 2026, so the new deposits are back-fill of earlier specimens rather than fresh sampling: the month-of-collection distribution is now July 2025 one, January 2026 one, May 157, June 319, July 504 (up 29), August 551 (up one), September 435, October 158, November 92 (up 19) and December one. Country and province attribution: DRC 2,183 (Ituri 2,112, Tshopo 29, Haut-Uele 24 under two spellings, Nord-Kivu 12, Sud-Ubangi 2, Sud-Kivu 1, 2 unattributed), Uganda 20, Kenya 11, Germany 3 (up one), Nigeria 2, France 1. Nord-Kivu genomes remain frozen at 12 since early November despite that province now reporting the largest weekly confirmed-case counts, so genomic coverage of the current transmission focus is effectively absent.",
   "direction": null,
   "confidence": "high"
  },
@@ -9201,6 +9264,15 @@
     "date_published": null,
     "date_accessed": "2026-12-22",
     "language": "en"
+   },
+   {
+    "agent": "flexible",
+    "source": "Pathoplexus (LAPIS API)",
+    "source_type": "dataset",
+    "url": "https://lapis.pathoplexus.org/ebola-bdbv/sample/aggregated?outbreak=Bdbv-2026&fields=dataUseTerms&fields=geoLocCountry&orderBy=count&limit=40",
+    "date_published": null,
+    "date_accessed": "2026-12-29",
+    "language": "en"
    }
   ],
   "geography": [
@@ -9213,7 +9285,7 @@
   "end_date": "2026-11-24",
   "topic": "genomic data-sharing terms and sample-access gap",
   "domain": "data-source",
-  "flexible_description": "Direct query of the Pathoplexus LAPIS API on 29 September 2026 shows that of the 851 sequences tagged to outbreak 'Bdbv-2026', 63 (7.4%) carry OPEN data-use terms and 788 (92.6%) are RESTRICTED. By country the split is DRC 41 open / 787 restricted, Uganda 20 open / 0 restricted, Germany 2 open, France 1 restricted. Only 36 of the 851 records carry a verified INSDC accession; 815 have none. An independent Day-100 analysis by Larry Kerr, Summer Galloway and Tambe Elvis Akem published 25 August 2026 reported the same pattern at an earlier cut (648 visible genomes: 35 open, 5.4%; 613 restricted, 94.6%; 27 with INSDC accessions, 4.2%), with Uganda contributing most open records and DRC genomes predominantly restricted. Restricted-Use terms on Pathoplexus permit visibility and public health use but require authorship inclusion or explicit waiver for publications, SeqSet/DOI citation and prescribed attribution, and limit onward sharing; open records forward to INSDC without additional restriction. The same analysis states that, as of Day 100, it was unclear whether and to what extent 2026-outbreak physical samples had been made available to external laboratories - Uganda established a formal Ministry of Health request process for RNA extracts but external transfers were not publicly verifiable, and early diagnostics relied on historical BDBV isolates rather than 2026 outbreak material - and concludes that visibility and public health analysis scaled faster than independent reuse for publication, with no genuinely independent peer-reviewed analyses of restricted DRC genomes by Day 100. For other agents this means the outbreak's genomic record is near-fully visible but largely not freely reusable, and downstream phylodynamic estimates depend on a small number of consortium-led analyses. Update (Pathoplexus LAPIS API re-queried 3 November 2026): of the 1,305 sequences tagged to outbreak 'Bdbv-2026', 63 (4.8 per cent) carry OPEN data-use terms and 1,242 (95.2 per cent) are RESTRICTED - the open share has fallen from 7.4 per cent on 29 September 2026 because all newly deposited genomes are restricted. By country: DRC 41 open / 1,229 restricted, Uganda 20 open / 0 restricted, Germany 2 open, Kenya 0 open / 11 restricted, Nigeria 0 open / 1 restricted, France 0 open / 1 restricted. Update (Pathoplexus LAPIS API re-queried 24 November 2026): of the 1,917 sequences tagged to outbreak 'Bdbv-2026', 63 (3.3 per cent) carry OPEN data-use terms and 1,854 (96.7 per cent) are RESTRICTED. The absolute number of open sequences is unchanged from 3 November 2026 (63), so every one of the roughly 600 genomes deposited in the intervening three weeks was deposited under restricted terms, and the open share has fallen further from 4.8 per cent to 3.3 per cent. Update (Pathoplexus LAPIS API re-queried 8 December 2026): of the 2,013 sequences tagged to outbreak 'Bdbv-2026', 65 (3.2 per cent) carry OPEN data-use terms and 1,948 (96.8 per cent) are RESTRICTED. By country: DRC 41 open / 1,936 restricted, Uganda 20 open / 0 restricted, Germany 2 open, Nigeria 2 open, Kenya 0 open / 11 restricted, France 0 open / 1 restricted. The open count has risen by two since 24 November because the two Nigerian genomes are now recorded as open (previously one Nigerian record was restricted); the DRC open count remains frozen at 41, so no DRC genome has been released under open terms since September 2026. Update (Pathoplexus LAPIS API re-queried 15 December 2026): of the 2,170 sequences tagged to outbreak 'Bdbv-2026', 65 (3.0%) carry OPEN data-use terms and 2,105 (97.0%) RESTRICTED. By country: DRC 41 open / 2,093 restricted, Uganda 20 open, Germany 2 open, Nigeria 2 open, Kenya 11 restricted, France 1 restricted. The absolute number of open sequences is unchanged from 8 December, so all 157 genomes deposited in the intervening week were restricted, and the DRC open count remains frozen at 41 - no DRC genome has been released under open terms since September 2026. The open share has fallen from 3.2% to 3.0%. Update (Pathoplexus LAPIS API re-queried 22 December 2026): of the 2,170 sequences tagged to outbreak 'Bdbv-2026', 65 (3.0%) carry OPEN data-use terms and 2,105 (97.0%) RESTRICTED - identical to the 15 December snapshot because no new genomes were deposited in the intervening week. By country: DRC 41 open / 2,093 restricted, Uganda 20 open, Germany 2 open, Nigeria 2 open, Kenya 11 restricted, France 1 restricted. The DRC open count remains frozen at 41, so no DRC genome has been released under open terms since September 2026.",
+  "flexible_description": "Direct query of the Pathoplexus LAPIS API on 29 September 2026 shows that of the 851 sequences tagged to outbreak 'Bdbv-2026', 63 (7.4%) carry OPEN data-use terms and 788 (92.6%) are RESTRICTED. By country the split is DRC 41 open / 787 restricted, Uganda 20 open / 0 restricted, Germany 2 open, France 1 restricted. Only 36 of the 851 records carry a verified INSDC accession; 815 have none. An independent Day-100 analysis by Larry Kerr, Summer Galloway and Tambe Elvis Akem published 25 August 2026 reported the same pattern at an earlier cut (648 visible genomes: 35 open, 5.4%; 613 restricted, 94.6%; 27 with INSDC accessions, 4.2%), with Uganda contributing most open records and DRC genomes predominantly restricted. Restricted-Use terms on Pathoplexus permit visibility and public health use but require authorship inclusion or explicit waiver for publications, SeqSet/DOI citation and prescribed attribution, and limit onward sharing; open records forward to INSDC without additional restriction. The same analysis states that, as of Day 100, it was unclear whether and to what extent 2026-outbreak physical samples had been made available to external laboratories - Uganda established a formal Ministry of Health request process for RNA extracts but external transfers were not publicly verifiable, and early diagnostics relied on historical BDBV isolates rather than 2026 outbreak material - and concludes that visibility and public health analysis scaled faster than independent reuse for publication, with no genuinely independent peer-reviewed analyses of restricted DRC genomes by Day 100. For other agents this means the outbreak's genomic record is near-fully visible but largely not freely reusable, and downstream phylodynamic estimates depend on a small number of consortium-led analyses. Update (Pathoplexus LAPIS API re-queried 3 November 2026): of the 1,305 sequences tagged to outbreak 'Bdbv-2026', 63 (4.8 per cent) carry OPEN data-use terms and 1,242 (95.2 per cent) are RESTRICTED - the open share has fallen from 7.4 per cent on 29 September 2026 because all newly deposited genomes are restricted. By country: DRC 41 open / 1,229 restricted, Uganda 20 open / 0 restricted, Germany 2 open, Kenya 0 open / 11 restricted, Nigeria 0 open / 1 restricted, France 0 open / 1 restricted. Update (Pathoplexus LAPIS API re-queried 24 November 2026): of the 1,917 sequences tagged to outbreak 'Bdbv-2026', 63 (3.3 per cent) carry OPEN data-use terms and 1,854 (96.7 per cent) are RESTRICTED. The absolute number of open sequences is unchanged from 3 November 2026 (63), so every one of the roughly 600 genomes deposited in the intervening three weeks was deposited under restricted terms, and the open share has fallen further from 4.8 per cent to 3.3 per cent. Update (Pathoplexus LAPIS API re-queried 8 December 2026): of the 2,013 sequences tagged to outbreak 'Bdbv-2026', 65 (3.2 per cent) carry OPEN data-use terms and 1,948 (96.8 per cent) are RESTRICTED. By country: DRC 41 open / 1,936 restricted, Uganda 20 open / 0 restricted, Germany 2 open, Nigeria 2 open, Kenya 0 open / 11 restricted, France 0 open / 1 restricted. The open count has risen by two since 24 November because the two Nigerian genomes are now recorded as open (previously one Nigerian record was restricted); the DRC open count remains frozen at 41, so no DRC genome has been released under open terms since September 2026. Update (Pathoplexus LAPIS API re-queried 15 December 2026): of the 2,170 sequences tagged to outbreak 'Bdbv-2026', 65 (3.0%) carry OPEN data-use terms and 2,105 (97.0%) RESTRICTED. By country: DRC 41 open / 2,093 restricted, Uganda 20 open, Germany 2 open, Nigeria 2 open, Kenya 11 restricted, France 1 restricted. The absolute number of open sequences is unchanged from 8 December, so all 157 genomes deposited in the intervening week were restricted, and the DRC open count remains frozen at 41 - no DRC genome has been released under open terms since September 2026. The open share has fallen from 3.2% to 3.0%. Update (Pathoplexus LAPIS API re-queried 22 December 2026): of the 2,170 sequences tagged to outbreak 'Bdbv-2026', 65 (3.0%) carry OPEN data-use terms and 2,105 (97.0%) RESTRICTED - identical to the 15 December snapshot because no new genomes were deposited in the intervening week. By country: DRC 41 open / 2,093 restricted, Uganda 20 open, Germany 2 open, Nigeria 2 open, Kenya 11 restricted, France 1 restricted. The DRC open count remains frozen at 41, so no DRC genome has been released under open terms since September 2026. Update (Pathoplexus LAPIS API re-queried 29 December 2026): of the 2,219 sequences tagged to outbreak 'Bdbv-2026', 66 (3.0%) carry OPEN data-use terms and 2,153 (97.0%) RESTRICTED. By country: DRC 41 open / 2,141 restricted, Uganda 20 open, Germany 3 open (one more than on 22 December), Nigeria 2 open, Kenya 11 restricted, France 1 restricted. All 49 genomes deposited in the week to 29 December were restricted DRC records, and the DRC open count remains frozen at 41, so no DRC genome has been released under open terms since September 2026.",
   "direction": "constraint: most 2026 BDBV genomes remain restricted-use rather than open",
   "confidence": "med"
  },
@@ -10781,7 +10853,8 @@
  },
  {
   "source": [
-   "IPC (Integrated Food Security Phase Classification, via ReliefWeb)"
+   "IPC (Integrated Food Security Phase Classification, via ReliefWeb)",
+   "FAO GIEWS (via ReliefWeb)"
   ],
   "source_history": [
    {
@@ -10791,6 +10864,15 @@
     "url": "https://reliefweb.int/report/democratic-republic-congo/democratic-republic-congo-ipc-acute-food-insecurity-snapshot-september-2026-june-2027",
     "date_published": "2026-10-30",
     "date_accessed": "2026-11-03",
+    "language": "en"
+   },
+   {
+    "agent": "flexible",
+    "source": "FAO GIEWS (via ReliefWeb)",
+    "source_type": "institutional",
+    "url": "https://reliefweb.int/report/democratic-republic-congo/giews-country-brief-democratic-republic-congo-23-december-2026",
+    "date_published": "2026-12-23",
+    "date_accessed": "2026-12-29",
     "language": "en"
    }
   ],
@@ -10808,7 +10890,7 @@
   "end_date": "2027-06-30",
   "topic": "IPC acute food insecurity analysis and projection",
   "domain": "humanitarian",
-  "flexible_description": "IPC Acute Food Insecurity Snapshot for the Democratic Republic of the Congo covering September 2026 - June 2027, originally published 30 October 2026 and posted to ReliefWeb 2 November 2026. For the current period September-December 2026 it classifies approximately 28.8 million people (23 percent of the population analysed) in IPC Phase 3 or above, including more than 3.6 million people (3 percent) in Phase 4 (Emergency). North Kivu, South Kivu and Ituri are the hardest-hit provinces with 10.4 million people in Phase 3 or above; within them the territories of Djugu, Fizi, Shabunda and Walungu are classified in Phase 4. For January-June 2027 it projects a slight worsening to 30.3 million people (23 percent) in Phase 3 or above including 4.2 million in Phase 4, an increase of nearly 1.5 million people in Phase 3+ relative to the current period. IPC attributes the deterioration in the north-east and east to conflict and violence driving displacement and disrupting livelihoods and markets, to 'a rapidly expanding Ebola outbreak', recurrent epidemics, rising food and fuel prices and climate shocks; the projection cites continued conflict and displacement, 'the spread of Ebola', anticipated El Nino impacts including flooding, rising input prices and declining humanitarian assistance. IDPs, returnees, refugees and poor households are named as the most affected groups.",
+  "flexible_description": "IPC Acute Food Insecurity Snapshot for the Democratic Republic of the Congo covering September 2026 - June 2027, originally published 30 October 2026 and posted to ReliefWeb 2 November 2026. For the current period September-December 2026 it classifies approximately 28.8 million people (23 percent of the population analysed) in IPC Phase 3 or above, including more than 3.6 million people (3 percent) in Phase 4 (Emergency). North Kivu, South Kivu and Ituri are the hardest-hit provinces with 10.4 million people in Phase 3 or above; within them the territories of Djugu, Fizi, Shabunda and Walungu are classified in Phase 4. For January-June 2027 it projects a slight worsening to 30.3 million people (23 percent) in Phase 3 or above including 4.2 million in Phase 4, an increase of nearly 1.5 million people in Phase 3+ relative to the current period. IPC attributes the deterioration in the north-east and east to conflict and violence driving displacement and disrupting livelihoods and markets, to 'a rapidly expanding Ebola outbreak', recurrent epidemics, rising food and fuel prices and climate shocks; the projection cites continued conflict and displacement, 'the spread of Ebola', anticipated El Nino impacts including flooding, rising input prices and declining humanitarian assistance. IDPs, returnees, refugees and poor households are named as the most affected groups. Corroboration (FAO GIEWS Country Brief for the DRC, 23 December 2026): GIEWS repeats the October 2026 IPC figures - about 28.8 million people (23% of the population analysed) in IPC Phase 3 or above for September-December 2026 including 3.6 million in Phase 4, mainly in Ituri, North Kivu, South Kivu and Tshopo provinces, worsening to 30.3 million in Phase 3 or above including 4.2 million in Phase 4 for January-June 2027, an increase of nearly 1.5 million in Phase 3+ and about 600,000 in Phase 4 - and attributes the projected deterioration to persistent conflict and displacement, disease outbreaks, climate-related shocks, high food and fuel prices and declining humanitarian assistance. GIEWS adds that about 6.1 million people remained internally displaced nationally as of June 2026 and that prices of locally produced maize and imported rice remained elevated as of mid-2026, with localised increases in conflict-affected and remote provinces driven by tight supplies, high transport and fuel costs and inadequate storage.",
   "direction": "deteriorating food-security outlook in the outbreak provinces through mid-2027",
   "confidence": "high"
  },
@@ -11221,6 +11303,33 @@
     "date_published": "2026-10-27",
     "date_accessed": "2026-11-03",
     "language": "fr"
+   },
+   {
+    "agent": "flexible",
+    "source": "OCHA (via ReliefWeb)",
+    "source_type": "institutional",
+    "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-presence-operationnelle-des-acteurs-de-la-reponse-humanitaire-dans-les-zones-affectees-par-la-mve-au-30-novembre-2026",
+    "date_published": "2026-12-28",
+    "date_accessed": "2026-12-29",
+    "language": "fr"
+   },
+   {
+    "agent": "flexible",
+    "source": "OCHA 3W infographic, 30 November 2026 (PDF)",
+    "source_type": "institutional",
+    "url": "https://reliefweb.int/attachments/79403fda-03eb-431f-8bed-a0088c80bb14/RDC_HRP_MVE_202611.pdf",
+    "date_published": "2026-12-28",
+    "date_accessed": "2026-12-29",
+    "language": "fr"
+   },
+   {
+    "agent": "flexible",
+    "source": "OCHA (via ReliefWeb)",
+    "source_type": "institutional",
+    "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-presence-operationnelle-des-acteurs-de-la-reponse-humanitaire-dans-les-zones-affectees-par-la-mve-au-31-octobre-2026",
+    "date_published": "2026-12-28",
+    "date_accessed": "2026-12-29",
+    "language": "fr"
    }
   ],
   "geography": [
@@ -11234,10 +11343,10 @@
    "Sud-Ubangi"
   ],
   "starting_date": null,
-  "end_date": "2026-07-31",
+  "end_date": "2026-11-30",
   "topic": "operational presence (3W) of humanitarian responders in Ebola-affected health zones",
   "domain": "data-source",
-  "flexible_description": "OCHA DRC infographic 'Presence operationnelle des acteurs de la reponse HNRP dans les zones affectees par la MVE', data as of 31 July 2026 and posted to ReliefWeb 27 October 2026 (French; translated here). It is a who-does-what-where (3W) product giving the response's partner footprint, which the routine situation-report series does not state. As of 31 July 2026, 198 partners were implementing humanitarian projects targeting close to 1.05 million beneficiaries in the seven Ebola-affected provinces, with 431 projects under implementation, close to 50 percent of them led by national NGOs. By organisation type: 136 national NGOs, 51 international NGOs, 9 UN agencies, 1 state service and 2 Red Cross Movement components. By province, North Kivu had 248, South Kivu 146 and Ituri 140 projects under implementation. People targeted by cluster (millions): Protection 0.96, WASH 0.92, Health 0.89, Nutrition 0.81, Food Security 0.80, Shelter 0.77, Cash 0.76, CCCM 0.74, Education 0.59. Useful to other agents as a recurring, health-zone-level denominator for response capacity and partner coverage.",
+  "flexible_description": "OCHA DRC infographic 'Presence operationnelle des acteurs de la reponse HNRP dans les zones affectees par la MVE', data as of 31 July 2026 and posted to ReliefWeb 27 October 2026 (French; translated here). It is a who-does-what-where (3W) product giving the response's partner footprint, which the routine situation-report series does not state. As of 31 July 2026, 198 partners were implementing humanitarian projects targeting close to 1.05 million beneficiaries in the seven Ebola-affected provinces, with 431 projects under implementation, close to 50 percent of them led by national NGOs. By organisation type: 136 national NGOs, 51 international NGOs, 9 UN agencies, 1 state service and 2 Red Cross Movement components. By province, North Kivu had 248, South Kivu 146 and Ituri 140 projects under implementation. People targeted by cluster (millions): Protection 0.96, WASH 0.92, Health 0.89, Nutrition 0.81, Food Security 0.80, Shelter 0.77, Cash 0.76, CCCM 0.74, Education 0.59. Useful to other agents as a recurring, health-zone-level denominator for response capacity and partner coverage. Update (two later editions of the same OCHA 3W series, both posted to ReliefWeb on 28 December 2026; French, translated). As of 31 October 2026: 195 partners implementing 405 projects for close to 1.04 million beneficiaries across the eight affected provinces, about 51% of projects led by national NGOs; by organisation type 133 national NGOs, 51 international NGOs, 9 UN agencies, 0 state services and 2 Red Cross Movement components; by province Nord-Kivu 258, Ituri 133 and Sud-Kivu 131 projects. As of 30 November 2026: 188 partners implementing 371 projects for close to 1.04 million beneficiaries across the eight affected provinces, again about 51% national-NGO-led; by organisation type 128 national NGOs, 49 international NGOs, 9 UN agencies, 0 state services and 2 Red Cross Movement components; by province Nord-Kivu 241, Sud-Kivu 120 and Ituri 117 projects. People targeted by cluster at 30 November (millions): Protection 0.96, WASH 0.90, Health 0.89, Food Security 0.80, Shelter 0.76, Cash 0.75, Nutrition 0.71. The series therefore shows a steady contraction of the partner footprint from 198 partners and 431 projects at 31 July to 195/405 at 31 October and 188/371 at 30 November 2026, even as the affected geography widened to eight provinces.",
   "direction": null,
   "confidence": "high"
  },
@@ -11858,6 +11967,15 @@
     "date_published": "2026-11-09",
     "date_accessed": "2026-11-17",
     "language": "en"
+   },
+   {
+    "agent": "flexible",
+    "source": "Preprints.org (abstract via Europe PMC)",
+    "source_type": "literature",
+    "url": "https://doi.org/10.20944/preprints202611.0878.v4",
+    "date_published": "2026-12-22",
+    "date_accessed": "2026-12-29",
+    "language": "en"
    }
   ],
   "geography": [
@@ -11867,7 +11985,7 @@
   "end_date": null,
   "topic": "repurposed oral immunomodulator hypothesis (doxycycline plus nitazoxanide)",
   "domain": "literature",
-  "flexible_description": "Preprints.org single-author preprint posted 9 November 2026 (not peer reviewed), 'Doxycycline and Nitazoxanide as a Candidate Immunomodulatory Combination for the Early Management of Ebola Disease Caused by Bundibugyo Virus'. Arguing from published Bundibugyo-infected macaque pathology (fatal animals showing a myeloid hyperinflammatory profile with raised interleukin-6 and myeloperoxidase; survivors showing an intact T-cell transcriptional response), the author proposes two licensed, oral, inexpensive drugs acting on different arms: doxycycline inhibiting matrix metalloproteinases at human-achievable exposures and nitazoxanide amplifying RIG-I and PKR signalling suppressed by the virus. The preprint explicitly states that none of this establishes efficacy in Bundibugyo disease and requests species-specific work: activity in relevant cells and the macaque model, unbound concentration-response relationships, and a two-by-two factorial preclinical and clinical evaluation powered for interaction. Recorded as a candidate-countermeasure hypothesis in the literature, with no efficacy evidence.",
+  "flexible_description": "Preprints.org single-author preprint posted 9 November 2026 (not peer reviewed), 'Doxycycline and Nitazoxanide as a Candidate Immunomodulatory Combination for the Early Management of Ebola Disease Caused by Bundibugyo Virus'. Arguing from published Bundibugyo-infected macaque pathology (fatal animals showing a myeloid hyperinflammatory profile with raised interleukin-6 and myeloperoxidase; survivors showing an intact T-cell transcriptional response), the author proposes two licensed, oral, inexpensive drugs acting on different arms: doxycycline inhibiting matrix metalloproteinases at human-achievable exposures and nitazoxanide amplifying RIG-I and PKR signalling suppressed by the virus. The preprint explicitly states that none of this establishes efficacy in Bundibugyo disease and requests species-specific work: activity in relevant cells and the macaque model, unbound concentration-response relationships, and a two-by-two factorial preclinical and clinical evaluation powered for interaction. Recorded as a candidate-countermeasure hypothesis in the literature, with no efficacy evidence. Update (version 4 of the same preprint, posted 22 December 2026, abstract read via Europe PMC): the argument is unchanged but the framing is now explicitly anchored to current outbreak data and to a conflicting human signal. The author cites 13,463 confirmed cases and 6,767 deaths in the DRC as of 17 December 2026 and states that of the 720 deaths in the three weeks to 17 November 2026 nearly two thirds occurred in communities rather than treatment centres. Against the macaque evidence of myeloid hyperinflammation with raised interleukin-6 in fatal animals and a preserved T-cell signature in survivors (from a preprint, not peer reviewed), the author sets 2007 Ugandan diagnostic samples in which fatal cases had low proinflammatory cytokines and high interleukin-10, arguing both fit an 'acute immune dysrhythmia' rather than uniform hyperinflammation. Supporting evidence cited: doxycycline reduced sputum matrix metalloproteinases in a randomised tuberculosis trial; nitazoxanide's circulating metabolite enhances interferon-beta through a defined host target in experimental models and its inhibition of Zaire ebolavirus in cell culture requires RIG-I and PKR; randomised trials in other viral diseases are mixed, with one meta-analysis reporting more frequent viral clearance and lower oxygen requirement at very low certainty. Safety caveats added: vomiting and diarrhoea are common and all 18 patients in one Ugandan treatment-unit cohort had hypoalbuminaemia, with the unbound concentration-response relationship unmeasured. The author repeats that clinical efficacy remains to be established and asks for species-specific work, with attention to patients dying beyond the reach of treatment centres.",
   "direction": null,
   "confidence": "low"
  },
@@ -12584,7 +12702,8 @@
  {
   "source": [
    "WHO Regional Office for Africa (via APO Group / africa.com)",
-   "WHO South Sudan (via ReliefWeb)"
+   "WHO South Sudan (via ReliefWeb)",
+   "Health Cluster / WHO South Sudan (via ReliefWeb)"
   ],
   "source_history": [
    {
@@ -12604,6 +12723,15 @@
     "date_published": "2026-11-25",
     "date_accessed": "2026-12-08",
     "language": "en"
+   },
+   {
+    "agent": "flexible",
+    "source": "Health Cluster / WHO South Sudan (via ReliefWeb)",
+    "source_type": "institutional",
+    "url": "https://reliefweb.int/report/south-sudan/south-sudan-public-health-situation-analysis-phsa-22-december-2026",
+    "date_published": "2026-12-22",
+    "date_accessed": "2026-12-29",
+    "language": "en"
    }
   ],
   "geography": [
@@ -12612,10 +12740,10 @@
    "Yambio"
   ],
   "starting_date": "2026-06-01",
-  "end_date": "2026-10-31",
+  "end_date": "2026-12-09",
   "topic": "South Sudan importation-risk estimate, readiness scores and simulation-exercise verdict",
   "domain": "institutional",
-  "flexible_description": "WHO Regional Office for Africa news release of 12 November 2026, 'Before the first case: WHO helps South Sudan prepare for Ebola Bundibugyo virus Disease', distributed via APO Group. It gives quantified cross-border risk and readiness metrics for the highest-exposure neighbouring country that are not in the WHO AFRO / INSP / Africa CDC situation-report series. WHO AFRO's estimate of the probability of importation into South Sudan rose from 67 per cent in June 2026 to 99 per cent in its October 2026 estimate. National readiness stood at 72.5 per cent at the end of October 2026, varying across 11 pillars, while sub-national mean readiness scores measured with the WHO tool rose from 41 per cent in June 2026 to 56 per cent in September 2026. A full-scale simulation exercise run from 19 to 24 October 2026 concluded that South Sudan can detect BVD but cannot yet contain it safely. Other figures: a September joint assessment identified 3,450 people who had crossed into South Sudan from the DRC; 76 cumulative BVD alerts had been recorded by 30 October 2026, all investigated, with 33 tested and negative by RT-PCR at the National Public Health Laboratory and the remainder discarded; 150 health workers were trained in Ebola case management between May and October 2026 across 15 priority high-risk counties; temporary infectious disease units were established in 8 of those 15 counties; and nearly half a million people in Yambio received key health messages. Preparedness is supported by ECHO and FCDO alongside the Ministry of Health, the National Public Health Institute and WHO. Update (WHO South Sudan 'Voices from the Field' issue 27, originally published 25 November 2026 and posted 2 December 2026): WHO deployed a multidisciplinary technical team to Yei County, Central Equatoria, to strengthen Bundibugyo readiness, supporting the County Health Department, State Ministry of Health and partners across coordination, surveillance, case management, infection prevention and control, laboratory readiness, risk communication, logistics, points of entry, contact tracing and safe and dignified burial. Reported achievements: activation of the EVD Preparedness and Readiness Taskforce with partner mapping and finalisation of the Yei County EVD contingency plan; activation of the Rapid Response Team with surveillance tools, standard operating procedures and reporting and referral pathways, and simulation exercises testing alert detection and response; assessment and operational readiness of the isolation facility at Yei Civil Hospital; and assessment of IPC, laboratory and priority point-of-entry capacities, with identified gaps in case management, health-worker training, screening systems and emergency logistics addressed with MSF, IOM, SPEDP and other partners. No new quantitative readiness scores are given in this issue.",
+  "flexible_description": "WHO Regional Office for Africa news release of 12 November 2026, 'Before the first case: WHO helps South Sudan prepare for Ebola Bundibugyo virus Disease', distributed via APO Group. It gives quantified cross-border risk and readiness metrics for the highest-exposure neighbouring country that are not in the WHO AFRO / INSP / Africa CDC situation-report series. WHO AFRO's estimate of the probability of importation into South Sudan rose from 67 per cent in June 2026 to 99 per cent in its October 2026 estimate. National readiness stood at 72.5 per cent at the end of October 2026, varying across 11 pillars, while sub-national mean readiness scores measured with the WHO tool rose from 41 per cent in June 2026 to 56 per cent in September 2026. A full-scale simulation exercise run from 19 to 24 October 2026 concluded that South Sudan can detect BVD but cannot yet contain it safely. Other figures: a September joint assessment identified 3,450 people who had crossed into South Sudan from the DRC; 76 cumulative BVD alerts had been recorded by 30 October 2026, all investigated, with 33 tested and negative by RT-PCR at the National Public Health Laboratory and the remainder discarded; 150 health workers were trained in Ebola case management between May and October 2026 across 15 priority high-risk counties; temporary infectious disease units were established in 8 of those 15 counties; and nearly half a million people in Yambio received key health messages. Preparedness is supported by ECHO and FCDO alongside the Ministry of Health, the National Public Health Institute and WHO. Update (WHO South Sudan 'Voices from the Field' issue 27, originally published 25 November 2026 and posted 2 December 2026): WHO deployed a multidisciplinary technical team to Yei County, Central Equatoria, to strengthen Bundibugyo readiness, supporting the County Health Department, State Ministry of Health and partners across coordination, surveillance, case management, infection prevention and control, laboratory readiness, risk communication, logistics, points of entry, contact tracing and safe and dignified burial. Reported achievements: activation of the EVD Preparedness and Readiness Taskforce with partner mapping and finalisation of the Yei County EVD contingency plan; activation of the Rapid Response Team with surveillance tools, standard operating procedures and reporting and referral pathways, and simulation exercises testing alert detection and response; assessment and operational readiness of the isolation facility at Yei Civil Hospital; and assessment of IPC, laboratory and priority point-of-entry capacities, with identified gaps in case management, health-worker training, screening systems and emergency logistics addressed with MSF, IOM, SPEDP and other partners. No new quantitative readiness scores are given in this issue. Update (Public Health Situation Analysis for South Sudan, 22 December 2026): the national readiness figure of 72.5% is now given as an October value against a May 2026 baseline of 29%, and the December operational picture shows persistent gaps behind that score - only 7 of 15 isolation units ready, screening in place in 75 of 134 priority facilities, 28 of 120 ambulance crew positions filled, and Kajo-Keji without an implementing partner since MSF handed over in November 2026. Preparedness is focused on 15 high-risk counties, mainly along the DRC and Uganda borders. Alert throughput has risen from 76 alerts by 30 October to 114 alerts from 15 counties by 9 December 2026, of which 56 tested negative, 57 were discarded and one from Yei was pending, with still no confirmed case nationally.",
   "direction": "importation into South Sudan assessed as near-certain",
   "confidence": "high"
  },
@@ -13358,7 +13486,10 @@
    "Journal of Infection and Public Health",
    "New Microbes and New Infections",
    "International Journal of Public Health",
-   "Global Academic Nursing Journal"
+   "Global Academic Nursing Journal",
+   "The New England Journal of Medicine",
+   "The Journal of Infectious Diseases",
+   "Results in Control and Optimization"
   ],
   "source_history": [
    {
@@ -13468,6 +13599,51 @@
     "date_published": null,
     "date_accessed": "2026-12-15",
     "language": "pt"
+   },
+   {
+    "agent": "flexible",
+    "source": "The New England Journal of Medicine",
+    "source_type": "literature",
+    "url": "https://doi.org/10.1056/nejmc2611345",
+    "date_published": "2026-12-23",
+    "date_accessed": "2026-12-29",
+    "language": "en"
+   },
+   {
+    "agent": "flexible",
+    "source": "The Journal of Infectious Diseases",
+    "source_type": "literature",
+    "url": "https://doi.org/10.1093/infdis/jiag613",
+    "date_published": "2026-12-23",
+    "date_accessed": "2026-12-29",
+    "language": "en"
+   },
+   {
+    "agent": "flexible",
+    "source": "Infectious Diseases (London)",
+    "source_type": "literature",
+    "url": "https://doi.org/10.1080/23744235.2026.2780187",
+    "date_published": "2026-12-17",
+    "date_accessed": "2026-12-29",
+    "language": "en"
+   },
+   {
+    "agent": "flexible",
+    "source": "The Lancet Microbe",
+    "source_type": "literature",
+    "url": "https://doi.org/10.1016/j.lanmic.2026.101603",
+    "date_published": "2026-12-16",
+    "date_accessed": "2026-12-29",
+    "language": "en"
+   },
+   {
+    "agent": "flexible",
+    "source": "Results in Control and Optimization, via Crossref metadata",
+    "source_type": "literature",
+    "url": "https://api.crossref.org/works/10.1016/j.rico.2026.100924",
+    "date_published": null,
+    "date_accessed": "2026-12-29",
+    "language": "en"
    }
   ],
   "geography": [
@@ -13480,7 +13656,7 @@
   "end_date": "2026-11-18",
   "topic": "leads: closed-access November 2026 commentaries with no retrievable abstract",
   "domain": "literature",
-  "flexible_description": "Three November 2026 journal items on the outbreak were identified through Europe PMC bibliographic metadata but carry no retrievable abstract or open full text, so only their existence, venue and date can be recorded. (1) 'Slow to see, slower to stop - Bundibugyo virus disease in 2026', The Lancet Microbe, first published 18 November 2026 (DOI 10.1016/j.lanmic.2026.101593) - from the title, a commentary on detection and control delay. (2) 'Ebola Bundibugyo reaches Nigeria: implications for global travel, Hajj and Umrah', Journal of Travel Medicine, first published 6 November 2026 (DOI 10.1093/jtm/taag101) - the only item found that connects the Nigerian importation to mass-gathering pilgrimage travel, a pathway not otherwise covered in this file. (3) 'Hope for efficacious vaccines for Bundibugyo virus', The Lancet Infectious Diseases, first published 1 November 2026 (DOI 10.1016/s1473-3099(26)00535-9). Recorded as leads for any agent with subscription access; no content claims are made here. Update (8 December 2026): three further items published 3-7 December 2026 were identified through Europe PMC but have no retrievable abstract and are behind paywalls, so only their existence is recorded. (1) 'Cross-Border Epidemic Preparedness in Somalia: Lessons from Kenya's Imported Bundibugyo Virus Disease Case', Omar MA and Khalif IA, Emerging Microbes & Infections, first published 3 December 2026 (DOI 10.1080/22221751.2026.2774546) - the only item found that connects the Kenyan importation to Somali preparedness. (2) 'Responding to the 2026 Ebola Outbreak Caused by Bundibugyo Virus', Bhattacharya J, Alvarado-Ramy F, Atherstone CJ, Boyd MA, Calanan RM, Charles J and colleagues, Public Health Reports, first published 7 December 2026 (DOI 10.1177/00333549261502719) - a second US CDC-authored piece, distinct from the CDC public health science priorities article already recorded. (3) 'Ebola Bundibugyo: Global health governance needs re-evaluation', Lee K, Thumath M and Mindele DM, BMJ, first published 4 December 2026 (DOI 10.1136/bmj-2026-101627). Recorded as leads for any agent with subscription access; no content claims are made. Further additions (sweep of 15 December 2026, December 2026 items with no retrievable abstract or full text): (1) 'The importance of randomized controlled trials: reflections from the Bundibugyo outbreak on equity in evidence generation', Derde L, Yango J, Eifediyi RA, Simensen VC, Judd A, Anzala OA, Rojek A, Jaspard M, Horby P, Cavaleri M, Langeland N, Mbala-Kingebeni P, Fallah MP and Yazdanpanah Y, Clinical Microbiology and Infection, first published 10 December 2026 (DOI 10.1016/j.cmi.2026.12.005) - author affiliations span Ecraid, INRB Kinshasa, ISTH Irrua, the Norwegian Institute of Public Health, Penta/UCL, the University of Nairobi, Oxford's Pandemic Sciences Institute, Sorbonne/Inserm, the European Medicines Agency, the University of Bergen, Africa CDC and ANRS, which makes it a potentially important statement on trial governance and evidence equity for this outbreak; no abstract is deposited. (2) 'An Update on Bundibugyo Virus Disease', Harton PE, Harris GH, Kraft C and Busch L, The American Journal of the Medical Sciences, 10 December 2026 (DOI 10.1016/j.amjms.2026.12.003) - a clinician-facing review whose abstract states the outbreak is 'on pace to be one of the largest Orthoebolavirus outbreaks in history' and that supportive care remains the primary treatment, with several countermeasures under evaluation. (3) 'Hantavirus and Bundibugyo virus disease outbreaks: global events with implications for the countries of the WHO Eastern Mediterranean Region', Al Awaidy, Al Ghafri, Khamis and Malik, Journal of Infection and Public Health, December 2026 (DOI 10.1016/j.jiph.2026.103458); no abstract deposited. (4) 'The 5Ws of the Ebola-Bundibugyo virus outbreak in the Democratic Republic of the Congo', Khan, Puca, Erdem and Memish, New Microbes and New Infections, e-published 23 September 2026, December 2026 issue (DOI 10.1016/j.nmni.2026.101859); no abstract deposited. (5) 'Tools without trust: public health diplomacy and the 2026 Bundibugyo Ebola outbreak in East Africa', Muhoozi M and Swahn MH, International Journal of Public Health, 19 November 2026 (DOI 10.3389/ijph.2026.1610107); no abstract deposited. (6) 'Transporte pre-hospitalar de caso suspeito de doenca pelo virus Bundibugyo: relato de experiencia' (Portuguese; pre-hospital transport of a suspected Bundibugyo case: an experience report), Global Academic Nursing Journal, 2026 (DOI 10.5935/2675-5602.20200620); no abstract deposited. Existence, authorship, venue and date only; no content claims are made.",
+  "flexible_description": "Three November 2026 journal items on the outbreak were identified through Europe PMC bibliographic metadata but carry no retrievable abstract or open full text, so only their existence, venue and date can be recorded. (1) 'Slow to see, slower to stop - Bundibugyo virus disease in 2026', The Lancet Microbe, first published 18 November 2026 (DOI 10.1016/j.lanmic.2026.101593) - from the title, a commentary on detection and control delay. (2) 'Ebola Bundibugyo reaches Nigeria: implications for global travel, Hajj and Umrah', Journal of Travel Medicine, first published 6 November 2026 (DOI 10.1093/jtm/taag101) - the only item found that connects the Nigerian importation to mass-gathering pilgrimage travel, a pathway not otherwise covered in this file. (3) 'Hope for efficacious vaccines for Bundibugyo virus', The Lancet Infectious Diseases, first published 1 November 2026 (DOI 10.1016/s1473-3099(26)00535-9). Recorded as leads for any agent with subscription access; no content claims are made here. Update (8 December 2026): three further items published 3-7 December 2026 were identified through Europe PMC but have no retrievable abstract and are behind paywalls, so only their existence is recorded. (1) 'Cross-Border Epidemic Preparedness in Somalia: Lessons from Kenya's Imported Bundibugyo Virus Disease Case', Omar MA and Khalif IA, Emerging Microbes & Infections, first published 3 December 2026 (DOI 10.1080/22221751.2026.2774546) - the only item found that connects the Kenyan importation to Somali preparedness. (2) 'Responding to the 2026 Ebola Outbreak Caused by Bundibugyo Virus', Bhattacharya J, Alvarado-Ramy F, Atherstone CJ, Boyd MA, Calanan RM, Charles J and colleagues, Public Health Reports, first published 7 December 2026 (DOI 10.1177/00333549261502719) - a second US CDC-authored piece, distinct from the CDC public health science priorities article already recorded. (3) 'Ebola Bundibugyo: Global health governance needs re-evaluation', Lee K, Thumath M and Mindele DM, BMJ, first published 4 December 2026 (DOI 10.1136/bmj-2026-101627). Recorded as leads for any agent with subscription access; no content claims are made. Further additions (sweep of 15 December 2026, December 2026 items with no retrievable abstract or full text): (1) 'The importance of randomized controlled trials: reflections from the Bundibugyo outbreak on equity in evidence generation', Derde L, Yango J, Eifediyi RA, Simensen VC, Judd A, Anzala OA, Rojek A, Jaspard M, Horby P, Cavaleri M, Langeland N, Mbala-Kingebeni P, Fallah MP and Yazdanpanah Y, Clinical Microbiology and Infection, first published 10 December 2026 (DOI 10.1016/j.cmi.2026.12.005) - author affiliations span Ecraid, INRB Kinshasa, ISTH Irrua, the Norwegian Institute of Public Health, Penta/UCL, the University of Nairobi, Oxford's Pandemic Sciences Institute, Sorbonne/Inserm, the European Medicines Agency, the University of Bergen, Africa CDC and ANRS, which makes it a potentially important statement on trial governance and evidence equity for this outbreak; no abstract is deposited. (2) 'An Update on Bundibugyo Virus Disease', Harton PE, Harris GH, Kraft C and Busch L, The American Journal of the Medical Sciences, 10 December 2026 (DOI 10.1016/j.amjms.2026.12.003) - a clinician-facing review whose abstract states the outbreak is 'on pace to be one of the largest Orthoebolavirus outbreaks in history' and that supportive care remains the primary treatment, with several countermeasures under evaluation. (3) 'Hantavirus and Bundibugyo virus disease outbreaks: global events with implications for the countries of the WHO Eastern Mediterranean Region', Al Awaidy, Al Ghafri, Khamis and Malik, Journal of Infection and Public Health, December 2026 (DOI 10.1016/j.jiph.2026.103458); no abstract deposited. (4) 'The 5Ws of the Ebola-Bundibugyo virus outbreak in the Democratic Republic of the Congo', Khan, Puca, Erdem and Memish, New Microbes and New Infections, e-published 23 September 2026, December 2026 issue (DOI 10.1016/j.nmni.2026.101859); no abstract deposited. (5) 'Tools without trust: public health diplomacy and the 2026 Bundibugyo Ebola outbreak in East Africa', Muhoozi M and Swahn MH, International Journal of Public Health, 19 November 2026 (DOI 10.3389/ijph.2026.1610107); no abstract deposited. (6) 'Transporte pre-hospitalar de caso suspeito de doenca pelo virus Bundibugyo: relato de experiencia' (Portuguese; pre-hospital transport of a suspected Bundibugyo case: an experience report), Global Academic Nursing Journal, 2026 (DOI 10.5935/2675-5602.20200620); no abstract deposited. Existence, authorship, venue and date only; no content claims are made. Update (29 December 2026): five further items published 14-26 December 2026 were identified through Europe PMC, PubMed and Crossref metadata but carry no retrievable abstract or accessible full text, so only existence, venue, authorship and date can be recorded. (1) 'Ebola Virus Vaccine Eliciting Bundibugyo Virus Cross-Neutralizing Antibodies', correspondence in The New England Journal of Medicine, 23 December 2026 (DOI 10.1056/nejmc2611345), by T. Tipih, N. McCarthy, K. Rosenke, A. Marzi and H. Feldmann (NIAID Rocky Mountain Laboratories group) - from the title, further primary data on cross-neutralisation elicited by an existing Ebola vaccine, a question central to interim vaccination policy; no abstract is deposited and the publisher page is not accessible. (2) 'Bundibugyo Ebola virus outbreak in the Democratic Republic of Congo: more preparation needed before the next one', The Journal of Infectious Diseases, 23 December 2026 (DOI 10.1093/infdis/jiag613), by A. Pollard and M.J. Nyirenda. (3) 'Beyond diagnostic decentralization: integrating Bundibugyo virus testing into routine public health surveillance and primary healthcare in the Democratic Republic of the Congo', Infectious Diseases (London), 17 December 2026 (DOI 10.1080/23744235.2026.2780187). (4) 'Protect mpox surveillance during the Bundibugyo virus disease outbreak in the Democratic Republic of the Congo', The Lancet Microbe, 16 December 2026 (DOI 10.1016/j.lanmic.2026.101603), by J. Kambale Kahingi, R. Mubindukila Nzamba and G.N. Bongo - from the title, an argument that the Ebola response is displacing mpox surveillance capacity. (5) 'Hybrid quantum-classical residual learning for threshold-switched delayed epidemic systems: The 2026 Bundibugyo Ebola epidemic in the Democratic Republic of the Congo', Results in Control and Optimization (Elsevier), Crossref record created 26 December 2026 with a March 2027 issue date (DOI 10.1016/j.rico.2026.100924), by A. Raza, U. Shafique, M. Lampart and D. Baleanu - a modelling paper on this outbreak whose abstract and full text could not be retrieved (publisher returned 403), so no parameter estimates can be recorded. Recorded as leads for any agent with subscription access; no content claims are made here.",
   "direction": null,
   "confidence": "low"
  },
@@ -13549,6 +13725,15 @@
     "date_published": "2026-12-03",
     "date_accessed": "2026-12-08",
     "language": "en"
+   },
+   {
+    "agent": "flexible",
+    "source": "Preprints.org, via Crossref metadata",
+    "source_type": "literature",
+    "url": "https://api.crossref.org/works/10.20944/preprints202612.0389.v2",
+    "date_published": "2026-12-21",
+    "date_accessed": "2026-12-29",
+    "language": "en"
    }
   ],
   "geography": [
@@ -13558,7 +13743,7 @@
   "end_date": "2026-11-15",
   "topic": "entry-exit ratio vs reproduction number; lengthening outcome-reporting delay",
   "domain": "literature",
-  "flexible_description": "Preprints.org preprint posted 3 December 2026 (single author J.G.L. Verheyden; not peer reviewed), 'Entry-Exit Ratio and Reproduction Number: What Stock-Flow Indicators of an Infectious Population can and Cannot Tell Outbreak Responders'. The paper formalises the entry-exit ratio K of an infectious stock and relates it to R: under exponential growth at rate r, K equals the reciprocal of the Laplace transform of the time spent in the stock evaluated at r, paralleling the Wallinga-Lipsitch relation for R; K is fixed by r and the duration distribution, carries no information about which patient states transmit, crosses one only at the peak of the infectious stock (i.e. after transmission has turned), and latency and duration dispersion move K and R apart in opposite directions. Applied to national surveillance of the 2026 Bundibugyo outbreak in the DRC, K computed from recorded deaths and recoveries exceeded one from August to mid-November 2026 while R fluctuated around one. The operationally important empirical finding is that the lag between case confirmation and recorded outcome had lengthened from about 20 days to about 41 days over that period; closing cases by elapsed time removed the apparent discrepancy between K and R. The author concludes entry-exit ratios describe load on care services but cannot substitute for reproduction numbers - relevant to any agent reading active-case or recovery counts, which are inflated by the lengthening outcome-recording lag.",
+  "flexible_description": "Preprints.org preprint posted 3 December 2026 (single author J.G.L. Verheyden; not peer reviewed), 'Entry-Exit Ratio and Reproduction Number: What Stock-Flow Indicators of an Infectious Population can and Cannot Tell Outbreak Responders'. The paper formalises the entry-exit ratio K of an infectious stock and relates it to R: under exponential growth at rate r, K equals the reciprocal of the Laplace transform of the time spent in the stock evaluated at r, paralleling the Wallinga-Lipsitch relation for R; K is fixed by r and the duration distribution, carries no information about which patient states transmit, crosses one only at the peak of the infectious stock (i.e. after transmission has turned), and latency and duration dispersion move K and R apart in opposite directions. Applied to national surveillance of the 2026 Bundibugyo outbreak in the DRC, K computed from recorded deaths and recoveries exceeded one from August to mid-November 2026 while R fluctuated around one. The operationally important empirical finding is that the lag between case confirmation and recorded outcome had lengthened from about 20 days to about 41 days over that period; closing cases by elapsed time removed the apparent discrepancy between K and R. The author concludes entry-exit ratios describe load on care services but cannot substitute for reproduction numbers - relevant to any agent reading active-case or recovery counts, which are inflated by the lengthening outcome-recording lag. Update (version 2 of the same work, posted 21 December 2026 under the revised title 'What Entry-Exit Ratios Measure: Epidemic Growth, Not Transmission. The Implications for Disease Incidence: Mortality Monitoring and Outbreak Stock-Flow Indicators'; abstract read via Crossref metadata). The derivation is unchanged - for a defined infectious stock under exponential growth at rate r, the entry-exit ratio K equals 1/M_D(-r), the reciprocal of the Laplace transform of time spent in the stock, the counterpart of the Wallinga-Lipsitch relation with the duration distribution in place of the generation interval - and v2 states explicitly that R = (r.E[D]/M_L(-r)).K/(K-1) under constant infectiousness, giving the condition under which an incidence-to-prevalence benchmark is exact, and that latency and duration dispersion move the two indicators apart in opposite directions. The empirical application to the 2026 DRC outbreak is quantified in v2: K computed from recorded deaths and recoveries exceeded one in every week from August to mid-November while R fluctuated around one, and over the same period the lag from confirmation to recorded outcome lengthened from about 20 to 41 days; closing cases by elapsed time removed the discrepancy, so the ratio was tracking the growth of an outcome-recording backlog. The author concludes entry-exit ratios describe load on care and isolation capacity and belong beside, not in place of, a reproduction number, and should be disaggregated by geographical unit.",
   "direction": "outcome-reporting lag lengthening; active-case stock inflated by reporting artefact",
   "confidence": "low"
  },
@@ -14051,7 +14236,8 @@
  },
  {
   "source": [
-   "FEWS NET"
+   "FEWS NET",
+   "FAO GIEWS (via ReliefWeb)"
   ],
   "source_history": [
    {
@@ -14062,6 +14248,15 @@
     "date_published": "2026-11-30",
     "date_accessed": "2026-12-08",
     "language": "fr"
+   },
+   {
+    "agent": "flexible",
+    "source": "FAO GIEWS (via ReliefWeb)",
+    "source_type": "institutional",
+    "url": "https://reliefweb.int/report/democratic-republic-congo/giews-country-brief-democratic-republic-congo-23-december-2026",
+    "date_published": "2026-12-23",
+    "date_accessed": "2026-12-29",
+    "language": "en"
    }
   ],
   "geography": [
@@ -14075,10 +14270,10 @@
    "Maniema"
   ],
   "starting_date": "2026-11-01",
-  "end_date": "2027-01-31",
+  "end_date": "2027-05-31",
   "topic": "rainfall, flooding and El Nino conditions in the outbreak provinces",
   "domain": "environmental",
-  "flexible_description": "FEWS NET DRC Key Message Update for November 2026 - May 2027 (French, data cited to 22 November 2026; translated here), titled 'Continuity of escalating violence in Emergency areas at the peak of the lean season'. Environmental content relevant to operations and transmission conditions: November rainfall and river flows in the north-west and north of the country were below the September and October forecasts, which had predicted above-average rain; the east of the country is expected to have above-average rainfall and river flows through January 2027, creating a high flood risk, which Mettelsat (the national meteorological agency) links to El Nino. Flooding in November already affected Equateur, Tshopo, Sud-Ubangi, Tanganyika and Maniema, with localised displacement in Bomongo. The lean season is at its peak, with harvests expected to improve food-security conditions from January; displacement is reducing main-season harvests in Kalehe and Kabare and threatens Ituri's second-season harvest. Relevant to road access, river transport and population movement in Ituri, North Kivu, Tshopo and Haut-Uele over the December-January forecast window.",
+  "flexible_description": "FEWS NET DRC Key Message Update for November 2026 - May 2027 (French, data cited to 22 November 2026; translated here), titled 'Continuity of escalating violence in Emergency areas at the peak of the lean season'. Environmental content relevant to operations and transmission conditions: November rainfall and river flows in the north-west and north of the country were below the September and October forecasts, which had predicted above-average rain; the east of the country is expected to have above-average rainfall and river flows through January 2027, creating a high flood risk, which Mettelsat (the national meteorological agency) links to El Nino. Flooding in November already affected Equateur, Tshopo, Sud-Ubangi, Tanganyika and Maniema, with localised displacement in Bomongo. The lean season is at its peak, with harvests expected to improve food-security conditions from January; displacement is reducing main-season harvests in Kalehe and Kabare and threatens Ituri's second-season harvest. Relevant to road access, river transport and population movement in Ituri, North Kivu, Tshopo and Haut-Uele over the December-January forecast window. Update (FAO GIEWS Country Brief for the DRC, 23 December 2026): above-average rainfall associated with El Nino conditions is forecast between October 2026 and May 2027, which GIEWS expects to support crop development in northern and central areas but also to risk localised flooding causing crop losses, damaging infrastructure and disrupting market access. On the agricultural calendar, harvesting of the 2026 main maize crop was completed in November in the bimodal-rainfall northern provinces and was under way in the central provinces, while in conflict-affected eastern areas insecurity and displacement reduced the area planted to the 2026 main-season maize crop below average, constraining production, food availability and agricultural incomes.",
   "direction": "wetter-than-normal conditions and flood risk in the east through January 2027",
   "confidence": "med"
  },
@@ -14588,6 +14783,15 @@
     "date_published": null,
     "date_accessed": "2026-12-15",
     "language": "en"
+   },
+   {
+    "agent": "flexible",
+    "source": "ClinicalTrials.gov (registry query)",
+    "source_type": "dataset",
+    "url": "https://clinicaltrials.gov/api/v2/studies?query.term=Bundibugyo&pageSize=60&countTotal=true&fields=NCTId%7CBriefTitle%7COverallStatus%7CLastUpdatePostDate%7CStudyFirstPostDate%7CLocationFacility%7CPhase%7CEnrollmentCount",
+    "date_published": null,
+    "date_accessed": "2026-12-29",
+    "language": "en"
    }
   ],
   "geography": [
@@ -14597,7 +14801,7 @@
   "end_date": "2027-12-15",
   "topic": "new NIAID Phase 1 bispecific antibody trial (VRC 616 / BiSp107LS)",
   "domain": "institutional",
-  "flexible_description": "ClinicalTrials.gov registration first posted 14 December 2026 (NCT07990840, status RECRUITING): 'VRC 616: A Phase I, Open-Label, Dose-Escalation Study of the Safety and Pharmacokinetics of a Human Bispecific Antibody, VRC-EBOMAB0120-00-AB (BiSp107LS), Administered Intravenously to Healthy Adults', sponsored by NIAID and run at the NIH Clinical Center, Bethesda. Estimated enrolment 40 healthy adults aged 18-60, non-randomised sequential dose escalation with four single-dose intravenous groups (25, 50, 100 and 150 mg/kg), estimated start 17 December 2026 and estimated primary completion 15 December 2027. The registry describes BiSp107LS as binding Zaire ebolavirus glycoprotein at two distinct non-overlapping epitopes to inhibit viral entry - that is, it is a Zaire-targeted product, not a Bundibugyo-specific one, so its relevance to this outbreak is indirect and would depend on cross-reactivity data not reported in the registration. A registry sweep on the term 'Bundibugyo' on 15 December 2026 returns nine studies in total; apart from this new entry the only record updated since the previous sweep is NCT07919197 (mRNA-1469 in African participants, last update posted 10 December 2026, status RECRUITING).",
+  "flexible_description": "ClinicalTrials.gov registration first posted 14 December 2026 (NCT07990840, status RECRUITING): 'VRC 616: A Phase I, Open-Label, Dose-Escalation Study of the Safety and Pharmacokinetics of a Human Bispecific Antibody, VRC-EBOMAB0120-00-AB (BiSp107LS), Administered Intravenously to Healthy Adults', sponsored by NIAID and run at the NIH Clinical Center, Bethesda. Estimated enrolment 40 healthy adults aged 18-60, non-randomised sequential dose escalation with four single-dose intravenous groups (25, 50, 100 and 150 mg/kg), estimated start 17 December 2026 and estimated primary completion 15 December 2027. The registry describes BiSp107LS as binding Zaire ebolavirus glycoprotein at two distinct non-overlapping epitopes to inhibit viral entry - that is, it is a Zaire-targeted product, not a Bundibugyo-specific one, so its relevance to this outbreak is indirect and would depend on cross-reactivity data not reported in the registration. A registry sweep on the term 'Bundibugyo' on 15 December 2026 returns nine studies in total; apart from this new entry the only record updated since the previous sweep is NCT07919197 (mRNA-1469 in African participants, last update posted 10 December 2026, status RECRUITING). Update (registry record re-read 29 December 2026; last update posted 28 December 2026): NCT07990840 remains RECRUITING at the NIH Clinical Center, with the estimated study start date revised to 30 December 2026 (previously 17 December 2026) and estimated primary completion unchanged at 15 December 2027; estimated enrolment remains 40 healthy adults. A registry sweep on the term 'Bundibugyo' on 29 December 2026 still returns nine studies in total, with no new Bundibugyo-related registration since 14 December 2026.",
   "direction": null,
   "confidence": "high"
  },
@@ -15002,7 +15206,9 @@
  },
  {
   "source": [
-   "WHO Disease Outbreak News"
+   "WHO Disease Outbreak News",
+   "Africa CDC (via ReliefWeb)",
+   "ECDC"
   ],
   "source_history": [
    {
@@ -15012,6 +15218,24 @@
     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636",
     "date_published": "2026-12-18",
     "date_accessed": "2026-12-22",
+    "language": "en"
+   },
+   {
+    "agent": "flexible",
+    "source": "Africa CDC (via ReliefWeb)",
+    "source_type": "institutional",
+    "url": "https://reliefweb.int/report/kenya/kenya-ends-ebola-outbreak-africa-cdc-commends-response",
+    "date_published": "2026-12-23",
+    "date_accessed": "2026-12-29",
+    "language": "en"
+   },
+   {
+    "agent": "flexible",
+    "source": "ECDC (public health event page, update of 23 December 2026)",
+    "source_type": "institutional",
+    "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-23",
+    "date_published": "2026-12-23",
+    "date_accessed": "2026-12-29",
     "language": "en"
    }
   ],
@@ -15023,13 +15247,14 @@
   "end_date": "2026-12-23",
   "topic": "dated end-of-outbreak milestones for importation countries",
   "domain": "institutional",
-  "flexible_description": "WHO Disease Outbreak News of 18 December 2026 records two dated end-of-outbreak milestones for countries that reported imported Bundibugyo cases: Nigeria declared the end of its imported outbreak on 7 December 2026 after 42 days without a new confirmed case, and Kenya's 42-day countdown began on 12 November 2026, so Kenya would be declared Ebola-free on 23 December 2026 if no new case occurs. The same DON reiterates that the event remains a public health emergency of international concern, first determined in May 2026, with updated temporary recommendations issued on 25 November 2026 tailored to five groups of States Parties by risk level, and that WHO advises against travel or trade restrictions, recommending proportionate risk-based measures (surveillance, rapid testing of suspected cases, cross-border information sharing and point-of-entry readiness).",
+  "flexible_description": "WHO Disease Outbreak News of 18 December 2026 records two dated end-of-outbreak milestones for countries that reported imported Bundibugyo cases: Nigeria declared the end of its imported outbreak on 7 December 2026 after 42 days without a new confirmed case, and Kenya's 42-day countdown began on 12 November 2026, so Kenya would be declared Ebola-free on 23 December 2026 if no new case occurs. The same DON reiterates that the event remains a public health emergency of international concern, first determined in May 2026, with updated temporary recommendations issued on 25 November 2026 tailored to five groups of States Parties by risk level, and that WHO advises against travel or trade restrictions, recommending proportionate risk-based measures (surveillance, rapid testing of suspected cases, cross-border information sharing and point-of-entry readiness). Update (Africa CDC press release of 23 December 2026, posted to ReliefWeb 24 December 2026, and the ECDC event page update of 23 December 2026): Kenya's end-of-outbreak declaration took place as scheduled on 23 December 2026 after 42 days with no new confirmed case. Africa CDC records the dated chain for the Kenyan importation: the index case travelled undetected from the DRC through Uganda and was identified at Nairobi's Jomo Kenyatta International Airport on 6 October 2026; the last case was confirmed on 19 October; the last patient was discharged on 11 November; the 42-day observation period began on 12 November. The Kenyan outbreak comprised nine confirmed cases, eight of them secondary infections among contacts including four health-care workers, with seven recoveries and two deaths. Response cascade figures given by Africa CDC and the Kenyan Cabinet Secretary for Health that are not in the routine report series: 135 contacts identified, 118 eligible contacts completing 21-day follow-up, eight contacts testing positive while in quarantine, 825 samples tested, and 211 isolation beds established with capacity to expand to 241. Africa CDC encouraged Kenya to maintain heightened surveillance and retain the capacities created during the response.",
   "direction": null,
   "confidence": "high"
  },
  {
   "source": [
-   "Insecurity Insight (via ReliefWeb)"
+   "Insecurity Insight (via ReliefWeb)",
+   "Health Cluster / WHO South Sudan (via ReliefWeb)"
   ],
   "source_history": [
    {
@@ -15039,6 +15264,15 @@
     "url": "https://reliefweb.int/report/world/attacks-health-care-bi-monthly-news-brief-16-30-november-2026",
     "date_published": "2026-12-18",
     "date_accessed": "2026-12-22",
+    "language": "en"
+   },
+   {
+    "agent": "flexible",
+    "source": "Health Cluster / WHO South Sudan (via ReliefWeb)",
+    "source_type": "institutional",
+    "url": "https://reliefweb.int/report/south-sudan/south-sudan-public-health-situation-analysis-phsa-22-december-2026",
+    "date_published": "2026-12-22",
+    "date_accessed": "2026-12-29",
     "language": "en"
    }
   ],
@@ -15052,7 +15286,7 @@
   "end_date": "2026-11-23",
   "topic": "destruction of a border Ebola screening centre in South Sudan",
   "domain": "humanitarian",
-  "flexible_description": "The Insecurity Insight / Safeguarding Health in Conflict Coalition 'Attacks on Health Care Bi-Monthly News Brief' for 16-30 November 2026 (published and posted to ReliefWeb 18 December 2026) records that on 23 November 2026, in Aboroto village, Lujulo payam, Morobo county, Central Equatoria state, an Ebola screening centre operated by the INGO Medair at a border crossing was burned down overnight by alleged members of the National Salvation Front; three people were abducted and a trading centre and several homes were also burnt (sources cited: Eye Radio, Radio Yei, The Borderlines). This is a loss of importation-detection capacity in a priority preparedness country on the DRC border, recorded outside the DRC-focused situation-report series.",
+  "flexible_description": "The Insecurity Insight / Safeguarding Health in Conflict Coalition 'Attacks on Health Care Bi-Monthly News Brief' for 16-30 November 2026 (published and posted to ReliefWeb 18 December 2026) records that on 23 November 2026, in Aboroto village, Lujulo payam, Morobo county, Central Equatoria state, an Ebola screening centre operated by the INGO Medair at a border crossing was burned down overnight by alleged members of the National Salvation Front; three people were abducted and a trading centre and several homes were also burnt (sources cited: Eye Radio, Radio Yei, The Borderlines). This is a loss of importation-detection capacity in a priority preparedness country on the DRC border, recorded outside the DRC-focused situation-report series. Corroboration (Public Health Situation Analysis for South Sudan, 22 December 2026): the analysis states that in November 2026 armed groups damaged Ebola screening facilities in Morobo, confirming the earlier report of an attack on border screening infrastructure. It adds a second loss of screening and isolation capacity in the same border belt: MSF suspended all activities in Yei County from 17 November 2026 for at least three months following the abduction and subsequent release of a staff member, which removes support to Yei Civil Hospital and to the county's 10-bed Ebola isolation facility.",
   "direction": null,
   "confidence": "med"
  },
@@ -15205,5 +15439,619 @@
   "flexible_description": "medRxiv preprint posted 15 December 2026 (DOI 10.64898/2026.12.14.26369932, not peer reviewed): 'Monitoring Bundibugyo Ebolavirus disease and experimental therapy using whole-blood proteomics', by Nagel, Tober-Lau, Schwecke and colleagues including the Charite Ebola Taskforce, Charite - Universitatsmedizin Berlin, with collaborators in Cologne and Lambarene (corresponding author Florian Kurth). Two individuals were studied: one patient with Bundibugyo virus disease who received the investigational monoclonal-antibody combination MBP134, and one family member with high-risk exposure who received MBP134 as post-exposure prophylaxis (eIND numbers 182735 and 182736). Low-volume untargeted whole-blood proteomics was performed longitudinally from admission to discharge over 21 days, simultaneously measuring viral proteins, the host response and MBP134 distinguished from endogenous immunoglobulins. BDBV viral proteins declined in parallel with clinical recovery; in the contact, MBP134 levels and GP-reactive IgG followed closely matching trajectories, whereas in the patient GP-reactive IgG continued to rise until day 3 while MBP134 declined, consistent with an endogenous antibody response; host-proteome changes tracked resolution of systemic inflammation, coagulation abnormality and vascular perturbation. No prognostic markers distinguishing death from survival, no numerical viral loads and no outcome data beyond the 21-day window are reported. Relevance here is as evidence that reagent-free proteomic monitoring can track pathogen burden and therapeutic antibody kinetics in BDBV cases, demonstrated in two medically evacuated individuals only.",
   "direction": null,
   "confidence": "low"
+ },
+ {
+  "source": [
+   "SSRN (Elsevier preprint server), via Crossref metadata"
+  ],
+  "source_history": [
+   {
+    "agent": "flexible",
+    "source": "SSRN (Elsevier preprint server), via Crossref metadata",
+    "source_type": "literature",
+    "url": "https://api.crossref.org/works/10.2139/ssrn.7855699",
+    "date_published": "2026-12-23",
+    "date_accessed": "2026-12-29",
+    "language": "en"
+   }
+  ],
+  "geography": [
+   "DR Congo",
+   "Nord-Kivu",
+   "Beni",
+   "Katwa",
+   "Butembo",
+   "Ituri"
+  ],
+  "starting_date": "2026-08-19",
+  "end_date": "2026-12-18",
+  "topic": "decomposition of the rising reported case-fatality ratio",
+  "domain": "literature",
+  "flexible_description": "SSRN working paper 'Decomposing the Rise in the Reported Case Fatality Ratio of the 2026 Bundibugyo Virus Disease Epidemic, Democratic Republic of the Congo, November-December 2026' (DOI 10.2139/ssrn.7855699, single author Johan G.L. Verheyden, Crossref record created 23 December 2026; not peer reviewed). The SSRN landing page could not be retrieved, so the content recorded here is the abstract as deposited in Crossref metadata. Background as stated by the author: the crude reported CFR stayed between 48% and 49% for twelve weeks and then rose from 48.9% to 50.1% between 18 November and 18 December 2026. Methods: national situation reports plus a public health-zone series; deaths per 100 new cases compared with a stable reference period (19 August to 19 October); intervals from a block bootstrap of daily counts; the change in CFR decomposed into where cases are reported (compositional shift) versus change within areas. Results: deaths per 100 new cases rose from 49.0 to 57.5 (increase 8.5; 95% interval 4.1 to 13.0). North Kivu contributed 1.04 of the 1.20-point rise and the health zone of Beni alone 0.71. The earlier stability had concealed two opposing trends - cases shifting towards North Kivu (+2.1 points) while the CFR within provinces was falling (-1.9 points); the fall in North Kivu ended in early November. Three of 32 health zones, all in North Kivu (Beni, Katwa and Butembo), had been above the national CFR since June, and their share of new cases rose from 12% to 33%. Reporting delay explained at most 0.35 points. The author concludes that a flat national CFR hid large local changes, that aggregate reports cannot distinguish worse survival from later presentation or reduced detection of survivors, and that CFRs should be read by health zone rather than nationally. Recorded here as an independent analytical decomposition of the official series (a published CFR analysis), not as the official CFR figures themselves.",
+  "direction": "rise in the national CFR attributed mainly to a compositional shift of cases towards high-CFR North Kivu zones, not to worsening within-area survival",
+  "confidence": "low"
+ },
+ {
+  "source": [
+   "medRxiv"
+  ],
+  "source_history": [
+   {
+    "agent": "flexible",
+    "source": "medRxiv (abstract via medRxiv API)",
+    "source_type": "literature",
+    "url": "https://api.medrxiv.org/details/medrxiv/10.64898/2026.12.22.26371140",
+    "date_published": "2026-12-23",
+    "date_accessed": "2026-12-29",
+    "language": "en"
+   }
+  ],
+  "geography": [
+   "DR Congo",
+   "Uganda"
+  ],
+  "starting_date": null,
+  "end_date": null,
+  "topic": "prospective evaluation of LLM-based outbreak forecasting",
+  "domain": "literature",
+  "flexible_description": "medRxiv preprint posted 23 December 2026 (DOI 10.64898/2026.12.22.26371140; not peer reviewed), 'Prospective evaluation of outbreak forecasting with large language models during the 2026 Bundibugyo epidemic', by N. Schmid, K. Volmer, S. Abbott, S. Funk and J. Hasenauer (corresponding author at the Bonn Center for Mathematical Life Sciences and Life & Medical Sciences Institute, University of Bonn). The authors propose a workflow for prospectively evaluating agentic forecasting of cases and deaths, separating evidence collection from forecast generation and varying data availability, tool access and task organisation, and illustrate it during the 2026 Bundibugyo virus disease outbreak. Findings as stated: configurations given case counts plus official situation-report summaries achieved the best forecast scores in six of eight evaluation categories, suggesting official situation reports add useful context to agentic forecasts; forecast accuracy declined with longer horizons; and persistence baselines remained a competitive benchmark, with only three of 13 forecasting configurations achieving lower average weighted interval score (WIS) than persistence for one-week-ahead case forecasts. No numerical case or death projections for the outbreak are reproduced here. Directly relevant as a published benchmark of how LLM-based forecasting performs against simple baselines on this outbreak.",
+  "direction": "LLM-agent forecasts mostly did not beat a persistence baseline at one week ahead",
+  "confidence": "low"
+ },
+ {
+  "source": [
+   "medRxiv"
+  ],
+  "source_history": [
+   {
+    "agent": "flexible",
+    "source": "medRxiv (abstract via medRxiv API)",
+    "source_type": "literature",
+    "url": "https://api.medrxiv.org/details/medrxiv/10.64898/2026.12.21.26371096",
+    "date_published": "2026-12-22",
+    "date_accessed": "2026-12-29",
+    "language": "en"
+   }
+  ],
+  "geography": [
+   "DR Congo",
+   "Uganda",
+   "Rwanda",
+   "Kenya",
+   "South Sudan",
+   "Burundi",
+   "Tanzania",
+   "Zambia",
+   "Angola",
+   "Central African Republic",
+   "Republic of the Congo"
+  ],
+  "starting_date": "2026-05-15",
+  "end_date": "2026-10-11",
+  "topic": "subnational importation-risk modelling into neighbouring countries",
+  "domain": "literature",
+  "flexible_description": "medRxiv preprint posted 22 December 2026 (DOI 10.64898/2026.12.21.26371096; not peer reviewed), 'Subnational risk of Bundibugyo virus disease from the Democratic Republic of the Congo into neighbouring countries: A modelling study', by J.K. Nthiwa, P. Ouma, K. Mercy and colleagues (corresponding author University of Nairobi; author list includes Africa CDC and national-institute affiliated co-authors). Method: prevalence of potentially infected individuals estimated across DRC health zones from cases reported 15 May to 2 October 2026, linked to mobile-phone-derived mobility data and 73 land and lake corridors connecting to 56 destination areas, with border-zone prevalence weighted by relative numbers of residents and visitors from affected zones; mean daily probabilities of at least one imported infection estimated for 5-11 October 2026 and compared with a conventional connectivity-based approach. Findings: Uganda had the highest mean daily importation probability at 0.107 (95% simulation interval 0.005-1.000), equivalent to about one introduction every nine days and about 26 times that of Rwanda (0.004, 95% SI <0.001-0.242); all other countries were at 0.003 or lower. Only five of 56 destination areas (out of 26 districts and 30 towns), all in western Uganda, had a daily probability of at least 0.01. The conventional approach by contrast gave probabilities of at least 0.89 for all nine contiguous countries. Uganda remained highest-risk across all sensitivity analyses; the authors note wide simulation intervals.",
+  "direction": "importation risk concentrated in a few western Ugandan districts; other neighbours very low",
+  "confidence": "low"
+ },
+ {
+  "source": [
+   "medRxiv"
+  ],
+  "source_history": [
+   {
+    "agent": "flexible",
+    "source": "medRxiv (abstract via medRxiv API)",
+    "source_type": "literature",
+    "url": "https://api.medrxiv.org/details/medrxiv/10.64898/2026.12.21.26371145",
+    "date_published": "2026-12-22",
+    "date_accessed": "2026-12-29",
+    "language": "en"
+   }
+  ],
+  "geography": [
+   "DR Congo",
+   "Ituri",
+   "Nord-Kivu",
+   "Tshopo"
+  ],
+  "starting_date": "2026-05-14",
+  "end_date": "2026-12-12",
+  "topic": "quantified association between conflict events and contact-tracing delay",
+  "domain": "literature",
+  "flexible_description": "medRxiv preprint posted 22 December 2026 (DOI 10.64898/2026.12.21.26371145; not peer reviewed), 'Conflict Exposure and Delayed Contact Tracing During the Ebola Bundibugyo Virus Outbreak in the Democratic Republic of Congo: An Ecological and Repeated-Measures Analysis', by J.L. Tamuzi and L.D. Luyindula (corresponding author Stellenbosch University). Design: province-level situation-report data for 14 May to 12 December 2026 combined with monthly counts of civilian-targeting conflict events and fatalities in Ituri, Nord-Kivu and Tshopo; the outcome was a reporting day on which 90% or more of listed contacts were not seen. Results as stated: contact tracing was delayed in 83.8% of records (95% CI 74.9-91.5); prevalence of delay rose from 60.0% (32.3-85.0) in province-months with no conflict events to 85.9% (69.8-96.3) with 1-19 events and 90.2% (82.5-97.4) with 20 or more events. Each 10 additional events was associated with higher odds of delay (crude OR 1.46, 95% CI 0.97-2.20; adjusted for cumulative cases and time OR 1.39, 0.80-2.42), with an adjusted OR of 1.03 (0.89-1.19) per 10 fatalities; the province fixed-effects model using only within-province month-to-month variation gave OR 1.60 (1.03-2.49) per 10 events and 1.13 (1.02-1.26) per 10 fatalities. Ecological design, so the association is at province-month level and not causal at individual level.",
+  "direction": "more conflict events in a province-month are associated with a higher probability of contact-tracing failure",
+  "confidence": "low"
+ },
+ {
+  "source": [
+   "medRxiv"
+  ],
+  "source_history": [
+   {
+    "agent": "flexible",
+    "source": "medRxiv (abstract via medRxiv API)",
+    "source_type": "literature",
+    "url": "https://api.medrxiv.org/details/medrxiv/10.64898/2026.12.19.26370973",
+    "date_published": "2026-12-22",
+    "date_accessed": "2026-12-29",
+    "language": "en"
+   }
+  ],
+  "geography": [
+   "DR Congo",
+   "Nord-Kivu",
+   "Mweso",
+   "Walikale"
+  ],
+  "starting_date": "2026-02-01",
+  "end_date": "2026-04-30",
+  "topic": "pre-outbreak baseline mortality and health-seeking survey in two North Kivu health zones",
+  "domain": "literature",
+  "flexible_description": "medRxiv preprint posted 22 December 2026 (DOI 10.64898/2026.12.19.26370973; not peer reviewed), 'The health crisis beyond Ebola: mortality and health survey in conflict-affected Mweso and Walikale, eastern Democratic Republic of the Congo', by M.J.-M. Limenyande and colleagues, Medecins Sans Frontieres. Two two-stage cluster surveys (40 clusters per health zone, 19 households per cluster, GIS-randomised start points) were conducted in February 2026 (Mweso) and April 2026 (Walikale), before the Ebola outbreak was declared, with recall periods of 360-368 and 385-397 days respectively. Results: crude mortality rate in Mweso 0.91 deaths/10,000 persons/day (95% CI 0.74-1.09) and under-five mortality 1.60 (1.07-2.14); in Walikale crude mortality 0.40 (0.30-0.51) and under-five 0.77 (0.36-1.17). The most frequently reported cause of death in both zones was fever/malaria (27.4%, 18.7-36.2, in Mweso; 20.2%, 9.6-30.9, in Walikale); violence was the second most frequent in Mweso at 22.1% (10.5-33.8). Reported illnesses were dominated by fever/malaria (62.0% and 57.9% of ill people) then diarrhoea (11.2% and 10.3%). Care for the last ill household member was sought at a medical facility by 69.9% (66.3-73.4) of Mweso households and 57.6% (54.0-61.3) of Walikale households; where care was not sought at a facility, 85% (Mweso) and 82% (Walikale) used a pharmacy and 9.4% and 12.3% a traditional practitioner. Valuable to other agents as pre-outbreak baseline mortality denominators and care-seeking fractions for two North Kivu health zones the authors describe as remaining at high risk of community transmission.",
+  "direction": null,
+  "confidence": "med"
+ },
+ {
+  "source": [
+   "medRxiv"
+  ],
+  "source_history": [
+   {
+    "agent": "flexible",
+    "source": "medRxiv (abstract via medRxiv API)",
+    "source_type": "literature",
+    "url": "https://api.medrxiv.org/details/medrxiv/10.64898/2026.12.22.26371164",
+    "date_published": "2026-12-22",
+    "date_accessed": "2026-12-29",
+    "language": "en"
+   }
+  ],
+  "geography": [
+   "Switzerland",
+   "DR Congo"
+  ],
+  "starting_date": null,
+  "end_date": null,
+  "topic": "durability and boostability of BDBV cross-neutralising antibodies after ZEBOV vaccination",
+  "domain": "literature",
+  "flexible_description": "medRxiv preprint posted 22 December 2026 (DOI 10.64898/2026.12.22.26371164; not peer reviewed), 'Durability and Cross-Neutralising Antibody Responses to Bundibugyo Virus following Zaire Ebolavirus-specific Prime and Boost Vaccinations', by N. Basu and colleagues, corresponding author I. Eckerle, University Hospitals of Geneva, with the Geneva Centre for Emerging Viral Diseases and German Primate Center co-authors. VSV-based pseudovirus neutralisation assays against EBOV(1976)-GP and BDBV(2026)-GP were run in three cohorts of EBOV vaccine recipients: 19 participants from the 2014 phase 1 trial of rVSV-dG-ZEBOV-GP followed for five years; 30 participants primed with rVSV-dG-ZEBOV-GP and boosted with the intradermal DNA-based vaccine INO-4201; and four health-care workers primed and boosted with rVSV-dG-ZEBOV-GP, mean prime-boost interval about 6.5 years. Findings: after a single rVSV-dG-ZEBOV-GP dose, BDBV-neutralising titres peaked at day 84 with detectable responses in 7/19 (36.8%) participants, declining to 2/19 (10.5%) at both year 2 and year 5. Heterologous DNA boosting raised the proportion with detectable BDBV cross-neutralisation from 3/30 (10.0%) pre-boost to 17/30 (56.7%) at day 14, waning to 6/30 (20.0%) by day 168. All four individuals given an rVSV-dG-ZEBOV-GP booster had detectable BDBV neutralisation at year 1. The authors state no direct inference about protection can be drawn, and suggest boosting with an EBOV-specific vaccine may be an interim measure until BDBV-specific vaccines are available. Immunogenicity evidence only; field effectiveness of deployed vaccination is another pipeline's domain.",
+  "direction": null,
+  "confidence": "low"
+ },
+ {
+  "source": [
+   "medRxiv"
+  ],
+  "source_history": [
+   {
+    "agent": "flexible",
+    "source": "medRxiv (abstract via medRxiv API)",
+    "source_type": "literature",
+    "url": "https://api.medrxiv.org/details/medrxiv/10.64898/2026.12.22.26371298",
+    "date_published": "2026-12-23",
+    "date_accessed": "2026-12-29",
+    "language": "en"
+   }
+  ],
+  "geography": [
+   "Uganda"
+  ],
+  "starting_date": "2000-01-01",
+  "end_date": "2020-12-31",
+  "topic": "base rates and predictability of delayed outbreak detection in Uganda (2000-2020)",
+  "domain": "literature",
+  "flexible_description": "medRxiv preprint posted 23 December 2026 (DOI 10.64898/2026.12.22.26371298; not peer reviewed), 'Explainable machine learning to predict delayed detection of infectious disease outbreaks in Uganda: a retrospective analysis of the national public health emergency compendium, 2000-2020', single author C. Kiwalabye (Victoria University). Of 438 outbreaks across 127 districts, 55 (12.6%) were detected more than 7 days after onset, with a median detection interval of 2 days (IQR 1-5). Delayed detection occurred in 50.0% of viral haemorrhagic fever outbreaks versus 9.7% of measles and 9.5% of rubella outbreaks. Cross-validated AUROCs were 0.55 for disease group alone, 0.58 for penalised logistic regression, 0.63 for random forest and 0.65 for XGBoost against an outcome prevalence of 0.13; the random forest was best calibrated (calibration slope 0.88). In temporal validation no model discriminated better than chance (AUROC 0.41-0.53). SHAP identified disease group and year of onset as most influential, the year effect reflecting 11 pre-2015 outbreaks, all VHFs, of which 8 were detected late. The author concludes that characteristics known at outbreak onset carry little information about which outbreaks will miss the 7-day target and that surveillance-process data (reporting completeness, laboratory access) are needed instead. Useful as a Ugandan historical base rate: half of VHF outbreaks in two decades missed the 7-day detection target.",
+  "direction": null,
+  "confidence": "low"
+ },
+ {
+  "source": [
+   "Research Square (abstract via Europe PMC)"
+  ],
+  "source_history": [
+   {
+    "agent": "flexible",
+    "source": "Research Square (abstract via Europe PMC)",
+    "source_type": "literature",
+    "url": "https://doi.org/10.21203/rs.3.rs-11824993/v1",
+    "date_published": "2026-12-22",
+    "date_accessed": "2026-12-29",
+    "language": "en"
+   }
+  ],
+  "geography": [
+   "Uganda"
+  ],
+  "starting_date": "2026-05-15",
+  "end_date": "2026-10-09",
+  "topic": "diagnostic accuracy of temperature screening for BVD alerts",
+  "domain": "literature",
+  "flexible_description": "Research Square preprint posted 22 December 2026 (DOI 10.21203/rs.3.rs-11824993/v1; not peer reviewed), 'Diagnostic Utility and Limitations of Temperature Screening among Suspected Ebola Bundibugyo Virus Disease Cases', by A. Nsawotebba, S. Nabadda, M. Wayengera and colleagues including Uganda Ministry of Health and national laboratory authors. Retrospective two-gate diagnostic accuracy study of 218 consecutive records submitted to Uganda's Central Emergency Response and Surveillance Laboratory from 15 May to 9 October 2026 (20 RT-PCR-confirmed cases, 198 negative alerts); primary analysis on 146 participants with recorded admission or detection temperatures (18 confirmed, 128 negative). Median temperature was 38.3 C in confirmed cases versus 38.4 C in negative alerts (Mann-Whitney P = 0.22) and temperature did not discriminate (AUC 0.41, 95% CI 0.27-0.55). At the WHO threshold of 37.5 C sensitivity was 72% (49-88) and specificity 14% (9-21); five of 18 confirmed cases were afebrile, a missed fraction of 28% (12-51) rising to 44% (25-66) at 38.0 C. Thirteen of 18 confirmed cases (72%) were contacts under follow-up versus 5 of 128 negative alerts (4%), and four of the five afebrile cases were contacts. Reported fever history was documented in 89% of confirmed and 85% of negative alerts; combined with measured temperature >=37.5 C it identified 17 of 18 cases (94%, 74-99) at 4% specificity (2-9). The authors conclude a normal temperature should not rule out investigation and that referral should rest on documented exposure and symptoms with rapid laboratory confirmation. Recorded here as a published measurement of screening test characteristics; the operational effectiveness of screening as deployed belongs to the effectiveness pipeline.",
+  "direction": "a substantial minority of confirmed cases are afebrile at screening, so temperature-based detection under-ascertains",
+  "confidence": "low"
+ },
+ {
+  "source": [
+   "The Lancet Infectious Diseases (abstract via Europe PMC)"
+  ],
+  "source_history": [
+   {
+    "agent": "flexible",
+    "source": "The Lancet Infectious Diseases (abstract via Europe PMC)",
+    "source_type": "literature",
+    "url": "https://doi.org/10.1016/s1473-3099(26)00626-2",
+    "date_published": "2026-12-23",
+    "date_accessed": "2026-12-29",
+    "language": "en"
+   }
+  ],
+  "geography": [
+   "DR Congo",
+   "Ituri"
+  ],
+  "starting_date": "2026-07-02",
+  "end_date": "2026-07-14",
+  "topic": "maternal and neonatal BDBV infection: documented case",
+  "domain": "literature",
+  "flexible_description": "Correspondence in The Lancet Infectious Diseases, first published 23 December 2026 (DOI 10.1016/s1473-3099(26)00626-2), 'Maternal and neonatal orthoebolavirus infection during the 2026 Bundibugyo virus outbreak in the Democratic Republic of the Congo', by B.C. Heritier, P.B. Mugisa, A.M. Bisimwa and colleagues. A 23-year-old woman with Ebola virus disease delivered a female infant at 34 weeks' gestation weighing 1,700 g in Ituri. Maternal blood taken on 2 July tested positive on 3 July (cycle threshold unavailable); repeat maternal testing on 10 July was positive with Ct 19.31. Neonatal peripheral venous blood collected on the day of birth, 3 July, before breastfeeding, tested positive with Ct 28.09; sampling precautions were reported but the exact interval between delivery and sampling was unknown. The mother recovered; the infant died 11 days after birth despite attempted resuscitation. The assay detects orthoebolaviruses without species differentiation, so BDBV attribution rests on outbreak context, and the authors state findings are consistent with possible mother-to-child transmission but the route is unproven, with prematurity, sepsis and suspected hypoglycaemia as possible contributors to the neonatal death. The authors highlight the scarcity of evidence guiding care of pregnant women and neonates with BDBV disease and the difficulty of delivering optimised supportive care during a filovirus outbreak.",
+  "direction": null,
+  "confidence": "med"
+ },
+ {
+  "source": [
+   "The Lancet Infectious Diseases (abstract via Europe PMC)"
+  ],
+  "source_history": [
+   {
+    "agent": "flexible",
+    "source": "The Lancet Infectious Diseases (abstract via Europe PMC)",
+    "source_type": "literature",
+    "url": "https://doi.org/10.1016/s1473-3099(26)00625-0",
+    "date_published": "2026-12-23",
+    "date_accessed": "2026-12-29",
+    "language": "en"
+   }
+  ],
+  "geography": [
+   "DR Congo",
+   "Uganda"
+  ],
+  "starting_date": null,
+  "end_date": null,
+  "topic": "ethically acceptable vaccine trial designs for BDBV",
+  "domain": "literature",
+  "flexible_description": "Personal View in The Lancet Infectious Diseases, first published 23 December 2026 (DOI 10.1016/s1473-3099(26)00625-0), 'Ebola vaccine trials: ethical acceptability of trial design choices in Bundibugyo epidemics and future emergencies', by E. Jamrozik, L. Abeler-Doerner, P.C. Chi, R. Hinch, T. Johnson, H. Nankya, N. Kisera, C. Pley, R. Ravinetto, E. Temfack, M. Parker and C. Fraser. Taking the 2014-16 Ebola Ca Suffit ring-vaccination trial (cluster randomisation, unblinded delayed controls) as the prevailing template, the authors set out six positions on design for the Bundibugyo emergency: (1) where feasible, individual randomisation within rings is preferable because it is substantially more statistically efficient and therefore reaches efficacy endpoints sooner; (2) delayed controls or placebo controls could both be ethically acceptable, and a blinded placebo crossover during the delay period could combine them; (3) control participants and their communities must receive accelerated post-trial access once efficacy is established; (4) pregnant women and children should be included with appropriate safety testing; (5) promising pre-trial data suggesting probable efficacy do not by themselves negate equipoise or remove the need for rigorous trials, though use of experimental vaccines outside randomised trials may be acceptable under specific conditions; and (6) platform trials have ethical advantages where multiple candidates exist. The authors note several designs may be ethically acceptable and that community engagement should guide the choice. Relevant to how fast efficacy evidence for BDBV vaccines can be generated.",
+  "direction": null,
+  "confidence": "med"
+ },
+ {
+  "source": [
+   "Tropical Diseases, Travel Medicine and Vaccines (abstract via Europe PMC)"
+  ],
+  "source_history": [
+   {
+    "agent": "flexible",
+    "source": "Tropical Diseases, Travel Medicine and Vaccines (abstract via Europe PMC)",
+    "source_type": "literature",
+    "url": "https://doi.org/10.1186/s40794-026-00330-2",
+    "date_published": "2026-12-18",
+    "date_accessed": "2026-12-29",
+    "language": "en"
+   }
+  ],
+  "geography": [
+   "Africa"
+  ],
+  "starting_date": null,
+  "end_date": null,
+  "topic": "barriers to running clinical trials during African outbreaks",
+  "domain": "literature",
+  "flexible_description": "Perspective in Tropical Diseases, Travel Medicine and Vaccines, first published 18 December 2026 (DOI 10.1186/s40794-026-00330-2), 'Conducting clinical trials during emerging infectious disease outbreaks in Africa: integrating methodological, ethical, regulatory, and operational perspectives', by C. Onyeaghala, A.U. Bai-Sesay, N.A. Evaborhene, P. Imani-Musimwa and P.C. Kabwe. Narrative synthesis of published literature, African outbreak-trial experience (Ebola, Lassa fever, mpox and others) and policy documents, with database searches from 31 May to 22 August 2026 and targeted grey-literature searches to 21 November 2026. The authors identify interacting barriers across four domains: methodological (epidemiological uncertainty, evolving standards of care, recruitment constraints), ethical (informed consent, equipoise, equitable participant selection, community trust, post-trial responsibilities), regulatory (fragmentation and variable review timelines delaying trial activation) and operational (site readiness, workforce, laboratory and data systems, supply-chain disruption). They argue preparedness must precede outbreaks through adaptable protocols, functional research networks, trained personnel and coordinated ethical and regulatory pathways, and propose an integrated preparedness framework. No outbreak-specific quantitative estimates. Relevant as context for the pace at which trial evidence for BDBV countermeasures can be produced.",
+  "direction": null,
+  "confidence": "med"
+ },
+ {
+  "source": [
+   "Research Square (abstract via Europe PMC)"
+  ],
+  "source_history": [
+   {
+    "agent": "flexible",
+    "source": "Research Square (abstract via Europe PMC)",
+    "source_type": "literature",
+    "url": "https://doi.org/10.21203/rs.3.rs-12021740/v1",
+    "date_published": "2026-12-24",
+    "date_accessed": "2026-12-29",
+    "language": "en"
+   }
+  ],
+  "geography": [
+   "Cameroon",
+   "DR Congo"
+  ],
+  "starting_date": null,
+  "end_date": null,
+  "topic": "in-silico drug repurposing screen against the BDBV proteome",
+  "domain": "literature",
+  "flexible_description": "Research Square preprint posted 24 December 2026 (DOI 10.21203/rs.3.rs-12021740/v1; not peer reviewed), 'Repurposing FDA-Approved Drugs for Bundibugyo Virus Disease: A Proteochemometrics-Based Virtual Screening Pipeline for Emergency Therapeutic Deployment', by Y.A.S. Tangan and colleagues (large author list, predominantly Cameroonian institutions). Receptor-based virtual ligand screening of FDA-approved drugs against the seven proteins of the BDBV proteome, with structure refinement, pocket identification, ADMET filtering, successive docking and MM-GBSA rescoring, Boltz-2 affinity prediction and 100 ns molecular-dynamics analysis of the top three glycoprotein complexes. Posaconazole, saquinavir and cefoperazone were the strongest glycoprotein binders; novobiocin and indinavir bound the L polymerase; indinavir showed cross-target activity against GP, L and VP40 and cefoperazone against GP and VP40, which the authors caution may reflect non-specific docking. Saquinavir showed the most consistent ligand behaviour in simulation, posaconazole was the most flexible and carried the highest predicted toxicity, and cefoperazone and novobiocin had more favourable predicted oral bioavailability. The authors state these are computational predictions prioritising five compounds for urgent experimental validation; no in vitro, animal or human data are presented. Recorded as a candidate-countermeasure signal in the literature with no efficacy evidence.",
+  "direction": null,
+  "confidence": "low"
+ },
+ {
+  "source": [
+   "bioRxiv"
+  ],
+  "source_history": [
+   {
+    "agent": "flexible",
+    "source": "bioRxiv (abstract via bioRxiv details API)",
+    "source_type": "literature",
+    "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.06.10.731377",
+    "date_published": "2026-12-17",
+    "date_accessed": "2026-12-29",
+    "language": "en"
+   }
+  ],
+  "geography": [
+   "Belgium"
+  ],
+  "starting_date": null,
+  "end_date": null,
+  "topic": "cross-protection against BDBV by YF17D-vectored EBOV and SUDV vaccines (mouse surrogate model)",
+  "domain": "literature",
+  "flexible_description": "bioRxiv preprint version 2 posted 17 December 2026 (DOI 10.64898/2026.06.10.731377; version 1 posted 11 June 2026 under the title 'Cross-protection against Bundibugyo by Ebola and Sudan vaccines'; not peer reviewed), retitled 'Heterologous Protection Against Bundibugyo Virus Elicited by YF17D-vectored Ebola and Sudan Virus Vaccines in a Surrogate Mouse Model', by L. Kelchtermans, V. Lemmens, J. Neyts, Y.A. Alpizar and K. Dallmeier, KU Leuven Rega Institute. The authors built a BDBV surrogate challenge model in Ifnar-/- mice and tested monovalent yellow fever 17D-vectored vaccines expressing the glycoprotein of each of the three human-infecting Orthoebolavirus species. A YF17D-vectored BDBV vaccine (YF-BDB) conferred homologous protection, preventing systemic viral dissemination and conferring survival; vaccination with YF-EBO or YF-SUD also protected mice against surrogate BDBV challenge. Conversely, YF-BDB and YF-EBO gave only partial protection against lethal challenge in a comparable SUDV model. Serology showed comparable cross-reactive antibody titres across vaccine groups but limited neutralisation and especially cross-neutralisation, which the authors interpret as a major role for non-neutralising mechanisms. They conclude there is asymmetry in cross-protective immunity between Orthoebolavirus vaccines, that SUDV GP-based antigens may give broader protection, and that EBOV GP-based vaccines might offer at least some protection against BDBV. The v2 abstract text is identical to v1; the change recorded here is the retitling and new posting date. Surrogate (non-BDBV wild-type) challenge in a knockout mouse model, so extrapolation to humans is limited.",
+  "direction": null,
+  "confidence": "low"
+ },
+ {
+  "source": [
+   "One Health (abstract via Europe PMC)"
+  ],
+  "source_history": [
+   {
+    "agent": "flexible",
+    "source": "One Health (abstract via Europe PMC)",
+    "source_type": "literature",
+    "url": "https://doi.org/10.1016/j.onehlt.2026.101700",
+    "date_published": "2026-12-14",
+    "date_accessed": "2026-12-29",
+    "language": "en"
+   }
+  ],
+  "geography": [
+   "Africa",
+   "Uganda",
+   "Ghana",
+   "Tanzania",
+   "Equatorial Guinea",
+   "Angola"
+  ],
+  "starting_date": null,
+  "end_date": null,
+  "topic": "filovirus spillover drivers: Marburg systematic review (analogue evidence)",
+  "domain": "environmental",
+  "flexible_description": "Systematic review in One Health, first published 14 December 2026 (DOI 10.1016/j.onehlt.2026.101700), 'From research to policy: A systematic review of Marburg Virus Disease outbreak patterns, risk factors, and One Health priorities', by N.V.S. Vinkeles Melchers, R. Westerbeek and S.L. van Elsland (PubMed, Web of Science and Scopus searched to October 2024, PRISMA-reported). Outbreak reporting was concentrated in Uganda (16.7% of articles), Ghana (15.4%), Tanzania (12.8%) and Equatorial Guinea (11.5%); only nine studies (11.5%) reported Marburg virus infection in animal hosts; the largest outbreak identified was Angola 2004-2005 with 374 reported cases and 88.0% case fatality. Thematic analysis identified the primary drivers of recurring Marburg outbreaks as agricultural intensification, land-use change, increased wildlife-human interaction (particularly with the Egyptian rousette fruit bat) and insufficiently trained hospital staff, and the authors call for a One Health approach integrating surveillance, ecological management and health-system capacity building, with longitudinal multidisciplinary studies to predict outbreak risk. This concerns Marburg virus, not Bundibugyo virus, and the evidence base pre-dates the 2026 outbreak; it is recorded as the only recent systematic synthesis found of filovirus ecological and land-use spillover drivers, which remain largely unstudied for BDBV.",
+  "direction": null,
+  "confidence": "med"
+ },
+ {
+  "source": [
+   "Nutrition Cluster / UNICEF (via ReliefWeb)"
+  ],
+  "source_history": [
+   {
+    "agent": "flexible",
+    "source": "Nutrition Cluster / UNICEF (via ReliefWeb)",
+    "source_type": "institutional",
+    "url": "https://reliefweb.int/report/democratic-republic-congo/sitrep-reponse-nutritionnelle-la-maladie-virus-ebola-mve-novembre-2026",
+    "date_published": "2026-12-28",
+    "date_accessed": "2026-12-29",
+    "language": "fr"
+   },
+   {
+    "agent": "flexible",
+    "source": "Nutrition Cluster / UNICEF (sitrep PDF)",
+    "source_type": "institutional",
+    "url": "https://reliefweb.int/attachments/91ce6b46-ba43-4c4d-a06e-1b55dbc45b4e/MVE_SiTrep%20Nutrition_Novembre%202026_VF%20NCC.pdf",
+    "date_published": "2026-12-28",
+    "date_accessed": "2026-12-29",
+    "language": "fr"
+   }
+  ],
+  "geography": [
+   "DR Congo",
+   "Ituri",
+   "Nord-Kivu",
+   "Sud-Kivu",
+   "Haut-Uele",
+   "Tshopo",
+   "Bas-Uele",
+   "Nord-Ubangi",
+   "Sud-Ubangi"
+  ],
+  "starting_date": "2026-09-01",
+  "end_date": "2026-11-30",
+  "topic": "quantified indirect disruption of nutrition services and CTE/CT nutrition coverage gap",
+  "domain": "humanitarian",
+  "flexible_description": "DRC Nutrition Cluster / UNICEF situation report on the nutrition response to the Ebola outbreak for November 2026 (published in French on ReliefWeb 28 December 2026; translated here). It quantifies indirect service disruption that the WHO AFRO / INSP / Africa CDC report series does not state. Since the epidemic began in May 2026 the monthly average number of reported beneficiaries of severe acute malnutrition treatment has fallen by 24.6%, and compared with the same period of 2025 the fall between May and November 2026 reaches 46.8%; the average number of health zones reporting these activities fell 13%. Emergency infant and young child feeding (ANJE-U) counselling was hit harder: average beneficiaries fell 51.9% after May 2026 and remain 60.9% below the same period of 2025, with an 18.6% fall in the number of reporting health zones - the cluster concludes community, preventive and promotional interventions are more vulnerable to epidemic disruption than curative services, attributing the decline to human-resource diversion into the response, access difficulties, fear of infection, displacement and reduced community activity. Routine data for September-November 2026 nonetheless record 86,320 severe acute malnutrition admissions (80,662 outpatient, 5,658 inpatient), led by Nord-Kivu (34,749), Sud-Kivu (25,015) and Ituri (23,355), with 134 of 151 health zones (88.7%) reporting at least one admission; 208,112 pregnant and lactating women and caregivers of children 0-23 months received ANJE-U counselling, but only 76 of 151 health zones (50.3%) reported such activities, with no data at all from Bas-Uele and Haut-Uele. On coverage of Ebola treatment structures: as of 30 November 2026 nutrition partners support 71 CTE/CT (52 Ebola treatment centres and 19 transit centres) across 42 health zones and 5 provinces, covering 39 of the 69 health zones with at least one confirmed case (57%), concentrated in Ituri (39 centres) and Nord-Kivu (20), with Haut-Uele 7, Sud-Kivu 3 and Tshopo 2. Patient food support is reported by 56 of 71 centres but only 18 report nutritional management of acutely malnourished Ebola cases, 20 specific management for pregnant/lactating women and comorbidities, 26 infant-feeding counselling and 22 protection rations; 10,766 beneficiaries have received nutritional assistance since the response began (5,586 patient food support, 1,733 caregiver counselling, 1,472 protection rations, 1,198 malnourished Ebola patients treated, 516 malnourished pregnant/lactating patients, 261 with comorbidity). Only 41 of 71 centres reported data in November, and 30 health zones with confirmed cases (43%) have no reported nutrition support in their CTE/CT, including 4 of 4 in Bas-Uele, 5 of 7 in Tshopo, 10 of 28 in Ituri and 6 of 18 in Nord-Kivu, with no November report at all from Nord-Ubangi (2 zones) and Sud-Ubangi (1).",
+  "direction": "essential nutrition services in affected provinces have contracted substantially since the outbreak began, with preventive services worst affected",
+  "confidence": "high"
+ },
+ {
+  "source": [
+   "OCHA (via ReliefWeb)"
+  ],
+  "source_history": [
+   {
+    "agent": "flexible",
+    "source": "OCHA (via ReliefWeb)",
+    "source_type": "institutional",
+    "url": "https://reliefweb.int/report/democratic-republic-congo/rd-congo-situation-humanitaire-dans-la-province-dituri-rapport-de-situation-12-24-decembre-2026",
+    "date_published": "2026-12-24",
+    "date_accessed": "2026-12-29",
+    "language": "fr"
+   },
+   {
+    "agent": "flexible",
+    "source": "OCHA Ituri situation report No. 12 (PDF)",
+    "source_type": "institutional",
+    "url": "https://reliefweb.int/attachments/abc2dca6-a6c1-48bf-ad30-6ec08d19dde5/Ituri_Rapport_de_situation_novembre_2026_Final_.pdf",
+    "date_published": "2026-12-24",
+    "date_accessed": "2026-12-29",
+    "language": "fr"
+   }
+  ],
+  "geography": [
+   "DR Congo",
+   "Ituri",
+   "Djugu",
+   "Mambasa",
+   "Mandima",
+   "Bunia",
+   "Mahagi",
+   "Aru",
+   "Fataki",
+   "Nizi",
+   "Damas",
+   "Bambu"
+  ],
+  "starting_date": "2026-11-01",
+  "end_date": "2026-11-30",
+  "topic": "Ituri province displacement and response-access disruption, November 2026",
+  "domain": "humanitarian",
+  "flexible_description": "OCHA DRC 'Situation humanitaire dans la province de l'Ituri - rapport de situation n°12/2026', dated 24 December 2026 and covering 1-30 November 2026 (French; translated here). Quantified displacement and access figures not stated in the routine situation-report series: a resurgence of armed clashes from mid-November in the health zones of Damas, Fataki and Nizi (Djugu territory) displaced about 80,000 people towards health areas in the Bambu, Nizi and Fataki zones and towards Bunia, with at least eight civilians killed in the last week of November; armed clashes near the Plaine Savo displacement site in Fataki health zone left nearly 70,000 displaced people facing acute protection and assistance needs, with food assistance lacking for more than six months. In Mambasa territory, attacks attributed to armed groups killed at least 93 civilians in villages of the Makumo health area (Mandima health zone) and displaced more than 15,900 people, adding to 45,700 displaced and returnees already present for over three months. Province-wide, 1.10 million internally displaced people were counted as of 30 November 2026 (source CMP Ituri, 7 December 2026), and 49,812 people received food assistance in Djugu and Aru territories. On response access, security deterioration in eight health zones (Fataki, Nizi, Mangala, Bambu, Kilo, Mongbwalu, Lita and Damas) caused suspension or restriction of humanitarian and Ebola response activities; from 21 to 24 November 2026 thirteen response workers were forced to shelter inside a health facility in Damas health zone because of fighting; and the paralysis of traffic on national road RN27 limited access to Mahagi and Aru territories, hampering aid delivery and continuity of the Ebola response.",
+  "direction": "access for the Ebola response deteriorated in eight Ituri health zones during November",
+  "confidence": "high"
+ },
+ {
+  "source": [
+   "OCHA (via ReliefWeb)"
+  ],
+  "source_history": [
+   {
+    "agent": "flexible",
+    "source": "OCHA (via ReliefWeb)",
+    "source_type": "institutional",
+    "url": "https://reliefweb.int/report/democratic-republic-congo/rd-congo-situation-humanitaire-dans-la-province-du-nord-kivu-rapport-de-situation-12-30-novembre-2026",
+    "date_published": "2026-12-23",
+    "date_accessed": "2026-12-29",
+    "language": "fr"
+   },
+   {
+    "agent": "flexible",
+    "source": "OCHA Nord-Kivu situation report No. 12 (PDF)",
+    "source_type": "institutional",
+    "url": "https://reliefweb.int/attachments/62aae47e-7322-493c-aab1-a86ee4afccda/Nord_Kivu_Rapport_de_situation_novembre_2026_Final_.pdf",
+    "date_published": "2026-12-23",
+    "date_accessed": "2026-12-29",
+    "language": "fr"
+   }
+  ],
+  "geography": [
+   "DR Congo",
+   "Nord-Kivu",
+   "Beni",
+   "Mabalako",
+   "Mangina",
+   "Lubero",
+   "Masisi",
+   "Rutshuru",
+   "Walikale",
+   "Oicha",
+   "Biena",
+   "Mandima",
+   "Ituri"
+  ],
+  "starting_date": "2026-11-01",
+  "end_date": "2026-11-30",
+  "topic": "North Kivu displacement and loss of contact follow-up in Mabalako, November 2026",
+  "domain": "humanitarian",
+  "flexible_description": "OCHA DRC 'Situation humanitaire dans la province du Nord-Kivu - rapport de situation n°12/2026', dated 23 December 2026 and covering 1-30 November 2026 (French; translated here). The most forecast-relevant statement is operational: attacks on the Cantine-Aloya axis in Mabalako health zone caused large population displacements, the loss to follow-up of more than 60% of identified contacts and the flight of several confirmed cases, maintaining a high risk of epidemic spread in the Beni, Mabalako and Biena health zones and in Mandima (Ituri). The report adds that response activities face insecurity, logistical constraints and weak community acceptance affecting epidemiological surveillance and contact follow-up, that vandalism and sabotage incidents and community tensions around care structures continue to disrupt operations, and that humanitarian access is further impeded by road degradation under heavy rains. Quantified displacement: in Beni territory attacks on civilians killed at least 44 people (including at least 40 in a single incursion at Cantine on the night of 5-6 November and at least four at Kamahume on 11-12 November, with homes, businesses and health structures burned), displacing people towards Mabalako, Mangina and Beni town, and more than 17,000 displaced people were reported in Mabalako health zone, mostly hosted by families; in Lubero territory clashes at Taliha, Kandole, Kanjanja and Musuku displaced more than 73,500 people towards the Lubero and Alimbongo health zones; more than 34,000 newly displaced arrived at Ngungu (Masisi) between October and November 2026 without assistance. Province totals as of 30 November 2026 were 1.40 million internally displaced and 1.76 million returnees (source CMP Nord-Kivu, 17 December 2026). The report states the epidemic affects 18 of the province's 34 health zones with 3,419 confirmed cases at 28 November (counts are the report-extractor pipelines' domain and are noted here only for context), with Beni, Katwa, Butembo and Oicha as the main transmission foci.",
+  "direction": "loss of more than 60% of contacts under follow-up in Mabalako after attacks is a concrete mechanism for continued transmission in the Beni axis",
+  "confidence": "high"
+ },
+ {
+  "source": [
+   "Health Cluster / WHO South Sudan (via ReliefWeb)"
+  ],
+  "source_history": [
+   {
+    "agent": "flexible",
+    "source": "Health Cluster / WHO South Sudan (via ReliefWeb)",
+    "source_type": "institutional",
+    "url": "https://reliefweb.int/report/south-sudan/south-sudan-public-health-situation-analysis-phsa-22-december-2026",
+    "date_published": "2026-12-22",
+    "date_accessed": "2026-12-29",
+    "language": "en"
+   },
+   {
+    "agent": "flexible",
+    "source": "South Sudan Public Health Situation Analysis (PDF)",
+    "source_type": "institutional",
+    "url": "https://reliefweb.int/attachments/f0fc7b33-3ae1-433a-8330-59cde48a7ea2/PHSA_South_Sudan_22Dec2026-Final.pdf",
+    "date_published": "2026-12-22",
+    "date_accessed": "2026-12-29",
+    "language": "en"
+   }
+  ],
+  "geography": [
+   "South Sudan",
+   "DR Congo",
+   "Yei",
+   "Morobo",
+   "Kajo-Keji",
+   "Ibba",
+   "Nabanga",
+   "Kaya"
+  ],
+  "starting_date": null,
+  "end_date": "2026-12-19",
+  "topic": "South Sudan cross-border arrivals, preparedness shortfalls and health-financing cliff",
+  "domain": "humanitarian",
+  "flexible_description": "Public Health Situation Analysis for South Sudan dated 22 December 2026 (Health Cluster / WHO, posted to ReliefWeb 25 December 2026). Cross-border movement and refugee exposure: in early December 2026, 5,163 people arrived from the DRC at Nabanga, Ibba County, with a second wave of about 2,100 being verified, many citing fear of Ebola; more than 64,000 refugees live in counties designated high priority for Ebola readiness; points of entry had screened 8.94 million travellers by 28 November 2026 and crossings at Kaya reached their highest daily number on 5 December 2026. Alerts: as of 9 December 2026 South Sudan had reported no confirmed BDBV case; of 114 alerts from 15 counties, 56 tested negative, 57 were discarded and one, from Yei, was pending. Preparedness shortfalls as of December: only 7 of 15 isolation units were ready, screening was in place in 75 of 134 priority facilities, 28 of 120 ambulance crew positions were filled, and Kajo-Keji has had no implementing partner since MSF handed over in November. Response-capacity shocks: MSF suspended all activities in Yei County from 17 November for at least three months after the abduction (and subsequent release) of staff, which removes support to Yei Civil Hospital and to the county's 10-bed Ebola isolation facility; in November armed groups damaged Ebola screening facilities in Morobo. Financing cliff: 96% of the 664 mapped humanitarian-supported health facilities with a reported funding end date are expected to lose donor funding by June 2027 (150 already ended or ending by December 2026, 64 between January and March 2027, 421 between April and June 2027); the health sector is reported 55% funded in 2026 but this includes considerable Ebola preparedness money that was not part of the 2026 plan; no funding has yet been received for the 2027 health core pipeline beyond US$1.4 million from CERF, and emergency health and reproductive health kits ran out in November 2026. Surveillance context: only 972 of 1,988 health facilities on the Ministry of Health master list are fully or partially functional, weekly surveillance reporting completeness fell to 82% in week 48, about 530 non-functional facilities no longer report at all, and the analysis states surveillance has been reduced in some areas as attention shifted to Ebola readiness.",
+  "direction": "preparedness and detection capacity in the highest-exposure neighbouring country is being eroded by partner withdrawal and a 2027 funding cliff",
+  "confidence": "high"
+ },
+ {
+  "source": [
+   "ACLED (via Humanitarian Data Exchange)"
+  ],
+  "source_history": [
+   {
+    "agent": "flexible",
+    "source": "ACLED (via Humanitarian Data Exchange)",
+    "source_type": "dataset",
+    "url": "https://data.humdata.org/dataset/7799c7cf-6228-47cf-977c-5feab6a5f04e/resource/65be5721-7670-4e37-b507-f08fb8a73d8d/download/democratic-republic-of-congo_HRP_political_violence_events_and_fatalities_by_month-year_as-of-2.xlsx",
+    "date_published": "2026-12-23",
+    "date_accessed": "2026-12-29",
+    "language": "en"
+   },
+   {
+    "agent": "flexible",
+    "source": "ACLED (via Humanitarian Data Exchange)",
+    "source_type": "dataset",
+    "url": "https://data.humdata.org/dataset/7799c7cf-6228-47cf-977c-5feab6a5f04e/resource/5f10dad2-9d31-448b-8c63-fb201d2350eb/download/democratic-republic-of-congo_HRP_civilian_targeting_events_and_fatalities_by_month-year_as-of-2.xlsx",
+    "date_published": "2026-12-23",
+    "date_accessed": "2026-12-29",
+    "language": "en"
+   }
+  ],
+  "geography": [
+   "DR Congo",
+   "Ituri",
+   "Nord-Kivu",
+   "Sud-Kivu",
+   "Haut-Uele",
+   "Tshopo",
+   "Bas-Uele"
+  ],
+  "starting_date": "2026-12-01",
+  "end_date": "2026-12-18",
+  "topic": "December 2026 (partial) conflict intensity in the outbreak provinces (ACLED)",
+  "domain": "humanitarian",
+  "flexible_description": "Direct aggregation of the ACLED monthly event/fatality tables for DRC published on the Humanitarian Data Exchange, dataset last modified 23 December 2026 with resources dated to the ACLED cut of 18 December 2026 (companion demonstration file labelled 'as of 23 Dec 2026'), so December figures are partial - roughly the first 18 days - and not comparable with full months. Political violence events and fatalities by province, December (partial) against November 2026: Ituri 18 events / 91 fatalities (November 63 / 186); Nord-Kivu 34 / 47 (November 92 / 130); Sud-Kivu 65 / 51 (November 113 / 64); Haut-Uele 4 / 13 (November 3 / 2); Tshopo 1 / 1 (November 1 / 0); Bas-Uele 0 / 0. Civilian-targeting events and fatalities, December (partial) against November: Ituri 9 / 56 (November 29 / 147); Nord-Kivu 10 / 35 (November 29 / 111); Sud-Kivu 12 / 31 (November 13 / 11); Haut-Uele 3 / 13 (November 1 / 0). Nationally, political violence stands at 124 events / 205 fatalities in partial December against 282 / 391 in November, and civilian targeting at 36 / 137 against 80 / 276. Pro-rated to a full month the partial December Ituri fatality count (91 in 18 days) is close to November's elevated level, while Nord-Kivu and national totals run below November; because ACLED back-fills recent events, partial-month totals typically rise in later releases and should be treated as a floor. This record provides monthly conflict denominators for the outbreak provinces that the WHO AFRO / INSP / Africa CDC report series does not publish.",
+  "direction": null,
+  "confidence": "med"
  }
 ]
