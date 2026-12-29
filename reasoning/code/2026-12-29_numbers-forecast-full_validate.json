@@ -1,0 +1,133 @@
+{
+ "checks": {
+  "anchor_date = 2026-12-25": {
+   "pass": true,
+   "detail": "2026-12-25"
+  },
+  "anchor cases = 14001": {
+   "pass": true,
+   "detail": 14001
+  },
+  "anchor deaths = 7066": {
+   "pass": true,
+   "detail": 7066
+  },
+  "horizons = first four Sundays after 2026-12-29": {
+   "pass": true,
+   "detail": [
+    "2027-01-03",
+    "2027-01-10",
+    "2027-01-17",
+    "2027-01-24"
+   ]
+  },
+  "days_from_anchor = 9,16,23,30": {
+   "pass": true,
+   "detail": [
+    9,
+    16,
+    23,
+    30
+   ]
+  },
+  "26 Dec cumulative recovered = 14082 / 7114": {
+   "pass": true,
+   "detail": [
+    14082,
+    7114
+   ]
+  },
+  "27 Dec cumulative recovered = 14141 / 7139": {
+   "pass": true,
+   "detail": [
+    14141,
+    7139
+   ]
+  },
+  "metadata grid for 27 Dec = 59 / 26 (the day's NEW values)": {
+   "pass": true,
+   "detail": {
+    "national_cumulative_confirmed_cases": "59",
+    "national_cumulative_confirmed_deaths": "26",
+    "national_cumulative_recovered_cases": "3963",
+    "national_suspected_cases_in_isolation": "900"
+   }
+  },
+  "observed 2-day contribution to +1 = 140 cases / 73 deaths": {
+   "pass": true,
+   "detail": [
+    140,
+    73
+   ]
+  },
+  "header matches the specification exactly": {
+   "pass": true,
+   "detail": "forecast_date,anchor_date,days_from_anchor,country,metric,type,horizon,horizon_date,lo90,lo80,lo70,lo60,lo50,lo40,lo30,lo20,lo10,median,hi10,hi20,hi30,hi40,hi50,hi60,hi70,hi80,hi90"
+  },
+  "16 rows": {
+   "pass": true,
+   "detail": 16
+  },
+  "16 distinct metric x type x horizon keys": {
+   "pass": true,
+   "detail": 16
+  },
+  "country = DRC on every row": {
+   "pass": true,
+   "detail": null
+  },
+  "forecast_date = 2026-12-29 on every row": {
+   "pass": true,
+   "detail": null
+  },
+  "anchor_date = 2026-12-25 on every row": {
+   "pass": true,
+   "detail": null
+  },
+  "horizon_date / days_from_anchor consistent on every row": {
+   "pass": true,
+   "detail": null
+  },
+  "all 19 quantiles are non-negative integers": {
+   "pass": true,
+   "detail": null
+  },
+  "quantiles ascending lo90 <= ... <= median <= ... <= hi90 on all rows": {
+   "pass": true,
+   "detail": null
+  },
+  "+1 cumulative = anchor + +1 new at all 19 levels, both metrics": {
+   "pass": true,
+   "detail": null
+  },
+  "cumulative >= anchor and non-decreasing across horizons at every quantile": {
+   "pass": true,
+   "detail": null
+  },
+  "+1 new covers 26 Dec - 3 Jan (9 days); +2..+4 cover 7 days each": {
+   "pass": true,
+   "detail": null
+  },
+  "implied cumulative CFR stays in 0.45-0.55": {
+   "pass": true,
+   "detail": [
+    0.5069,
+    0.5093,
+    0.5118,
+    0.514
+   ]
+  }
+ },
+ "anchor": {
+  "date": "2026-12-25",
+  "cases": 14001,
+  "deaths": 7066
+ },
+ "implied_cumulative_cfr": [
+  0.5069038950333173,
+  0.5093093093093093,
+  0.5118089800155723,
+  0.5140476040154051
+ ],
+ "all_pass": true
+}

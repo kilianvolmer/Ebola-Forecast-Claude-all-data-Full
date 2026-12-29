@@ -1,0 +1,478 @@
+{
+ "forecast_date": "2026-12-29",
+ "cutoff": "2026-12-29T01:14:00Z",
+ "country": "DRC",
+ "anchor_date": "2026-12-25",
+ "anchor_cases": 14001.0,
+ "anchor_deaths": 7066.0,
+ "crude_cfr": 0.5046782372687665,
+ "window": [
+  "2026-12-19",
+  "2026-12-20",
+  "2026-12-21",
+  "2026-12-22",
+  "2026-12-23",
+  "2026-12-24",
+  "2026-12-25"
+ ],
+ "post_anchor_narrated_not_in_series": {
+  "2026-12-26": [
+   14082.0,
+   7114.0
+  ],
+  "2026-12-27": [
+   14141.0,
+   7139.0
+  ]
+ },
+ "cfr_adj_series_median": 0.5170071882866871,
+ "cfr_adj_90": [
+  0.51240657896937,
+  0.529034228854382
+ ],
+ "cfr_adj_ever_reported_median": 0.5185628769174394,
+ "community_share_window": 0.6450381679389313,
+ "community_equivalent_increment_series_basis": 171.5801526717557,
+ "cumulative_community_equivalent_share_g": 0.6187501946451529,
+ "g_previous": 0.617721870983955,
+ "g_external_corroboration": {
+  "north_kivu_25Nov": 0.6248275862068966,
+  "africa_cdc_5Nov_floor": 0.6,
+  "who_dg_9Dec": 0.6,
+  "who_20_21Dec": 0.6,
+  "who_member_state_deck_11Dec": 0.7,
+  "mandima_14Dec": 0.5870841487279843,
+  "msf_butembo_22Dec": 0.6666666666666666,
+  "north_kivu_alert_origin_prev_window": {
+   "2026-12-15": {
+    "community": 27,
+    "health_care_establishment": 26,
+    "treatment_centre": 10
+   },
+   "2026-12-16": {
+    "community": 31,
+    "health_care_establishment": 52,
+    "treatment_centre": 4
+   },
+   "2026-12-17": {
+    "community": 23,
+    "health_care_establishment": 49,
+    "treatment_centre": 11
+   }
+  },
+  "north_kivu_hce_share_prev_window": 0.5450643776824035,
+  "north_kivu_community_share_of_alerts_21Dec": 0.4036697247706422
+ },
+ "death_narration_gap_units": {
+  "2026-12-19": 0.0,
+  "2026-12-20": 0.0,
+  "2026-12-21": 0.0,
+  "2026-12-22": 0.0,
+  "2026-12-23": 0.0,
+  "2026-12-24": -4.0,
+  "2026-12-25": 0.0
+ },
+ "case_narration_gap_units": {
+  "2026-12-19": 0.0,
+  "2026-12-20": 0.0,
+  "2026-12-21": 0.0,
+  "2026-12-22": 0.0,
+  "2026-12-23": 0.0,
+  "2026-12-24": 0.0,
+  "2026-12-25": 0.0
+ },
+ "narration_test_national_swabs": {
+  "2026-12-19": 130,
+  "2026-12-20": 126,
+  "2026-12-21": 134,
+  "2026-12-22": 161,
+  "2026-12-23": 135,
+  "2026-12-24": 55,
+  "2026-12-25": 119
+ },
+ "narration_test_failing_days": [],
+ "province_screen_under_narrating_days": {},
+ "harmonisation_block_deaths": 314.0,
+ "harmonisation_days_out": 56,
+ "harm_ratio_if_block_real": 0.9574525745257453,
+ "ituri_cumulative_deaths_at_anchor": 4235.0,
+ "ituri_past_harmonised_figure": 485.0,
+ "ituri_confirmed_cfr_at_anchor": 0.4796149490373726,
+ "ituri_swab_per_handled_alert": 0.7727272727272727,
+ "ituri_swab_per_handled_alert_prev": 0.8421052631578947,
+ "ituri_swab_per_new_alert": 0.9107142857142857,
+ "ituri_safeburial_per_handled_alert": 0.7294372294372294,
+ "ituri_safeburial_per_handled_alert_prev": 0.8077803203661327,
+ "north_kivu_swab_per_new_alert": 0.8855534709193246,
+ "north_kivu_swab_per_new_alert_prev_narrated": 0.8980392156862745,
+ "north_kivu_safeburial_per_new_alert": 1.0093808630393997,
+ "north_kivu_safeburial_per_worked_alert": 0.9539007092198581,
+ "north_kivu_backlog_open_close": [
+  108.0,
+  77.0
+ ],
+ "north_kivu_postponed_alerts": {
+  "2026-12-19": 101,
+  "2026-12-22": 98,
+  "2026-12-23": 46,
+  "2026-12-25": 77
+ },
+ "haut_uele_swab_per_alert": 0.7307692307692307,
+ "tshopo_swab_per_alert": 0.05660377358490566,
+ "bas_uele_swab_per_alert": 0.35294117647058826,
+ "pooled_swab_per_new_alert_now": 0.8098933074684772,
+ "pooled_swab_per_new_alert_tshopo_low": 0.8210422812192724,
+ "pooled_swab_per_new_alert_incl_haut_uele": 0.8079470198675497,
+ "pooled_prev_narrated_only": 0.823045267489712,
+ "pooled_prev_imputed_headline": 0.79421768707483,
+ "burial_per_alert_now_backlog_adjusted": 0.8528265107212476,
+ "burial_per_alert_now_raw": 0.8793969849246231,
+ "burial_per_alert_now_capped": 0.8743718592964824,
+ "burial_per_alert_prev": 0.821301775147929,
+ "who_national_burial_completion_wk46_carried": 0.904,
+ "who_burial_completion_updated_this_round": false,
+ "who_afro_latest_weekly_report": 27,
+ "zone_service_gap": {
+  "zone_gap_parameter": 0.12,
+  "zone_gap_previous": 0.1,
+  "kisanga_undetected_community_deaths": 30.0,
+  "rebel_parallel_tally": {
+   "local_cases": 44.0,
+   "national_cases": 11.0,
+   "local_deaths": 24.0,
+   "national_deaths": 7.0
+  },
+  "rebel_case_ratio": 4.0,
+  "rebel_death_ratio": 3.4285714285714284,
+  "insp_expected_alert_completeness": {
+   "Ituri_21Dec": 0.42,
+   "BasUele_21Dec_ceiling": 0.5,
+   "Tshopo_23Dec_reporting": 0.69
+  },
+  "mambasa_burial_attacks": [
+   "2026-12-18 Teturi: burial attacked, six health workers wounded, nearby health centre halted its Ebola work",
+   "2026-12-25 Lwemba: two safe-burial agents seriously injured"
+  ],
+  "beni_oicha_screening_abandoned": "2026-12-25",
+  "tshopo_sdb_of_community_deaths_27Dec": [
+   46.0,
+   64.0
+  ],
+  "beni_morgue_bodies_vs_places": [
+   98.0,
+   26.0
+  ]
+ },
+ "external_bounds_on_rho_out": {
+  "bunia_implied_local_upper_bound": 0.6564531104921077,
+  "bunia_scaled_national": 0.4852044729724275,
+  "mongbwalu_record_review": 0.5588235294117647,
+  "dalziel_2018": [
+   0.27,
+   0.68,
+   0.83
+  ]
+ },
+ "samples_per_confirmed_case": 8.089456869009584,
+ "samples_per_confirmed_case_prev": 9.657243816254416,
+ "implied_pooled_positivity": 0.12361769352290679,
+ "implied_pooled_positivity_prev": 0.1035492133186974,
+ "positivity_contrast_postmortem_vs_living": {
+  "2026-12-19": {
+   "NK_new": 0.14207650273224043,
+   "NK_followup": 0.3389830508474576,
+   "IT_new": 0.16842105263157894,
+   "IT_followup": 0.14754098360655737
+  },
+  "2026-12-20": {
+   "NK_new": 0.2767857142857143,
+   "NK_deaths": 0.31746031746031744,
+   "IT_new": 0.1651376146788991,
+   "IT_deaths": 0.09615384615384616
+  },
+  "2026-12-21": {
+   "NK_new": 0.17857142857142858,
+   "NK_postmortem": 0.3114754098360656,
+   "IT_new": 0.08571428571428572,
+   "IT_deaths": 0.08695652173913043
+  }
+ },
+ "investigation_of_validated": 0.7725210628645496,
+ "investigation_prev": 0.8298951640175853,
+ "referral_of_investigated": 0.6128355704697986,
+ "referral_prev": 0.6377343113284434,
+ "end_to_end_validated_to_isolated": 0.4734283862605314,
+ "insp_alert_funnel": {
+  "2026-12-19": [
+   5172,
+   447
+  ],
+  "2026-12-20": [
+   4553,
+   291
+  ],
+  "2026-12-21": [
+   5649,
+   493
+  ],
+  "2026-12-22": [
+   5665,
+   462
+  ],
+  "2026-12-23": [
+   5949,
+   517
+  ]
+ },
+ "contact_followup_6d_constant_perimeter": 0.7915000000000001,
+ "contact_followup_7d_mean": 0.7991428571428572,
+ "contact_followup_pooled": 0.791143010304366,
+ "contact_followup_prev": 0.7558333333333334,
+ "contact_followup_post_anchor": {
+  "2026-12-26": 0.8,
+  "2026-12-27": 0.712
+ },
+ "beni_followup": {
+  "2026-12-19": 0.55,
+  "2026-12-21": 0.561,
+  "2026-12-23": 0.619,
+  "2026-12-24": 0.633
+ },
+ "beni_lost_to_followup_72h": {
+  "2026-12-19": 1341,
+  "2026-12-21": 2433,
+  "2026-12-23": 2204,
+  "2026-12-24": 1874
+ },
+ "priors": {
+  "f": [
+   0.667,
+   0.577,
+   0.75
+  ],
+  "f_offset": 0.048,
+  "rho_etc": [
+   0.95,
+   0.888,
+   0.988
+  ],
+  "rho_out": [
+   0.629,
+   0.432,
+   0.8
+  ],
+  "rho_out_targets": {
+   "A_swab_per_new_alert": 0.6189488118331716,
+   "D_burials_per_alert": 0.6531434504047503,
+   "E_zone_service_gap": 0.6150222222222222,
+   "B_who_completion_hold": 0.629,
+   "weights": [
+    0.4,
+    0.25,
+    0.25,
+    0.1
+   ],
+   "weighted": 0.6275209428900117,
+   "damp": 0.3,
+   "previous": 0.629
+  },
+  "resid": [
+   0.889,
+   0.795,
+   0.97
+  ],
+  "resid_legs": {
+   "test": 0.8850506161661867,
+   "follow": 0.9069221843003413,
+   "investigation": 0.8720549120179426,
+   "weights": [
+    0.45,
+    0.25,
+    0.3
+   ],
+   "calibrated": 0.8866197969552522,
+   "damp": 0.5,
+   "previous": 0.891,
+   "alpha_test": 0.3,
+   "alpha_inv": 0.3
+  },
+  "harm_D": [
+   0.997,
+   0.975,
+   0.9998
+  ],
+  "pre_D": [
+   0.987,
+   0.969,
+   0.997
+  ],
+  "pre_C": [
+   0.99,
+   0.974,
+   0.997
+  ],
+  "c_true": [
+   0.365,
+   0.265,
+   0.5
+  ],
+  "cfr_adj_series": [
+   0.5170071882866871,
+   0.51240657896937,
+   0.529034228854382
+  ]
+ },
+ "external_case_likelihood": {
+  "median": 2.61,
+  "lo": 1.6,
+  "hi": 4.2,
+  "temper": 1.0,
+  "live_weight": 0.7,
+  "live": 2.3824612726845786,
+  "stale": 3.1333333333333333,
+  "imperial_factor": 2.711630722733202,
+  "imperial_asof": "2026-12-02",
+  "imperial_regions": {
+   "Ituri (province)": 0.48,
+   "Nord-Kivu (province)": 0.25,
+   "Haut-Uele (province)": 0.62,
+   "Tshopo (province)": 0.43,
+   "Bas-Uele (province)": 0.26
+  },
+  "epiforecasts_multiplier": 2.053291822635955,
+  "epiforecasts_cutoff": "2026-12-18",
+  "epiforecasts_page_updated": "2026-12-22"
+ },
+ "external_death_likelihood": {
+  "median": 2.1,
+  "lo": 1.18,
+  "hi": 3.64,
+  "temper": 0.3,
+  "epiforecasts_diagnostics": {
+   "joint_rhat": 1.03,
+   "joint_bulk_ess": 66,
+   "joint_divergences": 2,
+   "all_fits_worst_rhat": 1.18,
+   "all_fits_lowest_bulk_ess": 10,
+   "all_fits_lowest_tail_ess": 13,
+   "onsets_divergences": 227,
+   "prev_round": {
+    "joint_rhat": 1.029,
+    "joint_bulk_ess": 99,
+    "joint_divergences": 0
+   }
+  }
+ },
+ "posterior": {
+  "ess": 273702.5969961825,
+  "n_draws": 300000,
+  "seed": 20261229,
+  "rho_C_quantiles": [
+   0.32249216613102333,
+   0.34504238563112416,
+   0.36102207729129143,
+   0.37424050352308313,
+   0.3859753236275748,
+   0.3968288024200443,
+   0.4071159858683379,
+   0.41703725804995767,
+   0.4269640936105546,
+   0.43693738190350995,
+   0.446999412210124,
+   0.45760399077089453,
+   0.46895303087305434,
+   0.480926274565848,
+   0.49432076476711656,
+   0.5096137326332344,
+   0.5278652807394506,
+   0.5518619148767795,
+   0.5891909171485642
+  ],
+  "rho_D_quantiles": [
+   0.51344366971263,
+   0.5401690704656978,
+   0.558435072192048,
+   0.5732169264408107,
+   0.5856614722162573,
+   0.5971610165725965,
+   0.607801257039827,
+   0.6177058849035294,
+   0.6272489601418574,
+   0.6368962460834933,
+   0.6464293876988352,
+   0.6561362686714627,
+   0.6661533717169709,
+   0.6764314088551262,
+   0.6878545309410832,
+   0.7002969483696778,
+   0.7144111061719897,
+   0.7322592959250178,
+   0.7579359756488268
+  ],
+  "rho_C_quantiles_unweighted": [
+   0.3031169175458519,
+   0.3318450263684871,
+   0.3526468396352537,
+   0.3696160385234355,
+   0.3847351297300632,
+   0.39850802870374624,
+   0.41165643555069986,
+   0.4244364391085694,
+   0.43720472386213427,
+   0.4500723230998238,
+   0.46336946524533096,
+   0.4772005155692409,
+   0.4917697550105452,
+   0.5077828399266491,
+   0.5254429271817449,
+   0.5456014219149394,
+   0.5699780394564129,
+   0.6017574400581261,
+   0.6504005112098299
+  ],
+  "rho_D_quantiles_unweighted": [
+   0.5103811280982427,
+   0.5398075642646397,
+   0.5599302387595326,
+   0.5760993060213493,
+   0.5897308460866599,
+   0.6021775913591167,
+   0.6135694021642853,
+   0.6241906275306817,
+   0.6346533900720803,
+   0.6447982886290561,
+   0.6549961992625649,
+   0.6652610733538064,
+   0.6756160982116215,
+   0.6868135267927793,
+   0.6986246736406798,
+   0.711419932052624,
+   0.7262279693239638,
+   0.7445052399484455,
+   0.7703721193977189
+  ],
+  "deterministic_rho_C": 0.4558721578937612,
+  "deterministic_rho_D": 0.6457041615989999
+ },
+ "implied": {
+  "cases": 32043.49314083609,
+  "cases_90": [
+   23763.095445800387,
+   43415.00808522468
+  ],
+  "deaths_ever_reported": 11127.812149841075,
+  "deaths_series_basis": 11094.428713391553,
+  "true_cfr_symptomatic": 0.34727213106675436,
+  "infection_fatality_vs_imperial_patch": 0.2702275645272456,
+  "imperial_infections_at_anchor": 41179.41176470588,
+  "epiforecasts_infections_at_anchor": [
+   23936.694161875275,
+   34526.717823971696
+  ]
+ },
+ "inversion_cross_checks": {
+  "cumulative": 0.769746499907633,
+  "window": 0.8618779320017409,
+  "posterior_closure_rho_out": 0.6139502809436725
+ }
+}

@@ -1,0 +1,455 @@
+{
+ "variants": {
+  "BASE": {
+   "r_C_median": 0.348,
+   "r_D_median": 0.485,
+   "rD_over_rC": 1.3915,
+   "implied_true_cases": 40185,
+   "implied_true_deaths": 14574,
+   "implied_true_cfr": 0.3627,
+   "u0_cases": 0.895,
+   "u0_deaths": 0.622,
+   "mean_delay_cases": 11.66,
+   "mean_delay_deaths": 6.34
+  },
+  "FF_LOW": {
+   "r_C_median": 0.337,
+   "r_D_median": 0.456,
+   "rD_over_rC": 1.3522,
+   "implied_true_cases": 41495,
+   "implied_true_deaths": 15487,
+   "implied_true_cfr": 0.3732,
+   "u0_cases": 0.895,
+   "u0_deaths": 0.622,
+   "mean_delay_cases": 11.66,
+   "mean_delay_deaths": 6.34
+  },
+  "FF_HIGH": {
+   "r_C_median": 0.363,
+   "r_D_median": 0.525,
+   "rD_over_rC": 1.4458,
+   "implied_true_cases": 38540,
+   "implied_true_deaths": 13453,
+   "implied_true_cfr": 0.3491,
+   "u0_cases": 0.895,
+   "u0_deaths": 0.622,
+   "mean_delay_cases": 11.66,
+   "mean_delay_deaths": 6.34
+  },
+  "QC_OLD": {
+   "r_C_median": 0.35,
+   "r_D_median": 0.488,
+   "rD_over_rC": 1.3955,
+   "implied_true_cases": 40005,
+   "implied_true_deaths": 14468,
+   "implied_true_cfr": 0.3617,
+   "u0_cases": 0.895,
+   "u0_deaths": 0.622,
+   "mean_delay_cases": 11.66,
+   "mean_delay_deaths": 6.34
+  },
+  "QC_LOW": {
+   "r_C_median": 0.344,
+   "r_D_median": 0.473,
+   "rD_over_rC": 1.3751,
+   "implied_true_cases": 40727,
+   "implied_true_deaths": 14947,
+   "implied_true_cfr": 0.367,
+   "u0_cases": 0.895,
+   "u0_deaths": 0.622,
+   "mean_delay_cases": 11.66,
+   "mean_delay_deaths": 6.34
+  },
+  "QC_HIGH": {
+   "r_C_median": 0.354,
+   "r_D_median": 0.5,
+   "rD_over_rC": 1.4124,
+   "implied_true_cases": 39529,
+   "implied_true_deaths": 14124,
+   "implied_true_cfr": 0.3573,
+   "u0_cases": 0.895,
+   "u0_deaths": 0.622,
+   "mean_delay_cases": 11.66,
+   "mean_delay_deaths": 6.34
+  },
+  "NO_BOX_B": {
+   "r_C_median": 0.348,
+   "r_D_median": 0.485,
+   "rD_over_rC": 1.3915,
+   "implied_true_cases": 40190,
+   "implied_true_deaths": 14577,
+   "implied_true_cfr": 0.3627,
+   "u0_cases": 0.895,
+   "u0_deaths": 0.622,
+   "mean_delay_cases": 11.66,
+   "mean_delay_deaths": 6.34
+  },
+  "NO_BOX_C": {
+   "r_C_median": 0.345,
+   "r_D_median": 0.481,
+   "rD_over_rC": 1.3961,
+   "implied_true_cases": 40596,
+   "implied_true_deaths": 14676,
+   "implied_true_cfr": 0.3615,
+   "u0_cases": 0.895,
+   "u0_deaths": 0.622,
+   "mean_delay_cases": 11.66,
+   "mean_delay_deaths": 6.34
+  },
+  "NO_BOX_D": {
+   "r_C_median": 0.347,
+   "r_D_median": 0.484,
+   "rD_over_rC": 1.3931,
+   "implied_true_cases": 40329,
+   "implied_true_deaths": 14610,
+   "implied_true_cfr": 0.3623,
+   "u0_cases": 0.895,
+   "u0_deaths": 0.622,
+   "mean_delay_cases": 11.66,
+   "mean_delay_deaths": 6.34
+  },
+  "BOX_D_OLD": {
+   "r_C_median": 0.359,
+   "r_D_median": 0.493,
+   "rD_over_rC": 1.3712,
+   "implied_true_cases": 38950,
+   "implied_true_deaths": 14335,
+   "implied_true_cfr": 0.368,
+   "u0_cases": 0.895,
+   "u0_deaths": 0.622,
+   "mean_delay_cases": 11.66,
+   "mean_delay_deaths": 6.34
+  },
+  "NO_BOX_E": {
+   "r_C_median": 0.349,
+   "r_D_median": 0.485,
+   "rD_over_rC": 1.3914,
+   "implied_true_cases": 40146,
+   "implied_true_deaths": 14562,
+   "implied_true_cfr": 0.3627,
+   "u0_cases": 0.895,
+   "u0_deaths": 0.622,
+   "mean_delay_cases": 11.66,
+   "mean_delay_deaths": 6.34
+  },
+  "NO_FLOOR": {
+   "r_C_median": 0.348,
+   "r_D_median": 0.484,
+   "rD_over_rC": 1.3914,
+   "implied_true_cases": 40210,
+   "implied_true_deaths": 14585,
+   "implied_true_cfr": 0.3627,
+   "u0_cases": 0.895,
+   "u0_deaths": 0.622,
+   "mean_delay_cases": 11.66,
+   "mean_delay_deaths": 6.34
+  },
+  "AP_THIRD_COMMUNITY": {
+   "r_C_median": 0.298,
+   "r_D_median": 0.366,
+   "rD_over_rC": 1.2282,
+   "implied_true_cases": 46976,
+   "implied_true_deaths": 19303,
+   "implied_true_cfr": 0.4109,
+   "u0_cases": 0.895,
+   "u0_deaths": 0.622,
+   "mean_delay_cases": 11.66,
+   "mean_delay_deaths": 6.34
+  },
+  "CFR_TRUE_LOW": {
+   "r_C_median": 0.331,
+   "r_D_median": 0.513,
+   "rD_over_rC": 1.5515,
+   "implied_true_cases": 42330,
+   "implied_true_deaths": 13769,
+   "implied_true_cfr": 0.3253,
+   "u0_cases": 0.895,
+   "u0_deaths": 0.622,
+   "mean_delay_cases": 11.66,
+   "mean_delay_deaths": 6.34
+  },
+  "CFR_TRUE_HIGH": {
+   "r_C_median": 0.366,
+   "r_D_median": 0.455,
+   "rD_over_rC": 1.2433,
+   "implied_true_cases": 38280,
+   "implied_true_deaths": 15539,
+   "implied_true_cfr": 0.4059,
+   "u0_cases": 0.895,
+   "u0_deaths": 0.622,
+   "mean_delay_cases": 11.66,
+   "mean_delay_deaths": 6.34
+  },
+  "STMT_A_OFF": {
+   "r_C_median": 0.367,
+   "r_D_median": 0.499,
+   "rD_over_rC": 1.3615,
+   "implied_true_cases": 38199,
+   "implied_true_deaths": 14160,
+   "implied_true_cfr": 0.3707,
+   "u0_cases": 0.895,
+   "u0_deaths": 0.622,
+   "mean_delay_cases": 11.66,
+   "mean_delay_deaths": 6.34
+  },
+  "COMM_SHARE_TIGHT": {
+   "r_C_median": 0.349,
+   "r_D_median": 0.486,
+   "rD_over_rC": 1.3934,
+   "implied_true_cases": 40156,
+   "implied_true_deaths": 14544,
+   "implied_true_cfr": 0.3622,
+   "u0_cases": 0.895,
+   "u0_deaths": 0.622,
+   "mean_delay_cases": 11.66,
+   "mean_delay_deaths": 6.34
+  },
+  "COMM_SHARE_WIDE": {
+   "r_C_median": 0.348,
+   "r_D_median": 0.482,
+   "rD_over_rC": 1.3876,
+   "implied_true_cases": 40282,
+   "implied_true_deaths": 14650,
+   "implied_true_cfr": 0.3637,
+   "u0_cases": 0.895,
+   "u0_deaths": 0.622,
+   "mean_delay_cases": 11.66,
+   "mean_delay_deaths": 6.34
+  },
+  "LR_NO_HOLIDAY": {
+   "r_C_median": 0.348,
+   "r_D_median": 0.485,
+   "rD_over_rC": 1.3915,
+   "implied_true_cases": 40185,
+   "implied_true_deaths": 14574,
+   "implied_true_cfr": 0.3627,
+   "u0_cases": 0.883,
+   "u0_deaths": 0.606,
+   "mean_delay_cases": 10.96,
+   "mean_delay_deaths": 5.96
+  },
+  "LR_FAST_HIGH": {
+   "r_C_median": 0.348,
+   "r_D_median": 0.485,
+   "rD_over_rC": 1.3915,
+   "implied_true_cases": 40185,
+   "implied_true_deaths": 14574,
+   "implied_true_cfr": 0.3627,
+   "u0_cases": 0.877,
+   "u0_deaths": 0.622,
+   "mean_delay_cases": 11.35,
+   "mean_delay_deaths": 6.34
+  },
+  "LR_SLOW_HIGH": {
+   "r_C_median": 0.348,
+   "r_D_median": 0.485,
+   "rD_over_rC": 1.3915,
+   "implied_true_cases": 40185,
+   "implied_true_deaths": 14574,
+   "implied_true_cfr": 0.3627,
+   "u0_cases": 0.898,
+   "u0_deaths": 0.622,
+   "mean_delay_cases": 12.07,
+   "mean_delay_deaths": 6.34
+  },
+  "LR_MID_FAST": {
+   "r_C_median": 0.348,
+   "r_D_median": 0.485,
+   "rD_over_rC": 1.3915,
+   "implied_true_cases": 40185,
+   "implied_true_deaths": 14574,
+   "implied_true_cfr": 0.3627,
+   "u0_cases": 0.859,
+   "u0_deaths": 0.622,
+   "mean_delay_cases": 10.9,
+   "mean_delay_deaths": 6.34
+  },
+  "LR_DEATH_SLOW": {
+   "r_C_median": 0.348,
+   "r_D_median": 0.485,
+   "rD_over_rC": 1.3915,
+   "implied_true_cases": 40185,
+   "implied_true_deaths": 14574,
+   "implied_true_cfr": 0.3627,
+   "u0_cases": 0.895,
+   "u0_deaths": 0.676,
+   "mean_delay_cases": 11.66,
+   "mean_delay_deaths": 7.41
+  },
+  "LR_DEATH_FAST_OLD": {
+   "r_C_median": 0.348,
+   "r_D_median": 0.485,
+   "rD_over_rC": 1.3915,
+   "implied_true_cases": 40185,
+   "implied_true_deaths": 14574,
+   "implied_true_cfr": 0.3627,
+   "u0_cases": 0.895,
+   "u0_deaths": 0.646,
+   "mean_delay_cases": 11.66,
+   "mean_delay_deaths": 6.58
+  }
+ },
+ "effects": [
+  {
+   "variant": "AP_THIRD_COMMUNITY",
+   "d_rC": -0.05,
+   "d_rD": -0.119,
+   "d_u0_cases": 0.0,
+   "d_u0_deaths": 0.0
+  },
+  {
+   "variant": "LR_DEATH_SLOW",
+   "d_rC": 0.0,
+   "d_rD": 0.0,
+   "d_u0_cases": 0.0,
+   "d_u0_deaths": 0.054
+  },
+  {
+   "variant": "FF_HIGH",
+   "d_rC": 0.015,
+   "d_rD": 0.04,
+   "d_u0_cases": 0.0,
+   "d_u0_deaths": 0.0
+  },
+  {
+   "variant": "LR_MID_FAST",
+   "d_rC": 0.0,
+   "d_rD": 0.0,
+   "d_u0_cases": -0.036,
+   "d_u0_deaths": 0.0
+  },
+  {
+   "variant": "CFR_TRUE_HIGH",
+   "d_rC": 0.018,
+   "d_rD": -0.03,
+   "d_u0_cases": 0.0,
+   "d_u0_deaths": 0.0
+  },
+  {
+   "variant": "FF_LOW",
+   "d_rC": -0.011,
+   "d_rD": -0.029,
+   "d_u0_cases": 0.0,
+   "d_u0_deaths": 0.0
+  },
+  {
+   "variant": "CFR_TRUE_LOW",
+   "d_rC": -0.017,
+   "d_rD": 0.028,
+   "d_u0_cases": 0.0,
+   "d_u0_deaths": 0.0
+  },
+  {
+   "variant": "LR_DEATH_FAST_OLD",
+   "d_rC": 0.0,
+   "d_rD": 0.0,
+   "d_u0_cases": 0.0,
+   "d_u0_deaths": 0.024
+  },
+  {
+   "variant": "STMT_A_OFF",
+   "d_rC": 0.019,
+   "d_rD": 0.014,
+   "d_u0_cases": 0.0,
+   "d_u0_deaths": 0.0
+  },
+  {
+   "variant": "LR_FAST_HIGH",
+   "d_rC": 0.0,
+   "d_rD": 0.0,
+   "d_u0_cases": -0.018,
+   "d_u0_deaths": 0.0
+  },
+  {
+   "variant": "LR_NO_HOLIDAY",
+   "d_rC": 0.0,
+   "d_rD": 0.0,
+   "d_u0_cases": -0.012,
+   "d_u0_deaths": -0.016
+  },
+  {
+   "variant": "QC_HIGH",
+   "d_rC": 0.006,
+   "d_rD": 0.015,
+   "d_u0_cases": 0.0,
+   "d_u0_deaths": 0.0
+  },
+  {
+   "variant": "QC_LOW",
+   "d_rC": -0.004,
+   "d_rD": -0.012,
+   "d_u0_cases": 0.0,
+   "d_u0_deaths": 0.0
+  },
+  {
+   "variant": "BOX_D_OLD",
+   "d_rC": 0.011,
+   "d_rD": 0.008,
+   "d_u0_cases": 0.0,
+   "d_u0_deaths": 0.0
+  },
+  {
+   "variant": "NO_BOX_C",
+   "d_rC": -0.003,
+   "d_rD": -0.004,
+   "d_u0_cases": 0.0,
+   "d_u0_deaths": 0.0
+  },
+  {
+   "variant": "QC_OLD",
+   "d_rC": 0.002,
+   "d_rD": 0.003,
+   "d_u0_cases": 0.0,
+   "d_u0_deaths": 0.0
+  },
+  {
+   "variant": "COMM_SHARE_WIDE",
+   "d_rC": 0.0,
+   "d_rD": -0.003,
+   "d_u0_cases": 0.0,
+   "d_u0_deaths": 0.0
+  },
+  {
+   "variant": "LR_SLOW_HIGH",
+   "d_rC": 0.0,
+   "d_rD": 0.0,
+   "d_u0_cases": 0.003,
+   "d_u0_deaths": 0.0
+  },
+  {
+   "variant": "NO_BOX_D",
+   "d_rC": -0.001,
+   "d_rD": -0.001,
+   "d_u0_cases": 0.0,
+   "d_u0_deaths": 0.0
+  },
+  {
+   "variant": "NO_BOX_E",
+   "d_rC": 0.001,
+   "d_rD": 0.0,
+   "d_u0_cases": 0.0,
+   "d_u0_deaths": 0.0
+  },
+  {
+   "variant": "NO_FLOOR",
+   "d_rC": 0.0,
+   "d_rD": -0.001,
+   "d_u0_cases": 0.0,
+   "d_u0_deaths": 0.0
+  },
+  {
+   "variant": "COMM_SHARE_TIGHT",
+   "d_rC": 0.001,
+   "d_rD": 0.001,
+   "d_u0_cases": 0.0,
+   "d_u0_deaths": 0.0
+  },
+  {
+   "variant": "NO_BOX_B",
+   "d_rC": 0.0,
+   "d_rD": 0.0,
+   "d_u0_cases": 0.0,
+   "d_u0_deaths": 0.0
+  }
+ ]
+}

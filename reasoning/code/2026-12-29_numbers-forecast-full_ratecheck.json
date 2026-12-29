@@ -1,0 +1,184 @@
+{
+ "reconciliation_lumps": {
+  "n_days_checked": 135,
+  "n_nonzero": 13,
+  "n_abs_ge_10": 2,
+  "share_nonzero": 0.0962962962962963,
+  "big_rows": [
+   {
+    "date": "2026-10-21",
+    "cum_delta_cases": 61,
+    "stated_new_cases": 71,
+    "lump_cases": -10,
+    "cum_delta_deaths": 40,
+    "stated_new_deaths": 4727,
+    "lump_deaths": -4687
+   },
+   {
+    "date": "2026-12-26",
+    "cum_delta_cases": 81,
+    "stated_new_cases": 47,
+    "lump_cases": 34,
+    "cum_delta_deaths": 48,
+    "stated_new_deaths": 34,
+    "lump_deaths": 14
+   }
+  ],
+  "n_recent_days": 82,
+  "n_recent_nonzero": 7,
+  "recent_nonzero_rows": [
+   {
+    "date": "2026-10-12",
+    "cum_delta_cases": 78,
+    "stated_new_cases": 79,
+    "lump_cases": -1,
+    "cum_delta_deaths": 29,
+    "stated_new_deaths": 4410,
+    "lump_deaths": -4381
+   },
+   {
+    "date": "2026-10-21",
+    "cum_delta_cases": 61,
+    "stated_new_cases": 71,
+    "lump_cases": -10,
+    "cum_delta_deaths": 40,
+    "stated_new_deaths": 4727,
+    "lump_deaths": -4687
+   },
+   {
+    "date": "2026-10-28",
+    "cum_delta_cases": 81,
+    "stated_new_cases": 78,
+    "lump_cases": 3,
+    "cum_delta_deaths": 32,
+    "stated_new_deaths": 4992,
+    "lump_deaths": -4960
+   },
+   {
+    "date": "2026-11-06",
+    "cum_delta_cases": 75,
+    "stated_new_cases": 76,
+    "lump_cases": -1,
+    "cum_delta_deaths": 35,
+    "stated_new_deaths": 35,
+    "lump_deaths": 0
+   },
+   {
+    "date": "2026-11-07",
+    "cum_delta_cases": 42,
+    "stated_new_cases": 41,
+    "lump_cases": 1,
+    "cum_delta_deaths": 21,
+    "stated_new_deaths": 21,
+    "lump_deaths": 0
+   },
+   {
+    "date": "2026-12-13",
+    "cum_delta_cases": 68,
+    "stated_new_cases": 67,
+    "lump_cases": 1,
+    "cum_delta_deaths": 37,
+    "stated_new_deaths": 36,
+    "lump_deaths": 1
+   },
+   {
+    "date": "2026-12-26",
+    "cum_delta_cases": 81,
+    "stated_new_cases": 47,
+    "lump_cases": 34,
+    "cum_delta_deaths": 48,
+    "stated_new_deaths": 34,
+    "lump_deaths": 14
+   }
+  ],
+  "mean_abs_lump_cases": 0.4444444444444444,
+  "sum_lump_cases_last_60d": 38
+ },
+ "plus1_alternatives": {
+  "anchor_block_pace": {
+   "cases": 575,
+   "deaths": 339
+  },
+  "ewma_level_raw": {
+   "cases": 576.2,
+   "deaths": 326.9
+  },
+  "mean3_blocks": {
+   "cases": 584.3,
+   "deaths": 332.0
+  },
+  "mean6_blocks": {
+   "cases": 587.5,
+   "deaths": 328.7
+  },
+  "pace_14d": {
+   "cases": 561.5,
+   "deaths": 318.5
+  },
+  "last9d_scaled": {
+   "cases": 587.2,
+   "deaths": 336.7
+  },
+  "stated_new_pace_2d": {
+   "cases": 511.0,
+   "deaths": 283.0
+  }
+ },
+ "previous_round_plus1": [
+  {
+   "metric": "cases",
+   "observed": 575,
+   "median": 558.0,
+   "log_ratio": 0.030011078416039404,
+   "lo50": 519.0,
+   "hi50": 599.0,
+   "lo90": 464.0,
+   "hi90": 705.0,
+   "in50": true,
+   "in90": true,
+   "observed_ex_lump": 541,
+   "log_ratio_ex_lump": -0.030939683534829426
+  },
+  {
+   "metric": "deaths",
+   "observed": 339,
+   "median": 318.0,
+   "log_ratio": 0.06394872460027351,
+   "lo50": 288.0,
+   "hi50": 353.0,
+   "lo90": 251.0,
+   "hi90": 417.0,
+   "in50": true,
+   "in90": true,
+   "observed_ex_lump": 325,
+   "log_ratio_ex_lump": 0.021773799549560754
+  }
+ ],
+ "level_cluster": {
+  "anchor_block": 435,
+  "mean_3_blocks": 444.3333333333333,
+  "mean_4_blocks": 436.75,
+  "mean_6_blocks": 447.5,
+  "mean_8_blocks": 448.375,
+  "mean_10_blocks": 458.6,
+  "pace_14d_weekly": 421.5,
+  "pace_21d_weekly": 444.3333333333333,
+  "pace_28d_weekly": 436.75
+ },
+ "level_raw": 436.17508534735344,
+ "post_anchor_adjustment": {
+  "cases_slope": 0.3203938757187691,
+  "cases_se": 0.12216663227781513,
+  "cases_r2": 0.28804806463076416,
+  "cases_shrink_w": 0.8730644940018528,
+  "n": 19,
+  "deaths_slope": 0.27347482444444365,
+  "deaths_se": 0.18464397849190758,
+  "deaths_r2": 0.11428972027311546,
+  "deaths_shrink_w": 0.6868771985304825,
+  "adj_cases_from_stated_new": 0.9564598473431828,
+  "adj_cases_from_cumulative": 1.0338646023126503,
+  "adj_deaths_from_stated_new": 0.956567307446646,
+  "adj_deaths_from_cumulative": 0.9924633490050473
+ }
+}
