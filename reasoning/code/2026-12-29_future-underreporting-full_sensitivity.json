@@ -1,0 +1,1609 @@
+{
+ "meta": {
+  "n_draws": 120000,
+  "intraweek_reported_slopes_per_day": {
+   "cases": -0.0040781752435453044,
+   "deaths": -0.017810593740402836
+  },
+  "burial_queue_readings_days": {
+   "ituri_only_augmented_both_weeks": 0.052883523802315896,
+   "two_province_strict_both_weeks": -0.10697963098798169,
+   "two_province_augmented_both_weeks": -0.1320155496164659
+  },
+  "death_to_pm_centre_prev": 3.9299999999999997,
+  "death_to_pm_centre_base": 3.8200000000000003,
+  "published_2026_12_22": {
+   "cases": [
+    0.905,
+    0.08
+   ],
+   "deaths": [
+    0.631,
+    0.092
+   ]
+  }
+ },
+ "scenarios": {
+  "base": {
+   "cases": {
+    "unreported_this_week": 0.9052918740010245,
+    "still_unreported_+4": 0.07879380904316846,
+    "late_report_+1": 0.3976915343139289,
+    "unreported_90pct": [
+     0.8237644055044273,
+     0.955836781102194
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6251526604350421,
+    "still_unreported_+4": 0.09439704952950462,
+    "late_report_+1": 0.3176192886511454,
+    "unreported_90pct": [
+     0.47090579257383475,
+     0.7597375113333757
+    ]
+   },
+   "changed": "none"
+  },
+  "cut0_5_pure": {
+   "cases": {
+    "unreported_this_week": 0.9084740486750498,
+    "still_unreported_+4": 0.07914773755802512,
+    "late_report_+1": 0.3991205582369846,
+    "unreported_90pct": [
+     0.8408338730547573,
+     0.9536569484623411
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6310373237299213,
+    "still_unreported_+4": 0.09448600634271981,
+    "late_report_+1": 0.3232314216431674,
+    "unreported_90pct": [
+     0.4985241604453691,
+     0.7551880049786714
+    ]
+   },
+   "changed": {
+    "cut0_plus1_prob": 0.0,
+    "cut0_minus1_prob": 0.0
+   }
+  },
+  "cut0_6_pure": {
+   "cases": {
+    "unreported_this_week": 0.8644114028438863,
+    "still_unreported_+4": 0.07523789375510981,
+    "late_report_+1": 0.39326029033624177,
+    "unreported_90pct": [
+     0.7777966993247772,
+     0.9257912033309528
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.5431866469275864,
+    "still_unreported_+4": 0.09348109504206992,
+    "late_report_+1": 0.24667148819818874,
+    "unreported_90pct": [
+     0.39030014423123527,
+     0.6909129410582002
+    ]
+   },
+   "changed": {
+    "cut0_plus1_prob": 1.0,
+    "cut0_minus1_prob": 0.0
+   }
+  },
+  "cut0_4_pure": {
+   "cases": {
+    "unreported_this_week": 0.944185806826336,
+    "still_unreported_+4": 0.08349439362511057,
+    "late_report_+1": 0.39190232609315034,
+    "unreported_90pct": [
+     0.8951030343072282,
+     0.974526991041093
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.715329238709223,
+    "still_unreported_+4": 0.09559961192518146,
+    "late_report_+1": 0.39377326129902646,
+    "unreported_90pct": [
+     0.6042048530205358,
+     0.8161440689243508
+    ]
+   },
+   "changed": {
+    "cut0_plus1_prob": 0.0,
+    "cut0_minus1_prob": 1.0
+   }
+  },
+  "cut0_mixture_as_prev": {
+   "cases": {
+    "unreported_this_week": 0.9069190001241125,
+    "still_unreported_+4": 0.0789579757317655,
+    "late_report_+1": 0.397396629762647,
+    "unreported_90pct": [
+     0.8245526044779504,
+     0.9582369876091791
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6285640823390846,
+    "still_unreported_+4": 0.09443705487641274,
+    "late_report_+1": 0.31973641719377544,
+    "unreported_90pct": [
+     0.47160169127923196,
+     0.7650968971862738
+    ]
+   },
+   "changed": {
+    "cut0_minus1_prob": 0.1
+   }
+  },
+  "cut0_minus1_prob_zero": {
+   "cases": {
+    "unreported_this_week": 0.9031386804080241,
+    "still_unreported_+4": 0.07857905466173265,
+    "late_report_+1": 0.39812918471094166,
+    "unreported_90pct": [
+     0.8234913845826975,
+     0.952006857009042
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6201796391461443,
+    "still_unreported_+4": 0.09431608128769914,
+    "late_report_+1": 0.31455592106674424,
+    "unreported_90pct": [
+     0.47020072181044187,
+     0.7504382148570328
+    ]
+   },
+   "changed": {
+    "cut0_minus1_prob": 0.0
+   }
+  },
+  "cut0_minus1_prob_double": {
+   "cases": {
+    "unreported_this_week": 0.907676934473932,
+    "still_unreported_+4": 0.07901817782217585,
+    "late_report_+1": 0.3972859779637987,
+    "unreported_90pct": [
+     0.8246939821214188,
+     0.9592354554043614
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6303762264499502,
+    "still_unreported_+4": 0.09445483979342845,
+    "late_report_+1": 0.3208370647848062,
+    "unreported_90pct": [
+     0.47204248338500715,
+     0.7675999261175951
+    ]
+   },
+   "changed": {
+    "cut0_minus1_prob": 0.12
+   }
+  },
+  "cut0_plus1_prob_half": {
+   "cases": {
+    "unreported_this_week": 0.9081290072380184,
+    "still_unreported_+4": 0.07910151029811774,
+    "late_report_+1": 0.3982267467569263,
+    "unreported_90pct": [
+     0.8329001423562322,
+     0.9564234499302374
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6308277832039221,
+    "still_unreported_+4": 0.09448186066769043,
+    "late_report_+1": 0.32227546734985746,
+    "unreported_90pct": [
+     0.48531542374966996,
+     0.7618331488982607
+    ]
+   },
+   "changed": {
+    "cut0_plus1_prob": 0.075
+   }
+  },
+  "cut0_plus1_prob_double": {
+   "cases": {
+    "unreported_this_week": 0.8993569695280146,
+    "still_unreported_+4": 0.07816058012981825,
+    "late_report_+1": 0.39674561021472055,
+    "unreported_90pct": [
+     0.809952248003875,
+     0.9545319956400404
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6131664918194417,
+    "still_unreported_+4": 0.0942303276296037,
+    "late_report_+1": 0.3064373910842897,
+    "unreported_90pct": [
+     0.44536701848136945,
+     0.7551790988323394
+    ]
+   },
+   "changed": {
+    "cut0_plus1_prob": 0.3
+   }
+  },
+  "fast_cases": {
+   "cases": {
+    "unreported_this_week": 0.8814936296425717,
+    "still_unreported_+4": 0.07185923363369234,
+    "late_report_+1": 0.41464033890338314,
+    "unreported_90pct": [
+     0.7928552621562245,
+     0.9402854029168206
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6251526604350421,
+    "still_unreported_+4": 0.09439704952950462,
+    "late_report_+1": 0.3176192886511454,
+    "unreported_90pct": [
+     0.47090579257383475,
+     0.7597375113333757
+    ]
+   },
+   "changed": {
+    "case_onset_to_specimen_median_logmean": 1.1939224684724346
+   }
+  },
+  "slow_cases": {
+   "cases": {
+    "unreported_this_week": 0.9238759067734065,
+    "still_unreported_+4": 0.08800383273919365,
+    "late_report_+1": 0.3767704221340821,
+    "unreported_90pct": [
+     0.8525089903733001,
+     0.9663005618751039
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6251526604350421,
+    "still_unreported_+4": 0.09439704952950462,
+    "late_report_+1": 0.3176192886511454,
+    "unreported_90pct": [
+     0.47090579257383475,
+     0.7597375113333757
+    ]
+   },
+   "changed": {
+    "case_onset_to_specimen_median_logmean": 1.7047480922384253
+   }
+  },
+  "slow_aggregation": {
+   "cases": {
+    "unreported_this_week": 0.9181010852310962,
+    "still_unreported_+4": 0.08099087609383021,
+    "late_report_+1": 0.39167010388088097,
+    "unreported_90pct": [
+     0.8420135802920693,
+     0.9635585136438214
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6251526604350421,
+    "still_unreported_+4": 0.09439704952950462,
+    "late_report_+1": 0.3176192886511454,
+    "unreported_90pct": [
+     0.47090579257383475,
+     0.7597375113333757
+    ]
+   },
+   "changed": {
+    "case_specimen_to_count_median": [
+     0.8,
+     2.4
+    ]
+   }
+  },
+  "aggregation_sdlog_as_prev": {
+   "cases": {
+    "unreported_this_week": 0.9048882677913428,
+    "still_unreported_+4": 0.07851430851169172,
+    "late_report_+1": 0.3984095396370975,
+    "unreported_90pct": [
+     0.8231413510066247,
+     0.9557367718779562
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6251526604350421,
+    "still_unreported_+4": 0.09439704952950462,
+    "late_report_+1": 0.3176192886511454,
+    "unreported_90pct": [
+     0.47090579257383475,
+     0.7597375113333757
+    ]
+   },
+   "changed": {
+    "case_specimen_to_count_sdlog": [
+     0.55,
+     1.15
+    ]
+   }
+  },
+  "aggregation_sdlog_wider": {
+   "cases": {
+    "unreported_this_week": 0.9057991823232344,
+    "still_unreported_+4": 0.07955281276225229,
+    "late_report_+1": 0.3959546303208652,
+    "unreported_90pct": [
+     0.8249726400574243,
+     0.9558963370947741
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6251526604350421,
+    "still_unreported_+4": 0.09439704952950462,
+    "late_report_+1": 0.3176192886511454,
+    "unreported_90pct": [
+     0.47090579257383475,
+     0.7597375113333757
+    ]
+   },
+   "changed": {
+    "case_specimen_to_count_sdlog": [
+     0.55,
+     1.3
+    ]
+   }
+  },
+  "no_batch": {
+   "cases": {
+    "unreported_this_week": 0.8848822387987257,
+    "still_unreported_+4": 0.05754463568525925,
+    "late_report_+1": 0.42342379749387377,
+    "unreported_90pct": [
+     0.7897587672591223,
+     0.9451780233334186
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.5033991809944497,
+    "still_unreported_+4": 0.016606714280449686,
+    "late_report_+1": 0.3743170782068552,
+    "unreported_90pct": [
+     0.34300760454947027,
+     0.6545549260459607
+    ]
+   },
+   "changed": {
+    "q_cases_mean": 0.0,
+    "q_deaths_mean": 0.0
+   }
+  },
+  "big_batch": {
+   "cases": {
+    "unreported_this_week": 0.9201442315366577,
+    "still_unreported_+4": 0.0922147781621035,
+    "late_report_+1": 0.3791985524461403,
+    "unreported_90pct": [
+     0.8488601668598865,
+     0.96334295019022
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.7063636403716747,
+    "still_unreported_+4": 0.14750916509965584,
+    "late_report_+1": 0.27803669163496786,
+    "unreported_90pct": [
+     0.5589717437071214,
+     0.8258675891738402
+    ]
+   },
+   "changed": {
+    "q_cases_mean": 0.3,
+    "q_deaths_mean": 0.4
+   }
+  },
+  "q_at_observed_silent_gap_rate": {
+   "cases": {
+    "unreported_this_week": 0.8862795071431293,
+    "still_unreported_+4": 0.05925700183940408,
+    "late_report_+1": 0.42112848877307524,
+    "unreported_90pct": [
+     0.792913194892062,
+     0.9462425316383287
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.5089595631003463,
+    "still_unreported_+4": 0.02032916895048903,
+    "late_report_+1": 0.3715942218063197,
+    "unreported_90pct": [
+     0.34809545573048994,
+     0.6590483566163802
+    ]
+   },
+   "changed": {
+    "q_cases_mean": 0.01320541152374279,
+    "q_deaths_mean": 0.011146496815286625
+   }
+  },
+  "q_at_delivered_kayna_alimbongo_rate": {
+   "cases": {
+    "unreported_this_week": 0.8938479590040184,
+    "still_unreported_+4": 0.06736132460802657,
+    "late_report_+1": 0.41204684273876885,
+    "unreported_90pct": [
+     0.8050963249803033,
+     0.9499999353081745
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.5310809775623595,
+    "still_unreported_+4": 0.03449919351497144,
+    "late_report_+1": 0.36168649381797996,
+    "unreported_90pct": [
+     0.37069264866881674,
+     0.6792646272720666
+    ]
+   },
+   "changed": {
+    "q_cases_mean": 0.0765661252900232,
+    "q_deaths_mean": 0.054474708171206226
+   }
+  },
+  "q_deaths_at_unattributed_ituri_share": {
+   "cases": {
+    "unreported_this_week": 0.9054614413363278,
+    "still_unreported_+4": 0.07882070238082223,
+    "late_report_+1": 0.3976470927844081,
+    "unreported_90pct": [
+     0.8246845362198952,
+     0.9558048643475214
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.5391758532279879,
+    "still_unreported_+4": 0.03956044037232881,
+    "late_report_+1": 0.35799244402318753,
+    "unreported_90pct": [
+     0.37932941162055556,
+     0.6856947626363838
+    ]
+   },
+   "changed": {
+    "q_deaths_mean": 0.06977073308802717
+   }
+  },
+  "q_deaths_at_who_upper_anchor": {
+   "cases": {
+    "unreported_this_week": 0.9053455669046149,
+    "still_unreported_+4": 0.07894462745875558,
+    "late_report_+1": 0.3975281198160655,
+    "unreported_90pct": [
+     0.8243896978330578,
+     0.9557444788395677
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6912434291030818,
+    "still_unreported_+4": 0.1373203663339022,
+    "late_report_+1": 0.28548222847263494,
+    "unreported_90pct": [
+     0.5413924838515249,
+     0.8141238871806692
+    ]
+   },
+   "changed": {
+    "q_deaths_mean": 0.37
+   }
+  },
+  "q_cases_at_who_upper_anchor": {
+   "cases": {
+    "unreported_this_week": 0.9229336190366473,
+    "still_unreported_+4": 0.09460986884285166,
+    "late_report_+1": 0.37542961509670536,
+    "unreported_90pct": [
+     0.8537428262080069,
+     0.9648245700660709
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6251122891284386,
+    "still_unreported_+4": 0.094392500064018,
+    "late_report_+1": 0.317391491251978,
+    "unreported_90pct": [
+     0.46981927140178315,
+     0.7590970075490902
+    ]
+   },
+   "changed": {
+    "q_cases_mean": 0.324
+   }
+  },
+  "q_deaths_as_prev": {
+   "cases": {
+    "unreported_this_week": 0.9053696633961545,
+    "still_unreported_+4": 0.07874893802714689,
+    "late_report_+1": 0.3976460249754852,
+    "unreported_90pct": [
+     0.8243010950101224,
+     0.9558016856090144
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6197216423252587,
+    "still_unreported_+4": 0.09119886936711852,
+    "late_report_+1": 0.31978804230286617,
+    "unreported_90pct": [
+     0.46536220126087413,
+     0.7555645651497603
+    ]
+   },
+   "changed": {
+    "q_deaths_mean": 0.23
+   }
+  },
+  "flat_growth": {
+   "cases": {
+    "unreported_this_week": 0.9062490437731532,
+    "still_unreported_+4": 0.07885948364040307,
+    "late_report_+1": 0.3978730008000495,
+    "unreported_90pct": [
+     0.8260366200740722,
+     0.9562505907169373
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6270414690232655,
+    "still_unreported_+4": 0.09443108193844296,
+    "late_report_+1": 0.319430544460102,
+    "unreported_90pct": [
+     0.47374354617046455,
+     0.7604847276912514
+    ]
+   },
+   "changed": {
+    "occurrence_tilt_r_mean": 0.0,
+    "occurrence_tilt_r_sd": 0.0
+   }
+  },
+  "tilt_W52_vs_W51_announced_cases": {
+   "cases": {
+    "unreported_this_week": 0.9041496210996776,
+    "still_unreported_+4": 0.07868756247702302,
+    "late_report_+1": 0.39757003448488126,
+    "unreported_90pct": [
+     0.8220560495985936,
+     0.9552352119863782
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6226303087342744,
+    "still_unreported_+4": 0.09437309099531666,
+    "late_report_+1": 0.31541367957114497,
+    "unreported_90pct": [
+     0.46814560199212507,
+     0.7578040097187688
+    ]
+   },
+   "changed": {
+    "occurrence_tilt_r_mean": -0.011379440688472863
+   }
+  },
+  "tilt_W52_vs_W51_announced_deaths": {
+   "cases": {
+    "unreported_this_week": 0.9060877227160734,
+    "still_unreported_+4": 0.07886661353397567,
+    "late_report_+1": 0.3977754801015164,
+    "unreported_90pct": [
+     0.8249699308292897,
+     0.9562607344032054
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6269091173133755,
+    "still_unreported_+4": 0.09441678915407431,
+    "late_report_+1": 0.3191475273665273,
+    "unreported_90pct": [
+     0.47282207572350093,
+     0.7610564190164998
+    ]
+   },
+   "changed": {
+    "occurrence_tilt_r_mean": -0.0005866831360933371
+   }
+  },
+  "tilt_W52_vs_W51_cumulative_cases": {
+   "cases": {
+    "unreported_this_week": 0.9062540445862775,
+    "still_unreported_+4": 0.07888251916223121,
+    "late_report_+1": 0.39780785486960857,
+    "unreported_90pct": [
+     0.8252293681681613,
+     0.9563535493515732
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.627274645741189,
+    "still_unreported_+4": 0.09442158018144431,
+    "late_report_+1": 0.31947572476068986,
+    "unreported_90pct": [
+     0.4732221993193427,
+     0.7613595370662171
+    ]
+   },
+   "changed": {
+    "occurrence_tilt_r_mean": 0.00033107116290892604
+   }
+  },
+  "tilt_W52_vs_W51_cumulative_deaths": {
+   "cases": {
+    "unreported_this_week": 0.9078073295131912,
+    "still_unreported_+4": 0.07902688471491937,
+    "late_report_+1": 0.3979840412939337,
+    "unreported_90pct": [
+     0.8277194271238038,
+     0.9571768411264263
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6307445705937063,
+    "still_unreported_+4": 0.09445924775257958,
+    "late_report_+1": 0.3225020546524332,
+    "unreported_90pct": [
+     0.47688334668308496,
+     0.76407954325762
+    ]
+   },
+   "changed": {
+    "occurrence_tilt_r_mean": 0.00907334367461799
+   }
+  },
+  "tilt_W51_vs_W50_cases": {
+   "cases": {
+    "unreported_this_week": 0.9057771533471057,
+    "still_unreported_+4": 0.07883940400120015,
+    "late_report_+1": 0.3977507483382502,
+    "unreported_90pct": [
+     0.8244997379593114,
+     0.9560926678824726
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6262221404652173,
+    "still_unreported_+4": 0.0944089178874814,
+    "late_report_+1": 0.31855675881339696,
+    "unreported_90pct": [
+     0.47205722721559,
+     0.7605250581482359
+    ]
+   },
+   "changed": {
+    "occurrence_tilt_r_mean": -0.002301545753242624
+   }
+  },
+  "tilt_W51_vs_W50_deaths": {
+   "cases": {
+    "unreported_this_week": 0.9054597707413723,
+    "still_unreported_+4": 0.07880777957946838,
+    "late_report_+1": 0.3977084321765674,
+    "unreported_90pct": [
+     0.8240243092463367,
+     0.9559279787829708
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6255376120709408,
+    "still_unreported_+4": 0.094399975129967,
+    "late_report_+1": 0.31795469263785625,
+    "unreported_90pct": [
+     0.4712995021928003,
+     0.760019262035519
+    ]
+   },
+   "changed": {
+    "occurrence_tilt_r_mean": -0.0040406734055117135
+   }
+  },
+  "tilt_mean_cases_three_readings": {
+   "cases": {
+    "unreported_this_week": 0.9053873320417181,
+    "still_unreported_+4": 0.07880200908111606,
+    "late_report_+1": 0.39769848409107034,
+    "unreported_90pct": [
+     0.823914679393571,
+     0.9558890766118233
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.625367598538034,
+    "still_unreported_+4": 0.09439881764908431,
+    "late_report_+1": 0.31781207976796866,
+    "unreported_90pct": [
+     0.47114137855618177,
+     0.7599002492422402
+    ]
+   },
+   "changed": {
+    "occurrence_tilt_r_mean": -0.004449971759602187
+   }
+  },
+  "tilt_mean_deaths_uncontaminated": {
+   "cases": {
+    "unreported_this_week": 0.9057749814756966,
+    "still_unreported_+4": 0.07883922805792976,
+    "late_report_+1": 0.3977496898543933,
+    "unreported_90pct": [
+     0.8244965601180276,
+     0.9560915154490948
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6262167266404215,
+    "still_unreported_+4": 0.09440886437313728,
+    "late_report_+1": 0.3185525214627227,
+    "unreported_90pct": [
+     0.47205296857288115,
+     0.7605215066761132
+    ]
+   },
+   "changed": {
+    "occurrence_tilt_r_mean": -0.0023136782708025254
+   }
+  },
+  "tilt_epiforecasts_latest": {
+   "cases": {
+    "unreported_this_week": 0.9052918740010245,
+    "still_unreported_+4": 0.07879380904316846,
+    "late_report_+1": 0.3976915343139289,
+    "unreported_90pct": [
+     0.8237644055044273,
+     0.955836781102194
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6251526604350421,
+    "still_unreported_+4": 0.09439704952950462,
+    "late_report_+1": 0.3176192886511454,
+    "unreported_90pct": [
+     0.47090579257383475,
+     0.7597375113333757
+    ]
+   },
+   "changed": {
+    "occurrence_tilt_r_mean": -0.005
+   }
+  },
+  "tilt_epiforecasts_lower": {
+   "cases": {
+    "unreported_this_week": 0.9042176690610345,
+    "still_unreported_+4": 0.07869487134913683,
+    "late_report_+1": 0.397588852769591,
+    "unreported_90pct": [
+     0.8221544293757428,
+     0.9552692115371569
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6227828552538798,
+    "still_unreported_+4": 0.09437562387351983,
+    "late_report_+1": 0.3155468122986229,
+    "unreported_90pct": [
+     0.4683171941248992,
+     0.7579105950718088
+    ]
+   },
+   "changed": {
+    "occurrence_tilt_r_mean": -0.011
+   }
+  },
+  "tilt_epiforecasts_upper": {
+   "cases": {
+    "unreported_this_week": 0.906372436300233,
+    "still_unreported_+4": 0.07889393064381628,
+    "late_report_+1": 0.3978065314567038,
+    "unreported_90pct": [
+     0.8254252375423561,
+     0.9564161196180723
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.627545959465245,
+    "still_unreported_+4": 0.09442467714322517,
+    "late_report_+1": 0.31970320615369796,
+    "unreported_90pct": [
+     0.47349599995921565,
+     0.7616105843014729
+    ]
+   },
+   "changed": {
+    "occurrence_tilt_r_mean": 0.001
+   }
+  },
+  "tilt_intraweek_reported_cases": {
+   "cases": {
+    "unreported_this_week": 0.9054532746878066,
+    "still_unreported_+4": 0.07880711640290816,
+    "late_report_+1": 0.39770945224694,
+    "unreported_90pct": [
+     0.8240139737375962,
+     0.9559244142303476
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6255220719618408,
+    "still_unreported_+4": 0.09439981489026023,
+    "late_report_+1": 0.3179424053070949,
+    "unreported_90pct": [
+     0.4712871065292355,
+     0.7600083845185591
+    ]
+   },
+   "changed": {
+    "occurrence_tilt_r_mean": -0.0040781752435453044
+   }
+  },
+  "tilt_intraweek_reported_deaths": {
+   "cases": {
+    "unreported_this_week": 0.9030071109751641,
+    "still_unreported_+4": 0.0785840657180989,
+    "late_report_+1": 0.3974062188274302,
+    "unreported_90pct": [
+     0.8202428467637286,
+     0.9546101117215822
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6200904599961261,
+    "still_unreported_+4": 0.09434762934234359,
+    "late_report_+1": 0.313215793272301,
+    "unreported_90pct": [
+     0.46545832747712285,
+     0.755892228987394
+    ]
+   },
+   "changed": {
+    "occurrence_tilt_r_mean": -0.017810593740402836
+   }
+  },
+  "regime_as_prev": {
+   "cases": {
+    "unreported_this_week": 0.9042467258278023,
+    "still_unreported_+4": 0.07817143803732046,
+    "late_report_+1": 0.3987040426039231,
+    "unreported_90pct": [
+     0.8223185599259726,
+     0.9552619923297587
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6238951983606383,
+    "still_unreported_+4": 0.09415314497703209,
+    "late_report_+1": 0.3173119560328759,
+    "unreported_90pct": [
+     0.4696031183855184,
+     0.7587147777262715
+    ]
+   },
+   "changed": {
+    "regime_log_mean": 0.027
+   }
+  },
+  "w_pm_as_prev": {
+   "cases": {
+    "unreported_this_week": 0.9046271763171183,
+    "still_unreported_+4": 0.07842624309216933,
+    "late_report_+1": 0.39882744572521645,
+    "unreported_90pct": [
+     0.8226698334627617,
+     0.9554745475277482
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6255098008953963,
+    "still_unreported_+4": 0.09438763767776764,
+    "late_report_+1": 0.31757664991435963,
+    "unreported_90pct": [
+     0.4697876191868845,
+     0.7597656816345565
+    ]
+   },
+   "changed": {
+    "w_pm_mean": 0.359
+   }
+  },
+  "w_cte_as_prev": {
+   "cases": {
+    "unreported_this_week": 0.9054359580563396,
+    "still_unreported_+4": 0.07891013096275568,
+    "late_report_+1": 0.3978569354443723,
+    "unreported_90pct": [
+     0.8237972812247609,
+     0.955855404541807
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6307541042692574,
+    "still_unreported_+4": 0.0947650989459079,
+    "late_report_+1": 0.319882821927133,
+    "unreported_90pct": [
+     0.4742718119664004,
+     0.7640821315783526
+    ]
+   },
+   "changed": {
+    "w_cte_mean": 0.378
+   }
+  },
+  "conc_as_prev": {
+   "cases": {
+    "unreported_this_week": 0.9055410791466774,
+    "still_unreported_+4": 0.0786748580754133,
+    "late_report_+1": 0.3974956424970177,
+    "unreported_90pct": [
+     0.823756623569366,
+     0.955976163279193
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6256860214084075,
+    "still_unreported_+4": 0.0944758485912407,
+    "late_report_+1": 0.31743210051934057,
+    "unreported_90pct": [
+     0.468345361586193,
+     0.7608835181801231
+    ]
+   },
+   "changed": {
+    "w_pm_conc": 20,
+    "w_cte_conc": 15
+   }
+  },
+  "H_as_prev": {
+   "cases": {
+    "unreported_this_week": 0.9053525282820707,
+    "still_unreported_+4": 0.08060515484265646,
+    "late_report_+1": 0.3958084913719766,
+    "unreported_90pct": [
+     0.8237456541326068,
+     0.9560878504293525
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6251270710954365,
+    "still_unreported_+4": 0.09431404248717168,
+    "late_report_+1": 0.3175253398909411,
+    "unreported_90pct": [
+     0.46997224806362714,
+     0.7596899695067519
+    ]
+   },
+   "changed": {
+    "H_deaths": [
+     0.14,
+     0.17,
+     0.19,
+     0.14,
+     0.36
+    ],
+    "H_cases": [
+     0.27,
+     0.26,
+     0.17,
+     0.11,
+     0.19
+    ]
+   }
+  },
+  "death_pm_as_prev": {
+   "cases": {
+    "unreported_this_week": 0.9053318461448102,
+    "still_unreported_+4": 0.07994284774230948,
+    "late_report_+1": 0.3966447835545839,
+    "unreported_90pct": [
+     0.8238021642186697,
+     0.9558819548382175
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6286724741514705,
+    "still_unreported_+4": 0.09528325814419403,
+    "late_report_+1": 0.31778455729575905,
+    "unreported_90pct": [
+     0.47575166293900756,
+     0.7623290940225191
+    ]
+   },
+   "changed": {
+    "death_to_pm_result_median": [
+     1.93,
+     5.93
+    ]
+   }
+  },
+  "tilt_as_prev": {
+   "cases": {
+    "unreported_this_week": 0.9052918740010245,
+    "still_unreported_+4": 0.07879380904316846,
+    "late_report_+1": 0.3976915343139289,
+    "unreported_90pct": [
+     0.8237644055044273,
+     0.955836781102194
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6251526604350421,
+    "still_unreported_+4": 0.09439704952950462,
+    "late_report_+1": 0.3176192886511454,
+    "unreported_90pct": [
+     0.47090579257383475,
+     0.7597375113333757
+    ]
+   },
+   "changed": {
+    "occurrence_tilt_r_mean": -0.005
+   }
+  },
+  "ALL_as_prev": {
+   "cases": {
+    "unreported_this_week": 0.9048033500597575,
+    "still_unreported_+4": 0.08027738965992626,
+    "late_report_+1": 0.3975347840311514,
+    "unreported_90pct": [
+     0.8207172607018743,
+     0.9572313167743124
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6310277228073685,
+    "still_unreported_+4": 0.09240023395173863,
+    "late_report_+1": 0.32427603674199046,
+    "unreported_90pct": [
+     0.4732906172442754,
+     0.7684978531550841
+    ]
+   },
+   "changed": {
+    "cut0_offset_days": 5,
+    "cut0_plus1_prob": 0.15,
+    "cut0_minus1_prob": 0.1,
+    "occurrence_tilt_r_mean": -0.005,
+    "occurrence_tilt_r_sd": 0.024,
+    "regime_log_mean": 0.027,
+    "regime_log_sd": 0.165,
+    "regime_clip": [
+     0.68,
+     1.5
+    ],
+    "w_pm_mean": 0.359,
+    "w_pm_conc": 20,
+    "case_onset_to_specimen_median_logmean": 1.4816045409242156,
+    "case_onset_to_specimen_median_logsd": 0.19,
+    "case_onset_to_specimen_median_clip": [
+     3.0,
+     7.8
+    ],
+    "case_onset_to_specimen_sdlog": [
+     0.72,
+     1.05
+    ],
+    "case_specimen_to_count_median": [
+     0.55,
+     1.8
+    ],
+    "case_specimen_to_count_sdlog": [
+     0.55,
+     1.15
+    ],
+    "onset_to_death_median": [
+     7.2,
+     9.6
+    ],
+    "onset_to_death_sdlog": [
+     0.45,
+     0.75
+    ],
+    "death_to_pm_result_median": [
+     1.93,
+     5.93
+    ],
+    "death_to_pm_result_sdlog": [
+     0.8,
+     1.38
+    ],
+    "w_cte_mean": 0.378,
+    "w_cte_conc": 15,
+    "cte_death_to_report_median": [
+     0.35,
+     1.0
+    ],
+    "cte_death_to_report_sdlog": [
+     0.5,
+     0.95
+    ],
+    "q_cases_mean": 0.175,
+    "q_cases_conc": 26,
+    "q_deaths_mean": 0.23,
+    "q_deaths_conc": 17,
+    "H_cases": [
+     0.27,
+     0.26,
+     0.17,
+     0.11,
+     0.19
+    ],
+    "H_deaths": [
+     0.14,
+     0.17,
+     0.19,
+     0.14,
+     0.36
+    ]
+   }
+  },
+  "death_pm_queue_ituri_only": {
+   "cases": {
+    "unreported_this_week": 0.905357411227655,
+    "still_unreported_+4": 0.08049666628244223,
+    "late_report_+1": 0.3961500663475801,
+    "unreported_90pct": [
+     0.8238284601539152,
+     0.9559064056300006
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6303404311359309,
+    "still_unreported_+4": 0.09570081278223053,
+    "late_report_+1": 0.3178296842301281,
+    "unreported_90pct": [
+     0.47791692633425814,
+     0.7635523074883372
+    ]
+   },
+   "changed": {
+    "death_to_pm_result_median": [
+     1.983,
+     5.983
+    ]
+   }
+  },
+  "death_pm_queue_two_province_augmented": {
+   "cases": {
+    "unreported_this_week": 0.9052849127838725,
+    "still_unreported_+4": 0.07856011056532991,
+    "late_report_+1": 0.3979159708592269,
+    "unreported_90pct": [
+     0.8237534410635818,
+     0.9558280467310113
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6244231203392493,
+    "still_unreported_+4": 0.09423547641592345,
+    "late_report_+1": 0.3175715726443978,
+    "unreported_90pct": [
+     0.4699500479861147,
+     0.7592489190855667
+    ]
+   },
+   "changed": {
+    "death_to_pm_result_median": [
+     1.798,
+     5.798
+    ]
+   }
+  },
+  "death_pm_queue_excl_deepest_row": {
+   "cases": {
+    "unreported_this_week": 0.9052674893251519,
+    "still_unreported_+4": 0.0778450147336513,
+    "late_report_+1": 0.3986217236826519,
+    "unreported_90pct": [
+     0.823704063765631,
+     0.9558039687294607
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6220878255639861,
+    "still_unreported_+4": 0.09368640548206991,
+    "late_report_+1": 0.31739724651574663,
+    "unreported_90pct": [
+     0.4666707221915182,
+     0.7576033542544076
+    ]
+   },
+   "changed": {
+    "death_to_pm_result_median": [
+     1.728,
+     5.728
+    ]
+   }
+  },
+  "death_pm_queue_unchanged_from_prev": {
+   "cases": {
+    "unreported_this_week": 0.9053318461448102,
+    "still_unreported_+4": 0.07994284774230948,
+    "late_report_+1": 0.3966447835545839,
+    "unreported_90pct": [
+     0.8238021642186697,
+     0.9558819548382175
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6286724741514705,
+    "still_unreported_+4": 0.09528325814419403,
+    "late_report_+1": 0.31778455729575905,
+    "unreported_90pct": [
+     0.47575166293900756,
+     0.7623290940225191
+    ]
+   },
+   "changed": {
+    "death_to_pm_result_median": [
+     1.93,
+     5.93
+    ]
+   }
+  },
+  "w_pm_at_cohort_complete": {
+   "cases": {
+    "unreported_this_week": 0.9054316161334413,
+    "still_unreported_+4": 0.0788749836904537,
+    "late_report_+1": 0.39743240208859476,
+    "unreported_90pct": [
+     0.8244880027468977,
+     0.9559211314358103
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.625249403498298,
+    "still_unreported_+4": 0.09431928156928698,
+    "late_report_+1": 0.3177261149464129,
+    "unreported_90pct": [
+     0.4705553482088962,
+     0.7595934550663944
+    ]
+   },
+   "changed": {
+    "w_pm_mean": 0.36683417085427134
+   }
+  },
+  "w_pm_at_pooled": {
+   "cases": {
+    "unreported_this_week": 0.9050548675655706,
+    "still_unreported_+4": 0.07872469986479003,
+    "late_report_+1": 0.3981983617372058,
+    "unreported_90pct": [
+     0.8238213244769841,
+     0.9555876295872895
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6254854468573279,
+    "still_unreported_+4": 0.09431260074494163,
+    "late_report_+1": 0.31756441083863196,
+    "unreported_90pct": [
+     0.4689022072299582,
+     0.7601939938308175
+    ]
+   },
+   "changed": {
+    "w_pm_mean": 0.36308805790108567
+   }
+  },
+  "w_pm_at_complete_prev_week": {
+   "cases": {
+    "unreported_this_week": 0.9046954534118479,
+    "still_unreported_+4": 0.07844087528295546,
+    "late_report_+1": 0.3988106386239614,
+    "unreported_90pct": [
+     0.8226446033760417,
+     0.9555048016890229
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6256283521167185,
+    "still_unreported_+4": 0.0944297216935705,
+    "late_report_+1": 0.31757775327073645,
+    "unreported_90pct": [
+     0.46885225579739087,
+     0.7600192788360726
+    ]
+   },
+   "changed": {
+    "w_pm_mean": 0.35962877030162416
+   }
+  },
+  "w_cte_at_cohort_complete": {
+   "cases": {
+    "unreported_this_week": 0.90535150308124,
+    "still_unreported_+4": 0.07861108474718165,
+    "late_report_+1": 0.39770784788017277,
+    "unreported_90pct": [
+     0.8243551149723725,
+     0.955863447860355
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6237643118933712,
+    "still_unreported_+4": 0.09427253205175079,
+    "late_report_+1": 0.31679091828832096,
+    "unreported_90pct": [
+     0.4676422847146017,
+     0.7583823825817304
+    ]
+   },
+   "changed": {
+    "w_cte_mean": 0.3991769547325103
+   }
+  },
+  "w_cte_at_pooled": {
+   "cases": {
+    "unreported_this_week": 0.9053909585008035,
+    "still_unreported_+4": 0.07891733551936675,
+    "late_report_+1": 0.397636014757206,
+    "unreported_90pct": [
+     0.8239599234726079,
+     0.955744870364729
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6293403961918854,
+    "still_unreported_+4": 0.09463276392565734,
+    "late_report_+1": 0.3192074599126794,
+    "unreported_90pct": [
+     0.4727039525392773,
+     0.7636134504182611
+    ]
+   },
+   "changed": {
+    "w_cte_mean": 0.38193018480492813
+   }
+  },
+  "w_cte_at_complete_prev_week": {
+   "cases": {
+    "unreported_this_week": 0.9054511164029112,
+    "still_unreported_+4": 0.07888328738461003,
+    "late_report_+1": 0.3977287335528146,
+    "unreported_90pct": [
+     0.8238922478273538,
+     0.9559541943239318
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6346573693689186,
+    "still_unreported_+4": 0.09532708069535761,
+    "late_report_+1": 0.3217273281232521,
+    "unreported_90pct": [
+     0.4789362765569897,
+     0.7678375994336125
+    ]
+   },
+   "changed": {
+    "w_cte_mean": 0.36475409836065575
+   }
+  },
+  "w_cte_at_who_six_in_ten": {
+   "cases": {
+    "unreported_this_week": 0.90535150308124,
+    "still_unreported_+4": 0.07861108474718165,
+    "late_report_+1": 0.39770784788017277,
+    "unreported_90pct": [
+     0.8243551149723725,
+     0.955863447860355
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6235005524390338,
+    "still_unreported_+4": 0.09425633112730863,
+    "late_report_+1": 0.3166715654845572,
+    "unreported_90pct": [
+     0.4673733020106179,
+     0.7581238264667656
+    ]
+   },
+   "changed": {
+    "w_cte_mean": 0.4
+   }
+  },
+  "composition_cohort_only": {
+   "cases": {
+    "unreported_this_week": 0.9054691048696348,
+    "still_unreported_+4": 0.07877627672945298,
+    "late_report_+1": 0.39749457392426624,
+    "unreported_90pct": [
+     0.8244586760432219,
+     0.9560375913344161
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6236835934103926,
+    "still_unreported_+4": 0.09413578312209381,
+    "late_report_+1": 0.31667055606781985,
+    "unreported_90pct": [
+     0.4684224684581642,
+     0.7586383448475559
+    ]
+   },
+   "changed": {
+    "w_pm_mean": 0.36683417085427134,
+    "w_cte_mean": 0.3991769547325103
+   }
+  },
+  "regime_at_zero": {
+   "cases": {
+    "unreported_this_week": 0.9007533829336272,
+    "still_unreported_+4": 0.07612984592893429,
+    "late_report_+1": 0.402020505383876,
+    "unreported_90pct": [
+     0.817391936225534,
+     0.9531574031125537
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.619716115346377,
+    "still_unreported_+4": 0.09335333717746819,
+    "late_report_+1": 0.3162571256649954,
+    "unreported_90pct": [
+     0.4651280604306869,
+     0.7553831072567817
+    ]
+   },
+   "changed": {
+    "regime_log_mean": 0.0
+   }
+  },
+  "regime_without_security_line": {
+   "cases": {
+    "unreported_this_week": 0.9037397068276829,
+    "still_unreported_+4": 0.07785943543002843,
+    "late_report_+1": 0.3991919050409486,
+    "unreported_90pct": [
+     0.8215802654675998,
+     0.9549553404235918
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6232581616534995,
+    "still_unreported_+4": 0.09402635016444993,
+    "late_report_+1": 0.3171443189775231,
+    "unreported_90pct": [
+     0.4689737381201001,
+     0.7582251073137232
+    ]
+   },
+   "changed": {
+    "regime_log_mean": 0.023000000000000003
+   }
+  },
+  "regime_without_alert_line": {
+   "cases": {
+    "unreported_this_week": 0.9046374318218803,
+    "still_unreported_+4": 0.0784057454862448,
+    "late_report_+1": 0.3983373903219866,
+    "unreported_90pct": [
+     0.8228550362772565,
+     0.955467530805046
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6243644406855349,
+    "still_unreported_+4": 0.09424985751967935,
+    "late_report_+1": 0.31743708581498453,
+    "unreported_90pct": [
+     0.4700920592805482,
+     0.7591075958257949
+    ]
+   },
+   "changed": {
+    "regime_log_mean": 0.030000000000000002
+   }
+  },
+  "regime_without_peripheral_lab_line": {
+   "cases": {
+    "unreported_this_week": 0.904508060069228,
+    "still_unreported_+4": 0.07833125102130767,
+    "late_report_+1": 0.3984708695871471,
+    "unreported_90pct": [
+     0.8226686167592991,
+     0.9554006072821187
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6242082925334871,
+    "still_unreported_+4": 0.09421486730461559,
+    "late_report_+1": 0.3173927558119075,
+    "unreported_90pct": [
+     0.46991744042482314,
+     0.7590068229206437
+    ]
+   },
+   "changed": {
+    "regime_log_mean": 0.029000000000000005
+   }
+  },
+  "regime_laboratory_lines_only": {
+   "cases": {
+    "unreported_this_week": 0.902059685912346,
+    "still_unreported_+4": 0.07686622892618983,
+    "late_report_+1": 0.40080050937861583,
+    "unreported_90pct": [
+     0.8191749788434436,
+     0.9539469111566786
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6212343553167659,
+    "still_unreported_+4": 0.09362760172240975,
+    "late_report_+1": 0.31664362679829877,
+    "unreported_90pct": [
+     0.4667527258952073,
+     0.7565917958584412
+    ]
+   },
+   "changed": {
+    "regime_log_mean": 0.01
+   }
+  },
+  "regime_sd_narrow": {
+   "cases": {
+    "unreported_this_week": 0.9053721736679965,
+    "still_unreported_+4": 0.07854475487000367,
+    "late_report_+1": 0.3982700860717039,
+    "unreported_90pct": [
+     0.8274254551163185,
+     0.9544247208859149
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6250436892005236,
+    "still_unreported_+4": 0.09425341891156003,
+    "late_report_+1": 0.3179153110478651,
+    "unreported_90pct": [
+     0.47257054503017537,
+     0.7583696781856624
+    ]
+   },
+   "changed": {
+    "regime_log_sd": 0.14
+   }
+  },
+  "regime_sd_wide": {
+   "cases": {
+    "unreported_this_week": 0.9052730521306467,
+    "still_unreported_+4": 0.07904932755199107,
+    "late_report_+1": 0.3971723799719843,
+    "unreported_90pct": [
+     0.8201499093836927,
+     0.9574111149436255
+    ]
+   },
+   "deaths": {
+    "unreported_this_week": 0.6251546169752291,
+    "still_unreported_+4": 0.0945735930367595,
+    "late_report_+1": 0.3173534728547578,
+    "unreported_90pct": [
+     0.4691747865346601,
+     0.7611921252848539
+    ]
+   },
+   "changed": {
+    "regime_log_sd": 0.19
+   }
+  },
+  "ebengo_shape": {
+   "cases": {
+    "unreported_this_week": 0.9529111931756336,
+    "still_unreported_+4": 0.025722965613235116,
+    "late_report_+1": 0.5206961258306786,
+    "unreported_90pct": [
+     0.9118034497650674,
+     0.9764523522406061
+    ]
+   },
+   "deaths": null,
+   "note": "case routine delay replaced by this outbreak's own direct onset->report gamma; the regime factor is bypassed, so no death row is produced"
+  }
+ }
+}

@@ -1,0 +1,645 @@
+{
+ "base": {
+  "central_cases": [
+   555.9457788679947,
+   423.6064162646844,
+   423.94408035420633,
+   423.77961964697664
+  ],
+  "central_deaths": [
+   312.9252513546129,
+   249.88534255660548,
+   252.33323333388878,
+   250.83576532252965
+  ],
+  "new_cases": [
+   555.9457788679946,
+   423.6064162646844,
+   423.94408035420633,
+   423.77961964697664
+  ],
+  "new_deaths": [
+   312.92525135461284,
+   249.88534255660545,
+   252.3332333338888,
+   250.83576532252965
+  ],
+  "cum_cases": [
+   14556.945778867994,
+   14985.073592747704,
+   15413.65809435587,
+   15839.278429711369
+  ],
+  "cum_deaths": [
+   7378.925251354613,
+   7632.48005874899,
+   7888.119865452634,
+   8142.060496731157
+  ],
+  "c_p05": [
+   461.8198252723425,
+   319.255133260558,
+   311.58260352675734,
+   304.3449220324398
+  ],
+  "c_p95": [
+   675.1149702159212,
+   563.812155894266,
+   586.7171510770492,
+   609.6624866761387
+  ],
+  "d_p05": [
+   251.36749980579165,
+   178.8489407502046,
+   176.81163122196492,
+   171.4098596251276
+  ],
+  "d_p95": [
+   394.82555666746714,
+   346.338491472131,
+   362.49570769438327,
+   375.89671200843895
+  ]
+ },
+ "alternatives": {
+  "post_anchor_OFF (ignore the 2 observed days for the level)": {
+   "cum_cases_p4_pct": 0.2877464096179727,
+   "cum_deaths_p4_pct": 0.1423667379017779,
+   "new_cases_p1_pct": 3.4058654637550756,
+   "new_cases_p4_pct": 1.8372060633742526,
+   "new_deaths_p1_pct": 2.7486847541355663,
+   "new_deaths_p4_pct": 0.22011115629394506,
+   "p05_cases_p1_pct": 3.205620519016761,
+   "p95_cases_p4_pct": 1.8179821052516143,
+   "p95_deaths_p4_pct": 0.20991730535335762
+  },
+  "post_anchor x from CUMULATIVE delta (lump kept in the signal)": {
+   "cum_cases_p4_pct": 0.5087147264158043,
+   "cum_deaths_p4_pct": 0.10882200966670919,
+   "new_cases_p1_pct": 6.054874996853155,
+   "new_cases_p4_pct": 3.233700911751791,
+   "new_deaths_p1_pct": 1.6269705568429549,
+   "new_deaths_p4_pct": 0.22064399135997004,
+   "p05_cases_p1_pct": 5.705093933600591,
+   "p95_cases_p4_pct": 3.212341077778569,
+   "p95_deaths_p4_pct": 0.21180687795938624
+  },
+  "post_anchor extra shrink 0.50": {
+   "cum_cases_p4_pct": 0.14301369000893072,
+   "cum_deaths_p4_pct": 0.07074864469218678,
+   "new_cases_p1_pct": 1.6839813759458755,
+   "new_cases_p4_pct": 0.9144221919613837,
+   "new_deaths_p1_pct": 1.3590763257955274,
+   "new_deaths_p4_pct": 0.10998739977052807,
+   "p05_cases_p1_pct": 1.5782618214428057,
+   "p95_cases_p4_pct": 0.9155842476514353,
+   "p95_deaths_p4_pct": 0.10326008217003135
+  },
+  "deaths do NOT get their own post-anchor factor": {
+   "cum_cases_p4_pct": 0.0,
+   "cum_deaths_p4_pct": -0.1723394889508123,
+   "new_cases_p1_pct": 0.0,
+   "new_cases_p4_pct": 0.0,
+   "new_deaths_p1_pct": -0.008613250324063237,
+   "new_deaths_p4_pct": -1.628575620880024,
+   "p05_cases_p1_pct": 0.0,
+   "p95_cases_p4_pct": 0.0,
+   "p95_deaths_p4_pct": -1.6456801205099847
+  },
+  "26-27 Dec NOT used as observed days": {
+   "cum_cases_p4_pct": -0.11041298051560622,
+   "cum_deaths_p4_pct": -0.02526835013318962,
+   "new_cases_p1_pct": -3.3241491427845937,
+   "new_cases_p4_pct": -0.06661795165857631,
+   "new_deaths_p1_pct": -1.0320424287411756,
+   "new_deaths_p4_pct": -0.06809144660007149,
+   "p05_cases_p1_pct": -10.604189697115496,
+   "p95_cases_p4_pct": 0.2519709754310595,
+   "p95_deaths_p4_pct": 0.2546620173115022
+  },
+  "prev-week for the deaths lag = 432 (lump kept)": {
+   "cum_cases_p4_pct": 0.0,
+   "cum_deaths_p4_pct": 0.05303439995221204,
+   "new_cases_p1_pct": 0.0,
+   "new_cases_p4_pct": 0.0,
+   "new_deaths_p1_pct": 1.3749097332820703,
+   "new_deaths_p4_pct": 0.0,
+   "p05_cases_p1_pct": 0.0,
+   "p95_cases_p4_pct": 0.0,
+   "p95_deaths_p4_pct": 0.0
+  },
+  "kappa = all (0.5278)": {
+   "cum_cases_p4_pct": 0.0,
+   "cum_deaths_p4_pct": -1.1465771280982584,
+   "new_cases_p1_pct": 0.0,
+   "new_cases_p4_pct": 0.0,
+   "new_deaths_p1_pct": -7.16658391919186,
+   "new_deaths_p4_pct": -9.34709898856141,
+   "p05_cases_p1_pct": 0.0,
+   "p95_cases_p4_pct": 0.0,
+   "p95_deaths_p4_pct": -9.25466968520815
+  },
+  "kappa = ewma35 (0.5950)": {
+   "cum_cases_p4_pct": 0.0,
+   "cum_deaths_p4_pct": 0.2694367751873594,
+   "new_cases_p1_pct": 0.0,
+   "new_cases_p4_pct": 0.0,
+   "new_deaths_p1_pct": 1.68065175911849,
+   "new_deaths_p4_pct": 2.192009266187722,
+   "p05_cases_p1_pct": 0.0,
+   "p95_cases_p4_pct": 0.0,
+   "p95_deaths_p4_pct": 2.2042516595586426
+  },
+  "kappa = last (0.6115)": {
+   "cum_cases_p4_pct": 0.0,
+   "cum_deaths_p4_pct": 0.6161254450622877,
+   "new_cases_p1_pct": 0.0,
+   "new_cases_p4_pct": 0.0,
+   "new_deaths_p1_pct": 3.8560857748699995,
+   "new_deaths_p4_pct": 5.02934394580532,
+   "p05_cases_p1_pct": 0.0,
+   "p95_cases_p4_pct": 0.0,
+   "p95_deaths_p4_pct": 5.031834343047392
+  },
+  "kappa = mean2 (0.5815)": {
+   "cum_cases_p4_pct": 0.0,
+   "cum_deaths_p4_pct": -0.015447184795724933,
+   "new_cases_p1_pct": 0.0,
+   "new_cases_p4_pct": 0.0,
+   "new_deaths_p1_pct": -0.09617992279149501,
+   "new_deaths_p4_pct": -0.12544376360915654,
+   "p05_cases_p1_pct": 0.0,
+   "p95_cases_p4_pct": 0.0,
+   "p95_deaths_p4_pct": -0.12233000028951668
+  },
+  "kappa = mean3 (0.5822)": {
+   "cum_cases_p4_pct": 0.0,
+   "cum_deaths_p4_pct": 0.0,
+   "new_cases_p1_pct": 0.0,
+   "new_cases_p4_pct": 0.0,
+   "new_deaths_p1_pct": 0.0,
+   "new_deaths_p4_pct": 0.0,
+   "p05_cases_p1_pct": 0.0,
+   "p95_cases_p4_pct": 0.0,
+   "p95_deaths_p4_pct": 0.0
+  },
+  "kappa = mean4 (0.5961)": {
+   "cum_cases_p4_pct": 0.0,
+   "cum_deaths_p4_pct": 0.29277778545795385,
+   "new_cases_p1_pct": 0.0,
+   "new_cases_p4_pct": 0.0,
+   "new_deaths_p1_pct": 1.8261615104413709,
+   "new_deaths_p4_pct": 2.381792022484386,
+   "p05_cases_p1_pct": 0.0,
+   "p95_cases_p4_pct": 0.0,
+   "p95_deaths_p4_pct": 2.399343045476754
+  },
+  "kappa = mean6 (0.5729)": {
+   "cum_cases_p4_pct": 0.0,
+   "cum_deaths_p4_pct": -0.19647960633975003,
+   "new_cases_p1_pct": 0.0,
+   "new_cases_p4_pct": 0.0,
+   "new_deaths_p1_pct": -1.2287582737456226,
+   "new_deaths_p4_pct": -1.6026220228799848,
+   "p05_cases_p1_pct": 0.0,
+   "p95_cases_p4_pct": 0.0,
+   "p95_deaths_p4_pct": -1.5884166008178546
+  },
+  "kappa = mean8 (0.5610)": {
+   "cum_cases_p4_pct": 0.0,
+   "cum_deaths_p4_pct": -0.44604623242480157,
+   "new_cases_p1_pct": 0.0,
+   "new_cases_p4_pct": 0.0,
+   "new_deaths_p1_pct": -2.7890898038806067,
+   "new_deaths_p4_pct": -3.637702255190911,
+   "p05_cases_p1_pct": 0.0,
+   "p95_cases_p4_pct": 0.0,
+   "p95_deaths_p4_pct": -3.6312761299590157
+  },
+  "kappa = pooled6 (0.5713)": {
+   "cum_cases_p4_pct": 0.0,
+   "cum_deaths_p4_pct": -0.22936609514137007,
+   "new_cases_p1_pct": 0.0,
+   "new_cases_p4_pct": 0.0,
+   "new_deaths_p1_pct": -1.4341871544984786,
+   "new_deaths_p4_pct": -1.8705549885937978,
+   "p05_cases_p1_pct": 0.0,
+   "p95_cases_p4_pct": 0.0,
+   "p95_deaths_p4_pct": -1.858959169519958
+  },
+  "kappa = last round's 0.57024": {
+   "cum_cases_p4_pct": 0.0,
+   "cum_deaths_p4_pct": -0.2521143477653309,
+   "new_cases_p1_pct": 0.0,
+   "new_cases_p4_pct": 0.0,
+   "new_deaths_p1_pct": -1.5766970949343984,
+   "new_deaths_p4_pct": -2.0564252072542533,
+   "p05_cases_p1_pct": 0.0,
+   "p95_cases_p4_pct": 0.0,
+   "p95_deaths_p4_pct": -2.0394066497573915
+  },
+  "level = anchor_block (435.0)": {
+   "cum_cases_p4_pct": -0.02864026415001497,
+   "cum_deaths_p4_pct": -0.03188999528721537,
+   "new_cases_p1_pct": -0.20156394064867467,
+   "new_cases_p4_pct": -0.26940680172446996,
+   "new_deaths_p1_pct": -0.16319913375122397,
+   "new_deaths_p4_pct": -0.26940680172448106,
+   "p05_cases_p1_pct": -0.18859551542639297,
+   "p95_cases_p4_pct": -0.272257716088653,
+   "p95_deaths_p4_pct": -0.2731136552062585
+  },
+  "level = mean_10_blocks (458.6)": {
+   "cum_cases_p4_pct": 0.5487457538132956,
+   "cum_deaths_p4_pct": 0.5983868964751116,
+   "new_cases_p1_pct": 3.846575209433145,
+   "new_cases_p4_pct": 5.141264461446315,
+   "new_deaths_p1_pct": 3.1144347548881957,
+   "new_deaths_p4_pct": 5.141264461446315,
+   "p05_cases_p1_pct": 3.620297056739763,
+   "p95_cases_p4_pct": 5.1031898771208395,
+   "p95_deaths_p4_pct": 5.165470246123416
+  },
+  "level = mean_3_blocks (444.3)": {
+   "cum_cases_p4_pct": 0.199874847695658,
+   "cum_deaths_p4_pct": 0.2184392690156578,
+   "new_cases_p1_pct": 1.3993950452594106,
+   "new_cases_p4_pct": 1.8704066921848561,
+   "new_deaths_p1_pct": 1.1330402572361065,
+   "new_deaths_p4_pct": 1.8704066921848783,
+   "p05_cases_p1_pct": 1.3117116088811942,
+   "p95_cases_p4_pct": 1.8488905248307264,
+   "p95_deaths_p4_pct": 1.8927950443578423
+  },
+  "level = mean_4_blocks (436.8)": {
+   "cum_cases_p4_pct": 0.014239287969219916,
+   "cum_deaths_p4_pct": 0.015379488519484674,
+   "new_cases_p1_pct": 0.09861586920909549,
+   "new_cases_p4_pct": 0.13180822838352313,
+   "new_deaths_p1_pct": 0.07984575205890465,
+   "new_deaths_p4_pct": 0.13180822838352313,
+   "p05_cases_p1_pct": 0.0921108990812991,
+   "p95_cases_p4_pct": 0.1366036073005672,
+   "p95_deaths_p4_pct": 0.1255372854700454
+  },
+  "level = mean_6_blocks (447.5)": {
+   "cum_cases_p4_pct": 0.2777782353945213,
+   "cum_deaths_p4_pct": 0.3031326511403032,
+   "new_cases_p1_pct": 1.9425775583353566,
+   "new_cases_p4_pct": 2.5964148419041155,
+   "new_deaths_p1_pct": 1.5728357648925106,
+   "new_deaths_p4_pct": 2.5964148419041377,
+   "p05_cases_p1_pct": 1.8211042823818469,
+   "p95_cases_p4_pct": 2.5812512673381027,
+   "p95_deaths_p4_pct": 2.620669711251611
+  },
+  "level = mean_8_blocks (448.4)": {
+   "cum_cases_p4_pct": 0.2990813144132076,
+   "cum_deaths_p4_pct": 0.3263623406980942,
+   "new_cases_p1_pct": 2.0926674632642417,
+   "new_cases_p4_pct": 2.7970223569581343,
+   "new_deaths_p1_pct": 1.6943582077976194,
+   "new_deaths_p4_pct": 2.7970223569581343,
+   "p05_cases_p1_pct": 1.9613326094028105,
+   "p95_cases_p4_pct": 2.770131349936489,
+   "p95_deaths_p4_pct": 2.8174753921907714
+  },
+  "level = pace_14d_weekly (421.5)": {
+   "cum_cases_p4_pct": -0.35773579980983294,
+   "cum_deaths_p4_pct": -0.3924978494250997,
+   "new_cases_p1_pct": -2.5172367595514,
+   "new_cases_p4_pct": -3.3644941768433467,
+   "new_deaths_p1_pct": -2.0381168242864622,
+   "new_deaths_p4_pct": -3.364494176843369,
+   "p05_cases_p1_pct": -2.3667305598066624,
+   "p95_cases_p4_pct": -3.3082084431296233,
+   "p95_deaths_p4_pct": -3.3760608454814434
+  },
+  "level = pace_21d_weekly (444.3)": {
+   "cum_cases_p4_pct": 0.199874847695658,
+   "cum_deaths_p4_pct": 0.2184392690156578,
+   "new_cases_p1_pct": 1.3993950452594106,
+   "new_cases_p4_pct": 1.8704066921848561,
+   "new_deaths_p1_pct": 1.1330402572361065,
+   "new_deaths_p4_pct": 1.8704066921848783,
+   "p05_cases_p1_pct": 1.3117116088811942,
+   "p95_cases_p4_pct": 1.8488905248307264,
+   "p95_deaths_p4_pct": 1.8927950443578423
+  },
+  "level = pace_28d_weekly (436.8)": {
+   "cum_cases_p4_pct": 0.014239287969219916,
+   "cum_deaths_p4_pct": 0.015379488519484674,
+   "new_cases_p1_pct": 0.09861586920909549,
+   "new_cases_p4_pct": 0.13180822838352313,
+   "new_deaths_p1_pct": 0.07984575205890465,
+   "new_deaths_p4_pct": 0.13180822838352313,
+   "p05_cases_p1_pct": 0.0921108990812991,
+   "p95_cases_p4_pct": 0.1366036073005672,
+   "p95_deaths_p4_pct": 0.1255372854700454
+  },
+  "RATE_SHRINK 0.00 (backtest winner)": {
+   "cum_cases_p4_pct": 0.07486725237690894,
+   "cum_deaths_p4_pct": 0.07876986072847814,
+   "new_cases_p1_pct": 0.22271536637188394,
+   "new_cases_p4_pct": 1.0681490312189457,
+   "new_deaths_p1_pct": 0.18032468877124952,
+   "new_deaths_p4_pct": 1.0179526263788485,
+   "p05_cases_p1_pct": 0.2078523729162285,
+   "p95_cases_p4_pct": 1.0660261307412267,
+   "p95_deaths_p4_pct": 1.0161040041994918
+  },
+  "RATE_SHRINK 1.00 (full extrapolation)": {
+   "cum_cases_p4_pct": -0.40837687502668363,
+   "cum_deaths_p4_pct": -0.4363891748568327,
+   "new_cases_p1_pct": -1.2496255666989198,
+   "new_cases_p4_pct": -5.8436961650442765,
+   "new_deaths_p1_pct": -1.0117772521332058,
+   "new_deaths_p4_pct": -5.576636721231032,
+   "p05_cases_p1_pct": -1.172543886452626,
+   "p95_cases_p4_pct": -5.765622777727685,
+   "p95_deaths_p4_pct": -5.55940612144783
+  },
+  "DAMP_PHI 0.70": {
+   "cum_cases_p4_pct": 0.008444776795490938,
+   "cum_deaths_p4_pct": 0.005375417904107671,
+   "new_cases_p1_pct": 0.0,
+   "new_cases_p4_pct": 0.2121381901459829,
+   "new_deaths_p1_pct": 0.0,
+   "new_deaths_p4_pct": 0.18929245728878108,
+   "p05_cases_p1_pct": 0.0,
+   "p95_cases_p4_pct": -0.8952544989439981,
+   "p95_deaths_p4_pct": -0.7761623154408537
+  },
+  "DAMP_PHI 1.00": {
+   "cum_cases_p4_pct": -0.0028685468114075796,
+   "cum_deaths_p4_pct": -0.00670676578702345,
+   "new_cases_p1_pct": 0.0,
+   "new_cases_p4_pct": -0.1263764244053167,
+   "new_deaths_p1_pct": 0.0,
+   "new_deaths_p4_pct": -0.11149724560318708,
+   "p05_cases_p1_pct": 0.0,
+   "p95_cases_p4_pct": 0.5234055577870711,
+   "p95_deaths_p4_pct": 0.4385715336326923
+  },
+  "SAME_BLOCK_CENTRE_FRACTION 0.00": {
+   "cum_cases_p4_pct": 0.0,
+   "cum_deaths_p4_pct": -0.03457001360792633,
+   "new_cases_p1_pct": 0.0,
+   "new_cases_p4_pct": 0.0,
+   "new_deaths_p1_pct": -0.48380051052809847,
+   "new_deaths_p4_pct": 0.005622112897274434,
+   "p05_cases_p1_pct": 0.0,
+   "p95_cases_p4_pct": 0.0,
+   "p95_deaths_p4_pct": -1.0146748440657882
+  },
+  "SAME_BLOCK_CENTRE_FRACTION 1.00": {
+   "cum_cases_p4_pct": 0.0,
+   "cum_deaths_p4_pct": 0.055711284075044,
+   "new_cases_p1_pct": 0.0,
+   "new_cases_p4_pct": 0.0,
+   "new_deaths_p1_pct": 0.7257007657921699,
+   "new_deaths_p4_pct": -0.008433169345900549,
+   "p05_cases_p1_pct": 0.0,
+   "p95_cases_p4_pct": 0.0,
+   "p95_deaths_p4_pct": 1.8957979506921685
+  },
+  "re-centring OFF": {
+   "cum_cases_p4_pct": 0.4796995390318859,
+   "cum_deaths_p4_pct": 0.5332148835951456,
+   "new_cases_p1_pct": -3.014362561556949,
+   "new_cases_p4_pct": 9.723164171515908,
+   "new_deaths_p1_pct": -2.2411013705502136,
+   "new_deaths_p4_pct": 9.490435739910886,
+   "p05_cases_p1_pct": -2.8075753780633206,
+   "p95_cases_p4_pct": 9.723164171515887,
+   "p95_deaths_p4_pct": 9.490435739910886
+  },
+  "holiday dip imposed centrally (0.98,0.99,1.00,1.00)": {
+   "cum_cases_p4_pct": -0.07852649795339062,
+   "cum_deaths_p4_pct": -0.09236833803755173,
+   "new_cases_p1_pct": -1.4963537621058287,
+   "new_cases_p4_pct": 0.0,
+   "new_deaths_p1_pct": -1.2115442721310377,
+   "new_deaths_p4_pct": 0.0,
+   "p05_cases_p1_pct": -1.4045236089259672,
+   "p95_cases_p4_pct": 0.0,
+   "p95_deaths_p4_pct": -0.007292140963566229
+  },
+  "DOW_SHRINK 0.00": {
+   "cum_cases_p4_pct": 0.0,
+   "cum_deaths_p4_pct": 0.0,
+   "new_cases_p1_pct": 0.0,
+   "new_cases_p4_pct": 0.0,
+   "new_deaths_p1_pct": 0.0,
+   "new_deaths_p4_pct": 0.0,
+   "p05_cases_p1_pct": 0.0,
+   "p95_cases_p4_pct": 0.0,
+   "p95_deaths_p4_pct": 0.0
+  },
+  "DOW_SHRINK 1.00": {
+   "cum_cases_p4_pct": 0.0,
+   "cum_deaths_p4_pct": 0.0,
+   "new_cases_p1_pct": 0.0,
+   "new_cases_p4_pct": 0.0,
+   "new_deaths_p1_pct": 0.0,
+   "new_deaths_p4_pct": 0.0,
+   "p05_cases_p1_pct": 0.0,
+   "p95_cases_p4_pct": 0.0,
+   "p95_deaths_p4_pct": 0.0
+  },
+  "A1 off": {
+   "cum_cases_p4_pct": 0.005863467244671128,
+   "cum_deaths_p4_pct": -0.0034475020573743187,
+   "new_cases_p1_pct": 2.220446049250313e-14,
+   "new_cases_p4_pct": 2.220446049250313e-14,
+   "new_deaths_p1_pct": 2.220446049250313e-14,
+   "new_deaths_p4_pct": 0.0,
+   "p05_cases_p1_pct": 1.464096502807477,
+   "p95_cases_p4_pct": -0.3144821305397283,
+   "p95_deaths_p4_pct": -0.6677969593225752
+  },
+  "A1 doubled": {
+   "cum_cases_p4_pct": 0.011293329953665499,
+   "cum_deaths_p4_pct": 0.009043765047134222,
+   "new_cases_p1_pct": 2.220446049250313e-14,
+   "new_cases_p4_pct": 0.0,
+   "new_deaths_p1_pct": 2.220446049250313e-14,
+   "new_deaths_p4_pct": 0.0,
+   "p05_cases_p1_pct": -0.01715289683272836,
+   "p95_cases_p4_pct": 0.42274885576065735,
+   "p95_deaths_p4_pct": 0.1346513063924304
+  },
+  "A2 off": {
+   "cum_cases_p4_pct": -0.02739275335463809,
+   "cum_deaths_p4_pct": -0.0033290956281351036,
+   "new_cases_p1_pct": 2.220446049250313e-14,
+   "new_cases_p4_pct": 0.0,
+   "new_deaths_p1_pct": 2.220446049250313e-14,
+   "new_deaths_p4_pct": 0.0,
+   "p05_cases_p1_pct": 0.6484199511042066,
+   "p95_cases_p4_pct": -0.24962589076940045,
+   "p95_deaths_p4_pct": -0.2753923164729444
+  },
+  "A2 back to last round (0.07,0.09,0.06,0.06) x (60,320)": {
+   "cum_cases_p4_pct": 0.12188624402300618,
+   "cum_deaths_p4_pct": 0.12309172236582011,
+   "new_cases_p1_pct": 2.220446049250313e-14,
+   "new_cases_p4_pct": -1.1102230246251565e-14,
+   "new_deaths_p1_pct": 2.220446049250313e-14,
+   "new_deaths_p4_pct": -1.1102230246251565e-14,
+   "p05_cases_p1_pct": 0.05794373600822578,
+   "p95_cases_p4_pct": 3.7734529269803474,
+   "p95_deaths_p4_pct": 2.870007654741813
+  },
+  "A2 doubled probability": {
+   "cum_cases_p4_pct": 0.006966380023287755,
+   "cum_deaths_p4_pct": 0.0037862598488036525,
+   "new_cases_p1_pct": 2.220446049250313e-14,
+   "new_cases_p4_pct": -1.1102230246251565e-14,
+   "new_deaths_p1_pct": 2.220446049250313e-14,
+   "new_deaths_p4_pct": 0.0,
+   "p05_cases_p1_pct": -0.6791980503664918,
+   "p95_cases_p4_pct": -0.1598093621473895,
+   "p95_deaths_p4_pct": -0.38270317624604644
+  },
+  "A3 off": {
+   "cum_cases_p4_pct": 0.003381067876850885,
+   "cum_deaths_p4_pct": 0.003429874070604022,
+   "new_cases_p1_pct": 4.440892098500626e-14,
+   "new_cases_p4_pct": -1.1102230246251565e-14,
+   "new_deaths_p1_pct": 0.0,
+   "new_deaths_p4_pct": 0.0,
+   "p05_cases_p1_pct": 0.05171386640310249,
+   "p95_cases_p4_pct": -0.7242810531415511,
+   "p95_deaths_p4_pct": -0.8153244858453701
+  },
+  "A4 off": {
+   "cum_cases_p4_pct": -0.0013216312211183912,
+   "cum_deaths_p4_pct": 0.001273127426992815,
+   "new_cases_p1_pct": 2.220446049250313e-14,
+   "new_cases_p4_pct": 0.0,
+   "new_deaths_p1_pct": 2.220446049250313e-14,
+   "new_deaths_p4_pct": 2.220446049250313e-14,
+   "p05_cases_p1_pct": 0.16762034273525295,
+   "p95_cases_p4_pct": -0.20932675249230037,
+   "p95_deaths_p4_pct": -0.20068740837646537
+  },
+  "A4 back to 0.07": {
+   "cum_cases_p4_pct": -0.0008400278355580326,
+   "cum_deaths_p4_pct": 0.008709133304396488,
+   "new_cases_p1_pct": 2.220446049250313e-14,
+   "new_cases_p4_pct": 0.0,
+   "new_deaths_p1_pct": 2.220446049250313e-14,
+   "new_deaths_p4_pct": 0.0,
+   "p05_cases_p1_pct": 0.17370882955982658,
+   "p95_cases_p4_pct": 0.10280309898549334,
+   "p95_deaths_p4_pct": 0.46256631383521096
+  },
+  "A5 off": {
+   "cum_cases_p4_pct": 0.0032705665381271842,
+   "cum_deaths_p4_pct": -0.0009861285161449906,
+   "new_cases_p1_pct": 0.0,
+   "new_cases_p4_pct": 0.0,
+   "new_deaths_p1_pct": 2.220446049250313e-14,
+   "new_deaths_p4_pct": 2.220446049250313e-14,
+   "p05_cases_p1_pct": 1.148044587377428,
+   "p95_cases_p4_pct": -0.5848237707441029,
+   "p95_deaths_p4_pct": -0.7013862754135958
+  },
+  "A6 off": {
+   "cum_cases_p4_pct": -0.0022153957069726005,
+   "cum_deaths_p4_pct": 0.006898428102442011,
+   "new_cases_p1_pct": 2.220446049250313e-14,
+   "new_cases_p4_pct": 2.220446049250313e-14,
+   "new_deaths_p1_pct": 0.0,
+   "new_deaths_p4_pct": 0.0,
+   "p05_cases_p1_pct": -0.02167870388775084,
+   "p95_cases_p4_pct": 0.14842565079240533,
+   "p95_deaths_p4_pct": -0.08206444779682576
+  },
+  "A7 off": {
+   "cum_cases_p4_pct": -0.004745948601991845,
+   "cum_deaths_p4_pct": 0.010325959908019655,
+   "new_cases_p1_pct": 2.220446049250313e-14,
+   "new_cases_p4_pct": 0.0,
+   "new_deaths_p1_pct": 2.220446049250313e-14,
+   "new_deaths_p4_pct": 0.0,
+   "p05_cases_p1_pct": 0.21058898086057098,
+   "p95_cases_p4_pct": -0.02076743937554637,
+   "p95_deaths_p4_pct": -0.08768233876119691
+  },
+  "A8 off": {
+   "cum_cases_p4_pct": 0.00035786808414428606,
+   "cum_deaths_p4_pct": 0.006884475215418462,
+   "new_cases_p1_pct": 2.220446049250313e-14,
+   "new_cases_p4_pct": -1.1102230246251565e-14,
+   "new_deaths_p1_pct": 2.220446049250313e-14,
+   "new_deaths_p4_pct": 0.0,
+   "p05_cases_p1_pct": -0.030078166848768184,
+   "p95_cases_p4_pct": -6.203240916347886,
+   "p95_deaths_p4_pct": -5.190576972136429
+  },
+  "A8 back to 0.34": {
+   "cum_cases_p4_pct": -0.0006178967885128728,
+   "cum_deaths_p4_pct": 0.009195388308036456,
+   "new_cases_p1_pct": 2.220446049250313e-14,
+   "new_cases_p4_pct": 2.220446049250313e-14,
+   "new_deaths_p1_pct": 0.0,
+   "new_deaths_p4_pct": 0.0,
+   "p05_cases_p1_pct": 0.060056186193424566,
+   "p95_cases_p4_pct": -0.4207103868981932,
+   "p95_deaths_p4_pct": -0.6004948453655179
+  },
+  "A9 off": {
+   "cum_cases_p4_pct": 0.0006248692977939285,
+   "cum_deaths_p4_pct": 0.0075773814778301585,
+   "new_cases_p1_pct": 2.220446049250313e-14,
+   "new_cases_p4_pct": 2.220446049250313e-14,
+   "new_deaths_p1_pct": 0.0,
+   "new_deaths_p4_pct": -2.220446049250313e-14,
+   "p05_cases_p1_pct": 0.10628489167465727,
+   "p95_cases_p4_pct": 0.2086776835502402,
+   "p95_deaths_p4_pct": 0.2083504889316412
+  },
+  "A10 off": {
+   "cum_cases_p4_pct": -0.0066155516428634265,
+   "cum_deaths_p4_pct": 0.0015736412313449577,
+   "new_cases_p1_pct": 2.220446049250313e-14,
+   "new_cases_p4_pct": 2.220446049250313e-14,
+   "new_deaths_p1_pct": 0.0,
+   "new_deaths_p4_pct": 2.220446049250313e-14,
+   "p05_cases_p1_pct": 0.45566634532956396,
+   "p95_cases_p4_pct": 0.20296419769272322,
+   "p95_deaths_p4_pct": 0.05493392725146595
+  },
+  "A10 back to (0.30,0.30,0.15,0.10)x(0.88,1.00)": {
+   "cum_cases_p4_pct": 0.0004938391052533575,
+   "cum_deaths_p4_pct": 0.004249524465271826,
+   "new_cases_p1_pct": 2.220446049250313e-14,
+   "new_cases_p4_pct": -1.1102230246251565e-14,
+   "new_deaths_p1_pct": 2.220446049250313e-14,
+   "new_deaths_p4_pct": 0.0,
+   "p05_cases_p1_pct": -0.06870933298153137,
+   "p95_cases_p4_pct": 0.15416427117151965,
+   "p95_deaths_p4_pct": 0.20925752357814353
+  },
+  "A11 off": {
+   "cum_cases_p4_pct": 0.00011665766985746728,
+   "cum_deaths_p4_pct": 0.0034741859545439624,
+   "new_cases_p1_pct": 2.220446049250313e-14,
+   "new_cases_p4_pct": -1.1102230246251565e-14,
+   "new_deaths_p1_pct": 2.220446049250313e-14,
+   "new_deaths_p4_pct": 0.0,
+   "p05_cases_p1_pct": 0.15564791116418064,
+   "p95_cases_p4_pct": -0.06892221378462793,
+   "p95_deaths_p4_pct": -0.1277258564661321
+  }
+ },
+ "n_paths": 60000,
+ "scalars_used": {
+  "rate": 0.65,
+  "noise": 1.22,
+  "kappa": 0.25,
+  "dnoise": 1.465
+ }
+}

@@ -1,0 +1,235 @@
+{
+ "note": "context only; no CSV value depends on anything in this file",
+ "window": "cohort Mon 2026-12-21 .. Sun 2026-12-27; ALL SEVEN data days announced (SitReps N°221-N°227), so no completion rule is applied",
+ "announced": {
+  "announced_new": {
+   "cases": 398,
+   "deaths": 243
+  },
+  "cumulative_delta": {
+   "cases": 432,
+   "deaths": 260
+  }
+ },
+ "gap_between_the_two_readings": {
+  "cases": 34,
+  "deaths": 17,
+  "attributable_to_kayna_alimbongo_harmonisation": {
+   "cases": 33,
+   "deaths": 14
+  }
+ },
+ "weekly_totals_for_context": {
+  "W48": {
+   "cases": 480,
+   "deaths": 250
+  },
+  "W49": {
+   "cases": 474,
+   "deaths": 302
+  },
+  "W50": {
+   "cases": 438,
+   "deaths": 251
+  },
+  "W51": {
+   "cases": 431,
+   "deaths": 244
+  }
+ },
+ "observed_cohort_sunday_share": {
+  "cases": 0.14824120603015076,
+  "deaths": 0.10699588477366255
+ },
+ "mean_sunday_share_W48_W51": {
+  "cases": 0.14834180566576563,
+  "deaths": 0.14193160351753337
+ },
+ "conditional_weekly_delay_pmf_medians": {
+  "cases": {
+   "lag0": 0.09473972313514942,
+   "+1": 0.39774187438712477,
+   "+2": 0.24144215468434788,
+   "+3": 0.11530801677264396,
+   "+4": 0.057395600637405175,
+   ">+4": 0.0786633707291311
+  },
+  "deaths": {
+   "lag0": 0.3745932537922445,
+   "+1": 0.317489757668848,
+   "+2": 0.08997266480137511,
+   "+3": 0.058554921896843526,
+   "+4": 0.035966065950969406,
+   ">+4": 0.09423676597935443
+  }
+ },
+ "splits": {
+  "model_tilt": {
+   "cases": {
+    "deflator_S": 1.0708047275491146,
+    "cohort": 371.68308073401266,
+    "rho": -0.035,
+    "pmf_marginal_median_sum_before_renormalisation": 0.9852907403458023,
+    "in_week": 35.73884410037302,
+    "+1": 150.04091600134467,
+    "+2": 91.07967851259912,
+    "+3": 43.497860227879386,
+    "+4": 21.651450472378027,
+    "after_+4": 29.674331419438438,
+    "late_total_1_to_4": 306.2699052142012
+   },
+   "deaths": {
+    "deflator_S": 1.0512192200549855,
+    "cohort": 231.16015704820308,
+    "rho": -0.035,
+    "pmf_marginal_median_sum_before_renormalisation": 0.9708134300896349,
+    "in_week": 89.19431138052727,
+    "+1": 75.59741137609795,
+    "+2": 21.423370012105128,
+    "+3": 13.942498653289006,
+    "+4": 8.56387148750558,
+    "after_+4": 22.43869413867816,
+    "late_total_1_to_4": 119.52715152899766
+   }
+  },
+  "metric_specific_W52_vs_W51_announced": {
+   "cases": {
+    "deflator_S": 1.1731331305368562,
+    "cohort": 339.2624329157466,
+    "rho": -0.07965608481931004,
+    "pmf_marginal_median_sum_before_renormalisation": 0.9852907403458023,
+    "in_week": 32.621466586922814,
+    "+1": 136.95335848755306,
+    "+2": 83.13510870698285,
+    "+3": 39.70369019325938,
+    "+4": 19.76286827182869,
+    "after_+4": 27.085940669199797,
+    "late_total_1_to_4": 279.555025659624
+   },
+   "deaths": {
+    "deflator_S": 1.0056889765433963,
+    "cohort": 241.62539877408545,
+    "rho": -0.004106781952653359,
+    "pmf_marginal_median_sum_before_renormalisation": 0.9708134300896349,
+    "in_week": 93.23237763333826,
+    "+1": 79.01990941384094,
+    "+2": 22.393263563929235,
+    "+3": 14.573713048246491,
+    "+4": 8.951580971573152,
+    "after_+4": 23.454554143157388,
+    "late_total_1_to_4": 124.93846699758981
+   }
+  },
+  "mean_in_repo_readings": {
+   "cases": {
+    "deflator_S": 1.062637403038153,
+    "cohort": 374.5397996175279,
+    "rho": -0.03114980231721531,
+    "pmf_marginal_median_sum_before_renormalisation": 0.9852907403458023,
+    "in_week": 36.0135292719846,
+    "+1": 151.19411543456744,
+    "+2": 91.77970778753304,
+    "+3": 43.832180419318,
+    "+4": 21.817861349348235,
+    "after_+4": 29.902405354776548,
+    "late_total_1_to_4": 308.6238649907667
+   },
+   "deaths": {
+    "deflator_S": 0.9859842978644388,
+    "cohort": 246.45422906461908,
+    "rho": 0.01037396997703019,
+    "pmf_marginal_median_sum_before_renormalisation": 0.9708134300896349,
+    "in_week": 95.09560613273648,
+    "+1": 80.59910487122553,
+    "+2": 22.840787996170345,
+    "+3": 14.864965488469947,
+    "+4": 9.130476342519284,
+    "after_+4": 23.92328823349751,
+    "late_total_1_to_4": 127.4353346983851
+   }
+  },
+  "flat": {
+   "cases": {
+    "deflator_S": 1.0,
+    "cohort": 398.0,
+    "rho": 0.0,
+    "pmf_marginal_median_sum_before_renormalisation": 0.9852907403458023,
+    "in_week": 38.269323219820215,
+    "+1": 160.66452218003946,
+    "+2": 97.52855033494464,
+    "+3": 46.57771437028386,
+    "+4": 23.1844755241179,
+    "after_+4": 31.775414370793907,
+    "late_total_1_to_4": 327.95526240938585
+   },
+   "deaths": {
+    "deflator_S": 1.0,
+    "cohort": 243.0,
+    "rho": 0.0,
+    "pmf_marginal_median_sum_before_renormalisation": 0.9708134300896349,
+    "in_week": 93.76277444277939,
+    "+1": 79.46945182495757,
+    "+2": 22.520658315074517,
+    "+3": 14.656622559928154,
+    "+4": 9.002506305746746,
+    "after_+4": 23.58798655151363,
+    "late_total_1_to_4": 125.64923900570699
+   }
+  },
+  "model_tilt_on_cumulative_delta": {
+   "cases": {
+    "deflator_S": 1.0708047275491146,
+    "cohort": 403.4349017012399,
+    "rho": -0.035,
+    "pmf_marginal_median_sum_before_renormalisation": 0.9852907403458023,
+    "in_week": 38.79191118432449,
+    "+1": 162.85848168990174,
+    "+2": 98.86035456643924,
+    "+3": 47.21375783528617,
+    "+4": 23.501071869515847,
+    "after_+4": 32.209324555772376,
+    "late_total_1_to_4": 332.433665961143
+   },
+   "deaths": {
+    "deflator_S": 1.0512192200549855,
+    "cohort": 247.33185527791278,
+    "rho": -0.035,
+    "pmf_marginal_median_sum_before_renormalisation": 0.9708134300896349,
+    "in_week": 95.43424262937074,
+    "+1": 80.88611916784144,
+    "+2": 22.92212429278738,
+    "+3": 14.917899793642558,
+    "+4": 9.162990068936013,
+    "after_+4": 24.00847932533466,
+    "late_total_1_to_4": 127.88913332320739
+   }
+  }
+ },
+ "queue_cross_check": {
+  "cut_day": "2026-12-26",
+  "community_pm_confirmations_in_cohort_week": 146,
+  "bodies_swabbed_ituri_plus_north_kivu_cohort_week": 613,
+  "confirmations_per_body_swabbed": 0.23817292006525284,
+  "postponed_at_the_cut_day_by_province": {
+   "Ituri": 11,
+   "North Kivu": 76
+  },
+  "postponed_at_the_cut_day_two_provinces": 87,
+  "note": "the yield is computed on the cohort week's own numbers; the Ituri reading at the cut is the augmented one (read from the next day's 'including 11 postponed from the previous day'), the North Kivu reading is INSP's explicit end-of-day count",
+  "expected_confirmed_deaths_in_the_visible_queue": 20.721044045676997,
+  "as_share_of_the_week_s_announced_deaths": 0.08527178619620164,
+  "tshopo_deferred_alerts_26_dec_outside_this_channel": 73
+ },
+ ">plus4_order_of_magnitude_check": {
+  "deaths_pmf_beyond_plus4": 0.09423676597935443,
+  "cumulative_confirmed_deaths_at_the_cohort_sunday": 7139,
+  "epidemic_weeks_since_2026_05_14": 32.42857142857143,
+  "implied_deaths_arriving_after_four_weeks_nationally": 672.7562723266113,
+  "benchmarks": {
+   "withdrawn_29_october_ituri_exercise_deaths": 314,
+   "unattributed_ituri_deaths_still_carried": 493,
+   "kayna_alimbongo_delivery_26_december_deaths": 14,
+   "kisanga_island_community_deaths_announced_not_in_the_figures": 30
+  }
+ }
+}

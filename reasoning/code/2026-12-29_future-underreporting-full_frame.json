@@ -1,0 +1,1900 @@
+{
+ "meta": {
+  "forecast_date": "2026-12-29",
+  "information_cutoff": "2026-12-29T01:14:00Z",
+  "country": "DRC",
+  "current_week_ending": "2026-12-27",
+  "cohort_monday": "2026-12-21",
+  "cohort_days": [
+   "2026-12-21",
+   "2026-12-22",
+   "2026-12-23",
+   "2026-12-24",
+   "2026-12-25",
+   "2026-12-26",
+   "2026-12-27"
+  ],
+  "iso_week": "2026-W52",
+  "script": "reasoning/code/2026-12-29_future-underreporting-full_frame.py"
+ },
+ "series": {
+  "path": "data/processed/DRC_numerical_data_daily.csv",
+  "n_drc_rows": 219,
+  "first": "2026-05-14",
+  "last": "2026-12-27",
+  "blank_rows": [
+   "2026-10-07",
+   "2026-10-08",
+   "2026-12-26",
+   "2026-12-27"
+  ],
+  "monotone_non_decreasing": true
+ },
+ "anchor": {
+  "anchor_date": "2026-12-25",
+  "cases": 14001,
+  "deaths": 7066,
+  "offset_days_after_cohort_monday": 4
+ },
+ "revision_check": {
+  "2026-12-18": {
+   "quoted_by_2026_12_22_vintage": [
+    13566,
+    6800
+   ],
+   "now": [
+    13566,
+    6800
+   ],
+   "unchanged": true
+  },
+  "2026-12-19": {
+   "quoted_by_2026_12_22_vintage": [
+    13637,
+    6843
+   ],
+   "now": [
+    13637,
+    6843
+   ],
+   "unchanged": true,
+   "was_blank_at_previous_vintage": true,
+   "ingestion_gap_self_healed": true
+  },
+  "2026-12-12": {
+   "quoted_by_2026_12_22_vintage": [
+    13210,
+    6598
+   ],
+   "now": [
+    13210,
+    6598
+   ],
+   "unchanged": true
+  },
+  "2026-12-11": {
+   "quoted_by_2026_12_22_vintage": [
+    13158,
+    6575
+   ],
+   "now": [
+    13158,
+    6575
+   ],
+   "unchanged": true
+  },
+  "2026-12-09": {
+   "quoted_by_2026_12_22_vintage": [
+    13037,
+    6495
+   ],
+   "now": [
+    13037,
+    6495
+   ],
+   "unchanged": true
+  },
+  "2026-12-05": {
+   "quoted_by_2026_12_22_vintage": [
+    12758,
+    6332
+   ],
+   "now": [
+    12758,
+    6332
+   ],
+   "unchanged": true
+  },
+  "2026-12-04": {
+   "quoted_by_2026_12_22_vintage": [
+    12668,
+    6289
+   ],
+   "now": [
+    12668,
+    6289
+   ],
+   "unchanged": true
+  },
+  "2026-11-30": {
+   "quoted_by_2026_12_22_vintage": [
+    12426,
+    6122
+   ],
+   "now": [
+    12426,
+    6122
+   ],
+   "unchanged": true
+  },
+  "2026-11-29": {
+   "quoted_by_2026_12_22_vintage": [
+    12366,
+    6082
+   ],
+   "now": [
+    12366,
+    6082
+   ],
+   "unchanged": true
+  },
+  "2026-11-22": {
+   "quoted_by_2026_12_22_vintage": [
+    11886,
+    5832
+   ],
+   "now": [
+    11886,
+    5832
+   ],
+   "unchanged": true
+  },
+  "2026-10-31": {
+   "quoted_by_2026_12_22_vintage": [
+    10467,
+    5103
+   ],
+   "now": [
+    10467,
+    5103
+   ],
+   "unchanged": true
+  },
+  "2026-10-30": {
+   "quoted_by_2026_12_22_vintage": [
+    null,
+    5058
+   ],
+   "now": [
+    10414,
+    5058
+   ],
+   "unchanged": true
+  }
+ },
+ "daily_national_line": {
+  "2026-12-14": {
+   "sitrep": 214,
+   "new_cases": 68,
+   "day_deaths": 43,
+   "community_deaths": 26,
+   "cte_deaths": 17,
+   "stated_cum_cases": 13346,
+   "stated_cum_deaths": 6678
+  },
+  "2026-12-15": {
+   "sitrep": 215,
+   "new_cases": 46,
+   "day_deaths": 32,
+   "community_deaths": 19,
+   "cte_deaths": 13,
+   "stated_cum_cases": 13392,
+   "stated_cum_deaths": 6710
+  },
+  "2026-12-16": {
+   "sitrep": 216,
+   "new_cases": 53,
+   "day_deaths": 31,
+   "community_deaths": 20,
+   "cte_deaths": 11,
+   "stated_cum_cases": 13445,
+   "stated_cum_deaths": 6741
+  },
+  "2026-12-17": {
+   "sitrep": 217,
+   "new_cases": 48,
+   "day_deaths": 26,
+   "community_deaths": 14,
+   "cte_deaths": 12,
+   "stated_cum_cases": 13493,
+   "stated_cum_deaths": 6767
+  },
+  "2026-12-18": {
+   "sitrep": 218,
+   "new_cases": 73,
+   "day_deaths": 33,
+   "community_deaths": 22,
+   "cte_deaths": 11,
+   "stated_cum_cases": 13566,
+   "stated_cum_deaths": 6800
+  },
+  "2026-12-19": {
+   "sitrep": 219,
+   "new_cases": 71,
+   "day_deaths": 43,
+   "community_deaths": 28,
+   "cte_deaths": 15,
+   "stated_cum_cases": 13637,
+   "stated_cum_deaths": 6843
+  },
+  "2026-12-20": {
+   "sitrep": 220,
+   "new_cases": 72,
+   "day_deaths": 36,
+   "community_deaths": 26,
+   "cte_deaths": 10,
+   "stated_cum_cases": 13709,
+   "stated_cum_deaths": 6879
+  },
+  "2026-12-21": {
+   "sitrep": 221,
+   "new_cases": 50,
+   "day_deaths": 38,
+   "community_deaths": 24,
+   "cte_deaths": 14,
+   "stated_cum_cases": 13759,
+   "stated_cum_deaths": 6917
+  },
+  "2026-12-22": {
+   "sitrep": 222,
+   "new_cases": 69,
+   "day_deaths": 38,
+   "community_deaths": 26,
+   "cte_deaths": 12,
+   "stated_cum_cases": 13828,
+   "stated_cum_deaths": 6955
+  },
+  "2026-12-23": {
+   "sitrep": 223,
+   "new_cases": 47,
+   "day_deaths": 19,
+   "community_deaths": 12,
+   "cte_deaths": 7,
+   "stated_cum_cases": 13875,
+   "stated_cum_deaths": 6974
+  },
+  "2026-12-24": {
+   "sitrep": 224,
+   "new_cases": 71,
+   "day_deaths": 43,
+   "community_deaths": 28,
+   "cte_deaths": 15,
+   "stated_cum_cases": 13946,
+   "stated_cum_deaths": 7021
+  },
+  "2026-12-25": {
+   "sitrep": 225,
+   "new_cases": 55,
+   "day_deaths": 45,
+   "community_deaths": 25,
+   "cte_deaths": 20,
+   "stated_cum_cases": 14001,
+   "stated_cum_deaths": 7066
+  },
+  "2026-12-26": {
+   "sitrep": 226,
+   "new_cases": 47,
+   "day_deaths": 34,
+   "community_deaths": 14,
+   "cte_deaths": 20,
+   "stated_cum_cases": 14082,
+   "stated_cum_deaths": 7114
+  },
+  "2026-12-27": {
+   "sitrep": 227,
+   "new_cases": 59,
+   "day_deaths": 26,
+   "community_deaths": 17,
+   "cte_deaths": 9,
+   "stated_cum_cases": 14141,
+   "stated_cum_deaths": 7139
+  }
+ },
+ "cohort_narrative_complete_7_of_7": true,
+ "reconcile_series_vs_narrative": {
+  "2026-12-14": {
+   "in_series_with_counts": true,
+   "in_narrative": true,
+   "narrative_new_cases": 68,
+   "narrative_day_deaths": 43,
+   "narrative_cum_cases": 13346,
+   "narrative_cum_deaths": 6678,
+   "series_cum_cases": 13346,
+   "series_cum_deaths": 6678,
+   "series_matches_narrative_cum": true
+  },
+  "2026-12-15": {
+   "in_series_with_counts": true,
+   "in_narrative": true,
+   "narrative_new_cases": 46,
+   "narrative_day_deaths": 32,
+   "narrative_cum_cases": 13392,
+   "narrative_cum_deaths": 6710,
+   "series_cum_cases": 13392,
+   "series_cum_deaths": 6710,
+   "series_matches_narrative_cum": true
+  },
+  "2026-12-16": {
+   "in_series_with_counts": true,
+   "in_narrative": true,
+   "narrative_new_cases": 53,
+   "narrative_day_deaths": 31,
+   "narrative_cum_cases": 13445,
+   "narrative_cum_deaths": 6741,
+   "series_cum_cases": 13445,
+   "series_cum_deaths": 6741,
+   "series_matches_narrative_cum": true
+  },
+  "2026-12-17": {
+   "in_series_with_counts": true,
+   "in_narrative": true,
+   "narrative_new_cases": 48,
+   "narrative_day_deaths": 26,
+   "narrative_cum_cases": 13493,
+   "narrative_cum_deaths": 6767,
+   "series_cum_cases": 13493,
+   "series_cum_deaths": 6767,
+   "series_matches_narrative_cum": true
+  },
+  "2026-12-18": {
+   "in_series_with_counts": true,
+   "in_narrative": true,
+   "narrative_new_cases": 73,
+   "narrative_day_deaths": 33,
+   "narrative_cum_cases": 13566,
+   "narrative_cum_deaths": 6800,
+   "series_cum_cases": 13566,
+   "series_cum_deaths": 6800,
+   "series_matches_narrative_cum": true
+  },
+  "2026-12-19": {
+   "in_series_with_counts": true,
+   "in_narrative": true,
+   "narrative_new_cases": 71,
+   "narrative_day_deaths": 43,
+   "narrative_cum_cases": 13637,
+   "narrative_cum_deaths": 6843,
+   "series_cum_cases": 13637,
+   "series_cum_deaths": 6843,
+   "series_matches_narrative_cum": true
+  },
+  "2026-12-20": {
+   "in_series_with_counts": true,
+   "in_narrative": true,
+   "narrative_new_cases": 72,
+   "narrative_day_deaths": 36,
+   "narrative_cum_cases": 13709,
+   "narrative_cum_deaths": 6879,
+   "series_cum_cases": 13709,
+   "series_cum_deaths": 6879,
+   "series_matches_narrative_cum": true
+  },
+  "2026-12-21": {
+   "in_series_with_counts": true,
+   "in_narrative": true,
+   "narrative_new_cases": 50,
+   "narrative_day_deaths": 38,
+   "narrative_cum_cases": 13759,
+   "narrative_cum_deaths": 6917,
+   "series_cum_cases": 13759,
+   "series_cum_deaths": 6917,
+   "series_matches_narrative_cum": true
+  },
+  "2026-12-22": {
+   "in_series_with_counts": true,
+   "in_narrative": true,
+   "narrative_new_cases": 69,
+   "narrative_day_deaths": 38,
+   "narrative_cum_cases": 13828,
+   "narrative_cum_deaths": 6955,
+   "series_cum_cases": 13828,
+   "series_cum_deaths": 6955,
+   "series_matches_narrative_cum": true
+  },
+  "2026-12-23": {
+   "in_series_with_counts": true,
+   "in_narrative": true,
+   "narrative_new_cases": 47,
+   "narrative_day_deaths": 19,
+   "narrative_cum_cases": 13875,
+   "narrative_cum_deaths": 6974,
+   "series_cum_cases": 13875,
+   "series_cum_deaths": 6974,
+   "series_matches_narrative_cum": true
+  },
+  "2026-12-24": {
+   "in_series_with_counts": true,
+   "in_narrative": true,
+   "narrative_new_cases": 71,
+   "narrative_day_deaths": 43,
+   "narrative_cum_cases": 13946,
+   "narrative_cum_deaths": 7021,
+   "series_cum_cases": 13946,
+   "series_cum_deaths": 7021,
+   "series_matches_narrative_cum": true
+  },
+  "2026-12-25": {
+   "in_series_with_counts": true,
+   "in_narrative": true,
+   "narrative_new_cases": 55,
+   "narrative_day_deaths": 45,
+   "narrative_cum_cases": 14001,
+   "narrative_cum_deaths": 7066,
+   "series_cum_cases": 14001,
+   "series_cum_deaths": 7066,
+   "series_matches_narrative_cum": true
+  },
+  "2026-12-26": {
+   "in_series_with_counts": false,
+   "in_narrative": true,
+   "narrative_new_cases": 47,
+   "narrative_day_deaths": 34,
+   "narrative_cum_cases": 14082,
+   "narrative_cum_deaths": 7114
+  },
+  "2026-12-27": {
+   "in_series_with_counts": false,
+   "in_narrative": true,
+   "narrative_new_cases": 59,
+   "narrative_day_deaths": 26,
+   "narrative_cum_cases": 14141,
+   "narrative_cum_deaths": 7139
+  }
+ },
+ "batch_screen_silent_restatements": {
+  "rule": "gap(D) = stated cumulative(D) - stated cumulative(D-1) - stated new of the day; a non-zero gap is mass entering the national total OUTSIDE the announced daily line",
+  "consecutive_day_pairs_available": 46,
+  "window": [
+   "2026-11-05",
+   "2026-12-27"
+  ],
+  "nonzero_days": {
+   "2026-12-13": {
+    "gap_cases": 1,
+    "gap_deaths": 1
+   },
+   "2026-12-24": {
+    "gap_cases": 0,
+    "gap_deaths": 4
+   },
+   "2026-12-26": {
+    "gap_cases": 34,
+    "gap_deaths": 14
+   },
+   "2026-12-27": {
+    "gap_cases": 0,
+    "gap_deaths": -1
+   }
+  },
+  "total_gap_cases": 35,
+  "total_gap_deaths": 18,
+  "cohort_week_gap_cases": 34,
+  "cohort_week_gap_deaths": 17,
+  "implied_batch_cases_per_week": 5.326086956521739,
+  "implied_batch_deaths_per_week": 2.739130434782609
+ },
+ "weeks": {
+  "W48": {
+   "days": [
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29"
+   ],
+   "cases": 480,
+   "deaths": 250,
+   "source": "series cumulative delta",
+   "cases_announced_new": 480,
+   "deaths_announced_new": 250,
+   "community_deaths": 157,
+   "cte_deaths": 93
+  },
+  "W49": {
+   "days": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06"
+   ],
+   "cases": 474,
+   "deaths": 302,
+   "source": "series cumulative delta",
+   "cases_announced_new": 474,
+   "deaths_announced_new": 302,
+   "community_deaths": 194,
+   "cte_deaths": 108
+  },
+  "W50": {
+   "days": [
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13"
+   ],
+   "cases": 438,
+   "deaths": 251,
+   "source": "series cumulative delta",
+   "cases_announced_new": 437,
+   "deaths_announced_new": 250,
+   "community_deaths": 150,
+   "cte_deaths": 100
+  },
+  "W51": {
+   "days": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "cases": 431,
+   "deaths": 244,
+   "source": "series cumulative delta",
+   "cases_announced_new": 431,
+   "deaths_announced_new": 244,
+   "community_deaths": 155,
+   "cte_deaths": 89
+  },
+  "W52_cohort": {
+   "days": [
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "cases_announced_new": 398,
+   "deaths_announced_new": 243,
+   "community_deaths": 146,
+   "cte_deaths": 97,
+   "source": "INSP national daily line (spread summary)",
+   "cases_cumulative_delta": 432,
+   "deaths_cumulative_delta": 260,
+   "mon_sat_cases": 339,
+   "mon_sat_deaths": 217
+  }
+ },
+ "sunday_share": {
+  "W48": {
+   "cases": 0.1,
+   "deaths": 0.104
+  },
+  "W49": {
+   "cases": 0.1729957805907173,
+   "deaths": 0.17218543046357615
+  },
+  "W50": {
+   "cases": 0.15331807780320367,
+   "deaths": 0.144
+  },
+  "W51": {
+   "cases": 0.16705336426914152,
+   "deaths": 0.14754098360655737
+  },
+  "W52_cohort_observed": {
+   "cases": 0.14824120603015076,
+   "deaths": 0.10699588477366255
+  },
+  "mean_W48_W51": {
+   "cases": 0.14834180566576563,
+   "deaths": 0.14193160351753337
+  }
+ },
+ "backlog_dump_screen": {
+  "cases": {
+   "n": 142,
+   "mean": 70.45774647887323,
+   "sd": 16.12304065590809,
+   "threshold_mean_plus_2sd": 102.70382779068942,
+   "cohort_day_values_from_narrative": {
+    "2026-12-21": 50,
+    "2026-12-22": 69,
+    "2026-12-23": 47,
+    "2026-12-24": 71,
+    "2026-12-25": 55,
+    "2026-12-26": 47,
+    "2026-12-27": 59
+   },
+   "cohort_max": 71,
+   "any_cohort_day_flagged": false,
+   "flagged_since_2026_12_01": []
+  },
+  "deaths": {
+   "n": 142,
+   "mean": 37.063380281690144,
+   "sd": 9.244880417063726,
+   "threshold_mean_plus_2sd": 55.553141115817596,
+   "cohort_day_values_from_narrative": {
+    "2026-12-21": 38,
+    "2026-12-22": 38,
+    "2026-12-23": 19,
+    "2026-12-24": 43,
+    "2026-12-25": 45,
+    "2026-12-26": 34,
+    "2026-12-27": 26
+   },
+   "cohort_max": 45,
+   "any_cohort_day_flagged": false,
+   "flagged_since_2026_12_01": []
+  }
+ },
+ "insp_publication_lag": {
+  "source": "data/spread-summaries/spread_summary.json -> report_history (INSP entries)",
+  "window": "data days from 2026-09-20",
+  "n_data_days": 96,
+  "n_with_lag_1": 94,
+  "exceptions": {
+   "2026-10-01": 2,
+   "2026-10-11": 2
+  },
+  "last_data_day_in_corpus": "2026-12-27",
+  "last_data_day_published": "2026-12-28",
+  "corpus_boundary_equals_week_end": true,
+  "corpus_extends_past_publication_cut_by_data_days": 1
+ },
+ "publication_convention_pharma": {
+  "source": "data/pharma-summaries/pharma_summary.json - the publication-date wording only; nothing else in that file is read or used (safety boundary)",
+  "fragment": "'INSP reported for D (reported D+1)'",
+  "counts_by_cohort_day": {
+   "2026-12-21": 7,
+   "2026-12-22": 6,
+   "2026-12-23": 9,
+   "2026-12-24": 6,
+   "2026-12-25": 4,
+   "2026-12-26": 12,
+   "2026-12-27": 6
+  },
+  "days_confirmed": 7,
+  "days_total": 7
+ },
+ "cut": {
+  "publication_reading_offset_days": 5,
+  "publication_reading_data_day": "2026-12-26",
+  "series_reading_offset_days": 4,
+  "series_reading_data_day": "2026-12-25",
+  "dataday_reading_offset_days": 6,
+  "dataday_reading_data_day": "2026-12-27",
+  "dataday_reading_row_observed_in_narrative": true,
+  "dataday_reading_published_after_week_end": true,
+  "series_blank_cohort_days": [
+   "2026-12-26",
+   "2026-12-27"
+  ],
+  "note": "publication reading = everything INSP published on or before current_week_ending (data day Sat 2026-12-26, published Sun 2026-12-27, stated verbatim in the corpus); series reading = the processed CSV's last valued row (Fri 2026-12-25); data-day reading = 'as of' data day Sun 2026-12-27, whose report exists in the corpus but was published Mon 2026-12-28, after the week ended"
+ },
+ "provincial_testing": {
+  "prev_week_mon_sat": {
+   "days_both_published": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19"
+   ],
+   "n_days_both": 6,
+   "province_days_published": 12,
+   "province_days_possible": 12,
+   "per_day_received_two_province": {
+    "2026-12-14": 505,
+    "2026-12-15": 477,
+    "2026-12-16": 612,
+    "2026-12-17": 519,
+    "2026-12-18": 728,
+    "2026-12-19": 542
+   },
+   "received_total": 3383,
+   "received_per_day": 563.8333333333334,
+   "pooled_positivity_proxy_pct": 10.611882944132427,
+   "pending_pct_by_day": {
+    "2026-12-14": {
+     "North Kivu": 11.92,
+     "Ituri": 0.0
+    },
+    "2026-12-15": {
+     "North Kivu": 0.36,
+     "Ituri": 21.18
+    },
+    "2026-12-16": {
+     "North Kivu": 2.08,
+     "Ituri": 0.0
+    },
+    "2026-12-17": {
+     "North Kivu": 0.0,
+     "Ituri": 0.0
+    },
+    "2026-12-18": {
+     "North Kivu": 5.84,
+     "Ituri": 0.0
+    },
+    "2026-12-19": {
+     "North Kivu": 6.11,
+     "Ituri": 0.0
+    }
+   },
+   "pooled": {
+    "by_province": {
+     "North Kivu": {
+      "received": 1966,
+      "analysed": 1880,
+      "pending_pct": 4.374364191251272
+     },
+     "Ituri": {
+      "received": 1417,
+      "analysed": 1374,
+      "pending_pct": 3.0345800988002822
+     }
+    },
+    "received": 3383,
+    "analysed": 3254,
+    "pending_pct": 3.8131835648832397
+   }
+  },
+  "cohort_mon_sat": {
+   "days_both_published": [
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24"
+   ],
+   "n_days_both": 4,
+   "province_days_published": 10,
+   "province_days_possible": 12,
+   "per_day_received_two_province": {
+    "2026-12-21": 490,
+    "2026-12-22": 504,
+    "2026-12-23": 551,
+    "2026-12-24": 564
+   },
+   "received_total": 2109,
+   "received_per_day": 527.25,
+   "pooled_positivity_proxy_pct": 11.2375533428165,
+   "pending_pct_by_day": {
+    "2026-12-21": {
+     "North Kivu": 0.0,
+     "Ituri": 0.0
+    },
+    "2026-12-22": {
+     "North Kivu": 0.0,
+     "Ituri": 0.0
+    },
+    "2026-12-23": {
+     "North Kivu": 7.76,
+     "Ituri": 0.0
+    },
+    "2026-12-24": {
+     "North Kivu": 15.32,
+     "Ituri": 0.0
+    },
+    "2026-12-25": {
+     "North Kivu": 0.69
+    },
+    "2026-12-26": {
+     "North Kivu": 2.95
+    }
+   },
+   "pooled": {
+    "by_province": {
+     "North Kivu": {
+      "received": 1803,
+      "analysed": 1711,
+      "pending_pct": 5.102606766500277
+     },
+     "Ituri": {
+      "received": 832,
+      "analysed": 832,
+      "pending_pct": 0.0
+     }
+    },
+    "received": 2635,
+    "analysed": 2543,
+    "pending_pct": 3.49146110056926
+   }
+  },
+  "matched_weekdays": {
+   "cohort": {
+    "days": [
+     "2026-12-21",
+     "2026-12-22",
+     "2026-12-23",
+     "2026-12-24"
+    ],
+    "received_total": 2109,
+    "received_per_day": 527.25,
+    "positivity_proxy_pct": 11.2375533428165
+   },
+   "prev": {
+    "days": [
+     "2026-12-14",
+     "2026-12-15",
+     "2026-12-16",
+     "2026-12-17"
+    ],
+    "received_total": 2113,
+    "received_per_day": 528.25,
+    "positivity_proxy_pct": 10.175106483672504
+   }
+  },
+  "matched_change": {
+   "pct_change_received_per_day": -0.18930430667297715,
+   "positivity_change_pt": 1.0624468591439964
+  },
+  "pending_at_cut_day_pct": {
+   "cohort_cut_day": "2026-12-26",
+   "north_kivu": 2.95,
+   "ituri_published": false,
+   "prev_week_cut_day": "2026-12-19",
+   "prev_pooled_at_cut_pct": 3.51
+  },
+  "day6_beyond_cut_north_kivu_pending_pct": 12.61
+ },
+ "burial_queue": {
+  "ituri_augmented": {
+   "prev": {
+    "rows": [
+     {
+      "province": "Ituri",
+      "day": "2026-12-14",
+      "postponed": 2,
+      "swabbed": 38,
+      "strict": false,
+      "depth_days": 0.05263157894736842
+     },
+     {
+      "province": "Ituri",
+      "day": "2026-12-15",
+      "postponed": 7,
+      "swabbed": 62,
+      "strict": true,
+      "depth_days": 0.11290322580645161
+     },
+     {
+      "province": "Ituri",
+      "day": "2026-12-16",
+      "postponed": 13,
+      "swabbed": 69,
+      "strict": true,
+      "depth_days": 0.18840579710144928
+     },
+     {
+      "province": "Ituri",
+      "day": "2026-12-17",
+      "postponed": 13,
+      "swabbed": 68,
+      "strict": true,
+      "depth_days": 0.19117647058823528
+     },
+     {
+      "province": "Ituri",
+      "day": "2026-12-18",
+      "postponed": 10,
+      "swabbed": 63,
+      "strict": false,
+      "depth_days": 0.15873015873015872
+     },
+     {
+      "province": "Ituri",
+      "day": "2026-12-19",
+      "postponed": 9,
+      "swabbed": 62,
+      "strict": true,
+      "depth_days": 0.14516129032258066
+     }
+    ],
+    "n_rows": 6,
+    "postponed_total": 54,
+    "swabbed_total": 362,
+    "ratio_of_sums_days": 0.14917127071823205
+   },
+   "cohort": {
+    "rows": [
+     {
+      "province": "Ituri",
+      "day": "2026-12-21",
+      "postponed": 12,
+      "swabbed": 42,
+      "strict": true,
+      "depth_days": 0.2857142857142857
+     },
+     {
+      "province": "Ituri",
+      "day": "2026-12-22",
+      "postponed": 7,
+      "swabbed": 58,
+      "strict": true,
+      "depth_days": 0.1206896551724138
+     },
+     {
+      "province": "Ituri",
+      "day": "2026-12-23",
+      "postponed": 7,
+      "swabbed": 43,
+      "strict": true,
+      "depth_days": 0.16279069767441862
+     },
+     {
+      "province": "Ituri",
+      "day": "2026-12-24",
+      "postponed": 13,
+      "swabbed": 49,
+      "strict": true,
+      "depth_days": 0.2653061224489796
+     },
+     {
+      "province": "Ituri",
+      "day": "2026-12-25",
+      "postponed": 9,
+      "swabbed": 42,
+      "strict": true,
+      "depth_days": 0.21428571428571427
+     },
+     {
+      "province": "Ituri",
+      "day": "2026-12-26",
+      "postponed": 11,
+      "swabbed": 58,
+      "strict": false,
+      "depth_days": 0.1896551724137931
+     }
+    ],
+    "n_rows": 6,
+    "postponed_total": 59,
+    "swabbed_total": 292,
+    "ratio_of_sums_days": 0.20205479452054795
+   },
+   "change_days": 0.052883523802315896
+  },
+  "north_kivu_augmented": {
+   "prev": {
+    "rows": [
+     {
+      "province": "North Kivu",
+      "day": "2026-12-16",
+      "postponed": 96,
+      "swabbed": 78,
+      "strict": true,
+      "depth_days": 1.2307692307692308
+     },
+     {
+      "province": "North Kivu",
+      "day": "2026-12-17",
+      "postponed": 110,
+      "swabbed": 75,
+      "strict": true,
+      "depth_days": 1.4666666666666666
+     },
+     {
+      "province": "North Kivu",
+      "day": "2026-12-18",
+      "postponed": 108,
+      "swabbed": 78,
+      "strict": false,
+      "depth_days": 1.3846153846153846
+     },
+     {
+      "province": "North Kivu",
+      "day": "2026-12-19",
+      "postponed": 101,
+      "swabbed": 65,
+      "strict": true,
+      "depth_days": 1.5538461538461539
+     }
+    ],
+    "n_rows": 4,
+    "postponed_total": 415,
+    "swabbed_total": 296,
+    "ratio_of_sums_days": 1.402027027027027
+   },
+   "cohort": {
+    "rows": [
+     {
+      "province": "North Kivu",
+      "day": "2026-12-22",
+      "postponed": 98,
+      "swabbed": 95,
+      "strict": true,
+      "depth_days": 1.0315789473684212
+     },
+     {
+      "province": "North Kivu",
+      "day": "2026-12-23",
+      "postponed": 46,
+      "swabbed": 88,
+      "strict": true,
+      "depth_days": 0.5227272727272727
+     },
+     {
+      "province": "North Kivu",
+      "day": "2026-12-25",
+      "postponed": 77,
+      "swabbed": 73,
+      "strict": true,
+      "depth_days": 1.0547945205479452
+     },
+     {
+      "province": "North Kivu",
+      "day": "2026-12-26",
+      "postponed": 76,
+      "swabbed": 65,
+      "strict": true,
+      "depth_days": 1.1692307692307693
+     }
+    ],
+    "n_rows": 4,
+    "postponed_total": 297,
+    "swabbed_total": 321,
+    "ratio_of_sums_days": 0.9252336448598131
+   },
+   "change_days": -0.4767933821672139
+  },
+  "two_province_augmented": {
+   "prev": {
+    "rows": [
+     {
+      "province": "Ituri",
+      "day": "2026-12-14",
+      "postponed": 2,
+      "swabbed": 38,
+      "strict": false,
+      "depth_days": 0.05263157894736842
+     },
+     {
+      "province": "Ituri",
+      "day": "2026-12-15",
+      "postponed": 7,
+      "swabbed": 62,
+      "strict": true,
+      "depth_days": 0.11290322580645161
+     },
+     {
+      "province": "Ituri",
+      "day": "2026-12-16",
+      "postponed": 13,
+      "swabbed": 69,
+      "strict": true,
+      "depth_days": 0.18840579710144928
+     },
+     {
+      "province": "Ituri",
+      "day": "2026-12-17",
+      "postponed": 13,
+      "swabbed": 68,
+      "strict": true,
+      "depth_days": 0.19117647058823528
+     },
+     {
+      "province": "Ituri",
+      "day": "2026-12-18",
+      "postponed": 10,
+      "swabbed": 63,
+      "strict": false,
+      "depth_days": 0.15873015873015872
+     },
+     {
+      "province": "Ituri",
+      "day": "2026-12-19",
+      "postponed": 9,
+      "swabbed": 62,
+      "strict": true,
+      "depth_days": 0.14516129032258066
+     },
+     {
+      "province": "North Kivu",
+      "day": "2026-12-16",
+      "postponed": 96,
+      "swabbed": 78,
+      "strict": true,
+      "depth_days": 1.2307692307692308
+     },
+     {
+      "province": "North Kivu",
+      "day": "2026-12-17",
+      "postponed": 110,
+      "swabbed": 75,
+      "strict": true,
+      "depth_days": 1.4666666666666666
+     },
+     {
+      "province": "North Kivu",
+      "day": "2026-12-18",
+      "postponed": 108,
+      "swabbed": 78,
+      "strict": false,
+      "depth_days": 1.3846153846153846
+     },
+     {
+      "province": "North Kivu",
+      "day": "2026-12-19",
+      "postponed": 101,
+      "swabbed": 65,
+      "strict": true,
+      "depth_days": 1.5538461538461539
+     }
+    ],
+    "n_rows": 10,
+    "postponed_total": 469,
+    "swabbed_total": 658,
+    "ratio_of_sums_days": 0.7127659574468085
+   },
+   "cohort": {
+    "rows": [
+     {
+      "province": "Ituri",
+      "day": "2026-12-21",
+      "postponed": 12,
+      "swabbed": 42,
+      "strict": true,
+      "depth_days": 0.2857142857142857
+     },
+     {
+      "province": "Ituri",
+      "day": "2026-12-22",
+      "postponed": 7,
+      "swabbed": 58,
+      "strict": true,
+      "depth_days": 0.1206896551724138
+     },
+     {
+      "province": "Ituri",
+      "day": "2026-12-23",
+      "postponed": 7,
+      "swabbed": 43,
+      "strict": true,
+      "depth_days": 0.16279069767441862
+     },
+     {
+      "province": "Ituri",
+      "day": "2026-12-24",
+      "postponed": 13,
+      "swabbed": 49,
+      "strict": true,
+      "depth_days": 0.2653061224489796
+     },
+     {
+      "province": "Ituri",
+      "day": "2026-12-25",
+      "postponed": 9,
+      "swabbed": 42,
+      "strict": true,
+      "depth_days": 0.21428571428571427
+     },
+     {
+      "province": "Ituri",
+      "day": "2026-12-26",
+      "postponed": 11,
+      "swabbed": 58,
+      "strict": false,
+      "depth_days": 0.1896551724137931
+     },
+     {
+      "province": "North Kivu",
+      "day": "2026-12-22",
+      "postponed": 98,
+      "swabbed": 95,
+      "strict": true,
+      "depth_days": 1.0315789473684212
+     },
+     {
+      "province": "North Kivu",
+      "day": "2026-12-23",
+      "postponed": 46,
+      "swabbed": 88,
+      "strict": true,
+      "depth_days": 0.5227272727272727
+     },
+     {
+      "province": "North Kivu",
+      "day": "2026-12-25",
+      "postponed": 77,
+      "swabbed": 73,
+      "strict": true,
+      "depth_days": 1.0547945205479452
+     },
+     {
+      "province": "North Kivu",
+      "day": "2026-12-26",
+      "postponed": 76,
+      "swabbed": 65,
+      "strict": true,
+      "depth_days": 1.1692307692307693
+     }
+    ],
+    "n_rows": 10,
+    "postponed_total": 356,
+    "swabbed_total": 613,
+    "ratio_of_sums_days": 0.5807504078303426
+   },
+   "change_days": -0.1320155496164659
+  },
+  "two_province_strict": {
+   "prev": {
+    "rows": [
+     {
+      "province": "Ituri",
+      "day": "2026-12-15",
+      "postponed": 7,
+      "swabbed": 62,
+      "strict": true,
+      "depth_days": 0.11290322580645161
+     },
+     {
+      "province": "Ituri",
+      "day": "2026-12-16",
+      "postponed": 13,
+      "swabbed": 69,
+      "strict": true,
+      "depth_days": 0.18840579710144928
+     },
+     {
+      "province": "Ituri",
+      "day": "2026-12-17",
+      "postponed": 13,
+      "swabbed": 68,
+      "strict": true,
+      "depth_days": 0.19117647058823528
+     },
+     {
+      "province": "Ituri",
+      "day": "2026-12-19",
+      "postponed": 9,
+      "swabbed": 62,
+      "strict": true,
+      "depth_days": 0.14516129032258066
+     },
+     {
+      "province": "North Kivu",
+      "day": "2026-12-16",
+      "postponed": 96,
+      "swabbed": 78,
+      "strict": true,
+      "depth_days": 1.2307692307692308
+     },
+     {
+      "province": "North Kivu",
+      "day": "2026-12-17",
+      "postponed": 110,
+      "swabbed": 75,
+      "strict": true,
+      "depth_days": 1.4666666666666666
+     },
+     {
+      "province": "North Kivu",
+      "day": "2026-12-19",
+      "postponed": 101,
+      "swabbed": 65,
+      "strict": true,
+      "depth_days": 1.5538461538461539
+     }
+    ],
+    "n_rows": 7,
+    "postponed_total": 349,
+    "swabbed_total": 479,
+    "ratio_of_sums_days": 0.7286012526096033
+   },
+   "cohort": {
+    "rows": [
+     {
+      "province": "Ituri",
+      "day": "2026-12-21",
+      "postponed": 12,
+      "swabbed": 42,
+      "strict": true,
+      "depth_days": 0.2857142857142857
+     },
+     {
+      "province": "Ituri",
+      "day": "2026-12-22",
+      "postponed": 7,
+      "swabbed": 58,
+      "strict": true,
+      "depth_days": 0.1206896551724138
+     },
+     {
+      "province": "Ituri",
+      "day": "2026-12-23",
+      "postponed": 7,
+      "swabbed": 43,
+      "strict": true,
+      "depth_days": 0.16279069767441862
+     },
+     {
+      "province": "Ituri",
+      "day": "2026-12-24",
+      "postponed": 13,
+      "swabbed": 49,
+      "strict": true,
+      "depth_days": 0.2653061224489796
+     },
+     {
+      "province": "Ituri",
+      "day": "2026-12-25",
+      "postponed": 9,
+      "swabbed": 42,
+      "strict": true,
+      "depth_days": 0.21428571428571427
+     },
+     {
+      "province": "North Kivu",
+      "day": "2026-12-22",
+      "postponed": 98,
+      "swabbed": 95,
+      "strict": true,
+      "depth_days": 1.0315789473684212
+     },
+     {
+      "province": "North Kivu",
+      "day": "2026-12-23",
+      "postponed": 46,
+      "swabbed": 88,
+      "strict": true,
+      "depth_days": 0.5227272727272727
+     },
+     {
+      "province": "North Kivu",
+      "day": "2026-12-25",
+      "postponed": 77,
+      "swabbed": 73,
+      "strict": true,
+      "depth_days": 1.0547945205479452
+     },
+     {
+      "province": "North Kivu",
+      "day": "2026-12-26",
+      "postponed": 76,
+      "swabbed": 65,
+      "strict": true,
+      "depth_days": 1.1692307692307693
+     }
+    ],
+    "n_rows": 9,
+    "postponed_total": 345,
+    "swabbed_total": 555,
+    "ratio_of_sums_days": 0.6216216216216216
+   },
+   "change_days": -0.10697963098798169
+  },
+  "three_readings_of_the_week_over_week_change_days": {
+   "ituri_only_augmented_both_weeks": 0.052883523802315896,
+   "two_province_strict_both_weeks": -0.10697963098798169,
+   "two_province_augmented_both_weeks": -0.1320155496164659
+  },
+  "median_reading_days": -0.10697963098798169,
+  "rule": "the MEDIAN of the three defensible like-for-like readings is applied as an ABSOLUTE move to death_to_pm_result_median, exactly as the 2026-12-08, 2026-12-15 and 2026-12-22 vintages applied it",
+  "two_province_cohort_excl_deepest_row": {
+   "dropped": {
+    "province": "North Kivu",
+    "day": "2026-12-26",
+    "postponed": 76,
+    "swabbed": 65,
+    "strict": true,
+    "depth_days": 1.1692307692307693
+   },
+   "ratio_of_sums_days": 0.5109489051094891,
+   "change_days": -0.2018170523373194
+  }
+ },
+ "swab_throughput": {
+  "prev_W51": {
+   "Ituri": {
+    "days": 6,
+    "total": 362,
+    "per_day": 60.333333333333336
+   },
+   "North Kivu": {
+    "days": 4,
+    "total": 296,
+    "per_day": 74.0
+   }
+  },
+  "cohort_W52": {
+   "Ituri": {
+    "days": 6,
+    "total": 292,
+    "per_day": 48.666666666666664
+   },
+   "North Kivu": {
+    "days": 4,
+    "total": 321,
+    "per_day": 80.25
+   }
+  },
+  "pct_change_per_day": {
+   "Ituri": -19.33701657458564,
+   "North Kivu": 8.445945945945944
+  }
+ },
+ "composition": {
+  "cohort_complete": {
+   "days": [
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "cases": 398,
+   "day_deaths": 243,
+   "community_deaths": 146,
+   "cte_deaths": 97,
+   "split_closes": true,
+   "w_pm": 0.36683417085427134,
+   "w_cte": 0.3991769547325103
+  },
+  "W48_complete": {
+   "days": [
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29"
+   ],
+   "cases": 480,
+   "day_deaths": 250,
+   "community_deaths": 157,
+   "cte_deaths": 93,
+   "split_closes": true,
+   "w_pm": 0.32708333333333334,
+   "w_cte": 0.372
+  },
+  "W49_complete": {
+   "days": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06"
+   ],
+   "cases": 474,
+   "day_deaths": 302,
+   "community_deaths": 194,
+   "cte_deaths": 108,
+   "split_closes": true,
+   "w_pm": 0.4092827004219409,
+   "w_cte": 0.3576158940397351
+  },
+  "W50_complete": {
+   "days": [
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13"
+   ],
+   "cases": 437,
+   "day_deaths": 250,
+   "community_deaths": 150,
+   "cte_deaths": 100,
+   "split_closes": true,
+   "w_pm": 0.34324942791762014,
+   "w_cte": 0.4
+  },
+  "W51_complete": {
+   "days": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "cases": 431,
+   "day_deaths": 244,
+   "community_deaths": 155,
+   "cte_deaths": 89,
+   "split_closes": true,
+   "w_pm": 0.35962877030162416,
+   "w_cte": 0.36475409836065575
+  },
+  "split_closes_by_cohort_day": {
+   "2026-12-21": true,
+   "2026-12-22": true,
+   "2026-12-23": true,
+   "2026-12-24": true,
+   "2026-12-25": true,
+   "2026-12-26": true,
+   "2026-12-27": true
+  },
+  "derivation": {
+   "rule": "the cohort week is observed on all SEVEN data days, so NO partial-window correction is applied this vintage (it was needed in every previous vintage); the cohort-complete reading is blended 70/30 with the two-week pool",
+   "cohort_complete": {
+    "w_pm": 0.36683417085427134,
+    "w_cte": 0.3991769547325103
+   },
+   "pooled_cohort_plus_W51_complete": {
+    "w_pm": 0.36308805790108567,
+    "w_cte": 0.38193018480492813
+   },
+   "weights": [
+    0.7,
+    0.3
+   ],
+   "implied_w_pm_mean": 0.3657103369683156,
+   "implied_w_cte_mean": 0.3940029237542356
+  },
+  "daily_cohort_w_pm": {
+   "2026-12-21": 0.48,
+   "2026-12-22": 0.37681159420289856,
+   "2026-12-23": 0.2553191489361702,
+   "2026-12-24": 0.39436619718309857,
+   "2026-12-25": 0.45454545454545453,
+   "2026-12-26": 0.2978723404255319,
+   "2026-12-27": 0.288135593220339
+  },
+  "daily_cohort_w_cte": {
+   "2026-12-21": 0.3684210526315789,
+   "2026-12-22": 0.3157894736842105,
+   "2026-12-23": 0.3684210526315789,
+   "2026-12-24": 0.3488372093023256,
+   "2026-12-25": 0.4444444444444444,
+   "2026-12-26": 0.5882352941176471,
+   "2026-12-27": 0.34615384615384615
+  },
+  "expost_test_of_2026_12_22_partial_window_correction": {
+   "applied_w_pm": 0.0037,
+   "applied_w_cte": -0.0069,
+   "realised_w_pm_on_W51": 0.0002972939785043649,
+   "realised_w_cte_on_W51": -0.015053593947036537
+  }
+ },
+ "occurrence_tilt": {
+  "W52_vs_W51_announced_new_cases": -0.011379440688472863,
+  "W52_vs_W51_announced_new_deaths": -0.0005866831360933371,
+  "W52_vs_W51_cumulative_delta_cases": 0.00033107116290892604,
+  "W52_vs_W51_cumulative_delta_deaths": 0.00907334367461799,
+  "W51_vs_W50_complete_cases": -0.002301545753242624,
+  "W51_vs_W50_complete_deaths": -0.0040406734055117135,
+  "mean_cases_three_readings": -0.004449971759602187,
+  "mean_deaths_three_readings": 0.0014819957110043128,
+  "mean_deaths_excluding_harmonisation_contaminated_reading": -0.0023136782708025254,
+  "mean_of_six_readings": -0.001483988024298937,
+  "epiforecasts": {
+   "source": "data/web_research/flexible_summary.json record 29 (epiforecasts BVDOutbreakSize, development build retrieved 2026-12-29, page last updated 2026-12-22, data as of 2026-12-18); https://epiforecasts.io/BVDOutbreakSize/dev/estimates/summary",
+   "latest_growth_30pct": [
+    -0.011,
+    0.001
+   ],
+   "latest_growth_90pct": [
+    -0.031,
+    0.022
+   ],
+   "midpoint_30pct": -0.005,
+   "data_as_of": "2026-12-18",
+   "cases_at_cutoff": 13566,
+   "reproduces_series_at_2026_12_18": true
+  }
+ },
+ "contact_follow_up": {
+  "by_day": {
+   "2026-12-21": {
+    "rate_pct": 78.6,
+    "denominator": 30712,
+    "scope": "full"
+   },
+   "2026-12-22": {
+    "rate_pct": 80.9,
+    "denominator": 26443,
+    "scope": "reduced: six Ituri health zones and Bunia absent"
+   },
+   "2026-12-23": {
+    "rate_pct": 78.9,
+    "denominator": 31038,
+    "scope": "full"
+   },
+   "2026-12-24": {
+    "rate_pct": 80.2,
+    "denominator": 26150,
+    "scope": "full scope but the denominator fell 15.7% in a day"
+   },
+   "2026-12-25": {
+    "rate_pct": 84.5,
+    "denominator": 7698,
+    "scope": "EXCLUDES North Kivu - not comparable"
+   },
+   "2026-12-26": {
+    "rate_pct": 80.0,
+    "denominator": 24106,
+    "scope": "EXCLUDES Haut-Uele"
+   },
+   "2026-12-27": {
+    "rate_pct": 71.2,
+    "denominator": 23018,
+    "scope": "full; North Kivu 65.4%"
+   }
+  },
+  "comparable_scope_cohort_days": [
+   "2026-12-21",
+   "2026-12-22",
+   "2026-12-23",
+   "2026-12-24",
+   "2026-12-26"
+  ],
+  "mean_rate_comparable_cohort_days": 79.72,
+  "mean_denominator_comparable_cohort_days": 27689.8,
+  "prev_week_mean_rate_from_2026_12_22_frame": 75.6,
+  "prev_week_mean_denominator_from_2026_12_22_frame": 28207.0,
+  "two_weeks_ago_mean_rate": 81.9,
+  "sunday_collapse": {
+   "day": "2026-12-27",
+   "national_pct": 71.2,
+   "north_kivu_pct": 65.4
+  },
+  "rate_change_pt": 4.1200000000000045,
+  "denominator_pct_change": -1.8335874073811542
+ },
+ "alert_table": {
+  "by_day": {
+   "2026-12-21": {
+    "alerts": 5649,
+    "validated": 493,
+    "investigated": 358,
+    "transferred": 221,
+    "provinces_transmitting": 7,
+    "investigated_pct": 72.61663286004057,
+    "transferred_pct_of_investigated": 61.73184357541899
+   },
+   "2026-12-22": {
+    "alerts": 5665,
+    "validated": 462,
+    "investigated": 393,
+    "transferred": 259,
+    "provinces_transmitting": 7,
+    "investigated_pct": 85.06493506493507,
+    "transferred_pct_of_investigated": 65.90330788804071
+   },
+   "2026-12-23": {
+    "alerts": 5949,
+    "validated": 517,
+    "investigated": 394,
+    "transferred": 232,
+    "provinces_transmitting": 7,
+    "investigated_pct": 76.20889748549322,
+    "transferred_pct_of_investigated": 58.88324873096447
+   },
+   "2026-12-24": {
+    "alerts": 5362,
+    "validated": 585,
+    "investigated": 403,
+    "transferred": 238,
+    "provinces_transmitting": 7,
+    "investigated_pct": 68.88888888888889,
+    "transferred_pct_of_investigated": 59.05707196029777
+   },
+   "2026-12-25": {
+    "alerts": 4150,
+    "validated": 291,
+    "investigated": 231,
+    "transferred": 124,
+    "provinces_transmitting": 7,
+    "investigated_pct": 79.38144329896907,
+    "transferred_pct_of_investigated": 53.67965367965368
+   },
+   "2026-12-26": {
+    "alerts": 5006,
+    "validated": 466,
+    "investigated": 382,
+    "transferred": 232,
+    "provinces_transmitting": 6,
+    "investigated_pct": 81.97424892703863,
+    "transferred_pct_of_investigated": 60.73298429319372
+   },
+   "2026-12-27": {
+    "alerts": 3953,
+    "validated": 361,
+    "investigated": 282,
+    "transferred": 180,
+    "provinces_transmitting": 7,
+    "investigated_pct": 78.11634349030471,
+    "transferred_pct_of_investigated": 63.829787234042556
+   }
+  },
+  "mean_alerts_per_day_mon_sat": 5296.833333333333,
+  "mean_investigated_pct_mon_sat": 77.3558410875609,
+  "mean_transferred_pct_mon_sat": 59.9980183545949,
+  "n_cohort_mon_sat_days_with_seven_provinces": 5,
+  "prev_week_mean_alerts_per_day_from_2026_12_22_frame": 5186.0,
+  "prev_week_mean_investigated_pct_from_2026_12_22_frame": 82.3,
+  "prev_week_mean_transferred_pct_from_2026_12_22_frame": 66.5
+ },
+ "delivered_batch": {
+  "data_day": "2026-12-26",
+  "zones": {
+   "Kayna": {
+    "cases": [
+     3,
+     20
+    ],
+    "deaths": [
+     2,
+     7
+    ]
+   },
+   "Alimbongo": {
+    "cases": [
+     6,
+     22
+    ],
+    "deaths": [
+     4,
+     13
+    ]
+   }
+  },
+  "cases_added": 33,
+  "deaths_added": 14,
+  "observed_cumulative_gap_that_day": {
+   "gap_cases": 34,
+   "gap_deaths": 14
+  },
+  "note": "the two zones had no new confirmed case on the day and were classified by WHO's 11 December 2026 briefing deck as non-active (Alimbongo, last case 22-42 days before 2 December) and controlled (Kayna, >42 days) - so the mass delivered on 26 December belongs to occurrence weeks several weeks earlier; this is the first DIRECTLY OBSERVED, non-withdrawn batch delivery in the record"
+ },
+ "pending_stocks_quoted": [
+  "INSP reports for 27 December 2026 that the salient point for Tshopo remains the confirmation of Ebola on the island of Kisanga at Kisangani, after more than 30 community deaths, announced on 26 December 2026 by the provincial Minister of Health without the number of cases being communicated, so the extent of the transmission detected on the island is not reflected in the province's published figures, which still record no new confirmed case that day.",
+  "on 26 December 2026 in Tshopo the safe and dignified burial teams received 10 alerts in addition to 80 carried over, carried out no burial and no swab, recorded 17 failures and postponed 73 alerts to the following day",
+  "of the province's 16 burial alerts none gave rise to a safe and dignified burial and no body was swabbed, one failure being recorded and 15 alerts deferred to the end of the day"
+ ],
+ "harmonisation_493_record": {
+  "by_day": {
+   "2026-12-14": true,
+   "2026-12-15": true,
+   "2026-12-16": true,
+   "2026-12-17": true,
+   "2026-12-18": true,
+   "2026-12-19": true,
+   "2026-12-20": false,
+   "2026-12-21": false,
+   "2026-12-22": false,
+   "2026-12-23": false,
+   "2026-12-24": false,
+   "2026-12-25": false,
+   "2026-12-26": false,
+   "2026-12-27": false
+  },
+  "last_day_mentioned": "2026-12-19",
+  "mentioned_on_any_cohort_day": false
+ },
+ "no_new_health_zone_by_cohort_day": {
+  "2026-12-21": true,
+  "2026-12-22": true,
+  "2026-12-23": true,
+  "2026-12-24": true,
+  "2026-12-25": true,
+  "2026-12-26": true,
+  "2026-12-27": true
+ },
+ "no_new_health_zone_n_cohort_days": 7,
+ "scorecard_evidence_quoted": {
+  "lab_backlog_reappeared_north_kivu_23dec": "A backlog reappeared in North Kivu on 23 December 2026: of 335 samples received only 309 were analysed and 26 remained pending, INSP naming delays of transport and of processing of the samples",
+  "haut_uele_three_of_thirteen_labs_27dec": "point-of-entry completeness again stood at five of 17 (29%) and three of 13 laboratories reported (23%)",
+  "haut_uele_no_contact_data_26dec": "Haut-Uele transmitted no contact-follow-up data at all, only three of its 13 laboratories reported (23%)",
+  "bas_uele_non_conforming_21dec": "of the 26 new samples received by the province's laboratory 13 were non-conforming - seven haemolysed and six of insufficient volume",
+  "bas_uele_non_conforming_27dec": "of the five samples received (four of whole blood and one swab, from Ango, Buta and Poko) the two taken at Ango were declared non-conforming because an unsuitable tube had been used",
+  "tshopo_post_mortem_blocked_22dec": "only five of 14 post-mortem swabs could be carried out because of family refusals, with 10 of 35 suspects sampled (29%)",
+  "tshopo_zero_swabs_23dec": "of the province's 16 burial alerts none gave rise to a safe and dignified burial and no body was swabbed",
+  "security_mambasa_poc_assault_25dec": "Soldiers of the national army assaulted the staff of a point of control in the epicentre and stripped it of its equipment",
+  "security_burial_team_refusal_24dec": "the refusal of the burial team to intervene for insecurity at Banase/Z",
+  "security_butsili_vandalised_26dec": "A health centre was vandalised and nurses were threatened with weapons in the province carrying most of the transmission",
+  "north_kivu_poc_strike_20_21dec": "the strike of the points of control of North Kivu",
+  "ituri_poc_water_cut_26dec": "The drinking-water supply of 21 of the epicentre's points of control has been cut by the termination of a partner contract",
+  "north_kivu_isolation_near_saturation_27dec": "The isolation capacity of the province carrying most of the transmission is close to saturation"
+ },
+ "mobility": {
+  "manifest_checked_at": "2026-07-27T00:18:32.987112+00:00",
+  "weeks_stale_at_cohort_monday": 21.0,
+  "use": "no cohort-week reporting signal; structural context only, not a model input"
+ },
+ "verified_quotations": {
+  "n": 74,
+  "n_failed": 0,
+  "detail": {
+   "publication|cut_day": true,
+   "publication|day6": true,
+   "lab|North Kivu|2026-12-21": true,
+   "lab|Ituri|2026-12-21": true,
+   "lab|North Kivu|2026-12-22": true,
+   "lab|Ituri|2026-12-22": true,
+   "lab|North Kivu|2026-12-23": true,
+   "lab|Ituri|2026-12-23": true,
+   "lab|North Kivu|2026-12-24": true,
+   "lab|Ituri|2026-12-24": true,
+   "lab|North Kivu|2026-12-25": true,
+   "lab|North Kivu|2026-12-26": true,
+   "lab|North Kivu|2026-12-27": true,
+   "lab|North Kivu|2026-12-14": true,
+   "lab|Ituri|2026-12-14": true,
+   "lab|North Kivu|2026-12-15": true,
+   "lab|Ituri|2026-12-15": true,
+   "lab|North Kivu|2026-12-16": true,
+   "lab|Ituri|2026-12-16": true,
+   "lab|North Kivu|2026-12-17": true,
+   "lab|Ituri|2026-12-17": true,
+   "lab|North Kivu|2026-12-18": true,
+   "lab|Ituri|2026-12-18": true,
+   "lab|North Kivu|2026-12-19": true,
+   "lab|Ituri|2026-12-19": true,
+   "queue|Ituri|2026-12-21|a": true,
+   "queue|Ituri|2026-12-22|a": true,
+   "queue|Ituri|2026-12-23|a": true,
+   "queue|Ituri|2026-12-24|a": true,
+   "queue|Ituri|2026-12-25|a": true,
+   "queue|Ituri|2026-12-26|a": true,
+   "queue|Ituri|2026-12-26|b": true,
+   "queue|North Kivu|2026-12-22|a": true,
+   "queue|North Kivu|2026-12-23|a": true,
+   "queue|North Kivu|2026-12-25|a": true,
+   "queue|North Kivu|2026-12-26|a": true,
+   "queue|Ituri|2026-12-14|a": true,
+   "queue|Ituri|2026-12-14|b": true,
+   "queue|Ituri|2026-12-15|a": true,
+   "queue|Ituri|2026-12-16|a": true,
+   "queue|Ituri|2026-12-17|a": true,
+   "queue|Ituri|2026-12-18|a": true,
+   "queue|Ituri|2026-12-18|b": true,
+   "queue|Ituri|2026-12-19|a": true,
+   "queue|North Kivu|2026-12-16|a": true,
+   "queue|North Kivu|2026-12-17|a": true,
+   "queue|North Kivu|2026-12-18|a": true,
+   "queue|North Kivu|2026-12-18|b": true,
+   "queue|North Kivu|2026-12-19|a": true,
+   "contact|2026-12-21": true,
+   "contact|2026-12-23": true,
+   "contact|2026-12-25": true,
+   "contact|2026-12-27": true,
+   "alerts|2026-12-21": true,
+   "alerts|2026-12-26": true,
+   "harmonisation|0": true,
+   "harmonisation|1": true,
+   "harmonisation|2": true,
+   "pending_stock|0": true,
+   "pending_stock|1": true,
+   "pending_stock|2": true,
+   "scorecard|lab_backlog_reappeared_north_kivu_23dec": true,
+   "scorecard|haut_uele_three_of_thirteen_labs_27dec": true,
+   "scorecard|haut_uele_no_contact_data_26dec": true,
+   "scorecard|bas_uele_non_conforming_21dec": true,
+   "scorecard|bas_uele_non_conforming_27dec": true,
+   "scorecard|tshopo_post_mortem_blocked_22dec": true,
+   "scorecard|tshopo_zero_swabs_23dec": true,
+   "scorecard|security_mambasa_poc_assault_25dec": true,
+   "scorecard|security_burial_team_refusal_24dec": true,
+   "scorecard|security_butsili_vandalised_26dec": true,
+   "scorecard|north_kivu_poc_strike_20_21dec": true,
+   "scorecard|ituri_poc_water_cut_26dec": true,
+   "scorecard|north_kivu_isolation_near_saturation_27dec": true
+  }
+ },
+ "cut0_offset_days": 5,
+ "cut0_series_reading_offset_days": 4,
+ "cut0_dataday_reading_offset_days": 6
+}
